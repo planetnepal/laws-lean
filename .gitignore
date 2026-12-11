@@ -1,0 +1,11 @@
+.beads/
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+*.egg-info/
+
+# Beads: Dolt files kept local via .git/info/exclude (stealth on public repo)
+.beads/
+.beads.gate.lock

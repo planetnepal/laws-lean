@@ -1,0 +1,90 @@
+# laws-lean
+
+A public, evolving webapp for **LEAN**-verifying legal regulations.
+
+The intent is not to certify the Constitution at first; it is to LEAN-verify the regulations, and later
+see how those verifications apply to / against the Constitution.
+
+## What "LEAN" means here
+
+The research concluded the encoding choice (standard vs dyadic deontic, which priorities, which exceptions)
+changes the result on the *same* text. So the tool must make the encoding explicit, versioned and
+**comparable**:
+
+- **One file per provision**, `.rule` (TOML-like header + rule body), plus a `corpus.lock` pinning the
+  document version.
+- **Two encodings** of the same corpus, generated from the same source: `deontic` and `dyadic`. The
+  dashboard shows where they disagree — disagreement is a signal of ambiguity, not a bug in the tool.
+- **Defeasible rules** with explicit priorities, each with a source span.
+- Everything the LLM produced is marked `llm-suggested` and must pass a human sign-off to become `formal`.
+
+## Repo structure
+
+```
+laws-lean/
+├── AGENTS.md                  # rules for agents working here
+├── README.md
+├── docs/
+│   ├── PLAN.md                 # this plan
+│   ├── ARCHITECTURE.md
+│   ├── EVALUATION.md           # metrics, gold sets, seeded-fault suite
+│   └── decisions/              # dated decision records
+├── data/
+│   ├── corpus/                 # the legal documents, as ingested text (public domain)
+│   │   ├── np/                 # Nepal
+│   │   │   ├── constitution/
+│   │   │   ├── acts/
+│   │   │   └── rules/
+│   │   └── <jurisdiction>/
+│   ├── versions/               # version pins, amendment notes, translation provenance
+│   └── gold/                   # hand-built gold sets for evaluation
+├── app/
+│   ├── rulespec/               # the rule representation (schema, parser, validator)
+│   ├── rulesolve/              # the solver backends (Z3, clingo, later Lean)
+│   ├── translate/              # LLM translation plugin (local models first)
+│   ├── classify/               # provision classification
+│   └── report/                 # static report generator (HTML + JSON)
+├── reports/
+│   ├── published/              # generated static reports, one folder per run
+│   └── templates/              # report templates
+├── runs/
+│   └── <run-id>/               # one folder per run: inputs, outputs, logs, evaluation
+├── tests/
+│   ├── seeded-faults/          # mutation testing: known contradictions, removed exceptions
+│   └── gold/                   # precision/recall evaluation
+├── tools/
+│   ├── laws                  # CLI entry point
+│   ├── ingest.py
+│   ├── classify.py
+│   ├── encode.py
+│   ├── run.py
+│   └── report.py
+└── .beads/                    # Beads task tracker (git-ignored, stealth on public repo)
+```
+
+## Three kinds of report
+
+1. **Paper** — the approach we took, with outcomes and next steps.
+2. **Verification & inconsistencies** — the crux. Every finding links to the verbatim clause, the formal
+   rule, the minimal unsat core / counterexample / conflict witness, the strongest counter-argument, a
+   confidence rating, and a status of `formal` / `heuristic` / `llm-suggested`.
+3. **Dynamic HTML app** — no server-side component. A static site that lets users click through
+   provisions, see the rule, run a check in the browser (WASM solver), and read the report.
+
+## Six views
+
+1. **Corpus** — the documents ingested, each with version, source URL, effective dates, translation
+   provenance, and an "amended to" note.
+2. **Provisions** — every article/clause with stable IDs, a reference graph, cross-reference cycles and
+   dangling references flagged.
+3. **Classify** — each provision typed with the rule of the type and the confidence of the classifier.
+4. **Encode** — the machine-readable rule for each provision, side by side with the source span.
+5. **Run** — pick a question, a scope, or "the whole corpus"; the engine runs and streams a log.
+6. **Report** — the published verification report, with the evaluation trend per provision and per release.
+
+## Rules
+
+- No agent attribution anywhere: no `Co-Authored-By`, "Generated with" or similar lines in commits,
+  pull requests, documents or code.
+- Look before you act: read the diff, list the files, run the dry run.
+- Ask before pushing, changing GitHub settings, or touching files outside this repo.
