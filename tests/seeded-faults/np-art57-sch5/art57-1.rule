@@ -1,0 +1,35 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.art57.1"
+title = "Article 57(1): powers of the Federation"
+encoding = "deontic"
+status = "draft"
+priority = 100
+kind = "competence"
+notes = "Exclusivity (no provincial legislation on Schedule-5 matters) is an interpretive reading of the Schedule 5/6/7 structure, not words of Art. 57(1). It is kept as a separate rule so the reading can be dropped or re-prioritised."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2015-09-20"
+clause = "art57.1"
+span = [0, 171]
+text = "The powers of the Federation shall be vested in the matters enumerated in Schedule-5, and such powers shall be exercised pursuant to this Constitution and the Federal law."
+language = "en"
+translation = "Constitute Project English translation (pilot excerpt)"
+verified = false
+
+[provenance]
+author = "human"
+date = "2026-12-11"
++++
+
+# The Federation holds legislative power over every Schedule-5 matter.
+rule art57_1_federal_power
+  if listed(schedule5, X)
+  then P(federation, legislate(X))
+
+# Interpretive reading: a Schedule-5 matter is closed to Provinces.
+rule art57_1_exclusive
+  if listed(schedule5, X)
+  then F(province, legislate(X))

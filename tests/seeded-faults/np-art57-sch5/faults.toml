@@ -1,0 +1,20 @@
+# Seeded faults in the np-art57-sch5 pilot fixture.
+#
+# The fixture encodes five clauses of the Constitution of Nepal (2015): Article 57(1) and
+# Schedule 5 items 2-5. Source text is a pilot excerpt of the Constitute Project English
+# translation and is marked `verified = false` until the corpus ingest (data/corpus/np/)
+# checks it against the official text.
+#
+# Each fault names the injected rule and the finding a checker must report. Detectors must
+# not read this file; tests compare their findings against it.
+
+[fixture]
+clauses = ["art57.1", "sch5.2", "sch5.3", "sch5.4", "sch5.5"]
+
+[[fault]]
+id = "seed-01"
+class = "contradiction"
+mutation = "added a rule permitting Provinces to legislate on a Schedule-5 matter (central bank)"
+injected_rule = "sch5_5_bank_province"
+conflicts_with = "art57_1_exclusive"
+expected = { modalities = ["F", "P"], agent = "province", action = "legislate(central_bank)", resolved = false }

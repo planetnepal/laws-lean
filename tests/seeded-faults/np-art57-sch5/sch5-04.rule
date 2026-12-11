@@ -1,0 +1,36 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.sch5.4"
+title = "Schedule 5, item 4: central police, intelligence, peace and security"
+encoding = "deontic"
+status = "draft"
+priority = 100
+kind = "competence"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2015-09-20"
+clause = "sch5.4"
+span = [0, 95]
+text = "Central police, armed police force, national intelligence and investigation, peace and security"
+language = "en"
+translation = "Constitute Project English translation (pilot excerpt)"
+verified = false
+
+[provenance]
+author = "human"
+date = "2026-12-11"
++++
+
+rule sch5_4_central_police
+  then listed(schedule5, central_police)
+
+rule sch5_4_armed_police
+  then listed(schedule5, armed_police_force)
+
+rule sch5_4_intelligence
+  then listed(schedule5, national_intelligence_and_investigation)
+
+rule sch5_4_peace_security
+  then listed(schedule5, peace_and_security)

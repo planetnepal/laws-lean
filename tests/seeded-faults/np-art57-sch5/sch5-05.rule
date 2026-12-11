@@ -1,0 +1,48 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.sch5.5"
+title = "Schedule 5, item 5: central planning, central bank, monetary policy"
+encoding = "deontic"
+status = "draft"
+priority = 100
+kind = "competence"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2015-09-20"
+clause = "sch5.5"
+span = [0, 114]
+text = "Central planning, central bank, finance policy, monetary and banking, monetary policy, foreign grant, aid and loan"
+language = "en"
+translation = "Constitute Project English translation (pilot excerpt)"
+verified = false
+
+[provenance]
+author = "human"
+date = "2026-12-11"
++++
+
+rule sch5_5_central_planning
+  then listed(schedule5, central_planning)
+
+rule sch5_5_central_bank
+  then listed(schedule5, central_bank)
+
+rule sch5_5_finance_policy
+  then listed(schedule5, finance_policy)
+
+rule sch5_5_monetary_banking
+  then listed(schedule5, monetary_and_banking)
+
+rule sch5_5_monetary_policy
+  then listed(schedule5, monetary_policy)
+
+rule sch5_5_foreign_aid
+  then listed(schedule5, foreign_grant_aid_and_loan)
+
+# SEEDED FAULT seed-01 (see faults.toml): a mis-encoding that hands a Schedule-5
+# matter to the Provinces. It must surface as an unresolved conflict with
+# art57_1_exclusive.
+rule sch5_5_bank_province
+  then P(province, legislate(central_bank))

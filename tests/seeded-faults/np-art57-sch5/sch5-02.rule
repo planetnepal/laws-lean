@@ -1,0 +1,27 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.sch5.2"
+title = "Schedule 5, item 2: war and defence"
+encoding = "deontic"
+status = "draft"
+priority = 100
+kind = "competence"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2015-09-20"
+clause = "sch5.2"
+span = [0, 15]
+text = "War and defence"
+language = "en"
+translation = "Constitute Project English translation (pilot excerpt)"
+verified = false
+
+[provenance]
+author = "human"
+date = "2026-12-11"
++++
+
+rule sch5_2_war_defence
+  then listed(schedule5, war_and_defence)

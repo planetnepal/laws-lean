@@ -62,6 +62,19 @@ laws-lean/
 └── .beads/                    # Beads task tracker (git-ignored, stealth on public repo)
 ```
 
+## Development
+
+Python 3.11+, standard library only at runtime; `pytest` for tests.
+
+```sh
+python3 -m venv .venv && .venv/bin/pip install pytest
+.venv/bin/python -m pytest
+.venv/bin/python -m app.rulespec validate tests/seeded-faults/np-art57-sch5
+.venv/bin/python -m app.rulespec conflicts tests/seeded-faults/np-art57-sch5
+```
+
+The `.rule` format is specified in [`app/rulespec/SCHEMA.md`](app/rulespec/SCHEMA.md).
+
 ## Three kinds of report
 
 1. **Paper** — the approach we took, with outcomes and next steps.

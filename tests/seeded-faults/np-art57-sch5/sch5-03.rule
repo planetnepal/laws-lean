@@ -1,0 +1,27 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.sch5.3"
+title = "Schedule 5, item 3: arms and ammunition"
+encoding = "deontic"
+status = "draft"
+priority = 100
+kind = "competence"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2015-09-20"
+clause = "sch5.3"
+span = [0, 44]
+text = "Arms and ammunition factories and production"
+language = "en"
+translation = "Constitute Project English translation (pilot excerpt)"
+verified = false
+
+[provenance]
+author = "human"
+date = "2026-12-11"
++++
+
+rule sch5_3_arms_production
+  then listed(schedule5, arms_and_ammunition_production)
