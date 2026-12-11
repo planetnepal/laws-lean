@@ -6,7 +6,7 @@ from html import escape
 import pytest
 
 from app.rulesolve import check
-from app.rulesolve.__main__ import FIXTURE, REPORT
+from app.rulesolve.__main__ import FIXTURE, REPORT, ROOT as REPO_ROOT
 from app.rulespec.validate import load_corpus
 
 
@@ -46,7 +46,7 @@ def test_removing_any_core_member_restores_consistency(pilot, removed):
 def test_published_report_reproduces_and_links_to_evidence(tmp_path, pilot):
     output = tmp_path / "pilot.html"
     run = subprocess.run([sys.executable, "-m", "app.rulesolve", "--output", str(output)],
-                         capture_output=True, text=True, timeout=35)
+                         cwd=REPO_ROOT, capture_output=True, text=True, timeout=35)
     assert run.returncode == 2, run.stderr
     html = output.read_text(encoding="utf-8")
     assert html == REPORT.read_text(encoding="utf-8")
