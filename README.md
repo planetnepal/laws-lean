@@ -64,16 +64,24 @@ laws-lean/
 
 ## Development
 
-Python 3.11+, standard library only at runtime; `pytest` for tests.
+Python 3.11+ and `pytest` for tests. The pilot consistency check and its tests also require
+the `z3` executable on `PATH`.
 
 ```sh
 python3 -m venv .venv && .venv/bin/pip install pytest
 .venv/bin/python -m pytest
 .venv/bin/python -m app.rulespec validate tests/seeded-faults/np-art57-sch5
 .venv/bin/python -m app.rulespec conflicts tests/seeded-faults/np-art57-sch5
+.venv/bin/python -m app.rulesolve
 ```
 
 The `.rule` format is specified in [`app/rulespec/SCHEMA.md`](app/rulespec/SCHEMA.md).
+
+The Z3 command regenerates the [static pilot report](reports/published/pilot.html).
+It checks unconditional facts and positive, equal-priority norms. Each grounded rule is a
+named assertion, including the Schedule 5 facts that activate the Article 57 norms.
+Exit 2 means Z3 found an inconsistent encoding and wrote its core (expected for the seeded
+fixture). Exit 0 means consistent and exit 1 indicates an error.
 
 ## Three kinds of report
 

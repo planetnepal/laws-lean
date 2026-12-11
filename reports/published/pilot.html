@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Article 57 and Schedule 5 | Consistency pilot</title>
+<style>
+body {max-width: 54rem; margin: auto; padding: 2rem 1rem; color: #172b33;
+      font: 1rem/1.55 system-ui, sans-serif; background: #faf9f5}
+a {color: #005c66} code, pre {overflow-wrap: anywhere; white-space: pre-wrap}
+section {border-top: 1px solid #9eaca9; margin-top: 2rem} li {margin-bottom: .6rem}
+blockquote {border-left: 3px solid #708782; margin-left: 0; padding-left: 1rem}
+:target {outline: 2px solid #936928; outline-offset: 3px}
+</style>
+<main><h1>Article 57(1) and Schedule 5, items 2–5</h1>
+<p>Nepal Constitution · Z3 consistency pilot · Deontic encoding</p>
+<h2>UNSAT · Inconsistent pilot rules</h2><p>The seeded fixture contains incompatible requirements. See <a href="#np.constitution.art57.1">art57.1</a>, <a href="#np.constitution.sch5.5">sch5.5</a> and the <a href="#witness">ground witness</a>.</p>
+<section id="witness"><h2>Ground witness</h2><p>Each row is necessary for this unsatisfiable core. The arrows show which facts activate a norm.</p><ul>
+<li><code>listed(schedule5, central_bank) → F(province, legislate(central_bank))</code> · <a href="#rule-art57_1_exclusive">art57_1_exclusive</a></li>
+<li><code>P(province, legislate(central_bank))</code> · <a href="#rule-sch5_5_bank_province">sch5_5_bank_province</a></li>
+<li><code>listed(schedule5, central_bank)</code> · <a href="#rule-sch5_5_central_bank">sch5_5_central_bank</a></li>
+</ul><p>The permission for provincial central-bank legislation was inserted as a test fault. The opposing prohibition depends on the fixture’s interpretation of federal exclusivity. The result applies to these draft rules.</p></section>
+<section><h2>Verbatim fixture clauses and encoded rules</h2>
+<article id="np.constitution.art57.1"><h3>Article 57(1): powers of the Federation</h3><blockquote>The powers of the Federation shall be vested in the matters enumerated in Schedule-5, and such powers shall be exercised pursuant to this Constitution and the Federal law.</blockquote><p>Constitute Project English translation (pilot excerpt) · 2015-09-20 · characters [0, 171) · draft · unverified excerpt</p>
+<p>Exclusivity (no provincial legislation on Schedule-5 matters) is an interpretive reading of the Schedule 5/6/7 structure, not words of Art. 57(1). It is kept as a separate rule so the reading can be dropped or re-prioritised.</p>
+<pre id="rule-art57_1_federal_power">rule art57_1_federal_power
+  if listed(schedule5, X)
+  then P(federation, legislate(X))</pre>
+<pre id="rule-art57_1_exclusive">rule art57_1_exclusive
+  if listed(schedule5, X)
+  then F(province, legislate(X))</pre>
+</article>
+<article id="np.constitution.sch5.2"><h3>Schedule 5, item 2: war and defence</h3><blockquote>War and defence</blockquote><p>Constitute Project English translation (pilot excerpt) · 2015-09-20 · characters [0, 15) · draft · unverified excerpt</p>
+<pre id="rule-sch5_2_war_defence">rule sch5_2_war_defence
+  then listed(schedule5, war_and_defence)</pre>
+</article>
+<article id="np.constitution.sch5.3"><h3>Schedule 5, item 3: arms and ammunition</h3><blockquote>Arms and ammunition factories and production</blockquote><p>Constitute Project English translation (pilot excerpt) · 2015-09-20 · characters [0, 44) · draft · unverified excerpt</p>
+<pre id="rule-sch5_3_arms_production">rule sch5_3_arms_production
+  then listed(schedule5, arms_and_ammunition_production)</pre>
+</article>
+<article id="np.constitution.sch5.4"><h3>Schedule 5, item 4: central police, intelligence, peace and security</h3><blockquote>Central police, armed police force, national intelligence and investigation, peace and security</blockquote><p>Constitute Project English translation (pilot excerpt) · 2015-09-20 · characters [0, 95) · draft · unverified excerpt</p>
+<pre id="rule-sch5_4_central_police">rule sch5_4_central_police
+  then listed(schedule5, central_police)</pre>
+<pre id="rule-sch5_4_armed_police">rule sch5_4_armed_police
+  then listed(schedule5, armed_police_force)</pre>
+<pre id="rule-sch5_4_intelligence">rule sch5_4_intelligence
+  then listed(schedule5, national_intelligence_and_investigation)</pre>
+<pre id="rule-sch5_4_peace_security">rule sch5_4_peace_security
+  then listed(schedule5, peace_and_security)</pre>
+</article>
+<article id="np.constitution.sch5.5"><h3>Schedule 5, item 5: central planning, central bank, monetary policy</h3><blockquote>Central planning, central bank, finance policy, monetary and banking, monetary policy, foreign grant, aid and loan</blockquote><p>Constitute Project English translation (pilot excerpt) · 2015-09-20 · characters [0, 114) · draft · unverified excerpt</p>
+<pre id="rule-sch5_5_central_planning">rule sch5_5_central_planning
+  then listed(schedule5, central_planning)</pre>
+<pre id="rule-sch5_5_central_bank">rule sch5_5_central_bank
+  then listed(schedule5, central_bank)</pre>
+<pre id="rule-sch5_5_finance_policy">rule sch5_5_finance_policy
+  then listed(schedule5, finance_policy)</pre>
+<pre id="rule-sch5_5_monetary_banking">rule sch5_5_monetary_banking
+  then listed(schedule5, monetary_and_banking)</pre>
+<pre id="rule-sch5_5_monetary_policy">rule sch5_5_monetary_policy
+  then listed(schedule5, monetary_policy)</pre>
+<pre id="rule-sch5_5_foreign_aid">rule sch5_5_foreign_aid
+  then listed(schedule5, foreign_grant_aid_and_loan)</pre>
+<pre id="rule-sch5_5_bank_province">rule sch5_5_bank_province
+  then P(province, legislate(central_bank))</pre>
+</article>
+</section></main></html>

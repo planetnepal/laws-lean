@@ -129,6 +129,22 @@ def _solve(conditions: tuple[Atom, ...], facts: set[Atom], subst: dict[str, Term
 # --------------------------------------------------------------------------- evaluation
 
 
+def ground_instances(rule: Rule, facts: set[Atom]):
+    """Yield each ground premise tuple and head matching the supplied positive facts."""
+    for subst in _solve(rule.all_conditions(), facts, {}):
+        premises = tuple(_ground_atom(a, subst) for a in rule.all_conditions())
+        head = rule.head
+        if isinstance(head, Norm):
+            yield premises, Norm(
+                head.modality,
+                _ground(head.agent, subst),
+                _ground(head.action, subst),
+                tuple(_ground_atom(a, subst) for a in head.given),
+            )
+        else:
+            yield premises, _ground_atom(head, subst)
+
+
 def _fixpoint(rules: list[tuple[RuleFile, Rule]]):
     facts: set[Atom] = set()
     norms: dict[tuple[str, Norm], tuple[RuleFile, Rule]] = {}
@@ -136,24 +152,15 @@ def _fixpoint(rules: list[tuple[RuleFile, Rule]]):
     for _ in range(MAX_ROUNDS):
         changed = False
         for rf, rule in rules:
-            for subst in list(_solve(rule.all_conditions(), facts, {})):
+            for _, ground in list(ground_instances(rule, facts)):
                 fired.add(rule.label)
-                head = rule.head
-                if isinstance(head, Norm):
-                    ground = Norm(
-                        head.modality,
-                        _ground(head.agent, subst),
-                        _ground(head.action, subst),
-                        tuple(_ground_atom(a, subst) for a in head.given),
-                    )
+                if isinstance(ground, Norm):
                     if (rule.label, ground) not in norms:
                         norms[(rule.label, ground)] = (rf, rule)
                         changed = True
-                else:
-                    ground_atom = _ground_atom(head, subst)
-                    if ground_atom not in facts:
-                        facts.add(ground_atom)
-                        changed = True
+                elif ground not in facts:
+                    facts.add(ground)
+                    changed = True
         if not changed:
             return facts, norms, fired
     raise RuntimeError(f"no fixpoint after {MAX_ROUNDS} rounds (recursive term growth?)")
