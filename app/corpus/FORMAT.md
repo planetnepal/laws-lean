@@ -8,6 +8,7 @@ IDs in `[source].clause`.
 
 ```
 data/corpus/np/<kind>/<document_slug>/<lang>.jsonl     # one clause per line, sorted by `seq`
+data/corpus/np/<kind>/<document_slug>/<lang>.<tag>.jsonl   # when several versions are kept, e.g. ne.fy2083-84.jsonl
 data/corpus/np/lock.d/<extractor>.toml                  # one [[document]] per (document, lang) written
 ```
 
@@ -30,7 +31,7 @@ data/corpus/np/lock.d/<extractor>.toml                  # one [[document]] per (
 | `number` | The label as printed, in ASCII digits (`"57"`, `"1"`, `"a"`). |
 | `heading` | The heading for articles, sections and schedules, else `null`. |
 | `text` | Text of this unit only, without its children, with whitespace normalised to single spaces. |
-| `refs` | Clause IDs this text cross-references, as resolved by the extractor, sorted. A reference that cannot be resolved stays as `"?<as printed>"`. |
+| `refs` | Clause IDs this text cross-references, as resolved by the extractor, sorted. A reference into another document is `<document_slug>#<id>` (e.g. `constitution-of-nepal-2072#art57`). A reference that cannot be resolved stays as `"?<as printed>"`. |
 | `text_quality` | `clean`, or `garbled` when the source's text layer is known to be lossy (e.g. broken Devanagari glyph mapping). Garbled text is kept exactly as extracted and never hand-corrected. |
 | `source` | `{"file": <register local_path>, "sha256": ..., "locator": "p.12" or "para 340"}` |
 | `version` | `{"as_of": "<amendment or fiscal-year state this text reflects>"}` |
