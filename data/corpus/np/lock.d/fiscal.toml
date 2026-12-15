@@ -1,0 +1,34 @@
+# Written by app.corpus.fiscal; do not edit by hand.
+
+[[document]]
+doc = "np-igfa-2074"
+lang = "ne"
+path = "data/corpus/np/acts/np-igfa-2074/ne.jsonl"
+clauses = 258
+sha256 = "bb456960ddf3d2a4e8e130933c8a2f81b598b96588fe20bb26e175f88299110e"
+raw_file = "data/corpus/np/raw/np-igfa-2074/lawcommission-np.pdf"
+raw_sha256 = "910c1627f9466f6516887148bf0e5cef31bf2c54669d05d40a558258846603ef"
+as_of = "amended up to 2075-11-19 BS"
+extractor = "app.corpus.fiscal"
+
+[[document]]
+doc = "np-income-tax-act-2058"
+lang = "ne"
+path = "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2082-83.jsonl"
+clauses = 71
+sha256 = "bbe4934846ad81e1ef1534fc2d8ef860979e02206fc22db994084812e2fccded"
+raw_file = "data/corpus/np/raw/np-income-tax-act-2058/ird-np-amended-fa2082.pdf"
+raw_sha256 = "8a1ca760b1a0bd02de293edeb31c2ab111c9c1f151841e27164cf55081d4a7b0"
+as_of = "FY 2082/83 (Finance Act 2082)"
+extractor = "app.corpus.fiscal"
+
+[[document]]
+doc = "np-income-tax-act-2058"
+lang = "ne"
+path = "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2083-84.jsonl"
+clauses = 65
+sha256 = "2d1b5cf992ffe346d3d123aa1e2d1d2791bee0c702061f42ad91aa0b7560f7b6"
+raw_file = "data/corpus/np/raw/np-income-tax-act-2058/lawcommission-np.pdf"
+raw_sha256 = "276daf507ae1f76384ea3028b038dc3d3c41996ad9581062036fe1d7732b2a47"
+as_of = "FY 2083/84 (Finance Act 2083)"
+extractor = "app.corpus.fiscal"
