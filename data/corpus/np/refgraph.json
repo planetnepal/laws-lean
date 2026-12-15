@@ -1,0 +1,192 @@
+{
+ "anchors": 60,
+ "cycles": [
+  [
+   "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2082-83.jsonl#sch1.1.3",
+   "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2082-83.jsonl#sch1.1.4"
+  ],
+  [
+   "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2083-84.jsonl#sch1.1.3",
+   "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2083-84.jsonl#sch1.1.4"
+  ],
+  [
+   "data/corpus/np/constitution/constitution-of-nepal-2072/en.jsonl#art168.3",
+   "data/corpus/np/constitution/constitution-of-nepal-2072/en.jsonl#art168.4"
+  ],
+  [
+   "data/corpus/np/constitution/constitution-of-nepal-2072/en.jsonl#art76.3",
+   "data/corpus/np/constitution/constitution-of-nepal-2072/en.jsonl#art76.4"
+  ],
+  [
+   "data/corpus/np/constitution/constitution-of-nepal-2072/ne.jsonl#art168.3",
+   "data/corpus/np/constitution/constitution-of-nepal-2072/ne.jsonl#art168.4"
+  ],
+  [
+   "data/corpus/np/constitution/constitution-of-nepal-2072/ne.jsonl#art76.3",
+   "data/corpus/np/constitution/constitution-of-nepal-2072/ne.jsonl#art76.4"
+  ]
+ ],
+ "dangling": [],
+ "documents": [
+  {
+   "clauses": 257,
+   "doc": "federal-province-local-coordination-act-2077",
+   "lang": "en",
+   "path": "data/corpus/np/acts/federal-province-local-coordination-act-2077/en.jsonl"
+  },
+  {
+   "clauses": 255,
+   "doc": "federal-province-local-coordination-act-2077",
+   "lang": "ne",
+   "path": "data/corpus/np/acts/federal-province-local-coordination-act-2077/ne.jsonl"
+  },
+  {
+   "clauses": 1293,
+   "doc": "local-government-operation-act-2074",
+   "lang": "ne",
+   "path": "data/corpus/np/acts/local-government-operation-act-2074/ne.jsonl"
+  },
+  {
+   "clauses": 258,
+   "doc": "np-igfa-2074",
+   "lang": "ne",
+   "path": "data/corpus/np/acts/np-igfa-2074/ne.jsonl"
+  },
+  {
+   "clauses": 71,
+   "doc": "np-income-tax-act-2058",
+   "lang": "ne",
+   "path": "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2082-83.jsonl"
+  },
+  {
+   "clauses": 65,
+   "doc": "np-income-tax-act-2058",
+   "lang": "ne",
+   "path": "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2083-84.jsonl"
+  },
+  {
+   "clauses": 2081,
+   "doc": "constitution-of-nepal-2072",
+   "lang": "en",
+   "path": "data/corpus/np/constitution/constitution-of-nepal-2072/en.jsonl"
+  },
+  {
+   "clauses": 2080,
+   "doc": "constitution-of-nepal-2072",
+   "lang": "ne",
+   "path": "data/corpus/np/constitution/constitution-of-nepal-2072/ne.jsonl"
+  }
+ ],
+ "edges": 1223,
+ "out_of_scope": [
+  {
+   "from": "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2082-83.jsonl#sch1",
+   "ref": "s4",
+   "why": "only Schedule 1 is extracted"
+  },
+  {
+   "from": "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2082-83.jsonl#sch1.1.2",
+   "ref": "s50",
+   "why": "only Schedule 1 is extracted"
+  },
+  {
+   "from": "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2082-83.jsonl#sch1.1.3.a",
+   "ref": "s50",
+   "why": "only Schedule 1 is extracted"
+  },
+  {
+   "from": "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2082-83.jsonl#sch1.1.4a",
+   "ref": "s95a.6b",
+   "why": "only Schedule 1 is extracted"
+  },
+  {
+   "from": "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2082-83.jsonl#sch1.1.4a",
+   "ref": "s95a.6c",
+   "why": "only Schedule 1 is extracted"
+  },
+  {
+   "from": "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2082-83.jsonl#sch1.1.4a",
+   "ref": "s95a.6d",
+   "why": "only Schedule 1 is extracted"
+  },
+  {
+   "from": "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2082-83.jsonl#sch1.1.7",
+   "ref": "s4.4",
+   "why": "only Schedule 1 is extracted"
+  },
+  {
+   "from": "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2082-83.jsonl#sch1.1.17",
+   "ref": "s4.4",
+   "why": "only Schedule 1 is extracted"
+  },
+  {
+   "from": "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2082-83.jsonl#sch1.1.17",
+   "ref": "s4.4a",
+   "why": "only Schedule 1 is extracted"
+  },
+  {
+   "from": "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2082-83.jsonl#sch1.2.7",
+   "ref": "s70",
+   "why": "only Schedule 1 is extracted"
+  },
+  {
+   "from": "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2083-84.jsonl#sch1",
+   "ref": "s4",
+   "why": "only Schedule 1 is extracted"
+  },
+  {
+   "from": "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2083-84.jsonl#sch1.1.4a",
+   "ref": "s95a.6b",
+   "why": "only Schedule 1 is extracted"
+  },
+  {
+   "from": "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2083-84.jsonl#sch1.1.4a",
+   "ref": "s95a.6c",
+   "why": "only Schedule 1 is extracted"
+  },
+  {
+   "from": "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2083-84.jsonl#sch1.1.4a",
+   "ref": "s95a.6d",
+   "why": "only Schedule 1 is extracted"
+  },
+  {
+   "from": "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2083-84.jsonl#sch1.1.7",
+   "ref": "s4.4",
+   "why": "only Schedule 1 is extracted"
+  },
+  {
+   "from": "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2083-84.jsonl#sch1.1.17",
+   "ref": "s4.4",
+   "why": "only Schedule 1 is extracted"
+  },
+  {
+   "from": "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2083-84.jsonl#sch1.1.17",
+   "ref": "s4.4a",
+   "why": "only Schedule 1 is extracted"
+  },
+  {
+   "from": "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2083-84.jsonl#sch1.2.7",
+   "ref": "s70",
+   "why": "only Schedule 1 is extracted"
+  }
+ ],
+ "resolved": 1283,
+ "unresolved": [
+  {
+   "from": "data/corpus/np/constitution/constitution-of-nepal-2072/en.jsonl#art176.9",
+   "ref": "?sub-clause (b)"
+  },
+  {
+   "from": "data/corpus/np/constitution/constitution-of-nepal-2072/en.jsonl#art271.2",
+   "ref": "?clause (4)"
+  },
+  {
+   "from": "data/corpus/np/constitution/constitution-of-nepal-2072/ne.jsonl#art176.9",
+   "ref": "?खण्ड (ख)"
+  },
+  {
+   "from": "data/corpus/np/constitution/constitution-of-nepal-2072/ne.jsonl#art271.2",
+   "ref": "?उपधारा (४)"
+  }
+ ]
+}

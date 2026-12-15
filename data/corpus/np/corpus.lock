@@ -1,0 +1,89 @@
+# Merged from data/corpus/np/lock.d/ by app.corpus.graph; do not edit by hand.
+
+[[document]]
+doc = "federal-province-local-coordination-act-2077"
+lang = "en"
+path = "data/corpus/np/acts/federal-province-local-coordination-act-2077/en.jsonl"
+clauses = 257
+sha256 = "29bb2f428d60d2d679287340754c7fd9f994281f0c56a386250af0ab7e162519"
+raw_file = "data/corpus/np/raw/federal-province-local-coordination-act-2077/coordination-act-2077-en-lawcommission-2021.pdf"
+raw_sha256 = "a67ef27b3b1a8efb7164416ba3f9a3744842b66b10e054cff66c8aa79cf994f5"
+as_of = "2077-04-13 (as enacted)"
+extractor = "app.corpus.acts"
+
+[[document]]
+doc = "federal-province-local-coordination-act-2077"
+lang = "ne"
+path = "data/corpus/np/acts/federal-province-local-coordination-act-2077/ne.jsonl"
+clauses = 255
+sha256 = "157bdf74859626af200979f9d657c1cfe31e8bfecebc1dd79216dd8f5a0a7688"
+raw_file = "data/corpus/np/raw/federal-province-local-coordination-act-2077/coordination-act-2077-ne-lawcommission.pdf"
+raw_sha256 = "16b6326d2cc3a5fa3c3099ca623e9bbe0ced68c2a5768841c1309fcbaebebc5c"
+as_of = "2082-04-14"
+extractor = "app.corpus.acts"
+
+[[document]]
+doc = "local-government-operation-act-2074"
+lang = "ne"
+path = "data/corpus/np/acts/local-government-operation-act-2074/ne.jsonl"
+clauses = 1293
+sha256 = "14428917a9e2f375cc1a7ba3da9d1dc151a5949c8e429530de9d5407ee099d9f"
+raw_file = "data/corpus/np/raw/local-government-operation-act-2074/lgoa-2074-ne-lawcommission.pdf"
+raw_sha256 = "ae35af3dc9b99a19b6fb37fc1fac17321cc6cf267116a9d83164bc115c0a1148"
+as_of = "2081-12-18"
+extractor = "app.corpus.acts"
+
+[[document]]
+doc = "np-igfa-2074"
+lang = "ne"
+path = "data/corpus/np/acts/np-igfa-2074/ne.jsonl"
+clauses = 258
+sha256 = "bb456960ddf3d2a4e8e130933c8a2f81b598b96588fe20bb26e175f88299110e"
+raw_file = "data/corpus/np/raw/np-igfa-2074/lawcommission-np.pdf"
+raw_sha256 = "910c1627f9466f6516887148bf0e5cef31bf2c54669d05d40a558258846603ef"
+as_of = "amended up to 2075-11-19 BS"
+extractor = "app.corpus.fiscal"
+
+[[document]]
+doc = "np-income-tax-act-2058"
+lang = "ne"
+path = "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2082-83.jsonl"
+clauses = 71
+sha256 = "bbe4934846ad81e1ef1534fc2d8ef860979e02206fc22db994084812e2fccded"
+raw_file = "data/corpus/np/raw/np-income-tax-act-2058/ird-np-amended-fa2082.pdf"
+raw_sha256 = "8a1ca760b1a0bd02de293edeb31c2ab111c9c1f151841e27164cf55081d4a7b0"
+as_of = "FY 2082/83 (Finance Act 2082)"
+extractor = "app.corpus.fiscal"
+
+[[document]]
+doc = "np-income-tax-act-2058"
+lang = "ne"
+path = "data/corpus/np/acts/np-income-tax-act-2058/ne.fy2083-84.jsonl"
+clauses = 65
+sha256 = "2d1b5cf992ffe346d3d123aa1e2d1d2791bee0c702061f42ad91aa0b7560f7b6"
+raw_file = "data/corpus/np/raw/np-income-tax-act-2058/lawcommission-np.pdf"
+raw_sha256 = "276daf507ae1f76384ea3028b038dc3d3c41996ad9581062036fe1d7732b2a47"
+as_of = "FY 2083/84 (Finance Act 2083)"
+extractor = "app.corpus.fiscal"
+
+[[document]]
+doc = "constitution-of-nepal-2072"
+lang = "en"
+path = "data/corpus/np/constitution/constitution-of-nepal-2072/en.jsonl"
+clauses = 2081
+sha256 = "4de90d8e80bc04a9f3f1c25d8e0d25e10c32283afe521d8821876107aa529ebe"
+raw_file = "data/corpus/np/raw/constitution-of-nepal-2072/en-lawcommission-2nd-amendment.pdf"
+raw_sha256 = "13e93bd7caf254c49229b09bf8b3a9ca8f7d4d8a2c5cc1c077150f553cab2176"
+as_of = "second amendment 2077-03-04 BS"
+extractor = "app.corpus.constitution"
+
+[[document]]
+doc = "constitution-of-nepal-2072"
+lang = "ne"
+path = "data/corpus/np/constitution/constitution-of-nepal-2072/ne.jsonl"
+clauses = 2080
+sha256 = "114643a18a3a6af56bd3f6256abbfc5bf87fddcf7da19391e649437439ba0e56"
+raw_file = "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx"
+raw_sha256 = "b43304745efcd0878d0184273677d9bd35807f35f6ba866ce978a5f473295951"
+as_of = "second amendment 2077-03-04 BS"
+extractor = "app.corpus.constitution"
