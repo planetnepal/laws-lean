@@ -8,7 +8,7 @@ import pytest
 
 from app.corpus import common, constitution as k
 
-FALLBACK_RAW = Path("/Users/lexlapax/projects/planetnepal/laws-lean/data/corpus/np/raw")
+FALLBACK_RAW = common.RAW
 
 
 # --------------------------------------------------------------------------- unit tests

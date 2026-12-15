@@ -11,7 +11,7 @@ import pytest
 
 from app.corpus import align, common
 
-FALLBACK_RAW = Path("/Users/lexlapax/projects/planetnepal/laws-lean/data/corpus/np/raw")
+FALLBACK_RAW = common.RAW
 
 
 def rec(id, seq, text, lang, refs=(), quality="clean", as_of="a"):

@@ -166,7 +166,7 @@ def test_sha_mismatch_fails_loudly(tmp_path):
 
 def _find_raw() -> Path | None:
     env = os.environ.get("LAWS_LEAN_RAW")
-    for cand in (Path(env) if env else None, Path("/Users/lexlapax/projects/planetnepal/laws-lean/data/corpus/np/raw"),
+    for cand in (Path(env) if env else None,
                  common.RAW):
         if cand and all((cand / rel).is_file() for _, _, rel, _ in acts.TARGETS):
             return cand

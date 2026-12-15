@@ -80,8 +80,7 @@ def test_normalised_by_omitted_when_unset(tmp_path):
 
 
 def _raw_dir():
-    cand = [os.environ.get("LAWS_LEAN_RAW"),
-            "/Users/lexlapax/projects/planetnepal/laws-lean/data/corpus/np/raw", str(common.RAW)]
+    cand = [os.environ.get("LAWS_LEAN_RAW"), str(common.RAW)]
     for c in cand:
         if c and (Path(c) / repair_eval.PDF).exists():
             return Path(c)

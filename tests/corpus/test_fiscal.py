@@ -14,7 +14,7 @@ import pytest
 from app.corpus import common, fiscal
 from app.corpus.common import check, read_clauses, write_clauses
 
-DEFAULT_RAW = Path("/Users/lexlapax/projects/planetnepal/laws-lean/data/corpus/np/raw")
+DEFAULT_RAW = common.RAW
 
 
 def raw_dir() -> Path:
