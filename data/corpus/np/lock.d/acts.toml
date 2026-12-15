@@ -1,0 +1,34 @@
+# Written by app.corpus.acts; do not edit by hand.
+
+[[document]]
+doc = "federal-province-local-coordination-act-2077"
+lang = "en"
+path = "data/corpus/np/acts/federal-province-local-coordination-act-2077/en.jsonl"
+clauses = 257
+sha256 = "29bb2f428d60d2d679287340754c7fd9f994281f0c56a386250af0ab7e162519"
+raw_file = "data/corpus/np/raw/federal-province-local-coordination-act-2077/coordination-act-2077-en-lawcommission-2021.pdf"
+raw_sha256 = "a67ef27b3b1a8efb7164416ba3f9a3744842b66b10e054cff66c8aa79cf994f5"
+as_of = "2077-04-13 (as enacted)"
+extractor = "app.corpus.acts"
+
+[[document]]
+doc = "federal-province-local-coordination-act-2077"
+lang = "ne"
+path = "data/corpus/np/acts/federal-province-local-coordination-act-2077/ne.jsonl"
+clauses = 255
+sha256 = "157bdf74859626af200979f9d657c1cfe31e8bfecebc1dd79216dd8f5a0a7688"
+raw_file = "data/corpus/np/raw/federal-province-local-coordination-act-2077/coordination-act-2077-ne-lawcommission.pdf"
+raw_sha256 = "16b6326d2cc3a5fa3c3099ca623e9bbe0ced68c2a5768841c1309fcbaebebc5c"
+as_of = "2082-04-14"
+extractor = "app.corpus.acts"
+
+[[document]]
+doc = "local-government-operation-act-2074"
+lang = "ne"
+path = "data/corpus/np/acts/local-government-operation-act-2074/ne.jsonl"
+clauses = 1293
+sha256 = "14428917a9e2f375cc1a7ba3da9d1dc151a5949c8e429530de9d5407ee099d9f"
+raw_file = "data/corpus/np/raw/local-government-operation-act-2074/lgoa-2074-ne-lawcommission.pdf"
+raw_sha256 = "ae35af3dc9b99a19b6fb37fc1fac17321cc6cf267116a9d83164bc115c0a1148"
+as_of = "2081-12-18"
+extractor = "app.corpus.acts"

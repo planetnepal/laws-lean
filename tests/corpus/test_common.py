@@ -11,6 +11,9 @@ def c(id, seq, parent=None, level="article"):
 def test_letters_and_digits():
     assert [letter_id(x) for x in "कखगघङ"] == list("abcde")
     assert letter_id("(ख)") == "b" and letter_id("(c)") == "c"
+    assert letter_id("ब") == "w" and letter_id("भ") == "x"
+    assert letter_id("य") == "z" and letter_id("र") == "aa" and letter_id("ज्ञ") == "aj"
+    check([c("s11", 1), c(f"s11.{letter_id('ज्ञ')}", 2, "s11", "clause")])
     assert ascii_digits("धारा ५७(१)") == "धारा 57(1)"
 
 

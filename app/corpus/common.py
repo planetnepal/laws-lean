@@ -13,8 +13,10 @@ CORPUS = ROOT / "data/corpus/np"
 RAW = CORPUS / "raw"
 
 NEPALI_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
-# Devanagari consonants in dictionary order; official English lettering follows this order.
+# Devanagari consonants in dictionary order, then the conjunct letters used in long lists;
+# official English lettering follows this order.
 CONSONANTS = "कखगघङचछजझञटठडढणतथदधनपफबभमयरलवशषसह"
+LETTERS = list(CONSONANTS) + ["क्ष", "त्र", "ज्ञ"]
 LEVELS = {"part", "article", "section", "clause", "subclause", "item", "schedule", "proviso",
           "explanation", "preamble"}
 ID_RE = re.compile(r"^(preamble|part\d+|(art|s|sch)\d+[a-z]?(\.(\d+[a-z]?|[a-z]{1,2}|proviso\d+|explanation\d+))*)$")
@@ -29,8 +31,9 @@ def letter_id(ch: str) -> str:
     ch = ch.strip("()")
     if ch.isascii():
         return ch.lower()
-    i = CONSONANTS.index(ch)
-    return "abcdefghijklmnopqrstuvwxyz"[i] if i < 26 else f"z{i - 25}"
+    i = LETTERS.index(ch)
+    abc = "abcdefghijklmnopqrstuvwxyz"
+    return abc[i] if i < 26 else "a" + abc[i - 26]  # …y, z, aa, ab … within ID_RE
 
 
 def norm_space(s: str) -> str:
