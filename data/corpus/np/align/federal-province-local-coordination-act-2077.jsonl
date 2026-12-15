@@ -1,0 +1,262 @@
+{"en_seq": 1, "flags": ["garbled-ne"], "id": "preamble", "ne_seq": 1, "notes": [], "status": "paired"}
+{"en_seq": 2, "flags": ["garbled-ne"], "id": "s1", "ne_seq": 2, "notes": [], "status": "paired"}
+{"en_seq": 3, "flags": ["garbled-ne", "numbers-differ"], "id": "s1.1", "ne_seq": 3, "notes": [], "status": "paired"}
+{"en_seq": 4, "flags": ["garbled-ne"], "id": "s1.2", "ne_seq": 4, "notes": [], "status": "paired"}
+{"en_seq": 5, "flags": ["garbled-ne"], "id": "s2", "ne_seq": 5, "notes": [], "status": "paired"}
+{"en_seq": 6, "flags": ["garbled-ne"], "id": "s2.a", "ne_seq": 6, "notes": [], "status": "paired"}
+{"en_seq": 7, "flags": ["garbled-ne"], "id": "s2.b", "ne_seq": 7, "notes": [], "status": "paired"}
+{"en_seq": 8, "flags": ["garbled-ne"], "id": "s2.c", "ne_seq": 8, "notes": [], "status": "paired"}
+{"en_seq": 9, "flags": ["garbled-ne"], "id": "s2.d", "ne_seq": 9, "notes": [], "status": "paired"}
+{"en_seq": 10, "flags": ["garbled-ne"], "id": "s2.e", "ne_seq": 10, "notes": [], "status": "paired"}
+{"en_seq": 11, "flags": ["garbled-ne"], "id": "s2.f", "ne_seq": 11, "notes": [], "status": "paired"}
+{"en_seq": 12, "flags": ["garbled-ne"], "id": "s2.g", "ne_seq": 12, "notes": [], "status": "paired"}
+{"en_seq": 13, "flags": ["garbled-ne"], "id": "s3", "ne_seq": 13, "notes": [], "status": "paired"}
+{"en_seq": 14, "flags": ["garbled-ne"], "id": "s3.1", "ne_seq": 14, "notes": [], "status": "paired"}
+{"en_seq": 15, "flags": ["garbled-ne"], "id": "s3.1.a", "ne_seq": 15, "notes": [], "status": "paired"}
+{"en_seq": 16, "flags": ["garbled-ne"], "id": "s3.1.b", "ne_seq": 16, "notes": [], "status": "paired"}
+{"en_seq": 17, "flags": ["garbled-ne"], "id": "s3.1.c", "ne_seq": 17, "notes": [], "status": "paired"}
+{"en_seq": 18, "flags": ["garbled-ne"], "id": "s3.1.d", "ne_seq": 18, "notes": [], "status": "paired"}
+{"en_seq": 19, "flags": ["garbled-ne"], "id": "s3.1.e", "ne_seq": 19, "notes": [], "status": "paired"}
+{"en_seq": 20, "flags": ["garbled-ne"], "id": "s3.1.f", "ne_seq": 20, "notes": [], "status": "paired"}
+{"en_seq": 21, "flags": ["garbled-ne"], "id": "s3.1.g", "ne_seq": 21, "notes": [], "status": "paired"}
+{"en_seq": 22, "flags": ["garbled-ne"], "id": "s3.1.h", "ne_seq": 22, "notes": [], "status": "paired"}
+{"en_seq": 23, "flags": ["garbled-ne"], "id": "s3.1.i", "ne_seq": 23, "notes": [], "status": "paired"}
+{"en_seq": 24, "flags": ["garbled-ne"], "id": "s3.1.j", "ne_seq": 24, "notes": [], "status": "paired"}
+{"en_seq": 25, "flags": ["garbled-ne"], "id": "s3.1.k", "ne_seq": 25, "notes": [], "status": "paired"}
+{"en_seq": 26, "flags": ["garbled-ne"], "id": "s3.1.l", "ne_seq": 26, "notes": [], "status": "paired"}
+{"en_seq": 27, "flags": ["garbled-ne"], "id": "s3.1.m", "ne_seq": 27, "notes": [], "status": "paired"}
+{"en_seq": 28, "flags": ["garbled-ne"], "id": "s3.1.n", "ne_seq": 28, "notes": [], "status": "paired"}
+{"en_seq": 29, "flags": ["garbled-ne"], "id": "s3.1.o", "ne_seq": 29, "notes": [], "status": "paired"}
+{"en_seq": 30, "flags": ["garbled-ne"], "id": "s3.1.p", "ne_seq": 30, "notes": [], "status": "paired"}
+{"en_seq": 31, "flags": ["garbled-ne"], "id": "s3.1.q", "ne_seq": 31, "notes": [], "status": "paired"}
+{"en_seq": 32, "flags": ["garbled-ne"], "id": "s3.1.r", "ne_seq": 32, "notes": [], "status": "paired"}
+{"en_seq": 33, "flags": ["garbled-ne"], "id": "s3.2", "ne_seq": 33, "notes": [], "status": "paired"}
+{"en_seq": 34, "flags": ["garbled-ne"], "id": "s4", "ne_seq": 34, "notes": [], "status": "paired"}
+{"en_seq": 35, "flags": ["garbled-ne"], "id": "s4.1", "ne_seq": 35, "notes": [], "status": "paired"}
+{"en_seq": 36, "flags": ["garbled-ne"], "id": "s4.1.a", "ne_seq": 36, "notes": [], "status": "paired"}
+{"en_seq": 37, "flags": ["garbled-ne"], "id": "s4.1.b", "ne_seq": 37, "notes": [], "status": "paired"}
+{"en_seq": 38, "flags": ["garbled-ne"], "id": "s4.1.c", "ne_seq": 38, "notes": [], "status": "paired"}
+{"en_seq": 39, "flags": ["garbled-ne"], "id": "s4.2", "ne_seq": 39, "notes": [], "status": "paired"}
+{"en_seq": 40, "flags": ["garbled-ne"], "id": "s4.2.a", "ne_seq": 40, "notes": [], "status": "paired"}
+{"en_seq": 41, "flags": ["garbled-ne"], "id": "s4.2.b", "ne_seq": 41, "notes": [], "status": "paired"}
+{"en_seq": 42, "flags": ["garbled-ne"], "id": "s4.2.c", "ne_seq": 42, "notes": [], "status": "paired"}
+{"en_seq": 43, "flags": ["garbled-ne"], "id": "s4.2.d", "ne_seq": 43, "notes": [], "status": "paired"}
+{"en_seq": 44, "flags": ["garbled-ne"], "id": "s4.2.e", "ne_seq": 44, "notes": [], "status": "paired"}
+{"en_seq": 45, "flags": ["garbled-ne"], "id": "s4.3", "ne_seq": 45, "notes": [], "status": "paired"}
+{"en_seq": 46, "flags": ["garbled-ne"], "id": "s4.3.a", "ne_seq": 46, "notes": [], "status": "paired"}
+{"en_seq": 47, "flags": ["garbled-ne"], "id": "s4.3.b", "ne_seq": 47, "notes": [], "status": "paired"}
+{"en_seq": 48, "flags": ["garbled-ne"], "id": "s4.3.c", "ne_seq": 48, "notes": [], "status": "paired"}
+{"en_seq": 49, "flags": ["garbled-ne"], "id": "s4.3.d", "ne_seq": 49, "notes": [], "status": "paired"}
+{"en_seq": 50, "flags": ["garbled-ne"], "id": "s4.3.e", "ne_seq": 50, "notes": [], "status": "paired"}
+{"en_seq": 51, "flags": ["garbled-ne", "length-outlier"], "id": "s4.4", "ne_seq": 51, "notes": [], "status": "paired"}
+{"en_seq": 52, "flags": ["garbled-ne"], "id": "s4.4.a", "ne_seq": 52, "notes": [], "status": "paired"}
+{"en_seq": 53, "flags": ["garbled-ne", "length-outlier"], "id": "s4.4.b", "ne_seq": 53, "notes": [], "status": "paired"}
+{"en_seq": 54, "flags": ["garbled-ne"], "id": "s5", "ne_seq": 54, "notes": [], "status": "paired"}
+{"en_seq": 55, "flags": ["garbled-ne"], "id": "s5.1", "ne_seq": 55, "notes": [], "status": "paired"}
+{"en_seq": 56, "flags": ["garbled-ne"], "id": "s5.2", "ne_seq": 56, "notes": [], "status": "paired"}
+{"en_seq": 57, "flags": ["garbled-ne"], "id": "s5.3", "ne_seq": 57, "notes": [], "status": "paired"}
+{"en_seq": 58, "flags": ["known-difference"], "id": "s5.4", "ne_seq": null, "notes": ["s5.4 and s6.4: the English and Nepali place the provision on federal law not yet enacted differently (English s5.4 has no Nepali counterpart; Nepali s6.4 is the Schedule-9 rule)."], "status": "en-only"}
+{"en_seq": 59, "flags": ["garbled-ne"], "id": "s6", "ne_seq": 58, "notes": [], "status": "paired"}
+{"en_seq": 60, "flags": ["garbled-ne"], "id": "s6.1", "ne_seq": 59, "notes": [], "status": "paired"}
+{"en_seq": 61, "flags": ["garbled-ne"], "id": "s6.1.a", "ne_seq": 60, "notes": [], "status": "paired"}
+{"en_seq": 62, "flags": ["garbled-ne"], "id": "s6.1.b", "ne_seq": 61, "notes": [], "status": "paired"}
+{"en_seq": 63, "flags": ["garbled-ne"], "id": "s6.1.b.1", "ne_seq": 62, "notes": [], "status": "paired"}
+{"en_seq": 64, "flags": ["garbled-ne"], "id": "s6.1.b.2", "ne_seq": 63, "notes": [], "status": "paired"}
+{"en_seq": 65, "flags": ["garbled-ne"], "id": "s6.1.b.3", "ne_seq": 64, "notes": [], "status": "paired"}
+{"en_seq": 66, "flags": ["garbled-ne"], "id": "s6.1.b.4", "ne_seq": 65, "notes": [], "status": "paired"}
+{"en_seq": 67, "flags": ["garbled-ne"], "id": "s6.1.b.5", "ne_seq": 66, "notes": [], "status": "paired"}
+{"en_seq": 68, "flags": ["garbled-ne"], "id": "s6.1.c", "ne_seq": 67, "notes": [], "status": "paired"}
+{"en_seq": 69, "flags": ["garbled-ne"], "id": "s6.2", "ne_seq": 68, "notes": [], "status": "paired"}
+{"en_seq": 70, "flags": ["garbled-ne"], "id": "s6.3", "ne_seq": 69, "notes": [], "status": "paired"}
+{"en_seq": 71, "flags": ["garbled-ne", "known-difference"], "id": "s6.4", "ne_seq": 70, "notes": ["s5.4 and s6.4: the English and Nepali place the provision on federal law not yet enacted differently (English s5.4 has no Nepali counterpart; Nepali s6.4 is the Schedule-9 rule)."], "status": "paired"}
+{"en_seq": 72, "flags": ["garbled-ne"], "id": "s7", "ne_seq": 71, "notes": [], "status": "paired"}
+{"en_seq": 73, "flags": ["garbled-ne"], "id": "s7.1", "ne_seq": 72, "notes": [], "status": "paired"}
+{"en_seq": 74, "flags": ["garbled-ne"], "id": "s7.1.a", "ne_seq": 73, "notes": [], "status": "paired"}
+{"en_seq": 75, "flags": ["garbled-ne"], "id": "s7.1.b", "ne_seq": 74, "notes": [], "status": "paired"}
+{"en_seq": 76, "flags": ["garbled-ne"], "id": "s7.1.c", "ne_seq": 75, "notes": [], "status": "paired"}
+{"en_seq": 77, "flags": ["garbled-ne"], "id": "s7.1.d", "ne_seq": 76, "notes": [], "status": "paired"}
+{"en_seq": 78, "flags": ["garbled-ne"], "id": "s7.1.e", "ne_seq": 77, "notes": [], "status": "paired"}
+{"en_seq": 79, "flags": ["garbled-ne"], "id": "s7.2", "ne_seq": 78, "notes": [], "status": "paired"}
+{"en_seq": 80, "flags": ["garbled-ne"], "id": "s8", "ne_seq": 79, "notes": [], "status": "paired"}
+{"en_seq": 81, "flags": ["garbled-ne"], "id": "s8.1", "ne_seq": 80, "notes": [], "status": "paired"}
+{"en_seq": 82, "flags": ["garbled-ne"], "id": "s8.2", "ne_seq": 81, "notes": [], "status": "paired"}
+{"en_seq": 83, "flags": ["garbled-ne"], "id": "s8.3", "ne_seq": 82, "notes": [], "status": "paired"}
+{"en_seq": 84, "flags": ["garbled-ne"], "id": "s8.4", "ne_seq": 83, "notes": [], "status": "paired"}
+{"en_seq": 85, "flags": ["garbled-ne"], "id": "s8.5", "ne_seq": 84, "notes": [], "status": "paired"}
+{"en_seq": 86, "flags": ["garbled-ne"], "id": "s9", "ne_seq": 85, "notes": [], "status": "paired"}
+{"en_seq": 87, "flags": ["garbled-ne"], "id": "s9.1", "ne_seq": 86, "notes": [], "status": "paired"}
+{"en_seq": 88, "flags": ["garbled-ne"], "id": "s9.2", "ne_seq": 87, "notes": [], "status": "paired"}
+{"en_seq": 89, "flags": ["garbled-ne"], "id": "s10", "ne_seq": 88, "notes": [], "status": "paired"}
+{"en_seq": 90, "flags": ["garbled-ne"], "id": "s11", "ne_seq": 89, "notes": [], "status": "paired"}
+{"en_seq": 91, "flags": ["garbled-ne"], "id": "s11.1", "ne_seq": 90, "notes": [], "status": "paired"}
+{"en_seq": 92, "flags": ["garbled-ne"], "id": "s11.1.a", "ne_seq": 91, "notes": [], "status": "paired"}
+{"en_seq": 93, "flags": ["garbled-ne"], "id": "s11.1.b", "ne_seq": 92, "notes": [], "status": "paired"}
+{"en_seq": 94, "flags": ["garbled-ne"], "id": "s11.1.c", "ne_seq": 93, "notes": [], "status": "paired"}
+{"en_seq": 95, "flags": ["garbled-ne"], "id": "s11.1.d", "ne_seq": 94, "notes": [], "status": "paired"}
+{"en_seq": 96, "flags": ["garbled-ne"], "id": "s11.1.e", "ne_seq": 95, "notes": [], "status": "paired"}
+{"en_seq": 97, "flags": ["garbled-ne", "length-outlier"], "id": "s11.1.f", "ne_seq": 96, "notes": [], "status": "paired"}
+{"en_seq": 98, "flags": ["garbled-ne"], "id": "s11.1.g", "ne_seq": 97, "notes": [], "status": "paired"}
+{"en_seq": 99, "flags": ["garbled-ne"], "id": "s11.2", "ne_seq": 98, "notes": [], "status": "paired"}
+{"en_seq": 100, "flags": ["garbled-ne"], "id": "s11.2.a", "ne_seq": 99, "notes": [], "status": "paired"}
+{"en_seq": 101, "flags": ["garbled-ne"], "id": "s11.2.b", "ne_seq": 100, "notes": [], "status": "paired"}
+{"en_seq": 102, "flags": ["garbled-ne"], "id": "s11.3", "ne_seq": 101, "notes": [], "status": "paired"}
+{"en_seq": 103, "flags": ["garbled-ne"], "id": "s11.3.a", "ne_seq": 102, "notes": [], "status": "paired"}
+{"en_seq": 104, "flags": ["garbled-ne"], "id": "s11.3.b", "ne_seq": 103, "notes": [], "status": "paired"}
+{"en_seq": 105, "flags": ["garbled-ne"], "id": "s11.3.c", "ne_seq": 104, "notes": [], "status": "paired"}
+{"en_seq": 106, "flags": ["garbled-ne"], "id": "s11.4", "ne_seq": 105, "notes": [], "status": "paired"}
+{"en_seq": 107, "flags": ["garbled-ne"], "id": "s11.5", "ne_seq": 106, "notes": [], "status": "paired"}
+{"en_seq": 108, "flags": ["garbled-ne", "refs-differ"], "id": "s11.6", "ne_seq": 107, "notes": [], "status": "paired"}
+{"en_seq": 109, "flags": ["garbled-ne"], "id": "s11.7", "ne_seq": 108, "notes": [], "status": "paired"}
+{"en_seq": 110, "flags": ["garbled-ne"], "id": "s11.8", "ne_seq": 109, "notes": [], "status": "paired"}
+{"en_seq": 111, "flags": ["garbled-ne"], "id": "s12", "ne_seq": 110, "notes": [], "status": "paired"}
+{"en_seq": 112, "flags": ["garbled-ne"], "id": "s12.1", "ne_seq": 111, "notes": [], "status": "paired"}
+{"en_seq": 113, "flags": ["garbled-ne"], "id": "s12.2", "ne_seq": 112, "notes": [], "status": "paired"}
+{"en_seq": 114, "flags": ["garbled-ne"], "id": "s12.3", "ne_seq": 113, "notes": [], "status": "paired"}
+{"en_seq": 115, "flags": ["garbled-ne"], "id": "s12.4", "ne_seq": 114, "notes": [], "status": "paired"}
+{"en_seq": 116, "flags": ["garbled-ne"], "id": "s12.5", "ne_seq": 115, "notes": [], "status": "paired"}
+{"en_seq": 117, "flags": ["garbled-ne"], "id": "s12.6", "ne_seq": 116, "notes": [], "status": "paired"}
+{"en_seq": 118, "flags": ["garbled-ne"], "id": "s12.7", "ne_seq": 117, "notes": [], "status": "paired"}
+{"en_seq": 119, "flags": ["garbled-ne"], "id": "s12.8", "ne_seq": 118, "notes": [], "status": "paired"}
+{"en_seq": 120, "flags": ["garbled-ne"], "id": "s12.9", "ne_seq": 119, "notes": [], "status": "paired"}
+{"en_seq": 121, "flags": ["garbled-ne"], "id": "s13", "ne_seq": 120, "notes": [], "status": "paired"}
+{"en_seq": 122, "flags": ["garbled-ne"], "id": "s13.1", "ne_seq": 121, "notes": [], "status": "paired"}
+{"en_seq": 123, "flags": ["garbled-ne"], "id": "s13.2", "ne_seq": 122, "notes": [], "status": "paired"}
+{"en_seq": 124, "flags": ["garbled-ne"], "id": "s13.3", "ne_seq": 123, "notes": [], "status": "paired"}
+{"en_seq": 125, "flags": ["garbled-ne"], "id": "s13.4", "ne_seq": 124, "notes": [], "status": "paired"}
+{"en_seq": 126, "flags": ["garbled-ne"], "id": "s13.5", "ne_seq": 125, "notes": [], "status": "paired"}
+{"en_seq": 127, "flags": ["garbled-ne"], "id": "s13.6", "ne_seq": 126, "notes": [], "status": "paired"}
+{"en_seq": 128, "flags": ["garbled-ne"], "id": "s14", "ne_seq": 127, "notes": [], "status": "paired"}
+{"en_seq": 129, "flags": ["garbled-ne"], "id": "s14.1", "ne_seq": 128, "notes": [], "status": "paired"}
+{"en_seq": 130, "flags": ["garbled-ne"], "id": "s14.2", "ne_seq": 129, "notes": [], "status": "paired"}
+{"en_seq": 131, "flags": ["garbled-ne"], "id": "s14.3", "ne_seq": 130, "notes": [], "status": "paired"}
+{"en_seq": 132, "flags": ["garbled-ne"], "id": "s14.4", "ne_seq": 131, "notes": [], "status": "paired"}
+{"en_seq": 133, "flags": ["garbled-ne", "length-outlier"], "id": "s14.5", "ne_seq": 132, "notes": [], "status": "paired"}
+{"en_seq": 134, "flags": ["garbled-ne"], "id": "s15", "ne_seq": 133, "notes": [], "status": "paired"}
+{"en_seq": 135, "flags": ["garbled-ne"], "id": "s15.1", "ne_seq": 134, "notes": [], "status": "paired"}
+{"en_seq": 136, "flags": ["garbled-ne"], "id": "s15.2", "ne_seq": 135, "notes": [], "status": "paired"}
+{"en_seq": 137, "flags": ["garbled-ne"], "id": "s16", "ne_seq": 136, "notes": [], "status": "paired"}
+{"en_seq": 138, "flags": ["garbled-ne"], "id": "s16.1", "ne_seq": 137, "notes": [], "status": "paired"}
+{"en_seq": 139, "flags": ["garbled-ne"], "id": "s16.1.a", "ne_seq": 138, "notes": [], "status": "paired"}
+{"en_seq": 140, "flags": ["garbled-ne"], "id": "s16.1.b", "ne_seq": 139, "notes": [], "status": "paired"}
+{"en_seq": 141, "flags": ["garbled-ne"], "id": "s16.1.c", "ne_seq": 140, "notes": [], "status": "paired"}
+{"en_seq": 142, "flags": ["garbled-ne", "length-outlier"], "id": "s16.1.d", "ne_seq": 141, "notes": [], "status": "paired"}
+{"en_seq": 143, "flags": ["garbled-ne"], "id": "s16.1.e", "ne_seq": 142, "notes": [], "status": "paired"}
+{"en_seq": 144, "flags": ["garbled-ne"], "id": "s16.1.f", "ne_seq": 143, "notes": [], "status": "paired"}
+{"en_seq": 145, "flags": ["garbled-ne"], "id": "s16.1.g", "ne_seq": 144, "notes": [], "status": "paired"}
+{"en_seq": 146, "flags": ["garbled-ne"], "id": "s16.1.h", "ne_seq": 145, "notes": [], "status": "paired"}
+{"en_seq": 147, "flags": ["garbled-ne"], "id": "s16.2", "ne_seq": 146, "notes": [], "status": "paired"}
+{"en_seq": 148, "flags": ["garbled-ne"], "id": "s16.3", "ne_seq": 147, "notes": [], "status": "paired"}
+{"en_seq": 149, "flags": ["garbled-ne"], "id": "s16.4", "ne_seq": 148, "notes": [], "status": "paired"}
+{"en_seq": 150, "flags": ["garbled-ne"], "id": "s16.5", "ne_seq": 149, "notes": [], "status": "paired"}
+{"en_seq": 151, "flags": ["garbled-ne"], "id": "s16.6", "ne_seq": 150, "notes": [], "status": "paired"}
+{"en_seq": 152, "flags": ["garbled-ne"], "id": "s16.7", "ne_seq": 151, "notes": [], "status": "paired"}
+{"en_seq": 153, "flags": ["garbled-ne"], "id": "s17", "ne_seq": 152, "notes": [], "status": "paired"}
+{"en_seq": 154, "flags": ["garbled-ne"], "id": "s17.a", "ne_seq": 153, "notes": [], "status": "paired"}
+{"en_seq": 155, "flags": ["garbled-ne"], "id": "s17.b", "ne_seq": 154, "notes": [], "status": "paired"}
+{"en_seq": 156, "flags": ["garbled-ne"], "id": "s17.c", "ne_seq": 155, "notes": [], "status": "paired"}
+{"en_seq": 157, "flags": ["garbled-ne"], "id": "s17.d", "ne_seq": 156, "notes": [], "status": "paired"}
+{"en_seq": 158, "flags": ["garbled-ne"], "id": "s17.e", "ne_seq": 157, "notes": [], "status": "paired"}
+{"en_seq": 159, "flags": ["garbled-ne"], "id": "s17.f", "ne_seq": 158, "notes": [], "status": "paired"}
+{"en_seq": 160, "flags": ["garbled-ne"], "id": "s17.g", "ne_seq": 159, "notes": [], "status": "paired"}
+{"en_seq": 161, "flags": ["garbled-ne"], "id": "s17.h", "ne_seq": 160, "notes": [], "status": "paired"}
+{"en_seq": 162, "flags": ["garbled-ne"], "id": "s17.i", "ne_seq": 161, "notes": [], "status": "paired"}
+{"en_seq": 163, "flags": ["garbled-ne"], "id": "s18", "ne_seq": 162, "notes": [], "status": "paired"}
+{"en_seq": 164, "flags": ["garbled-ne"], "id": "s18.1", "ne_seq": 163, "notes": [], "status": "paired"}
+{"en_seq": 165, "flags": ["garbled-ne"], "id": "s18.2", "ne_seq": 164, "notes": [], "status": "paired"}
+{"en_seq": 166, "flags": ["garbled-ne"], "id": "s18.3", "ne_seq": 165, "notes": [], "status": "paired"}
+{"en_seq": 167, "flags": ["garbled-ne"], "id": "s19", "ne_seq": 166, "notes": [], "status": "paired"}
+{"en_seq": 168, "flags": ["garbled-ne"], "id": "s19.1", "ne_seq": 167, "notes": [], "status": "paired"}
+{"en_seq": 169, "flags": ["garbled-ne"], "id": "s19.2", "ne_seq": 168, "notes": [], "status": "paired"}
+{"en_seq": 170, "flags": ["garbled-ne", "numbers-differ"], "id": "s19.3", "ne_seq": 169, "notes": [], "status": "paired"}
+{"en_seq": 171, "flags": ["garbled-ne"], "id": "s20", "ne_seq": 170, "notes": [], "status": "paired"}
+{"en_seq": 172, "flags": ["garbled-ne"], "id": "s20.1", "ne_seq": 171, "notes": [], "status": "paired"}
+{"en_seq": 173, "flags": ["garbled-ne"], "id": "s20.2", "ne_seq": 172, "notes": [], "status": "paired"}
+{"en_seq": 174, "flags": ["garbled-ne", "length-outlier"], "id": "s20.3", "ne_seq": 173, "notes": [], "status": "paired"}
+{"en_seq": 175, "flags": ["garbled-ne"], "id": "s21", "ne_seq": 174, "notes": [], "status": "paired"}
+{"en_seq": 176, "flags": ["garbled-ne"], "id": "s21.1", "ne_seq": 175, "notes": [], "status": "paired"}
+{"en_seq": 177, "flags": ["garbled-ne"], "id": "s21.2", "ne_seq": 176, "notes": [], "status": "paired"}
+{"en_seq": 178, "flags": ["garbled-ne"], "id": "s21.3", "ne_seq": 177, "notes": [], "status": "paired"}
+{"en_seq": 179, "flags": ["garbled-ne"], "id": "s22", "ne_seq": 178, "notes": [], "status": "paired"}
+{"en_seq": 180, "flags": ["garbled-ne"], "id": "s22.1", "ne_seq": 179, "notes": [], "status": "paired"}
+{"en_seq": 181, "flags": ["garbled-ne"], "id": "s22.1.a", "ne_seq": 180, "notes": [], "status": "paired"}
+{"en_seq": 182, "flags": ["garbled-ne"], "id": "s22.1.b", "ne_seq": 181, "notes": [], "status": "paired"}
+{"en_seq": 183, "flags": ["garbled-ne"], "id": "s22.1.c", "ne_seq": 182, "notes": [], "status": "paired"}
+{"en_seq": 184, "flags": ["garbled-ne"], "id": "s22.2", "ne_seq": 183, "notes": [], "status": "paired"}
+{"en_seq": 185, "flags": ["garbled-ne"], "id": "s22.3", "ne_seq": 184, "notes": [], "status": "paired"}
+{"en_seq": 186, "flags": ["garbled-ne"], "id": "s22.4", "ne_seq": 185, "notes": [], "status": "paired"}
+{"en_seq": 187, "flags": ["garbled-ne"], "id": "s22.5", "ne_seq": 186, "notes": [], "status": "paired"}
+{"en_seq": 188, "flags": ["garbled-ne"], "id": "s22.6", "ne_seq": 187, "notes": [], "status": "paired"}
+{"en_seq": 189, "flags": ["garbled-ne"], "id": "s22.7", "ne_seq": 188, "notes": [], "status": "paired"}
+{"en_seq": 190, "flags": ["garbled-ne"], "id": "s22.8", "ne_seq": 189, "notes": [], "status": "paired"}
+{"en_seq": 191, "flags": ["garbled-ne"], "id": "s22.9", "ne_seq": 190, "notes": [], "status": "paired"}
+{"en_seq": 192, "flags": ["garbled-ne", "known-difference"], "id": "s23", "ne_seq": 191, "notes": ["s23: the structure differs; the English has a numbered sub-section (1) with items (a)-(e), the Nepali has items (a)-(e) directly under the section."], "status": "paired"}
+{"en_seq": 193, "flags": ["known-difference"], "id": "s23.1", "ne_seq": null, "notes": ["s23: the structure differs; the English has a numbered sub-section (1) with items (a)-(e), the Nepali has items (a)-(e) directly under the section."], "status": "en-only"}
+{"en_seq": 194, "flags": ["known-difference"], "id": "s23.1.a", "ne_seq": null, "notes": ["s23: the structure differs; the English has a numbered sub-section (1) with items (a)-(e), the Nepali has items (a)-(e) directly under the section."], "status": "en-only"}
+{"en_seq": 195, "flags": ["known-difference"], "id": "s23.1.b", "ne_seq": null, "notes": ["s23: the structure differs; the English has a numbered sub-section (1) with items (a)-(e), the Nepali has items (a)-(e) directly under the section."], "status": "en-only"}
+{"en_seq": 196, "flags": ["known-difference"], "id": "s23.1.c", "ne_seq": null, "notes": ["s23: the structure differs; the English has a numbered sub-section (1) with items (a)-(e), the Nepali has items (a)-(e) directly under the section."], "status": "en-only"}
+{"en_seq": 197, "flags": ["known-difference"], "id": "s23.1.d", "ne_seq": null, "notes": ["s23: the structure differs; the English has a numbered sub-section (1) with items (a)-(e), the Nepali has items (a)-(e) directly under the section."], "status": "en-only"}
+{"en_seq": 198, "flags": ["known-difference"], "id": "s23.1.e", "ne_seq": null, "notes": ["s23: the structure differs; the English has a numbered sub-section (1) with items (a)-(e), the Nepali has items (a)-(e) directly under the section."], "status": "en-only"}
+{"en_seq": null, "flags": ["garbled-ne", "known-difference"], "id": "s23.a", "ne_seq": 192, "notes": ["s23: the structure differs; the English has a numbered sub-section (1) with items (a)-(e), the Nepali has items (a)-(e) directly under the section."], "status": "ne-only"}
+{"en_seq": null, "flags": ["garbled-ne", "known-difference"], "id": "s23.b", "ne_seq": 193, "notes": ["s23: the structure differs; the English has a numbered sub-section (1) with items (a)-(e), the Nepali has items (a)-(e) directly under the section."], "status": "ne-only"}
+{"en_seq": null, "flags": ["garbled-ne", "known-difference"], "id": "s23.c", "ne_seq": 194, "notes": ["s23: the structure differs; the English has a numbered sub-section (1) with items (a)-(e), the Nepali has items (a)-(e) directly under the section."], "status": "ne-only"}
+{"en_seq": null, "flags": ["garbled-ne", "known-difference"], "id": "s23.d", "ne_seq": 195, "notes": ["s23: the structure differs; the English has a numbered sub-section (1) with items (a)-(e), the Nepali has items (a)-(e) directly under the section."], "status": "ne-only"}
+{"en_seq": null, "flags": ["garbled-ne", "known-difference"], "id": "s23.e", "ne_seq": 196, "notes": ["s23: the structure differs; the English has a numbered sub-section (1) with items (a)-(e), the Nepali has items (a)-(e) directly under the section."], "status": "ne-only"}
+{"en_seq": 199, "flags": ["garbled-ne"], "id": "s24", "ne_seq": 197, "notes": [], "status": "paired"}
+{"en_seq": 200, "flags": ["garbled-ne"], "id": "s24.1", "ne_seq": 198, "notes": [], "status": "paired"}
+{"en_seq": 201, "flags": ["garbled-ne"], "id": "s24.1.a", "ne_seq": 199, "notes": [], "status": "paired"}
+{"en_seq": 202, "flags": ["garbled-ne"], "id": "s24.1.b", "ne_seq": 200, "notes": [], "status": "paired"}
+{"en_seq": 203, "flags": ["garbled-ne"], "id": "s24.1.c", "ne_seq": 201, "notes": [], "status": "paired"}
+{"en_seq": 204, "flags": ["garbled-ne"], "id": "s24.1.d", "ne_seq": 202, "notes": [], "status": "paired"}
+{"en_seq": 205, "flags": ["garbled-ne"], "id": "s24.1.e", "ne_seq": 203, "notes": [], "status": "paired"}
+{"en_seq": 206, "flags": ["garbled-ne"], "id": "s24.1.f", "ne_seq": 204, "notes": [], "status": "paired"}
+{"en_seq": 207, "flags": ["garbled-ne"], "id": "s24.2", "ne_seq": 205, "notes": [], "status": "paired"}
+{"en_seq": 208, "flags": ["garbled-ne"], "id": "s24.3", "ne_seq": 206, "notes": [], "status": "paired"}
+{"en_seq": 209, "flags": ["garbled-ne"], "id": "s25", "ne_seq": 207, "notes": [], "status": "paired"}
+{"en_seq": 210, "flags": ["garbled-ne"], "id": "s25.1", "ne_seq": 208, "notes": [], "status": "paired"}
+{"en_seq": 211, "flags": ["garbled-ne"], "id": "s25.2", "ne_seq": 209, "notes": [], "status": "paired"}
+{"en_seq": 212, "flags": ["garbled-ne"], "id": "s25.3", "ne_seq": 210, "notes": [], "status": "paired"}
+{"en_seq": 213, "flags": ["garbled-ne"], "id": "s25.4", "ne_seq": 211, "notes": [], "status": "paired"}
+{"en_seq": 214, "flags": ["garbled-ne"], "id": "s25.5", "ne_seq": 212, "notes": [], "status": "paired"}
+{"en_seq": 215, "flags": ["garbled-ne"], "id": "s26", "ne_seq": 213, "notes": [], "status": "paired"}
+{"en_seq": 216, "flags": ["garbled-ne"], "id": "s26.1", "ne_seq": 214, "notes": [], "status": "paired"}
+{"en_seq": 217, "flags": ["garbled-ne"], "id": "s26.1.a", "ne_seq": 215, "notes": [], "status": "paired"}
+{"en_seq": 218, "flags": ["garbled-ne"], "id": "s26.1.b", "ne_seq": 216, "notes": [], "status": "paired"}
+{"en_seq": 219, "flags": ["garbled-ne"], "id": "s26.1.c", "ne_seq": 217, "notes": [], "status": "paired"}
+{"en_seq": 220, "flags": ["garbled-ne"], "id": "s26.2", "ne_seq": 218, "notes": [], "status": "paired"}
+{"en_seq": 221, "flags": ["garbled-ne"], "id": "s26.3", "ne_seq": 219, "notes": [], "status": "paired"}
+{"en_seq": 222, "flags": ["garbled-ne"], "id": "s27", "ne_seq": 220, "notes": [], "status": "paired"}
+{"en_seq": 223, "flags": ["garbled-ne"], "id": "s28", "ne_seq": 221, "notes": [], "status": "paired"}
+{"en_seq": 224, "flags": ["garbled-ne"], "id": "s28.1", "ne_seq": 222, "notes": [], "status": "paired"}
+{"en_seq": 225, "flags": ["garbled-ne"], "id": "s28.2", "ne_seq": 223, "notes": [], "status": "paired"}
+{"en_seq": 226, "flags": ["garbled-ne", "version-differs"], "id": "s28.3", "ne_seq": 224, "notes": ["s28(3): the English is the 2021 as-enacted translation; the Nepali is the 2082 consolidation where the Some Nepal Acts Amendment Act 2082 (s.73) reworded it so the Chair of the Inter-provincial Council convenes the Council."], "status": "paired"}
+{"en_seq": 227, "flags": ["garbled-ne"], "id": "s28.4", "ne_seq": 225, "notes": [], "status": "paired"}
+{"en_seq": 228, "flags": ["garbled-ne", "numbers-differ", "refs-differ"], "id": "s28.5", "ne_seq": 226, "notes": [], "status": "paired"}
+{"en_seq": 229, "flags": ["garbled-ne"], "id": "s28.6", "ne_seq": 227, "notes": [], "status": "paired"}
+{"en_seq": 230, "flags": ["garbled-ne"], "id": "s28.7", "ne_seq": 228, "notes": [], "status": "paired"}
+{"en_seq": 231, "flags": ["garbled-ne"], "id": "s28.8", "ne_seq": 229, "notes": [], "status": "paired"}
+{"en_seq": 232, "flags": ["garbled-ne"], "id": "s28.9", "ne_seq": 230, "notes": [], "status": "paired"}
+{"en_seq": 233, "flags": ["garbled-ne"], "id": "s28.10", "ne_seq": 231, "notes": [], "status": "paired"}
+{"en_seq": 234, "flags": ["garbled-ne"], "id": "s29", "ne_seq": 232, "notes": [], "status": "paired"}
+{"en_seq": 235, "flags": ["garbled-ne"], "id": "s29.1", "ne_seq": 233, "notes": [], "status": "paired"}
+{"en_seq": 236, "flags": ["garbled-ne"], "id": "s29.2", "ne_seq": 234, "notes": [], "status": "paired"}
+{"en_seq": 237, "flags": ["garbled-ne"], "id": "s30", "ne_seq": 235, "notes": [], "status": "paired"}
+{"en_seq": 238, "flags": ["garbled-ne"], "id": "s30.1", "ne_seq": 236, "notes": [], "status": "paired"}
+{"en_seq": 239, "flags": ["garbled-ne"], "id": "s30.2", "ne_seq": 237, "notes": [], "status": "paired"}
+{"en_seq": 240, "flags": ["garbled-ne"], "id": "s31", "ne_seq": 238, "notes": [], "status": "paired"}
+{"en_seq": 241, "flags": ["garbled-ne"], "id": "s31.1", "ne_seq": 239, "notes": [], "status": "paired"}
+{"en_seq": 242, "flags": ["garbled-ne"], "id": "s31.2", "ne_seq": 240, "notes": [], "status": "paired"}
+{"en_seq": 243, "flags": ["garbled-ne"], "id": "s31.3", "ne_seq": 241, "notes": [], "status": "paired"}
+{"en_seq": 244, "flags": ["garbled-ne"], "id": "s31.3.a", "ne_seq": 242, "notes": [], "status": "paired"}
+{"en_seq": 245, "flags": ["garbled-ne"], "id": "s31.3.b", "ne_seq": 243, "notes": [], "status": "paired"}
+{"en_seq": 246, "flags": ["garbled-ne"], "id": "s31.3.c", "ne_seq": 244, "notes": [], "status": "paired"}
+{"en_seq": 247, "flags": ["garbled-ne", "numbers-differ", "refs-differ"], "id": "s31.4", "ne_seq": 245, "notes": [], "status": "paired"}
+{"en_seq": 248, "flags": ["garbled-ne"], "id": "s31.4.a", "ne_seq": 246, "notes": [], "status": "paired"}
+{"en_seq": 249, "flags": ["garbled-ne"], "id": "s31.4.b", "ne_seq": 247, "notes": [], "status": "paired"}
+{"en_seq": 250, "flags": ["garbled-ne"], "id": "s31.5", "ne_seq": 248, "notes": [], "status": "paired"}
+{"en_seq": 251, "flags": ["garbled-ne"], "id": "s31.6", "ne_seq": 249, "notes": [], "status": "paired"}
+{"en_seq": 252, "flags": ["garbled-ne"], "id": "s32", "ne_seq": 250, "notes": [], "status": "paired"}
+{"en_seq": 253, "flags": ["garbled-ne"], "id": "s33", "ne_seq": 251, "notes": [], "status": "paired"}
+{"en_seq": 254, "flags": ["garbled-ne"], "id": "s34", "ne_seq": 252, "notes": [], "status": "paired"}
+{"en_seq": 255, "flags": ["garbled-ne"], "id": "s35", "ne_seq": 253, "notes": [], "status": "paired"}
+{"en_seq": 256, "flags": ["garbled-ne", "numbers-differ"], "id": "s35.1", "ne_seq": 254, "notes": [], "status": "paired"}
+{"en_seq": 257, "flags": ["garbled-ne", "numbers-differ"], "id": "s35.2", "ne_seq": 255, "notes": [], "status": "paired"}

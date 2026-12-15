@@ -1,0 +1,145 @@
+# Known translation and version differences between the Nepali (authoritative) and English
+# (reference) clauses. Source: data/versions/fetch-reports/constitution.md and subordinate-acts.md.
+# An id also covers its descendants (art57.2 covers art57.2.a ...).
+# [[known]] sets the "known-difference" flag; [[version]] sets "version-differs".
+# Notes are the fetch report's wording, shortened. Keep this file data only.
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["art57.2"]
+note = "57(2): Law Commission English follows the Nepali (provincial law); the Constitute Project text says Federal law."
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["art57.4"]
+note = "57(4): Constitute Project adds federal and provincial law for local-level powers; the Nepali names only the Constitution and law of the village or municipal assembly."
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["art57.5"]
+note = "57(4)-(5): the Law Commission English adds 'as the case may be'. Terminology: Province for प्रदेश, Rural Municipal Assembly for गाउँ सभा (Law Commission) against State and Village Assembly (MoLJPA)."
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["art57.6"]
+note = "57(6): the Nepali says उपधारा (३) वा (५), clause (3) or (5); the Constitute Project text says only clause (5)."
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["art58"]
+note = "58: 'Residuary' (Law Commission) against 'Residual' (MoLJPA and Constitute Project)."
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["art59.1"]
+note = "59(1): 'competence' (Law Commission) against 'jurisdictions' (MoLJPA)."
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["art59.3", "art59.5"]
+note = "59(3), 59(5): Constitute Project drops that federal law sets the time of budget submission and paraphrases the investment-priority provision loosely."
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["art60.4", "art60.6", "art60.7"]
+note = "60(4), (6), (7): Constitute Project adds 'efforts made by them', omits 'as provided for in the federal law' and omits 'balanced' (सन्तुलित)."
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["art113.4"]
+note = "113(4): the 2023 Law Commission English said fifty days; the Nepali (and the current English) say fifteen."
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["art134", "art136"]
+note = "134, 136: Judge (MoLJPA) against Justice (Law Commission), judicial bodies against judicial institution; Constitute Project omits 'specialized courts' in 136."
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch5.4"]
+note = "5.4: शान्ति सुरक्षा is 'law and order' (Law Commission) or 'peace, security' (MoLJPA)."
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch5.23"]
+note = "5.23: वायुमण्डल र अन्तरिक्ष (atmosphere and space) rendered 'air space and astronomy'."
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch5.25"]
+note = "5.25: Constitute Project says 'Standards and metrology' for नाप-तौल (weights and measures)."
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch5.30"]
+note = "5.30: 'Enactment of criminal and civil laws' (Law Commission) against 'Criminal and civil laws making' (MoLJPA)."
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch6.1"]
+note = "6.1: 'law and order' (Law Commission) against 'peace and order' (MoLJPA)."
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch6.7"]
+note = "6.7: परिवहन (transport) rendered 'navigation'."
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch6.19"]
+note = "6.19: the Law Commission English drops 'national' from राष्ट्रिय वन (national forests)."
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch7.17"]
+note = "7.17: 'natural and non-natural disasters' (Law Commission) against 'man made calamities' (MoLJPA)."
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch7.23"]
+note = "7.23: the Law Commission English adds 'Himalayan (mountains)'; Constitute Project adds 'wildlife, birds... national parks'."
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch8.4"]
+note = "8.4: सम्पत्ति कर is 'property tax' (Law Commission) or 'wealth tax' (MoLJPA)."
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch8.12"]
+note = "8.12: the Law Commission English uses 'Rural Municipal Assembly'."
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch8.21"]
+note = "8.21: 'Conservation' (Law Commission) against 'Protection' (MoLJPA); Constitute Project adds 'wetland'."
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch9.2"]
+note = "9.2: the Nepali is शिक्षा, खेलकूद र पत्रपत्रिका (education, sports, newspapers); MoLJPA and Constitute Project say 'health', the Law Commission corrected it to 'sports'."
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch9.6"]
+note = "9.6: Constitute Project says 'registration fee, fine' for दस्तुर, दण्ड जरिवाना."
+
+[[known]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch9.13"]
+note = "9.13: 'Squatters management' (Law Commission) against 'Landless squatters management' (MoLJPA, closer to सुकुम्बासी)."
+
+[[known]]
+doc = "federal-province-local-coordination-act-2077"
+ids = ["s5.4", "s6.4"]
+note = "s5.4 and s6.4: the English and Nepali place the provision on federal law not yet enacted differently (English s5.4 has no Nepali counterpart; Nepali s6.4 is the Schedule-9 rule)."
+
+[[known]]
+doc = "federal-province-local-coordination-act-2077"
+ids = ["s23"]
+note = "s23: the structure differs; the English has a numbered sub-section (1) with items (a)-(e), the Nepali has items (a)-(e) directly under the section."
+
+[[version]]
+doc = "federal-province-local-coordination-act-2077"
+ids = ["s28.3"]
+note = "s28(3): the English is the 2021 as-enacted translation; the Nepali is the 2082 consolidation where the Some Nepal Acts Amendment Act 2082 (s.73) reworded it so the Chair of the Inter-provincial Council convenes the Council."
