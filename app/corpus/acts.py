@@ -20,7 +20,7 @@ import tomllib
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from . import common
+from . import common, repair
 from .common import (CONSONANTS, Clause, ascii_digits, letter_id, norm_space, sha256_file,
                      write_clauses, write_lock_fragment)
 
@@ -511,6 +511,7 @@ class Parser:
                 heading=heading, text=text,
                 source={**self.source, "locator": f"p.{page}"},
                 version={"as_of": self.as_of}, refs=refs, text_quality=quality))
+        repair.normalise_clauses(out)
         return out
 
     def _sched_heading(self, u: Unit) -> tuple[str | None, str]:

@@ -63,6 +63,8 @@ class Clause:
     version: dict
     refs: list[str] = field(default_factory=list)
     text_quality: str = "clean"
+    text_normalised: str | None = None   # machine-repaired reading of garbled text; never authoritative
+    normalised_by: str | None = None     # e.g. "app.corpus.repair@1"; written only when set
 
 
 def check(clauses: list[Clause]) -> None:
@@ -82,6 +84,10 @@ def check(clauses: list[Clause]) -> None:
             raise ValueError(f"{c.id}: parent {c.parent!r} not seen before it")
         if c.text_quality not in ("clean", "garbled"):
             raise ValueError(f"{c.id}: bad text_quality")
+        if (c.text_normalised is None) != (c.normalised_by is None):
+            raise ValueError(f"{c.id}: text_normalised and normalised_by must be set together")
+        if c.text_normalised is not None and c.text_quality != "garbled":
+            raise ValueError(f"{c.id}: text_normalised only for garbled text")
         if not {"file", "sha256", "locator"} <= set(c.source):
             raise ValueError(f"{c.id}: incomplete source")
 
@@ -94,6 +100,8 @@ def write_clauses(path: Path, clauses: list[Clause]) -> str:
     for c in clauses:
         d = asdict(c)
         d["refs"] = sorted(set(d["refs"]))
+        if d["normalised_by"] is None:
+            del d["normalised_by"]
         lines.append(json.dumps(d, ensure_ascii=False, sort_keys=True))
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
     return sha256_file(path)

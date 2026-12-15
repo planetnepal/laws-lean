@@ -32,6 +32,7 @@ from pathlib import Path
 from pypdf import PdfReader
 
 from . import common
+from .repair import normalise_clauses
 from .common import Clause, ascii_digits, letter_id, norm_space, sha256_file, write_clauses, write_lock_fragment
 
 EXTRACTOR = "fiscal"
@@ -563,6 +564,7 @@ def finalize(units: list[Unit], source: Source) -> list[Clause]:
             source={"file": source.local_path, "sha256": source.sha256, "locator": f"p.{u.page}"},
             version={"as_of": source.as_of},
         ))
+    normalise_clauses(clauses)
     return clauses
 
 
