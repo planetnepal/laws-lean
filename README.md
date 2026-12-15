@@ -75,6 +75,15 @@ python3 -m venv .venv && .venv/bin/pip install pytest
 .venv/bin/python -m app.rulesolve
 ```
 
+The raw source documents are not in the repository (see
+[the hosting decision](docs/decisions/2026-12-15-raw-corpus-hosting.md)). Rebuild and check them from
+the public register in `data/versions/sources.d/`:
+
+```sh
+python3 tools/corpus.py fetch     # download by URL, keep only files whose sha256 matches
+python3 tools/corpus.py verify    # exit 2 if any registered file is missing or differs
+```
+
 The `.rule` format is specified in [`app/rulespec/SCHEMA.md`](app/rulespec/SCHEMA.md).
 
 The Z3 command regenerates the [static pilot report](reports/published/pilot.html).
