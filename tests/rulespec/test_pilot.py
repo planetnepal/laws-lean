@@ -142,3 +142,21 @@ def test_negation_is_left_to_the_asp_backend():
     files = _corpus("rule a\n  then f(x)\n\nrule b\n  if f(X), not g(X)\n  then h(X)\n")
     with pytest.raises(UnsupportedRule):
         evaluate(files)
+
+
+def test_pilot_source_text_matches_law_commission_clause(pilot):
+    import json
+
+    from conftest import REPO
+
+    en = REPO / "data" / "corpus" / "np" / "constitution" / "constitution-of-nepal-2072" / "en.jsonl"
+    if not en.exists():
+        pytest.skip("clause files not generated (python -m app.corpus.constitution)")
+    text = {}
+    for line in en.read_text(encoding="utf-8").splitlines():
+        rec = json.loads(line)
+        text[rec["id"]] = rec["text"]
+    for rf in pilot:
+        src = rf.header["source"]
+        assert src["clause"] in text, src["clause"]
+        assert src["text"] == text[src["clause"]], src["clause"]

@@ -1,9 +1,9 @@
 # Seeded faults in the np-art57-sch5 pilot fixture.
 #
 # The fixture encodes five clauses of the Constitution of Nepal (2015): Article 57(1) and
-# Schedule 5 items 2-5. Source text is a pilot excerpt of the Constitute Project English
-# translation and is marked `verified = false` until the corpus ingest (data/corpus/np/)
-# checks it against the official text.
+# Schedule 5 items 2-5. Source text is the Nepal Law Commission English translation (second amendment) as
+# ingested into data/corpus/np/; it is marked `verified = false` because English is not
+# authoritative (the Nepali text is).
 #
 # Each fault names the injected rule and the finding a checker must report. Detectors must
 # not read this file; tests compare their findings against it.

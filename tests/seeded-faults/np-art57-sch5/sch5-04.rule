@@ -6,16 +6,17 @@ encoding = "deontic"
 status = "draft"
 priority = 100
 kind = "competence"
+notes = "Law Commission English renders the Nepali \"shanti suraksha\" as \"law and order\"; the earlier Constitute Project text said \"peace and security\". The atom peace_and_security is kept, following the Nepali."
 
 [source]
 corpus = "np"
 document = "constitution"
 version = "2015-09-20"
 clause = "sch5.4"
-span = [0, 95]
-text = "Central police, armed police force, national intelligence and investigation, peace and security"
+span = [0, 91]
+text = "Central Police, Armed Police Force, national intelligence and investigation, law and order."
 language = "en"
-translation = "Constitute Project English translation (pilot excerpt)"
+translation = "Nepal Law Commission English translation (second amendment)"
 verified = false
 
 [provenance]

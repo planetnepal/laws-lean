@@ -12,10 +12,10 @@ corpus = "np"
 document = "constitution"
 version = "2015-09-20"
 clause = "sch5.5"
-span = [0, 114]
-text = "Central planning, central bank, finance policy, monetary and banking, monetary policy, foreign grant, aid and loan"
+span = [0, 122]
+text = "Central planning, central bank, financial policies, monetary and banking, monetary policies, foreign grants, aid and loans"
 language = "en"
-translation = "Constitute Project English translation (pilot excerpt)"
+translation = "Nepal Law Commission English translation (second amendment)"
 verified = false
 
 [provenance]

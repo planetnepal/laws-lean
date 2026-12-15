@@ -12,10 +12,10 @@ corpus = "np"
 document = "constitution"
 version = "2015-09-20"
 clause = "sch5.3"
-span = [0, 44]
-text = "Arms and ammunition factories and production"
+span = [0, 53]
+text = "Arms and ammunitions factories and production thereof"
 language = "en"
-translation = "Constitute Project English translation (pilot excerpt)"
+translation = "Nepal Law Commission English translation (second amendment)"
 verified = false
 
 [provenance]

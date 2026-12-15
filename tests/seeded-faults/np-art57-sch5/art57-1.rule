@@ -13,10 +13,10 @@ corpus = "np"
 document = "constitution"
 version = "2015-09-20"
 clause = "art57.1"
-span = [0, 171]
-text = "The powers of the Federation shall be vested in the matters enumerated in Schedule-5, and such powers shall be exercised pursuant to this Constitution and the Federal law."
+span = [0, 177]
+text = "The powers of the Federation shall be vested on the matters enumerated in Schedule-5 and such powers shall be exercised in accordance with this Constitution and the federal law."
 language = "en"
-translation = "Constitute Project English translation (pilot excerpt)"
+translation = "Nepal Law Commission English translation (second amendment)"
 verified = false
 
 [provenance]
