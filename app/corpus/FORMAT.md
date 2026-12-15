@@ -17,6 +17,9 @@ data/corpus/np/lock.d/<extractor>.toml                  # one [[document]] per (
 - `lang` is `ne` or `en`.
 - Files are written by `app.corpus.common.write_clauses` (deterministic: sorted keys, UTF-8, `\n`).
 - Re-running an extractor on the same raw bytes must produce byte-identical output.
+- The clause files are generated locally and git-ignored, because whole-document text is not
+  published until reuse is confirmed. The lock fragments are committed; their sha256 values let
+  anyone check that a local rebuild is identical.
 
 ## Clause record
 

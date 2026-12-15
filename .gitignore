@@ -13,3 +13,9 @@ build/
 # Raw downloaded source documents: large, and redistribution terms are unresolved.
 # They are listed with URL and sha256 in data/versions/sources.d/; re-fetch and verify from there.
 data/corpus/np/raw/
+
+# Generated clause text (app/corpus extractors). Whole-document text is not published until
+# reuse is confirmed (docs/decisions/2026-12-15-raw-corpus-hosting.md); the hashes in
+# data/corpus/np/lock.d/ let anyone check a local rebuild.
+data/corpus/np/constitution/
+data/corpus/np/acts/
