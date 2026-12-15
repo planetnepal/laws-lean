@@ -1,0 +1,123 @@
+# Sources fetched by the subordinate-acts session (2026-12-15).
+# Local Government Operation Act 2074 (2017) and
+# Federation, Province and Local Level (Coordination and Inter-relation) Act 2077 (2020).
+# Dates are Bikram Sambat (BS) unless marked AD. Report: data/versions/fetch-reports/subordinate-acts.md
+
+[[source]]
+title = "स्थानीय सरकार सञ्चालन ऐन, २०७४ (Local Government Operation Act, 2074) — consolidated Nepali text"
+document_slug = "local-government-operation-act-2074"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/5.%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BE%E0%A4%A8%E0%A5%80%E0%A4%AF%20%E0%A4%B8%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B0%20%E0%A4%B8%E0%A4%9E%E0%A5%8D_%E0%A4%9A%E0%A4%BE%E0%A4%B2%E0%A4%A8%20%E0%A4%90%E0%A4%A8%2C%20%E0%A5%A8%E0%A5%A6%E0%A5%AD%E0%A5%AA_uhq3r7x.pdf"
+publisher = "Nepal Law Commission (lawcommission.gov.np; file on the government GIWMS CDN)"
+language = "ne"
+official = true
+version = "Current consolidated text (Law Commission, Act volume 17, item 5); PDF created 2025-04-15 AD"
+amended_up_to = "2081-12-18 BS (approx. 2025-04-01 AD)"
+fiscal_year = "n/a"
+retrieved = "2026-12-15"
+sha256 = "ae35af3dc9b99a19b6fb37fc1fac17321cc6cf267116a9d83164bc115c0a1148"
+size_bytes = 2191482
+local_path = "data/corpus/np/raw/local-government-operation-act-2074/lgoa-2074-ne-lawcommission.pdf"
+licence = "unknown"
+notes = """Authoritative text. Landing page: https://lawcommission.gov.np/content/12760/12760-local-government-regulation-ac/ (page date २९ असोज, २०७४). Authentication 2074-06-29 BS (2017-10-15 AD); Act No. 26 of 2074. Header lists 4 amending acts: (1) Finance Act 2075, 2075-03-32; (2) Some Nepal Acts Amendment Act 2075, 2075-11-19; (3) Federation, Province and Local Level (Coordination and Inter-relation) Act 2077, 2077-04-13 (repealed s.105; s.105 shows as dots in this text); (4) Good-governance and public-service-delivery Some Nepal Acts Amendment Act 2081, 2081-12-18 (its preceding Ordinance of 2081-09-29 inserted s.11(2)(n)(11a) and replaced s.116; both appear in this text). 88 pages, Unicode Devanagari (Word 2013). Byte-identical to FAOLEX mirror https://faolex.fao.org/docs/pdf/NEP209136.pdf. Licence: the Law Commission site publishes no reuse terms (its /pages/disclaimer and /pages/terms-and-conditions pages are empty); Nepal's Copyright Act 2059, s.4, does not expressly exclude statutes from protection. Kept in the main raw tree as an official government publication of enacted law; see report."""
+
+[[source]]
+title = "स्थानीय सरकार सञ्चालन ऐन, २०७४ — Law Commission consolidation of December 2020 (historical)"
+document_slug = "local-government-operation-act-2074"
+official_url = "https://www.lawcommission.gov.np/np/wp-content/uploads/2020/12/%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BE%E0%A4%A8%E0%A5%80%E0%A4%AF-%E0%A4%B8%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B0-%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B2%E0%A4%A8-%E0%A4%90%E0%A4%A8-%E0%A5%A8%E0%A5%A6%E0%A5%AD%E0%A5%AA.pdf"
+publisher = "Nepal Law Commission (old WordPress site, now offline; retrieved from Internet Archive)"
+language = "ne"
+official = true
+version = "Historical consolidated text; PDF created 2020-12-28 AD"
+amended_up_to = "2077-04-13 BS (2020-07-28 AD)"
+fiscal_year = "n/a"
+retrieved = "2026-12-15"
+sha256 = "308948f69f8b88f7dd64f0707cc32347b9de6dee368d590ee4304e5e7142b95a"
+size_bytes = 2379053
+local_path = "data/corpus/np/raw/local-government-operation-act-2074/lgoa-2074-ne-lawcommission-2020-12.pdf"
+licence = "unknown"
+notes = """Superseded; kept for version history. Original URL now returns 404. Bytes are from Wayback capture https://web.archive.org/web/20220616132816id_/<official_url> (raw 'id_' capture, so no archive banner is injected). The header lists 3 amending acts (Finance Act 2075; Some Nepal Acts Amendment Act 2075; Coordination Act 2077). It lacks the 2081 good-governance amendments. 88 pages, Unicode with some legacy-font (Preeti) lines. Same licence position as the current Law Commission text."""
+
+[[source]]
+title = "स्थानीय सरकार सञ्चालन ऐन, २०७४ — MoLJPA edition 'amended up to end of Kartik 2074' (historical, as enacted)"
+document_slug = "local-government-operation-act-2074"
+official_url = "https://faolex.fao.org/docs/pdf/NEP209136_2017.pdf"
+publisher = "Government of Nepal, Ministry of Law, Justice and Parliamentary Affairs (Singhadurbar); copy hosted by FAO FAOLEX"
+language = "ne"
+official = true
+version = "Historical MoLJPA edition, cover: '२०७४ साल कार्तिक मसान्तसम्म भएका संशोधन समेत मिलाइएको'; PDF created 2018-01-30 AD"
+amended_up_to = "2074-07 (Kartik) end BS; no amendments existed by then, so this is effectively the text as enacted"
+fiscal_year = "n/a"
+retrieved = "2026-12-15"
+sha256 = "37de4d9744d6ca6cf5e4d2d6a70032a2578009eefb0b1f8ee592849fdb2840a1"
+size_bytes = 1601344
+local_path = "data/corpus/np/raw/local-government-operation-act-2074/lgoa-2074-ne-moljpa-upto-2074-kartik.pdf"
+licence = "unknown"
+notes = """Government-authored text, obtained from the FAO FAOLEX mirror (record LEX-FAOC209136), not from a government server. The FAOLEX record lists lawcommission.gov.np and moljpa.gov.np as source sites. Encoded in the legacy Preeti font: text extraction gives ASCII mojibake, so converting it needs Preeti-to-Unicode mapping. 93 pages. Useful as the baseline as-enacted text."""
+
+[[source]]
+title = "सङ्घ, प्रदेश र स्थानीय तह (समन्वय तथा अन्तरसम्बन्ध) ऐन, २०७७ (Federation, Province and Local Level (Coordination and Inter-relation) Act, 2077) — consolidated Nepali text"
+document_slug = "federal-province-local-coordination-act-2077"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/25.%20%E0%A4%B8%E0%A4%82%E0%A4%98%2C%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%87%E0%A4%B6%20%E0%A4%B0%20%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BE%E0%A4%A8%E0%A5%80%E0%A4%AF%20%E0%A4%A4%E0%A4%B9%20(%E0%A4%B8%E0%A4%AE%E0%A4%A8%E0%A5%8D%E0%A4%B5%E0%A4%AF%20%E0%A4%A4%E0%A4%A5%E0%A4%BE%20%E0%A4%85%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7)%20%20%E0%A4%90%E0%A4%A8%2C%20%E0%A5%A8%E0%A5%A6%E0%A5%AD%E0%A5%AD_djosufp.pdf"
+publisher = "Nepal Law Commission (lawcommission.gov.np; file on the government GIWMS CDN)"
+language = "ne"
+official = true
+version = "Current consolidated text (Law Commission, Act volume 1); page dated २९ साउन, २०८१ but PDF created 2025-10-08 AD"
+amended_up_to = "2082-04-14 BS (approx. 2025-07-30 AD)"
+fiscal_year = "n/a"
+retrieved = "2026-12-15"
+sha256 = "16b6326d2cc3a5fa3c3099ca623e9bbe0ced68c2a5768841c1309fcbaebebc5c"
+size_bytes = 969079
+local_path = "data/corpus/np/raw/federal-province-local-coordination-act-2077/coordination-act-2077-ne-lawcommission.pdf"
+licence = "unknown"
+notes = """Authoritative text. Landing page: https://lawcommission.gov.np/content/13419/association--pradesh-and-located--coordinating-and-interralation-/ . Authentication 2077-04-13 BS (2020-07-28 AD); Act No. 11 of 2077. One amending act: Some Nepal Acts Amendment Act 2082 (Act No. 06 of 2082, authenticated 2082-04-14), s.73, which reworded s.28(3) ('पररषद्को अध्यक्षले पररषद्को बैठक बोलाई' -> 'अन्तरप्रदेश पररषद्को अध्यक्षले सो पररषद्को बैठक बोलाई'). This text already has the new wording. s.35 repeals LGOA s.105. 17 pages, Unicode (PDF author metadata 'opmcm-hp'). Unlike the other Law Commission PDFs, its pages carry no www.lawcommission.gov.np header. Licence position as for the Law Commission texts."""
+
+[[source]]
+title = "Federation, Province and Local Level (Coordination and Inter-relation) Act, 2020 (2077) — English translation"
+document_slug = "federal-province-local-coordination-act-2077"
+official_url = "https://www.lawcommission.gov.np/en/wp-content/uploads/2021/11/Federation-Province-and-Local-Level-Act-2020-.pdf"
+publisher = "Nepal Law Commission (old English site, now offline; bytes from the Internet Archive, identical to the FAOLEX mirror)"
+language = "en"
+official = true
+version = "English translation of the act as enacted; PDF created 2021-11-23 AD"
+amended_up_to = "as enacted (2077-04-13 BS); does NOT reflect the 2082-04-14 amendment"
+fiscal_year = "n/a"
+retrieved = "2026-12-15"
+sha256 = "a67ef27b3b1a8efb7164416ba3f9a3744842b66b10e054cff66c8aa79cf994f5"
+size_bytes = 779833
+local_path = "data/corpus/np/raw/federal-province-local-coordination-act-2077/coordination-act-2077-en-lawcommission-2021.pdf"
+licence = "unknown"
+notes = """'official = true' means a government body published it. The translation is NOT authoritative; the Nepali text prevails. Every page has the www.lawcommission.gov.np header. Original URL now returns 404. Bytes are from https://web.archive.org/web/20220805153529id_/<official_url>, and are byte-identical (same sha256) to https://faolex.fao.org/docs/pdf/NEP227032.pdf, which was also downloaded. Out of date: s.28(3) still reads 'Chairperson to the Council shall call a meeting', which the 2082 amendment changed. FAOLEX metadata calls the act 'repealed', but the Law Commission still lists it as in force and it was amended in 2082; that metadata looks wrong. 20 pages."""
+
+[[source]]
+title = "केही नेपाल ऐन संशोधन गर्ने ऐन, २०८२ (Act to Amend Some Nepal Acts, 2082) — amends the Coordination Act s.28(3)"
+document_slug = "some-nepal-acts-amendment-act-2082"
+official_url = "https://daokailali.moha.gov.np/assets/96/%E0%A4%95%E0%A5%87%E0%A4%B9%E0%A5%80_%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2_%E0%A4%90%E0%A4%A8_%E0%A4%B8%E0%A4%82%E0%A4%B6%E0%A5%8B%E0%A4%A7%E0%A4%A8_%E0%A4%97%E0%A4%B0%E0%A5%8D%E0%A4%A8%E0%A5%87_%E0%A4%90%E0%A4%A8_%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A8.pdf/file"
+publisher = "Government of Nepal, Ministry of Home Affairs, District Administration Office Kailali (text prepared by MoLJPA drafting division; PDF author 'Tarjuma MOLJPA')"
+language = "ne"
+official = true
+version = "Act No. 06 of 2082 as authenticated; PDF created 2025-07-31 AD"
+amended_up_to = "as enacted (2082-04-14 BS)"
+fiscal_year = "n/a"
+retrieved = "2026-12-15"
+sha256 = "fb766d92ecf2d02a53e48316c6c476426de38c52a05318523139c9029e09704a"
+size_bytes = 2020954
+local_path = "data/corpus/np/raw/some-nepal-acts-amendment-act-2082/some-nepal-acts-amendment-act-2082-ne.pdf"
+licence = "unknown"
+notes = """Amending instrument, fetched as evidence of the Coordination Act's amendment status. It is an omnibus act amending 76 acts (ss.2–77). s.73 amends Coordination Act 2077 s.28(3). It does NOT amend the Local Government Operation Act 2074. No copy was found on the Law Commission site (its 'recent acts' and 'not-in-volume' listings do not show it), so the bytes come from another government server, not the Law Commission. 62 pages, Unicode with frequent glyph loss in text extraction (e.g. 'त' dropped)."""
+
+[[source]]
+title = "Bill designed to provide for the operation of Local Government ('The Local Governance Act, 2073') — unofficial English translation of the pre-enactment bill"
+document_slug = "local-government-operation-act-2074"
+official_url = "https://lpr.adb.org/sites/default/files/resource/657/nepal-local-governance-act.pdf"
+publisher = "Asian Development Bank, Law and Policy Reform portal (third party; translator not stated, PDF author 'manoj karki')"
+language = "en"
+official = false
+version = "Translation of the bill (short title 'The Local Governance Act, 2073'), not of the enacted act; PDF created 2017-10-24 AD"
+amended_up_to = "n/a (pre-enactment bill text)"
+fiscal_year = "n/a"
+retrieved = "2026-12-15"
+sha256 = "a3f74c53f05f17ccecfc521426d1ab239d45ab0a965b7411c428a29e2762f436"
+size_bytes = 793412
+local_path = "data/corpus/np/raw/_unredistributable/local-government-operation-act-2074/local-governance-bill-2073-en-adb.pdf"
+licence = "unknown"
+notes = """UNREDISTRIBUTABLE: a third-party translation with no stated licence, so it is stored under _unredistributable/. It is not the enacted act: the short title, some numbering and wording differ, and translator queries remain inline (e.g. definition (d) cites 'Clause 71. (84?)'). Do not use it as a source of truth; at most it is a reading aid. It was the only English text of the LGOA found. 69 pages."""

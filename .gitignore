@@ -9,3 +9,7 @@ build/
 # Beads: Dolt files kept local via .git/info/exclude (stealth on public repo)
 .beads/
 .beads.gate.lock
+
+# Raw downloaded source documents: large, and redistribution terms are unresolved.
+# They are listed with URL and sha256 in data/versions/sources.d/; re-fetch and verify from there.
+data/corpus/np/raw/

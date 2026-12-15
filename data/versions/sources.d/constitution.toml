@@ -1,0 +1,330 @@
+# Sources fetched by the "constitution" task: Constitution of Nepal 2015 (2072 BS),
+# its two amendment Acts, and English translations.
+# Retrieved 2026-12-15 (UTC). Report: data/versions/fetch-reports/constitution.md
+#
+# official = true means the file was published by a Government of Nepal body
+# (Nepal Law Commission, Ministry of Law, Justice and Parliamentary Affairs).
+# Only the Nepali text is legally authoritative; official English versions
+# are translations.
+# local_path is relative to the repository root.
+
+# ---------------------------------------------------------------------------
+# Nepali text (authoritative language)
+# ---------------------------------------------------------------------------
+
+[[source]]
+title = "नेपालको संविधान (Constitution of Nepal), Unicode, consolidated with 1st and 2nd amendments (Law Commission, Bhadra 2081)"
+document_slug = "constitution-of-nepal-2072"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A4%95%E0%A5%8B%20%E0%A4%B8_%E0%A4%82%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BE%E0%A4%A8%20unicode%20%E0%A4%AD%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%B0%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A7_mtbuyjt.pdf"
+listing_url = "https://lawcommission.gov.np/category/1807"
+publisher = "Nepal Law Commission (नेपाल कानून आयोग)"
+language = "ne"
+official = true
+version = "Consolidated text; file name says 'unicode भाद्र २०८१'; PDF created 2024-09-18"
+amended_up_to = "2077-03-04 BS (2020-06-18): Second Amendment"
+retrieved = "2026-12-15"
+sha256 = "5110a034bd4e37d5970a9515a4f9d937614b47509082642542aa3c004d1ff6b4"
+size_bytes = 3209892
+local_path = "data/corpus/np/raw/constitution-of-nepal-2072/ne-lawcommission-unicode-bhadra-2081.pdf"
+licence = "public: official Government of Nepal legal text; no explicit licence published; treated as public by project decision 2026-12-15"
+notes = "Current Law Commission Nepali text, linked from the संविधान category page. 183 pages, generated from Word. It carries an amendment table: 1st 2072-11-16, 2nd 2077-03-04. Text extracted with PDFKit has broken Devanagari glyph mapping (e.g. ि for ह/त), so use the MoLJPA DOCX for clean text. No licence or reuse statement on lawcommission.gov.np. This is an official Government publication of enacted law, so it is placed in the main raw folder (see report, licence section)."
+
+[[source]]
+title = "नेपालको संविधान, consolidated with 1st and 2nd amendments (Law Commission, 2021 upload, archived)"
+document_slug = "constitution-of-nepal-2072"
+official_url = "https://lawcommission.gov.np/np/wp-content/uploads/2021/01/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A4%95%E0%A5%8B-%E0%A4%B8%E2%80%8C%E0%A4%82%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BE%E0%A4%A8.pdf"
+retrieved_from = "https://web.archive.org/web/20231114171056id_/https://lawcommission.gov.np/np/wp-content/uploads/2021/01/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A4%95%E0%A5%8B-%E0%A4%B8%E2%80%8C%E0%A4%82%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BE%E0%A4%A8.pdf"
+publisher = "Nepal Law Commission (via Internet Archive Wayback Machine capture 2023-11-14)"
+language = "ne"
+official = true
+version = "Superseded Law Commission upload; PDF created 2021-01-13"
+amended_up_to = "2077-03-04 BS (2020-06-18): Second Amendment"
+retrieved = "2026-12-15"
+sha256 = "346f073687dcc6fca5ef2668d06eef6e80f84e8538e1d0238d5bee47f28faae4"
+size_bytes = 3312066
+local_path = "data/corpus/np/raw/constitution-of-nepal-2072/ne-lawcommission-2021-wayback-20231114.pdf"
+licence = "public: official Government of Nepal legal text; no explicit licence published; treated as public by project decision 2026-12-15"
+notes = "The original URL now returns 404 because the Law Commission site was migrated. The Wayback Machine served the file with Content-Encoding: gzip. The stored file is the decoded PDF, which is the document as served. The gzip transfer body had sha256 d16d78667f007dd29528fdc33cdfbb69157b63866b01fdfa3d7e6cc2a97ab029 (2785931 bytes). UN Women's constitution database links this URL as 'as amended to 2020 (Nepali)'. Same edition as the current file, re-typeset; extracted text differs mainly in ligature noise."
+
+[[source]]
+title = "नेपालको संविधान (जारी हुँदाको), as promulgated, PDF (MoLJPA)"
+document_slug = "constitution-of-nepal-2072"
+official_url = "https://www.moljpa.gov.np/public/uploads/f33e852c-56a6-41a7-8864-faccf56a4dee.pdf"
+listing_url = "https://www.moljpa.gov.np/constitution-detail/389"
+publisher = "Ministry of Law, Justice and Parliamentary Affairs, Government of Nepal"
+language = "ne"
+official = true
+version = "As promulgated; Nepal Gazette 2072-06-03 BS (2015-09-20)"
+amended_up_to = "none (original text)"
+retrieved = "2026-12-15"
+sha256 = "c35127df68246618e097bc4c41d16a92cbb94acea307d4c9ded3d83df98ef6f7"
+size_bytes = 4232064
+local_path = "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-as-promulgated-2072.pdf"
+licence = "public: official Government of Nepal legal text; no explicit licence published; treated as public by project decision 2026-12-15"
+notes = "Item 1 on the MoLJPA constitution page. Word-generated PDF (created 2025-03-10), not a Gazette scan. The site footer says 'Copyright © Ministry of Law, Justice and Parliamentary Affairs'; no reuse licence is stated."
+
+[[source]]
+title = "नेपालको संविधान (जारी हुँदाको), as promulgated, DOCX (MoLJPA)"
+document_slug = "constitution-of-nepal-2072"
+official_url = "https://www.moljpa.gov.np/public/uploads/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A4%95%E0%A5%8B%20%E0%A4%B8%E0%A4%82%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BE%E0%A4%A8%20%28%E0%A4%9C%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%B9%E0%A5%81%E0%A4%81%E0%A4%A6%E0%A4%BE%E0%A4%95%E0%A5%8B%29.docx"
+listing_url = "https://www.moljpa.gov.np/constitution-detail/389"
+publisher = "Ministry of Law, Justice and Parliamentary Affairs, Government of Nepal"
+language = "ne"
+official = true
+version = "As promulgated; Nepal Gazette 2072-06-03 BS (2015-09-20)"
+amended_up_to = "none (original text)"
+retrieved = "2026-12-15"
+sha256 = "667735a738bd9c4b42997015b8dbaa309198f50534bbb40441b2f9de02b715ef"
+size_bytes = 296492
+local_path = "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-as-promulgated-2072.docx"
+licence = "public: official Government of Nepal legal text; no explicit licence published; treated as public by project decision 2026-12-15"
+notes = "Word source of the as-promulgated text, in clean Unicode Devanagari. The best base for parsing the original text."
+
+[[source]]
+title = "नेपालको संविधान पहिलो संशोधन समेत मिलाईएको, consolidated with 1st amendment (MoLJPA)"
+document_slug = "constitution-of-nepal-2072"
+official_url = "https://www.moljpa.gov.np/public/uploads/becfcc6f-4354-41a4-aaa3-f9ac6a2d1706.pdf"
+listing_url = "https://www.moljpa.gov.np/constitution-detail/389"
+publisher = "Ministry of Law, Justice and Parliamentary Affairs, Government of Nepal"
+language = "ne"
+official = true
+version = "Consolidated after First Amendment"
+amended_up_to = "2072-11-16 BS (2016-02-28): First Amendment"
+retrieved = "2026-12-15"
+sha256 = "e07e055d4147ddc9305523e1de0996be4671e3de12f7c5aeb313c6180d187044"
+size_bytes = 4253454
+local_path = "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-1st-amendment.pdf"
+licence = "public: official Government of Nepal legal text; no explicit licence published; treated as public by project decision 2026-12-15"
+notes = "Item 3 on the MoLJPA constitution page. A historical point-in-time version (2016-02-28 to 2020-06-17)."
+
+[[source]]
+title = "नेपालको संविधान दोस्रो संशोधन समेत मिलाईएको, consolidated with 1st and 2nd amendments, PDF (MoLJPA)"
+document_slug = "constitution-of-nepal-2072"
+official_url = "https://www.moljpa.gov.np/public/uploads/2f6eae19-1c40-40be-ac6b-f110bc3ead33.pdf"
+listing_url = "https://www.moljpa.gov.np/constitution-detail/389"
+publisher = "Ministry of Law, Justice and Parliamentary Affairs, Government of Nepal"
+language = "ne"
+official = true
+version = "Current consolidated text; PDF created 2025-03-18"
+amended_up_to = "2077-03-04 BS (2020-06-18): Second Amendment"
+retrieved = "2026-12-15"
+sha256 = "8f6f732a623c516294e48dc474bc3979e5ffa6ce8721daad8b267e9a028afb28"
+size_bytes = 4135376
+local_path = "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.pdf"
+licence = "public: official Government of Nepal legal text; no explicit licence published; treated as public by project decision 2026-12-15"
+notes = "Item 5 on the MoLJPA constitution page. The 'Download PDF' link on https://www.moljpa.gov.np/prevailing-laws (https://www.moljpa.gov.np/public/uploads/cff6c0ea-7736-412f-bafd-75b64afcdf17.pdf) served byte-identical content (same sha256), so it is stored once."
+
+[[source]]
+title = "नेपालको संविधान, current consolidated text, DOCX (MoLJPA prevailing-laws listing)"
+document_slug = "constitution-of-nepal-2072"
+official_url = "https://www.moljpa.gov.np/public/uploads/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A4%95%E0%A5%8B%20%E0%A4%B8%E0%A4%82%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BE%E0%A4%A8.docx"
+listing_url = "https://www.moljpa.gov.np/prevailing-laws?categoryId=14"
+publisher = "Ministry of Law, Justice and Parliamentary Affairs, Government of Nepal"
+language = "ne"
+official = true
+version = "Current consolidated text (amendment table lists 1st 2072-11-16 and 2nd 2077-03-04)"
+amended_up_to = "2077-03-04 BS (2020-06-18): Second Amendment"
+retrieved = "2026-12-15"
+sha256 = "b43304745efcd0878d0184273677d9bd35807f35f6ba866ce978a5f473295951"
+size_bytes = 431685
+local_path = "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx"
+licence = "public: official Government of Nepal legal text; no explicit licence published; treated as public by project decision 2026-12-15"
+notes = "Clean Unicode Word source of the current text. The best base for parsing and the one used for the Nepali side of the comparison in the report. Compared with the as-promulgated DOCX, the only substantive differences are Arts. 42(1), 84(1)(a) and 286(5)-(6) (First Amendment) and the amendment table. Schedule 3 (the emblem map) is an image."
+
+# ---------------------------------------------------------------------------
+# Amendment Acts (Nepali)
+# ---------------------------------------------------------------------------
+
+[[source]]
+title = "नेपालको संविधान (पहिलो संशोधन), २०७२, Constitution of Nepal (First Amendment) 2072"
+document_slug = "constitution-of-nepal-first-amendment-2072"
+official_url = "https://www.moljpa.gov.np/public/uploads/c2cb256b-c748-4fc3-8e5c-ef08b94f0560.pdf"
+listing_url = "https://www.moljpa.gov.np/constitution-detail/389"
+publisher = "Ministry of Law, Justice and Parliamentary Affairs, Government of Nepal"
+language = "ne"
+official = true
+version = "Amendment Act as published; header says Nepal Gazette 2072-11-16 BS (2016-02-28)"
+amended_up_to = "n/a (amending Act)"
+retrieved = "2026-12-15"
+sha256 = "3c9f52a7f525ef433f23a8aa818ba2492c9cffdeaa350bbd346c853e618073c2"
+size_bytes = 149725
+local_path = "data/corpus/np/raw/constitution-of-nepal-first-amendment-2072/ne-moljpa-first-amendment-act-2072.pdf"
+licence = "public: official Government of Nepal legal text; no explicit licence published; treated as public by project decision 2026-12-15"
+notes = "One page. Passed by the Legislature-Parliament under Art. 296(1). Amends Art. 42(1) (social justice, proportional inclusion), Art. 84(1)(a) ('population and geographical convenience and specialty') and Art. 286(5)-(6) (constituency delimitation). Word-generated PDF (2025-03-18), not a Gazette scan. The Nepal Gazette portal (rajpatra.dop.gov.np) could not be reached."
+
+[[source]]
+title = "नेपालको संविधान (दोस्रो संशोधन), २०७७, Constitution of Nepal (Second Amendment) 2077 (map amendment), PDF"
+document_slug = "constitution-of-nepal-second-amendment-2077"
+official_url = "https://www.moljpa.gov.np/public/uploads/0e62c905-62a5-45ec-8f56-590ba2f79ea4.pdf"
+listing_url = "https://www.moljpa.gov.np/constitution-detail/389"
+publisher = "Ministry of Law, Justice and Parliamentary Affairs, Government of Nepal"
+language = "ne"
+official = true
+version = "Amendment Act; header gives Gazette date as २०७७।०३।१८ (see notes)"
+amended_up_to = "n/a (amending Act)"
+retrieved = "2026-12-15"
+sha256 = "c954bdc45934e3367ef4f82462b4a0f190b77eb62b5aa7ba587ec99e572a6ce4"
+size_bytes = 260568
+local_path = "data/corpus/np/raw/constitution-of-nepal-second-amendment-2077/ne-moljpa-second-amendment-act-2077.pdf"
+licence = "public: official Government of Nepal legal text; no explicit licence published; treated as public by project decision 2026-12-15"
+notes = "Two pages. Replaces Schedule 3 (national emblem, which carries the map including Limpiyadhura, Lipulekh and Kalapani) under Art. 9(2). DISCREPANCY: the header gives the Gazette date as 2077-03-18 BS. Both consolidated texts (MoLJPA, Law Commission), the Law Commission English (June 18, 2020) and press reports (Ratopati, 2020-06-19: authenticated and published in the Gazette on Thursday 2020-06-18) give 2077-03-04 BS. 2077-03-18 looks like the Gregorian day (18 June) written in the BS field. The Gazette copy could not be fetched to settle it. The emblem image on page 2 is an embedded graphic."
+
+[[source]]
+title = "नेपालको संविधान (दोस्रो संशोधन), २०७७, Word file (listed by MoLJPA as 'consolidated with 2nd amendment')"
+document_slug = "constitution-of-nepal-second-amendment-2077"
+official_url = "https://www.moljpa.gov.np/public/uploads/%E0%A5%AB.%20%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A4%95%E0%A5%8B%20%E0%A4%B8%E0%A4%82%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BE%E0%A4%A8%20%E0%A4%A6%E0%A5%8B%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A5%8B%20%E0%A4%B8%E0%A4%82%E0%A4%B6%E0%A5%8B%E0%A4%A7%E0%A4%A8%20%E0%A4%B8%E0%A4%AE%E0%A5%87%E0%A4%A4%20%E0%A4%AE%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%88%E0%A4%8F%E0%A4%95%E0%A5%8B.doc"
+listing_url = "https://www.moljpa.gov.np/constitution-detail/389"
+publisher = "Ministry of Law, Justice and Parliamentary Affairs, Government of Nepal"
+language = "ne"
+official = true
+version = "Word 97-2003 .doc of the Second Amendment Act"
+amended_up_to = "n/a (amending Act)"
+retrieved = "2026-12-15"
+sha256 = "3ecac28dee4047d39b3399ca14dd849b7a1956a3ff6f5862e5df143eb2daeccc"
+size_bytes = 194560
+local_path = "data/corpus/np/raw/constitution-of-nepal-second-amendment-2077/ne-moljpa-second-amendment-act-2077.doc"
+licence = "public: official Government of Nepal legal text; no explicit licence published; treated as public by project decision 2026-12-15"
+notes = "MISLABELLED at source: MoLJPA lists this file under item 5 'नेपालको संविधान दोस्रो संशोधन समेत मिलाईएको' (consolidated text), but it holds only the Second Amendment Act (same text as the PDF above, Gazette date likewise printed as २०७७।०३।१८). It is filed under the amendment slug for that reason. It is an OLE .doc file: open it only with a converter, never with macros."
+
+# ---------------------------------------------------------------------------
+# English: official Government of Nepal translations
+# ---------------------------------------------------------------------------
+
+[[source]]
+title = "The Constitution of Nepal (English), with 1st and 2nd amendments (Law Commission)"
+document_slug = "constitution-of-nepal-2072"
+official_url = "https://giwmscdnone.gov.np/media/files/Constitution%20of%20Nepal%20(2nd%20amd.%20English)_xf33zb3.pdf"
+listing_url = "https://lawcommission.gov.np/content/13437/nepal-s-constitution/"
+publisher = "Nepal Law Commission (नेपाल कानून आयोग)"
+language = "en"
+official = true
+version = "Law Commission English translation; content page dated 21 Bhadra 2081; PDF created 2024-09-29"
+amended_up_to = "2020-06-18 (2077-03-04 BS): Second Amendment"
+retrieved = "2026-12-15"
+sha256 = "13e93bd7caf254c49229b09bf8b3a9ca8f7d4d8a2c5cc1c077150f553cab2176"
+size_bytes = 3869599
+local_path = "data/corpus/np/raw/constitution-of-nepal-2072/en-lawcommission-2nd-amendment.pdf"
+licence = "public: official Government of Nepal legal text; no explicit licence published; treated as public by project decision 2026-12-15"
+notes = "Official translation, NOT legally authoritative: the Nepali text governs. A revision of the MoLJPA 2015 translation (about 92% word-sequence similarity), using 'Province' (not 'State') for प्रदेश and 'Rural Municipal Assembly' for गाउँ सभा. Word-for-word identical to the 2023 Law Commission upload except Art. 113(4), which now reads 'within fifteen days' (the 2023 file said 'within fifty days'; the Nepali says पन्ध्र दिन, fifteen). The link label on the site reads '[Ensligh PDF] Constitution of Nepal (2nd ammendment)'."
+
+[[source]]
+title = "The Constitution of Nepal (English), with 1st and 2nd amendments (Law Commission, earlier upload, archived)"
+document_slug = "constitution-of-nepal-2072"
+official_url = "https://lawcommission.gov.np/en/wp-content/uploads/2021/01/Constitution-of-Nepal.pdf"
+retrieved_from = "https://web.archive.org/web/20240717174239id_/https://www.lawcommission.gov.np/en/wp-content/uploads/2021/01/Constitution-of-Nepal.pdf"
+publisher = "Nepal Law Commission (via Internet Archive Wayback Machine capture 2024-07-17)"
+language = "en"
+official = true
+version = "Superseded Law Commission English upload; PDF created 2023-07-02"
+amended_up_to = "2020-06-18 (2077-03-04 BS): Second Amendment"
+retrieved = "2026-12-15"
+sha256 = "3fb3058038c2e53210e027a888d232a87f9cf197094b04ae7bf0edd456fcf13c"
+size_bytes = 3516131
+local_path = "data/corpus/np/raw/constitution-of-nepal-2072/en-lawcommission-2023-wayback-20240717.pdf"
+licence = "public: official Government of Nepal legal text; no explicit licence published; treated as public by project decision 2026-12-15"
+notes = "The original URL now returns 404. The Wayback Machine served it with Content-Encoding: gzip; the stored file is the decoded PDF. The gzip body had sha256 5b97126d9fd34c9005b5e40f6f034c0a22b5956580e95743dc4210c45474b967 (3089252 bytes). UN Women's constitution database links this URL as 'as amended to 2020 (English)'. It contains the translation error 'within fifty days' in Art. 113(4), corrected in the current Law Commission file."
+
+[[source]]
+title = "The Constitution of Nepal (English), official translation by MoLJPA, hosted by the Office of the Attorney General (archived)"
+document_slug = "constitution-of-nepal-2072"
+official_url = "https://ag.gov.np/files/Constitution-of-Nepal_2072_Eng_www.moljpa.gov_.npDate-72_11_16.pdf"
+retrieved_from = "https://web.archive.org/web/20261021134858id_/https://ag.gov.np/files/Constitution-of-Nepal_2072_Eng_www.moljpa.gov_.npDate-72_11_16.pdf"
+publisher = "Ministry of Law, Justice and Parliamentary Affairs (file hosted by the Office of the Attorney General; Wayback capture 2026-10-21)"
+language = "en"
+official = true
+version = "MoLJPA English translation; PDF created 2015-11-01; file name carries 'Date-72_11_16'"
+amended_up_to = "as promulgated (2015-09-20); see notes"
+retrieved = "2026-12-15"
+sha256 = "ded8148798e6ce1fa64978274ff735ecb30f3a1201136dd08a6323d642d643ff"
+size_bytes = 611226
+local_path = "data/corpus/np/raw/constitution-of-nepal-2072/en-moljpa-official-translation-2015-ag-wayback-20261021.pdf"
+licence = "public: official Government of Nepal legal text; no explicit licence published; treated as public by project decision 2026-12-15"
+notes = "Live URL returns 404; fetched from the Wayback Machine (served uncompressed). Wikisource's 'Constitution of Nepal (2020)' links to this as its source. Although the file name includes 72_11_16 (the First Amendment date), the PDF predates that amendment (created 2015-11-01), and its text is the 2015 MoLJPA translation, 99.4% identical to the ConstitutionNet copy of the official 2015 translation. Treat it as unamended. Uses 'State' for प्रदेश and 'Village Assembly' for गाउँ सभा."
+
+# ---------------------------------------------------------------------------
+# English: copies hosted by third parties and unofficial translations
+# (bytes kept out of the redistributable corpus)
+# ---------------------------------------------------------------------------
+
+[[source]]
+title = "Nepal's Constitution of 2015 with Amendments through 2016 (Constitute Project, English)"
+document_slug = "constitution-of-nepal-2072"
+official_url = "https://www.constituteproject.org/constitution/Nepal_2016.pdf?lang=en"
+publisher = "Constitute Project (Comparative Constitutions Project); translation by Nepal Law Society, International IDEA and UNDP"
+language = "en"
+official = false
+version = "Nepal 2015 (rev. 2016); PDF generated by the site 2026-07-17"
+amended_up_to = "2016 (First Amendment); Constitute marks it 'update_needed' and 'Subsequently amended'"
+retrieved = "2026-12-15"
+sha256 = "f05b82bc081c08434f34b2f41e1ae45d807e14f045d595d80d5a754d8a5ddff0"
+size_bytes = 833788
+local_path = "data/corpus/np/raw/_unredistributable/constitution-of-nepal-2072/en-constituteproject-nepal-2016.pdf"
+licence = "CC BY-NC 3.0 for Constitute's own content, 'except for material identified as copyrighted by other parties' (https://constituteproject.org/content/about). The translation is credited to third parties (Nepal Law Society, International IDEA, UNDP) with no licence stated."
+notes = "UNREDISTRIBUTABLE: third-party unofficial translation with no clear licence, and the NonCommercial terms do not fit a public repo. Bytes kept under _unredistributable/. The PDF is generated on demand, so the hash will change on each fetch (it embeds a generation timestamp). The translation is independent of the government ones and often diverges from the enacted Nepali text: the Schedule 5 item order differs, and Arts. 57(2), 57(6), 60(4), 135 and 136 and Sch. 9 item 2 contain errors. Several appear to follow pre-promulgation draft wording (see report). The 'fi'/'fl' ligatures are dropped in text extraction."
+
+[[source]]
+title = "Nepal's Constitution of 2015 (Constitute Project, English, original text)"
+document_slug = "constitution-of-nepal-2072"
+official_url = "https://www.constituteproject.org/constitution/Nepal_2015.pdf?lang=en"
+publisher = "Constitute Project (Comparative Constitutions Project); translation by Nepal Law Society, International IDEA and UNDP"
+language = "en"
+official = false
+version = "Nepal 2015 (as promulgated); PDF generated by the site 2022-09-28 (cached)"
+amended_up_to = "none (original text)"
+retrieved = "2026-12-15"
+sha256 = "0ead11e77251aba73cdde56481d40d22617a19d3fa31c446a3f0cd71635a0718"
+size_bytes = 832957
+local_path = "data/corpus/np/raw/_unredistributable/constitution-of-nepal-2072/en-constituteproject-nepal-2015.pdf"
+licence = "CC BY-NC 3.0 for Constitute's own content, excluding third-party copyright; the translation is credited to third parties with no licence stated."
+notes = "UNREDISTRIBUTABLE: same reasons as the 2016 Constitute file. 96% word-sequence similarity to the rev. 2016 text; the differences are the First Amendment changes plus site formatting."
+
+[[source]]
+title = "Constitution of Nepal, English with 1st Amendment (ConstitutionNet / International IDEA copy)"
+document_slug = "constitution-of-nepal-2072"
+official_url = "http://constitutionnet.org/sites/default/files/2017-07/Constitution-of-Nepal-_English_-with-1st-Amendment_2_0.pdf"
+listing_url = "https://constitutionnet.org/vl/item/constitution-nepal-2015-official-english-translation-ministry-law-justice-and-parliamentary"
+publisher = "ConstitutionNet (International IDEA), hosting a Government of Nepal English translation"
+language = "en"
+official = false
+version = "English translation with First Amendment annotations; PDF created 2016-03-16, modified 2017-07-31"
+amended_up_to = "2016-02-28 (2072-11-16 BS): First Amendment"
+retrieved = "2026-12-15"
+sha256 = "8f41cd547526375a28b2c25f08a25b903e39a79d60a61f47f8850f947198927a"
+size_bytes = 4488818
+local_path = "data/corpus/np/raw/_unredistributable/constitution-of-nepal-2072/en-constitutionnet-with-1st-amendment.pdf"
+licence = "unknown; ConstitutionNet terms (https://constitutionnet.org/terms-service) forbid redistribution or derivative works of site content without authorization"
+notes = "UNREDISTRIBUTABLE: hosted by a third party under restrictive site terms, and the file has no government attribution inside it. The text is the government translation family (99.6% similar to the WIPO copy; 'State' and 'Village Assembly' terms), with notes such as 'amended by the first amendment' and a Gazette header in the Law Commission style. Probably a Law Commission or MoLJPA 2016 edition, not confirmed. 252 pages."
+
+[[source]]
+title = "Constitution of Nepal 2015, Official English Translation, MoLJPA (ConstitutionNet copy, archived)"
+document_slug = "constitution-of-nepal-2072"
+official_url = "http://www.constitutionnet.org/files/nepal_constitution_-_official_translaiton_eng_mljpa.pdf"
+retrieved_from = "https://web.archive.org/web/20160615135723id_/http://www.constitutionnet.org:80/files/nepal_constitution_-_official_translaiton_eng_mljpa.pdf"
+publisher = "ConstitutionNet (International IDEA), hosting the MoLJPA official translation; Wayback capture 2016-06-15"
+language = "en"
+official = false
+version = "MoLJPA official English translation as promulgated (2015)"
+amended_up_to = "none (original text)"
+retrieved = "2026-12-15"
+sha256 = "8d59e734426d63abf0c77ad28704d572c79c02401e75dfff7adb20a486813aa1"
+size_bytes = 6121826
+local_path = "data/corpus/np/raw/_unredistributable/constitution-of-nepal-2072/en-constitutionnet-moljpa-official-translation-2015-wayback-20160615.pdf"
+licence = "unknown; ConstitutionNet site terms restrict redistribution"
+notes = "UNREDISTRIBUTABLE as a third-party-hosted copy (the same translation from a government host is the ag.gov.np file above). The live URL returns 404. ConstitutionNet's catalogue titles this 'Official English Translation by Ministry of Law, Justice and Parliamentary Affairs'. Text is 99.4% identical to the ag.gov.np copy; the differences are layout, list lettering and 'popular movements' vs 'people's movements'."
+
+[[source]]
+title = "Constitution of Nepal, 2015 (WIPO Lex NP029, English)"
+document_slug = "constitution-of-nepal-2072"
+official_url = "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/np/np029en.pdf"
+listing_url = "https://www.wipo.int/wipolex/en/legislation/details/16153"
+publisher = "WIPO Lex (World Intellectual Property Organization), hosting a Government of Nepal English translation"
+language = "en"
+official = false
+version = "English translation as promulgated (2015); WIPO last-modified timestamp 1468515978 (2016-07-14)"
+amended_up_to = "none (original text)"
+retrieved = "2026-12-15"
+sha256 = "617821e326dbe3626488abcaca997ae7cdbbdc55871a6a194360ccfc16e6313d"
+size_bytes = 2594540
+local_path = "data/corpus/np/raw/_unredistributable/constitution-of-nepal-2072/en-wipolex-np029en.pdf"
+licence = "unknown; hosted by WIPO, no reuse terms established for this file"
+notes = "UNREDISTRIBUTABLE as a third-party-hosted copy. The download URL needs a signed, expiring query string taken from the details page; the official_url here is the unsigned path. Same text as the ConstitutionNet 'with 1st Amendment' file, but without the amendment (99.6% similar), and in the government translation family."

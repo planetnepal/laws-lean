@@ -1,0 +1,458 @@
+# Sources fetched by the "fiscal" task: Intergovernmental Fiscal Arrangement Act 2074,
+# Income Tax Act 2058, Finance Acts 2081-2083, NNRFC Act 2074 and FY 2083/84 NNRFC/MoF
+# intergovernmental fiscal documents, and the VAT Act 2052.
+# Retrieved 2026-12-15 (UTC). Report: data/versions/fetch-reports/fiscal.md
+#
+# official = true means a Government of Nepal body (or the constitutional NNRFC) published the file
+# as its own document. Only Nepali texts are legally authoritative; English files are translations.
+# local_path is relative to the repository root. Dates without 'CE' are Bikram Sambat (BS).
+
+[[source]]
+title = "अन्तर–सरकारी वित्त व्यवस्थापन ऐन, २०७४ (Intergovernmental Fiscal Arrangement Act 2074), consolidated"
+document_slug = "np-igfa-2074"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/12.%E0%A4%85%E0%A4%A8%E0%A4%A4%E0%A4%B0%E0%A4%B8%E0%A4%B0%E0%A4%95%E0%A4%B0_%E0%A4%B5%E0%A4%A4%E0%A4%A4_%E0%A4%B5%E0%A4%AF%E0%A4%B5%E0%A4%B8%E0%A4%A5%E0%A4%AA%E0%A4%A8_%E0%A4%90%E0%A4%A8_%E0%A5%A8%E0%A5%A6%E0%A5%AD%E0%A5%AA.pdf"
+listing_url = "https://lawcommission.gov.np/content/13411/intergovernment-finance-management-act--2074/"
+publisher = "Nepal Law Commission (नेपाल कानून आयोग)"
+language = "ne"
+official = true
+version = "Consolidated Law Commission text; authenticated 2074-06-27; PDF created 2024-08-07"
+amended_up_to = "2075-11-19 BS (Some Nepal Acts Amendment Act 2075 and Act to Amend Some Nepal Acts to Conform to the Constitution 2075; Finance Act 2075 of 2075-03-32 also listed)"
+fiscal_year = "not year-specific; in force throughout FY 2082/83 and FY 2083/84"
+retrieved = "2026-12-15"
+sha256 = "910c1627f9466f6516887148bf0e5cef31bf2c54669d05d40a558258846603ef"
+size_bytes = 651735
+local_path = "data/corpus/np/raw/np-igfa-2074/lawcommission-np.pdf"
+licence = "unknown: no reuse licence on the site. Copyright Act 2059 s.4 excludes court judgments and administrative decisions but does not name statutes, and s.40 vests copyright in works prepared by the Government of Nepal. Kept in the main raw folder as an official publication of enacted law (see report)."
+notes = "Authoritative Nepali text. 20 pages. s.5(2) p.3 (60/40 local/provincial split of house-land registration, entertainment and advertisement tax); s.6 VAT and excise sharing p.3-4 (70/15/15 in 6(2) on p.4); s.6क vehicle-tax sharing p.4-5 (60/40); s.7 royalty sharing p.5; Schedule 4 royalty table p.20 (50/25/25 for all five heads). Text extraction has broken glyph mapping (e.g. व→ि, ध्र dropped in पन्ध्र), but numbers are legible."
+
+[[source]]
+title = "Intergovernmental Fiscal Arrangement Act, 2074 (2017), English Version (MoF)"
+document_slug = "np-igfa-2074"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/Intergovernmental%20Fiscal%20Arrangement%20Act,%202074%20(2017)%20English%20Version_y7gnh3i.pdf"
+listing_url = "https://mof.gov.np/content/576/intergovernmental-fiscal-arrangement-act--2074--2017--english/"
+publisher = "Ministry of Finance (अर्थ मन्त्रालय)"
+language = "en"
+official = false
+version = "English translation of the original 2074 text; PDF created 2018-03-05 (old MoF file name 'An Act Made to Intergovernmental Fiscal Arrangement final 11-15_20180305120026.pdf')"
+amended_up_to = "none: original 2074 text, before the 2075 amendments"
+fiscal_year = "not year-specific"
+retrieved = "2026-12-15"
+sha256 = "898b388a2e5be5b36c9e34d5e35a4d0158651e1d1b3f18d601ae68c8d756b5c4"
+size_bytes = 375937
+local_path = "data/corpus/np/raw/_unredistributable/np-igfa-2074/mof-en-version.pdf"
+licence = "unknown: translation; no reuse licence found, and the publisher's site states no terms (IRD footer: 'All Rights Reserved'). Not redistributable until cleared, so the bytes are under _unredistributable/."
+notes = "Published by the Government (MoF), but nothing marks it as an authenticated official translation. The Nepali text governs. 27 pages: s.6 p.4-5, s.7 p.5-6, Schedule-4 p.27. Lacks the 2075 amendments (no s.6A vehicle-tax sharing; old s.5 wording) and says 'State' for प्रदेश. The old URL https://www.mof.gov.np/public/uploads/document/file/An%20Act%20Made%20to%20Intergovernmental%20Fiscal%20Arrangement%20final%2011-15_20180305120026.pdf now returns 404."
+
+[[source]]
+title = "आयकर ऐन, २०५८ (Income Tax Act 2058), consolidated through Finance Act 2083"
+document_slug = "np-income-tax-act-2058"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/3.%20%E0%A4%86%E0%A4%AF%E0%A4%95%E0%A4%B0%20%E0%A4%90%E0%A4%A8%2C%20%E0%A5%A8%E0%A5%A6%E0%A5%AB%E0%A5%AE_aevruby.pdf"
+listing_url = "https://lawcommission.gov.np/content/13432/"
+publisher = "Nepal Law Commission (नेपाल कानून आयोग)"
+language = "ne"
+official = true
+version = "Consolidated Law Commission text; PDF created 2026-07-27"
+amended_up_to = "Finance Act 2083 (2083-03-30 BS). Does NOT include the Finance-related Ordinance 2083 (2083-08-23)"
+fiscal_year = "FY 2083/84"
+retrieved = "2026-12-15"
+sha256 = "276daf507ae1f76384ea3028b038dc3d3c41996ad9581062036fe1d7732b2a47"
+size_bytes = 2908660
+local_path = "data/corpus/np/raw/np-income-tax-act-2058/lawcommission-np.pdf"
+licence = "unknown: no reuse licence on the site. Copyright Act 2059 s.4 excludes court judgments and administrative decisions but does not name statutes, and s.40 vests copyright in works prepared by the Government of Nepal. Kept in the main raw folder as an official publication of enacted law (see report)."
+notes = "162 pages. Schedule 1 s.1(1) rate bands for FY 2083/84 on p.150, annotated 'आर्थिक ऐन, २०८३ द्वारा संशोधित'. The amendment table lists Finance Act 2081 as 2081-04-01, but the Finance Act 2081 PDF header says 2081-4-4. The table starts at 2063 and omits the 2059-2062 ordinances that IRD lists."
+
+[[source]]
+title = "आयकर ऐन, २०५८ (आर्थिक ऐन, २०८२ ले गरेको संशोधन सहित): Income Tax Act as amended by Finance Act 2082 (IRD)"
+document_slug = "np-income-tax-act-2058"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%86%E0%A4%AF%E0%A4%95%E0%A4%B0%20%E0%A4%90%E0%A4%A8%2C%20%E0%A5%A8%E0%A5%A6%E0%A5%AB%E0%A5%AE%20(%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%95%20%E0%A4%90%E0%A4%A8%2C%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A8%20%E0%A4%B2%E0%A5%87%20%E0%A4%97%E0%A4%B0%E0%A5%87%E0%A4%95%E0%A5%8B%20%E0%A4%B8%E0%A4%82%E0%A4%B6%E0%A5%8B%E0%A4%A7%E0%A4%A8%20%E0%A4%B8%E0%A4%B9%E0%A4%BF%E0%A4%A4)_7h85rod.pdf"
+listing_url = "https://ird.gov.np/content/13405/income-tax-act--2058--as-amended-by/"
+publisher = "Inland Revenue Department (आन्तरिक राजस्व विभाग), Ministry of Finance"
+language = "ne"
+official = true
+version = "IRD consolidation, posted 18 Push 2082; PDF created 2025-12-31"
+amended_up_to = "Finance Act 2082 (2082-03-30 BS)"
+fiscal_year = "FY 2082/83"
+retrieved = "2026-12-15"
+sha256 = "8a1ca760b1a0bd02de293edeb31c2ab111c9c1f151841e27164cf55081d4a7b0"
+size_bytes = 2097201
+local_path = "data/corpus/np/raw/np-income-tax-act-2058/ird-np-amended-fa2082.pdf"
+licence = "unknown: no reuse licence on the site. Copyright Act 2059 s.4 excludes court judgments and administrative decisions but does not name statutes, and s.40 vests copyright in works prepared by the Government of Nepal. Kept in the main raw folder as an official publication of enacted law (see report). The ird.gov.np footer reads '© Copyright Inland Revenue Department. All Rights Reserved'."
+notes = "247 pages. Schedule 1 s.1(1) individual bands on PDF page 157 (printed (157)), couple bands in s.1(2) on p.158. Source for the FY 2082/83 bands: Finance Act 2082 did not replace s.1(1). The text extracts more cleanly than the Law Commission PDFs."
+
+[[source]]
+title = "आयकर ऐन, २०५८ (आर्थिक ऐन, २०८१ ले गरेको संशोधन सहित): Income Tax Act as amended by Finance Act 2081 (IRD)"
+document_slug = "np-income-tax-act-2058"
+official_url = "https://giwmscdnone.gov.np/media/pdf/1184414982.pdf"
+listing_url = "https://ird.gov.np/content/12514/tax-laws-17357138311/"
+publisher = "Inland Revenue Department (आन्तरिक राजस्व विभाग), Ministry of Finance"
+language = "ne"
+official = true
+version = "IRD consolidation, posted 1 Push 2081; PDF created 2024-11-25"
+amended_up_to = "Finance Act 2081"
+fiscal_year = "FY 2081/82"
+retrieved = "2026-12-15"
+sha256 = "ad29523678a2c21c9d4eaf6a0230bc8bee9520b42d52aee23832523b3675e2e7"
+size_bytes = 3110622
+local_path = "data/corpus/np/raw/np-income-tax-act-2058/ird-np-amended-fa2081.pdf"
+licence = "unknown: no reuse licence on the site. Copyright Act 2059 s.4 excludes court judgments and administrative decisions but does not name statutes, and s.40 vests copyright in works prepared by the Government of Nepal. Kept in the main raw folder as an official publication of enacted law (see report). The ird.gov.np footer reads '© Copyright Inland Revenue Department. All Rights Reserved'."
+notes = "Earlier version, kept for history. 251 pages. Same file as the old URL https://ird.gov.np/public/pdf/1184414982.pdf (CDN path media/pdf/1184414982.pdf)."
+
+[[source]]
+title = "The Income Tax Act, 2002 (2058), unofficial English translation (IRD)"
+document_slug = "np-income-tax-act-2058"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/The%20Income%20Tax%20Act%2C%202002%20(2058)_xnyznu8.pdf"
+listing_url = "https://ird.gov.np/content/7792/theincometaxact20022058/"
+publisher = "Inland Revenue Department (आन्तरिक राजस्व विभाग), Ministry of Finance"
+language = "en"
+official = false
+version = "Unofficial translation; posted 3 Chait 2078; PDF created 2022-03-16"
+amended_up_to = "Finance Act 2078 (2078-06-13 BS)"
+fiscal_year = "FY 2078/79 (out of date for FY 2082/83 and 2083/84)"
+retrieved = "2026-12-15"
+sha256 = "e01eba266ee6d5b4a6267c7fc683f89341541feb19bfef231e68df0e5ad393c9"
+size_bytes = 871979
+local_path = "data/corpus/np/raw/_unredistributable/np-income-tax-act-2058/ird-en-unofficial-2078.pdf"
+licence = "unknown: translation; no reuse licence found, and the publisher's site states no terms (IRD footer: 'All Rights Reserved'). Not redistributable until cleared, so the bytes are under _unredistributable/."
+notes = "Marked an unofficial translation, so the Nepali text governs. 241 pages. Schedule 1 rates are those of FY 2078/79 and differ from FY 2082/83 and 2083/84. Old URLs https://www.ird.gov.np/public/pdf/379988550.pdf and .../1747549774.pdf now return 404."
+
+[[source]]
+title = "आर्थिक ऐन, २०८१ (Finance Act 2081)"
+document_slug = "np-finance-act-2081"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%95%20%E0%A4%90%E0%A4%A8%2C%20%E0%A5%A8%E0%A5%A6%E0%A5%AE1%20-%204-3_f7jjk4d.pdf"
+listing_url = "https://lawcommission.gov.np/content/13434/economic-ann--2061/"
+publisher = "Nepal Law Commission (नेपाल कानून आयोग)"
+language = "ne"
+official = true
+version = "As enacted; authenticated and published 2081-4-4 (Act no. 5 of 2081); PDF created 2024-08-23"
+amended_up_to = "n/a (amending Act)"
+fiscal_year = "FY 2081/82"
+retrieved = "2026-12-15"
+sha256 = "2f7c855d4164c2506e8ee518c8c54f9e2e1a8dd62f646add2735929b9069e5dd"
+size_bytes = 5926907
+local_path = "data/corpus/np/raw/np-finance-act-2081/lawcommission-np.pdf"
+licence = "unknown: no reuse licence on the site. Copyright Act 2059 s.4 excludes court judgments and administrative decisions but does not name statutes, and s.40 vests copyright in works prepared by the Government of Nepal. Kept in the main raw folder as an official publication of enacted law (see report)."
+notes = "209 pages. Earlier version. The listing URL slug says '2061' but the page and file are the 2081 Act. s.36 amends the Income Tax Act (p.183-187) but does not replace the Schedule 1 s.1(1) bands."
+
+[[source]]
+title = "आर्थिक ऐन, २०८२ (Finance Act 2082)"
+document_slug = "np-finance-act-2082"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%95%20%E0%A4%90%E0%A4%A8%2C%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A8_tgydlry.pdf"
+listing_url = "https://lawcommission.gov.np/content/13534/economic-ann--2082/"
+publisher = "Nepal Law Commission (नेपाल कानून आयोग)"
+language = "ne"
+official = true
+version = "As enacted; Nepal Gazette 2082-03-30 (Act no. 4 of 2082); PDF created 2025-08-15"
+amended_up_to = "n/a (amending Act)"
+fiscal_year = "FY 2082/83"
+retrieved = "2026-12-15"
+sha256 = "18724629f74327a06c0ad860a5eec4a1abb93c0eb83c4159fd20c3e6969c7094"
+size_bytes = 8002497
+local_path = "data/corpus/np/raw/np-finance-act-2082/lawcommission-np.pdf"
+licence = "unknown: no reuse licence on the site. Copyright Act 2059 s.4 excludes court judgments and administrative decisions but does not name statutes, and s.40 vests copyright in works prepared by the Government of Nepal. Kept in the main raw folder as an official publication of enacted law (see report)."
+notes = "300 pages. Earlier version. s.37 amends the Income Tax Act; it does not replace the Schedule 1 s.1(1) individual bands; it only touches cross-references in s.1(17). The FY 2082/83 bands are therefore those of the IRD consolidation amended by FA 2082. s.33 provides interim administration of the IGFA house-land registration fee."
+
+[[source]]
+title = "आर्थिक ऐन, २०८३ (Finance Act 2083), current baseline"
+document_slug = "np-finance-act-2083"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%95%20%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A5%87%E0%A4%AF%E0%A4%95%2C%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_mqsvmdf.pdf"
+listing_url = "https://lawcommission.gov.np/content/13588/economic-ann--2083/"
+publisher = "Nepal Law Commission (नेपाल कानून आयोग)"
+language = "ne"
+official = true
+version = "As enacted; Nepal Gazette 2083-03-30 (Act no. 10 of 2083); PDF created 2026-08-04"
+amended_up_to = "n/a (amending Act)"
+fiscal_year = "FY 2083/84"
+retrieved = "2026-12-15"
+sha256 = "31b21b1a1b55378b3119d44252d1372ec129516ca7f5dbb65cd9ae6534f140b3"
+size_bytes = 7758305
+local_path = "data/corpus/np/raw/np-finance-act-2083/lawcommission-np.pdf"
+licence = "unknown: no reuse licence on the site. Copyright Act 2059 s.4 excludes court judgments and administrative decisions but does not name statutes, and s.40 vests copyright in works prepared by the Government of Nepal. Kept in the main raw folder as an official publication of enacted law (see report)."
+notes = "389 pages. The CDN file name reads 'आर्थिक विधेयक, २०८३' (Bill), but the content is the enacted Act. s.57 amends the Income Tax Act; s.57(26) replaces Schedule 1 s.1(1) with the FY 2083/84 bands on p.198. s.55 amends the VAT Act; s.53 provides interim administration of the IGFA house-land registration fee."
+
+[[source]]
+title = "आर्थिक विधेयक, २०८३ (Finance Bill 2083), as tabled"
+document_slug = "np-finance-act-2083"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%95%20%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A5%87%E0%A4%AF%E0%A4%95%2C%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_lzxbrvm.pdf"
+listing_url = "https://mof.gov.np/content/1742/economic-bill--2083/"
+publisher = "Ministry of Finance (अर्थ मन्त्रालय)"
+language = "ne"
+official = true
+version = "Bill as presented with the FY 2083/84 budget; PDF created 2026-05-31"
+amended_up_to = "n/a (bill)"
+fiscal_year = "FY 2083/84"
+retrieved = "2026-12-15"
+sha256 = "9f440ee46e2bfa77ef8eda849184f92fb6ce4b2a72c8b036106534dda23689d0"
+size_bytes = 5313339
+local_path = "data/corpus/np/raw/np-finance-act-2083/mof-finance-bill-2083-np.pdf"
+licence = "unknown: no reuse licence on the site. Copyright Act 2059 s.4 excludes court judgments and administrative decisions but does not name statutes, and s.40 vests copyright in works prepared by the Government of Nepal. Kept in the main raw folder as an official publication of enacted law (see report)."
+notes = "Bill, not law: kept to compare with the enacted Act. 450 pages. Schedule 1 s.1(1) bands on PDF p.230-231 (printed 228-229) match the enacted Finance Act 2083."
+
+[[source]]
+title = "आर्थिक ऐन, २०८३ (राजपत्रमा प्रकाशित मिति २०८३।०३।३०): Finance Act 2083, Gazette scan (IRD)"
+document_slug = "np-finance-act-2083"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%95%20%E0%A4%90%E0%A4%A8%2C%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9%20(%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%BE%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B6%E0%A4%BF%E0%A4%A4%20%E0%A4%AE%E0%A4%BF%E0%A4%A4%E0%A4%BF%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9%E0%A5%A4%E0%A5%A6%E0%A5%A9%E0%A5%A4%E0%A5%A9%E0%A5%A6)_vzvsbtv.pdf"
+listing_url = "https://ird.gov.np/content/13566/economic-act--2083--date-of-publication-in/"
+publisher = "Inland Revenue Department (आन्तरिक राजस्व विभाग), Ministry of Finance"
+language = "ne"
+official = true
+version = "Scan of the Nepal Gazette publication dated 2083-03-30; posted 31 Asar 2083; PDF made with iLovePDF 2026-07-31"
+amended_up_to = "n/a (amending Act)"
+fiscal_year = "FY 2083/84"
+retrieved = "2026-12-15"
+sha256 = "c818f71779119df1c9f44d9689c2749fbf95162ae590a4938533165ea6129744"
+size_bytes = 49961163
+local_path = "data/corpus/np/raw/np-finance-act-2083/ird-np.pdf"
+licence = "unknown: no reuse licence on the site. Copyright Act 2059 s.4 excludes court judgments and administrative decisions but does not name statutes, and s.40 vests copyright in works prepared by the Government of Nepal. Kept in the main raw folder as an official publication of enacted law (see report). The ird.gov.np footer reads '© Copyright Inland Revenue Department. All Rights Reserved'."
+notes = "FLAG: 49,961,163 bytes (over 20 MB). 415 image-only pages with no text layer; needs OCR. Closest to the Gazette, so useful for checking the Law Commission text."
+
+[[source]]
+title = "अर्थ सम्बन्धी केही नेपाल ऐनलाई संशोधन गर्ने अध्यादेश, २०८३ (Ordinance amending certain finance-related Acts 2083)"
+document_slug = "np-finance-amendment-ordinance-2083"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%85%E0%A4%B0%E0%A5%8D%E0%A4%A5%20%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A5%80%20%E0%A4%95%E0%A5%87%E0%A4%B9%E0%A5%80%20%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%90%E0%A4%A8%E0%A4%B2%E0%A4%BE%E0%A4%88%20%E0%A4%B8%E0%A4%82%E0%A4%B6%E0%A5%8B%E0%A4%A7%E0%A4%A8%20%E0%A4%97%E0%A4%B0%E0%A5%8D%E0%A4%A8%E0%A5%87%20%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A6%E0%A5%87%E0%A4%B6%2C%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_wcnaiwk.pdf"
+listing_url = "https://lawcommission.gov.np/content/13645/ordinance-to-amend-certain2083/"
+publisher = "Nepal Law Commission (नेपाल कानून आयोग)"
+language = "ne"
+official = true
+version = "Ordinance no. 21 of 2083; Nepal Gazette 2083-08-23; PDF created 2026-12-11"
+amended_up_to = "n/a (amending ordinance)"
+fiscal_year = "FY 2083/84 (in force from 2083-08-23)"
+retrieved = "2026-12-15"
+sha256 = "5defeb034302fab5e8a6a197fc50475d396e801d07a26127bf52e97f2e20dbbc"
+size_bytes = 532904
+local_path = "data/corpus/np/raw/np-finance-amendment-ordinance-2083/lawcommission-np.pdf"
+licence = "unknown: no reuse licence on the site. Copyright Act 2059 s.4 excludes court judgments and administrative decisions but does not name statutes, and s.40 vests copyright in works prepared by the Government of Nepal. Kept in the main raw folder as an official publication of enacted law (see report)."
+notes = "17 pages. s.2 amends the VAT Act 2052 (including s.14क, s.17 and Schedule 2 item 2). s.3 amends the Income Tax Act 2058 (ss.10, 11(3ङ), 12घ, disposal rules), not the Schedule 1 rate bands. It also amends the Securities Act 2063, BAFIA 2073, Insurance Act 2079, Customs Act 2082 and Finance Act 2083 (s.8). Postdates both Law Commission consolidations. An ordinance lapses unless Parliament adopts it (Constitution art. 114)."
+
+[[source]]
+title = "राष्ट्रिय प्राकृतिक स्रोत तथा वित्त आयोग ऐन, २०७४ (NNRFC Act 2074), consolidated"
+document_slug = "np-nnrfc-act-2074"
+official_url = "https://giwmscdnone.gov.np/media/app/public/275/posts/1720418548_49.pdf"
+listing_url = "https://lawcommission.gov.np/content/12872/12872-national-natural-resources-and/"
+publisher = "Nepal Law Commission (नेपाल कानून आयोग)"
+language = "ne"
+official = true
+version = "Consolidated Law Commission text; authenticated 2074-06-27 (Act no. 17 of 2074); PDF created 2024-07-08"
+amended_up_to = "2075-11-19 BS (Some Nepal Acts Amendment Act 2075)"
+fiscal_year = "not year-specific"
+retrieved = "2026-12-15"
+sha256 = "2a086de5c2977b1c25d51f0215f869315cef74c0484fd37fe9f70be03f143951"
+size_bytes = 350160
+local_path = "data/corpus/np/raw/np-nnrfc-act-2074/lawcommission-np.pdf"
+licence = "unknown: no reuse licence on the site. Copyright Act 2059 s.4 excludes court judgments and administrative decisions but does not name statutes, and s.40 vests copyright in works prepared by the Government of Nepal. Kept in the main raw folder as an official publication of enacted law (see report)."
+notes = "8 pages, Unicode text (lossy glyph mapping)."
+
+[[source]]
+title = "राष्ट्रिय प्राकृतिक स्रोत तथा वित्त आयोग ऐन, २०७४ (NNRFC copy)"
+document_slug = "np-nnrfc-act-2074"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%95%E0%A5%83%E0%A4%A4%E0%A4%BF%E0%A4%95_%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%A4_%E0%A4%A4%E0%A4%A5%E0%A4%BE_%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%A4_%E0%A4%86%E0%A4%AF%E0%A5%8B%E0%A4%97_%E0%A4%90%E0%A4%A8%2C_%E0%A5%A8%E0%A5%A6%E0%A5%AD%E0%A5%AA1_w411h3g.pdf"
+listing_url = "https://nnrfc.gov.np/content/49/national-natural-resources-and-finance-commission-act-/"
+publisher = "National Natural Resources and Fiscal Commission (राष्ट्रिय प्राकृतिक स्रोत तथा वित्त आयोग)"
+language = "ne"
+official = true
+version = "Scanned copy; PDF made with mPDF 2021-06-20"
+amended_up_to = "unknown (scan; assume 2075-11-19)"
+fiscal_year = "not year-specific"
+retrieved = "2026-12-15"
+sha256 = "237e404355cc4c1dc1d9b95b940841bdb4016080ffbde225b437de2fdccf6c53"
+size_bytes = 20758974
+local_path = "data/corpus/np/raw/np-nnrfc-act-2074/nnrfc-np.pdf"
+licence = "unknown: no reuse licence on the site. Copyright Act 2059 s.4 excludes court judgments and administrative decisions but does not name statutes, and s.40 vests copyright in works prepared by the Government of Nepal. Kept in the main raw folder as an official publication of enacted law (see report)."
+notes = "FLAG: 20,758,974 bytes (over 20 MB). 21 image-only pages with no text layer. Duplicates the Law Commission text; kept as the Commission's own copy."
+
+[[source]]
+title = "आ.व. २०८२/८३ देखि २०८६/८७ सम्मका लागि ... राजस्व बाँडफाँट सम्बन्धमा नेपाल सरकारलाई गरिएको सिफारिस (NNRFC VAT/excise revenue-sharing recommendation FY 2082/83-2086/87)"
+document_slug = "nnrfc-revenue-sharing-2082-83-to-2086-87"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/36%20Revenue%20Sharing%202082%2083%20to%202086%2087_aongsgx.pdf"
+listing_url = "https://nnrfc.gov.np/content/84/a-w-for-2082-83--nepal-s-constitution-and-recommendation-of/"
+publisher = "National Natural Resources and Fiscal Commission (राष्ट्रिय प्राकृतिक स्रोत तथा वित्त आयोग)"
+language = "ne"
+official = true
+version = "Recommendation dated 2081-12-11 BS (based on the Commission's decision of 2081-12-03)"
+amended_up_to = "n/a"
+fiscal_year = "FY 2082/83 to FY 2086/87 (covers the FY 2083/84 baseline)"
+retrieved = "2026-12-15"
+sha256 = "38e68b02373639ed0f2205c4fffb034573c87bfbc9b8a6f266a695fa09b8675f"
+size_bytes = 1073223
+local_path = "data/corpus/np/raw/nnrfc-revenue-sharing-2082-83-to-2086-87/nnrfc-np.pdf"
+licence = "unknown: no reuse licence on nnrfc.gov.np. As a constitutional body's recommendation to the government it is arguably an 'administrative decision' excluded from copyright by Copyright Act 2059 s.4 (see report)."
+notes = "43 pages. Indicators and weights for dividing the Province and Local divisible funds (IGFA s.6(4)) among the 7 provinces and 753 local governments. No separate FY 2083/84-only VAT/excise sharing recommendation was found; this multi-year one applies."
+
+[[source]]
+title = "आर्थिक वर्ष २०८३/८४ मा ... वित्तीय समानीकरण अनुदान सम्बन्धमा नेपाल सरकारलाई गरिएको सिफारिस (NNRFC fiscal-equalisation grant recommendation FY 2083/84)"
+document_slug = "nnrfc-fiscal-equalization-grant-2083-84"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/final%20fiscal%20equalization%20grant%20recommendation%20to%20nepal%20government_bhzmkpt.pdf"
+listing_url = "https://nnrfc.gov.np/content/211/recommendation-made-to-the-government-of-nepal/"
+publisher = "National Natural Resources and Fiscal Commission (राष्ट्रिय प्राकृतिक स्रोत तथा वित्त आयोग)"
+language = "ne"
+official = true
+version = "Recommendation dated 2082-11-29 BS; PDF created 2026-03-16"
+amended_up_to = "n/a"
+fiscal_year = "FY 2083/84"
+retrieved = "2026-12-15"
+sha256 = "967218b9ccd250f318b38c712b6bd81226e3726d52ab2357bc4e1b2097ed77cb"
+size_bytes = 1218111
+local_path = "data/corpus/np/raw/nnrfc-fiscal-equalization-grant-2083-84/nnrfc-np.pdf"
+licence = "unknown: no reuse licence on nnrfc.gov.np. As a constitutional body's recommendation to the government it is arguably an 'administrative decision' excluded from copyright by Copyright Act 2059 s.4 (see report)."
+notes = "32 pages. Formula and amounts of federal fiscal-equalisation grants to provinces and local governments, e.g. minimum grant per province Rs 15 arba 37 crore 58 lakh, and the performance-based portion."
+
+[[source]]
+title = "आर्थिक वर्ष २०८३/८४ ... प्राकृतिक स्रोत (वन, खानी तथा खनिज र दूरसञ्चार सेवाको रेडियो फ्रिक्वेन्सी) ... रोयल्टी बाँडफाँट सिफारिस (NNRFC royalty-sharing recommendation FY 2083/84: forest, mines and minerals, radio frequency)"
+document_slug = "nnrfc-royalty-sharing-2083-84"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/GoN%20%E0%A4%B2%E0%A4%BE%E0%A4%88%20%E0%A4%97%E0%A4%B0%E0%A4%BF%E0%A4%A8%E0%A5%87%20%E0%A4%B0%E0%A5%8B%E0%A4%AF%E0%A4%B2%E0%A5%8D%E0%A4%9F%E0%A5%80%20%E0%A4%AC%E0%A4%BE%E0%A4%81%E0%A4%A1%E0%A4%AB%E0%A4%BE%E0%A4%81%E0%A4%9F%20%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A5%80%20%20%E0%A4%B8%E0%A4%BF%E0%A4%AB%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%B8_airu9cz.pdf"
+listing_url = "https://nnrfc.gov.np/content/280/royalty-distribution-sifarish-prakritik-srot-2083-84/"
+publisher = "National Natural Resources and Fiscal Commission (राष्ट्रिय प्राकृतिक स्रोत तथा वित्त आयोग)"
+language = "ne"
+official = true
+version = "Recommendation dated 2083-02-13 BS (Commission decision of 2083-02-06); PDF created 2026-05-27"
+amended_up_to = "n/a"
+fiscal_year = "FY 2083/84"
+retrieved = "2026-12-15"
+sha256 = "b277ab59cb459f0323734b1544987212f5dae43f0b186c9a061e52a474ab3ca4"
+size_bytes = 2754061
+local_path = "data/corpus/np/raw/nnrfc-royalty-sharing-2083-84/nnrfc-np.pdf"
+licence = "unknown: no reuse licence on nnrfc.gov.np. As a constitutional body's recommendation to the government it is arguably an 'administrative decision' excluded from copyright by Copyright Act 2059 s.4 (see report)."
+notes = "78 pages. Applies the IGFA Schedule 4 50/25/25 split and allocates the provincial and local shares among affected units. Identical bytes also served at https://giwmscdnone.gov.np/media/files/GoN%20...%20%E0%A4%B8%E0%A4%BF%E0%A4%AB%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%B8_c6mhzem.pdf (duplicate not kept). The source data files linked from https://nnrfc.gov.np/content/279/ were not fetched."
+
+[[source]]
+title = "आर्थिक वर्ष २०८३/८४ ... प्राकृतिक स्रोत (पर्वतारोहण र विद्युत) ... रोयल्टी बाँडफाँट सिफारिस (NNRFC royalty-sharing recommendation FY 2083/84: mountaineering and electricity)"
+document_slug = "nnrfc-royalty-sharing-hydro-mountaineering-2083-84"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/GoN%20%E0%A4%B2%E0%A4%BE%E0%A4%88%20%E0%A4%97%E0%A4%B0%E0%A4%BF%E0%A4%A8%E0%A5%87%20%E0%A4%B0%E0%A5%8B%E0%A4%AF%E0%A4%B2%E0%A5%8D%E0%A4%9F%E0%A5%80%20%E0%A4%AC%E0%A4%BE%E0%A4%81%E0%A4%A1%E0%A4%AB%E0%A4%BE%E0%A4%81%E0%A4%9F%20%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A5%80%20%20%E0%A4%B8%E0%A4%BF%E0%A4%AB%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%B8_rid6cgm.pdf"
+listing_url = "https://nnrfc.gov.np/content/287/sifaris/"
+publisher = "National Natural Resources and Fiscal Commission (राष्ट्रिय प्राकृतिक स्रोत तथा वित्त आयोग)"
+language = "ne"
+official = true
+version = "Recommendation dated 2083-02-29 BS (Commission decision of 2083-02-25)"
+amended_up_to = "n/a"
+fiscal_year = "FY 2083/84"
+retrieved = "2026-12-15"
+sha256 = "51903bd380b47e622eac2c1711366cf1f25d2d8cd6c1b359866386e9ec5b0cd8"
+size_bytes = 2794966
+local_path = "data/corpus/np/raw/nnrfc-royalty-sharing-hydro-mountaineering-2083-84/nnrfc-np.pdf"
+licence = "unknown: no reuse licence on nnrfc.gov.np. As a constitutional body's recommendation to the government it is arguably an 'administrative decision' excluded from copyright by Copyright Act 2059 s.4 (see report)."
+notes = "80 pages. Applies the Schedule 4 50/25/25 split. Identical bytes also served at media/files/...सिफारिस_qehryvq.pdf and ..._u7s6vmf.pdf (sha256 checked, duplicates not kept)."
+
+[[source]]
+title = "प्राकृतिक स्रोतको रोयल्टी तीन तहका सरकारबीच बाँडफाँट गर्ने विद्यमान संरचना पुनरावलोकन गर्न नेपाल सरकारलाई गरिएको सिफारिस (NNRFC recommendation to revise IGFA Schedule 4)"
+document_slug = "nnrfc-royalty-structure-review"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A7%E0%A5%A4%E0%A5%A7%E0%A5%A7%E0%A5%A402_oqpzfba.pdf"
+listing_url = "https://nnrfc.gov.np/content/128/royalty-of-natural-resources-recommend-the-government/"
+publisher = "National Natural Resources and Fiscal Commission (राष्ट्रिय प्राकृतिक स्रोत तथा वित्त आयोग)"
+language = "ne"
+official = true
+version = "Recommendation dated 2081-11-02 BS; PDF created 2025-03-10"
+amended_up_to = "n/a"
+fiscal_year = "proposed structural change; no FY stated"
+retrieved = "2026-12-15"
+sha256 = "7ab0d44f34d32352ca10fc1632023247d0e4cb997f12cf1aa68ffd369dc73d41"
+size_bytes = 237731
+local_path = "data/corpus/np/raw/nnrfc-royalty-structure-review/nnrfc-np.pdf"
+licence = "unknown: no reuse licence on nnrfc.gov.np. As a constitutional body's recommendation to the government it is arguably an 'administrative decision' excluded from copyright by Copyright Act 2059 s.4 (see report)."
+notes = "7 pages. Proposes new Schedule 4 shares on p.6, e.g. mountaineering 49/24/27, electricity 46/24/30 on 80% plus 20% to transmission-affected local levels, national forest 23/48/29, protected areas 48/22/30, mines 41/27/32, radio frequency 55/21/24, other 50/25/25. Not reflected in the Law Commission IGFA text; the FY 2083/84 royalty recommendations still apply 50/25/25."
+
+[[source]]
+title = "अन्तर सरकारी वित्तीय हस्तान्तरण २०८३-८४ (MoF intergovernmental fiscal transfer table FY 2083/84)"
+document_slug = "mof-ig-fiscal-transfer-2083-84"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/Final%20%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%A3%2097%25_bgtdwyq.pdf"
+listing_url = "https://mof.gov.np/content/1751/intergovernmental-financial-transfer-2083-84/"
+publisher = "Ministry of Finance (अर्थ मन्त्रालय)"
+language = "ne"
+official = true
+version = "Budget-time publication; file name 'Final हस्तान्तरण 97%'; PDF created 2026-05-29"
+amended_up_to = "n/a"
+fiscal_year = "FY 2083/84"
+retrieved = "2026-12-15"
+sha256 = "77d36f27f3afe2e35c449dcb9b606675ff00a5ac69afb9607fae8bdc1b28f928"
+size_bytes = 308406
+local_path = "data/corpus/np/raw/mof-ig-fiscal-transfer-2083-84/mof-np.pdf"
+licence = "unknown: no reuse licence on the site. Copyright Act 2059 s.4 excludes court judgments and administrative decisions but does not name statutes, and s.40 vests copyright in works prepared by the Government of Nepal. Kept in the main raw folder as an official publication of enacted law (see report)."
+notes = "37 pages. Legacy (non-Unicode) font with no usable text layer; needs OCR or font remapping before any figures can be machine-read."
+
+[[source]]
+title = "अन्तर सरकारी वित्तीय हस्तान्तरण २०८२/८३ (MoF intergovernmental fiscal transfer table FY 2082/83)"
+document_slug = "mof-ig-fiscal-transfer-2082-83"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A5%80%E0%A4%AF%20%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%A3_s19ud4v.pdf"
+listing_url = "https://mof.gov.np/content/1526/inter-government-financial-transfer-208-83/"
+publisher = "Ministry of Finance (अर्थ मन्त्रालय)"
+language = "ne"
+official = true
+version = "Budget-time publication; PDF made with TCPDF 2025-05-28"
+amended_up_to = "n/a"
+fiscal_year = "FY 2082/83"
+retrieved = "2026-12-15"
+sha256 = "b11223de5c980e4365276d2e9b74402e4131977e2f7f7f044c02f7d3dcb6d91f"
+size_bytes = 678062
+local_path = "data/corpus/np/raw/mof-ig-fiscal-transfer-2082-83/mof-np.pdf"
+licence = "unknown: no reuse licence on the site. Copyright Act 2059 s.4 excludes court judgments and administrative decisions but does not name statutes, and s.40 vests copyright in works prepared by the Government of Nepal. Kept in the main raw folder as an official publication of enacted law (see report)."
+notes = "37 pages. Earlier version. Unicode text, with doubled characters in headings; per-local-level rows are extractable."
+
+[[source]]
+title = "मूल्य अभिवृद्धि कर ऐन, २०५२ (Value Added Tax Act 2052), consolidated"
+document_slug = "np-vat-act-2052"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/9.%20%E0%A4%AE%E0%A5%82%E0%A4%B2%E0%A5%8D%E0%A4%AF%20%E0%A4%85%E0%A4%AD%E0%A4%BF%E0%A4%B5%E0%A5%83%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BF%20%E0%A4%95%E0%A4%B0%20%E0%A4%90%E0%A4%A8%2C%20%E0%A5%A8%E0%A5%A6%E0%A5%AB%E0%A5%A8_umxzqki.pdf"
+listing_url = "https://lawcommission.gov.np/content/13433/price-classes-an--2052/"
+publisher = "Nepal Law Commission (नेपाल कानून आयोग)"
+language = "ne"
+official = true
+version = "Consolidated Law Commission text; Act dated 2052-12-07 (Act no. 14 of 2052); PDF created 2026-07-31"
+amended_up_to = "Finance Act 2083 (2083-03-30 BS). Does NOT include the Ordinance 2083 (2083-08-23)"
+fiscal_year = "FY 2083/84"
+retrieved = "2026-12-15"
+sha256 = "d75960db923a384083248cfd2f1771ccb69b76035ee654380457a8e6f373bf67"
+size_bytes = 2206016
+local_path = "data/corpus/np/raw/np-vat-act-2052/lawcommission-np.pdf"
+licence = "unknown: no reuse licence on the site. Copyright Act 2059 s.4 excludes court judgments and administrative decisions but does not name statutes, and s.40 vests copyright in works prepared by the Government of Nepal. Kept in the main raw folder as an official publication of enacted law (see report)."
+notes = "98 pages."
+
+[[source]]
+title = "मूल्य अभिवृद्धि कर ऐन, २०५२ (आर्थिक ऐन, २०८२ ले गरेको संशोधन सहित): VAT Act as amended by Finance Act 2082 (IRD)"
+document_slug = "np-vat-act-2052"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%AE%E0%A5%82%E0%A4%B2%E0%A5%8D%E0%A4%AF%20%E0%A4%85%E0%A4%AD%E0%A4%BF%E0%A4%B5%E0%A5%83%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BF%20%E0%A4%95%E0%A4%B0%20%E0%A4%90%E0%A4%A8%2C%20%E0%A5%A8%E0%A5%A6%E0%A5%AB%E0%A5%A8%20(%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%95%20%E0%A4%90%E0%A4%A8%2C%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A8%20%E0%A4%B2%E0%A5%87%20%E0%A4%97%E0%A4%B0%E0%A5%87%E0%A4%95%E0%A5%8B%20%E0%A4%B8%E0%A4%82%E0%A4%B6%E0%A5%8B%E0%A4%A7%E0%A4%A8%20%E0%A4%B8%E0%A4%B9%E0%A4%BF%E0%A4%A4)_ty8cysa.pdf"
+listing_url = "https://ird.gov.np/content/13407/value-added-tax-act--2052--as-amended/"
+publisher = "Inland Revenue Department (आन्तरिक राजस्व विभाग), Ministry of Finance"
+language = "ne"
+official = true
+version = "IRD consolidation, posted 18 Push 2082; PDF created 2025-12-31"
+amended_up_to = "Finance Act 2082 (2082-03-30 BS)"
+fiscal_year = "FY 2082/83"
+retrieved = "2026-12-15"
+sha256 = "69c2015d797d11a86200e39b8f3ac278d9b6a0ecf701fc8ab80437fcd686d107"
+size_bytes = 2227933
+local_path = "data/corpus/np/raw/np-vat-act-2052/ird-np-amended-fa2082.pdf"
+licence = "unknown: no reuse licence on the site. Copyright Act 2059 s.4 excludes court judgments and administrative decisions but does not name statutes, and s.40 vests copyright in works prepared by the Government of Nepal. Kept in the main raw folder as an official publication of enacted law (see report). The ird.gov.np footer reads '© Copyright Inland Revenue Department. All Rights Reserved'."
+notes = "137 pages. Earlier version. Its amendment table is fuller than the Law Commission's and includes the 2059-2062 ordinances."
+
+[[source]]
+title = "The Value-Added Tax Act, 1996 (2052), English (IRD)"
+document_slug = "np-vat-act-2052"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/The%20Value-Added%20Tax%20Act%2C%201996%20(2052)_zet0xrg.pdf"
+listing_url = "https://ird.gov.np/content/7798/thevalueaddedtaxact19962052/"
+publisher = "Inland Revenue Department (आन्तरिक राजस्व विभाग), Ministry of Finance"
+language = "en"
+official = false
+version = "English translation, posted 3 Chait 2078; PDF created 2022-03-16"
+amended_up_to = "Finance Act 2078 (2078-06-13 BS)"
+fiscal_year = "FY 2078/79 (out of date)"
+retrieved = "2026-12-15"
+sha256 = "d6dc1493d0551c37932f5f0a86ae88d8ad864d7ccaf30b861c3155722a54d3ff"
+size_bytes = 289139
+local_path = "data/corpus/np/raw/_unredistributable/np-vat-act-2052/ird-en-unofficial-2078.pdf"
+licence = "unknown: translation; no reuse licence found, and the publisher's site states no terms (IRD footer: 'All Rights Reserved'). Not redistributable until cleared, so the bytes are under _unredistributable/."
+notes = "56 pages. Not authoritative: the Nepali text governs. Old URL https://www.ird.gov.np/public/pdf/1140227555.pdf now returns 404."
+
+[[source]]
+title = "VAT Act (Schedules), English (IRD)"
+document_slug = "np-vat-act-2052"
+official_url = "https://giwmscdnone.gov.np/media/pdf_upload/VAT%20Act%20(Schedules)_mtyepay.pdf"
+listing_url = "https://ird.gov.np/content/7796/vatactschedules/"
+publisher = "Inland Revenue Department (आन्तरिक राजस्व विभाग), Ministry of Finance"
+language = "en"
+official = false
+version = "English translation of the VAT Act schedules, posted 3 Chait 2078; PDF created 2022-03-16"
+amended_up_to = "about Finance Act 2078"
+fiscal_year = "FY 2078/79 (out of date)"
+retrieved = "2026-12-15"
+sha256 = "6051360fb136efca09b0dcca7107104692461dcf3844719f0350026ca29991aa"
+size_bytes = 357155
+local_path = "data/corpus/np/raw/_unredistributable/np-vat-act-2052/ird-en-unofficial-schedules-2078.pdf"
+licence = "unknown: translation; no reuse licence found, and the publisher's site states no terms (IRD footer: 'All Rights Reserved'). Not redistributable until cleared, so the bytes are under _unredistributable/."
+notes = "87 pages, scanned with OCR text layer (PScript/Distiller). Out of date against Finance Acts 2079-2083."
