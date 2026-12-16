@@ -1,7 +1,7 @@
 # Design: the Lean 4 backend and how `.rule` files feed it
 
 - **Date:** 2026-12-16
-- **Status:** proposed, for review.
+- **Status:** accepted on 2026-12-16 (option B).
 - **Task:** `laws-lean-dh0.9`.
 - **Context:** `docs/decisions/2026-12-16-method-pilot-decision.md` makes Lean 4 the primary encoding
   for slices C, F1 and F2. The pilot's Lean arm (`experiments/method-pilot/lean/amend-fy2083-84/`)

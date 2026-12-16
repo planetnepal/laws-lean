@@ -19,3 +19,6 @@ data/corpus/np/raw/
 # data/corpus/np/lock.d/ let anyone check a local rebuild.
 data/corpus/np/constitution/
 data/corpus/np/acts/
+
+# Lean build cache (rebuilt by `lake build`)
+app/rulesolve/lean/.lake/
