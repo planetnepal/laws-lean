@@ -1,0 +1,379 @@
+# Reconciliation of readings A and B (laws-lean-dh0.7.9).
+# `build_interpretation.py` reads this file and readings/{A,B}/*.jsonl and writes interpretation.md.
+#
+# How to read this file:
+# - Entries not listed under [[entry]] were judged to agree in substance. A and B give the same
+#   legal effect, quantities, levels and list kind, and differ only in wording. Their reconciled
+#   reading is reading A's text.
+# - Each [[entry]] records a judged difference.
+# - Each [[dispute]] is a named question with its alternatives. `reader_positions` maps each
+#   reader-slice to the label that reader preferred. `recommended` is the reconciler's proposal,
+#   and is never adopted until the reviewer signs off. `decision` is empty until the reviewer
+#   decides.
+
+reconciler = "agent (Claude), 2026-12-15"
+
+# ---------------------------------------------------------------- disputes
+
+[[dispute]]
+id = "C-excl"
+slice = "C"
+title = "Does an exclusive listing disable the other levels?"
+clause_ids = ["art57.1", "art57.2", "art57.4", "art57.6", "art57.7"]
+context_ids = ["art1.1", "art109", "art197", "art221.2", "art226.1", "art231.3", "art232.7", "art296.4", "art133.1"]
+question = "If a province legislates on a Schedule 5 matter, is its law invalid, and if so by what rule?"
+reader_positions = { C1A = "A", C1B = "A", C2A = "A", C2B = "A" }
+recommended = "A"
+needs_decision = false
+alternatives = [
+  { name = "A", reading = "Invalid for want of power. Arts 109, 197, 221(2) and 226(1) grant each legislature only the matters in its own schedules. A law outside them is void to the extent of the inconsistency (Art 1(1)). The disability comes from these closed grants, not from Art 57's listing words. Arts 57(6) and 57(7) cover only clauses (3) and (5), the concurrent lists, and do not apply here." },
+  { name = "B", reading = "A listing only confers power. A lower law becomes void only through an inconsistency rule, and only to the extent of a conflict with a higher law. On this reading a provincial law on an unoccupied Schedule 5 matter stands." },
+  { name = "B-general-paramountcy", reading = "Art 133(1) (the Supreme Court may void a provincial or local law that is inconsistent with federal or provincial law) implies a general hierarchy across all lists." },
+]
+model_note = "Under A: power(l,m) comes from the lists; valid(law) requires power(enactor, m) for every m the law regulates; disability = not power. Void extent: to the extent of the inconsistency. A model may treat that as the regulated matters outside power."
+
+[[dispute]]
+id = "C-residual"
+slice = "C"
+title = "Article 58 and Schedule 5 item 35"
+clause_ids = ["art58", "sch5.35"]
+question = "Are Article 58 and sch5.35 the same residual rule? Does either reach matters that are listed but left unassigned?"
+reader_positions = { C1A = "R1", C1B = "R1" }
+recommended = "R1"
+needs_decision = false
+alternatives = [
+  { name = "R1", reading = "The same default, stated twice. A matter in no list, and not assigned by the Constitution to any level, belongs to the federation. Art 58 joins its two limbs with वा (or); sch5.35 joins them with तथा and adds 'federal law'. Neither reaches a matter that a list names." },
+  { name = "R2", reading = "sch5.35 is narrower: it needs the matter to be unspecified in both the Constitution and federal law." },
+  { name = "R3", reading = "Art 58 also reaches matters that are listed but whose exercise the Constitution does not specify." },
+]
+model_note = "C1 (every matter has a competent level) holds by construction for unlisted matters. Report which matters depend on art58/sch5.35 alone. Under R1 that is none of the 118 nodes; it covers only unlisted subjects such as synthetic laws."
+
+[[dispute]]
+id = "C-excl-excl"
+slice = "C"
+title = "One matter in two exclusive lists"
+clause_ids = ["sch5.4", "sch6.1", "sch5.16", "sch6.9", "sch6.2", "sch8.2", "sch6.3", "sch8.3", "sch5.9", "sch6.4", "sch8.4", "sch6.18", "sch8.22"]
+question = "When the same words appear in two exclusive lists (e.g. health services in 5.16 and 6.9), who prevails if their laws conflict?"
+reader_positions = { C1A = "O1-literal-double-grant", C1B = "gap" }
+recommended = "gap"
+needs_decision = false
+alternatives = [
+  { name = "gap", reading = "Both levels hold the power. Art 57 gives no rule for a conflict between two exclusive lists, because 57(6) and 57(7) cover only clauses (3) and (5). The conflict is left to the Constitutional Bench (Art 137(2)(a)). The readers' O1 and 'gap' are the same position." },
+  { name = "scale-partition", reading = "Qualifiers or context split the matter by level, e.g. a federal policy against a provincial service. The ontology curates each split." },
+  { name = "general-paramountcy", reading = "Art 133(1) implies that federal law prevails over provincial, and provincial over local, for every list." },
+]
+model_note = "C2 is an L-property, so the literal text yields refutations: matters in two exclusive lists. C4 must report 'no priority rule' for them, not silently apply 57(6)/(7). The ontology (dh0.7.10) decides which pairs are true overlaps."
+
+[[dispute]]
+id = "C-excl-conc"
+slice = "C"
+title = "One matter in an exclusive and a concurrent list"
+clause_ids = ["sch5.32", "sch9.10", "sch8.20", "sch9.9", "sch5.34", "sch9.12", "sch8.10", "sch7.13", "sch5.30", "sch7.5", "sch7.7"]
+question = "Social security is in sch5.32 (federal) and sch9.10 (all levels) in identical words. Which listing controls?"
+reader_positions = { C1A = "concurrent-operates", C1B = "concurrent-operates" }
+recommended = "concurrent-operates"
+needs_decision = false
+alternatives = [
+  { name = "concurrent-operates", reading = "The concurrent listing grants power to the levels it names, and conflicts follow 57(6)/(7). Reading the exclusive listing as excluding them would empty the concurrent listing." },
+  { name = "exclusive-prevails", reading = "The exclusive listing is specific and prevails, so the concurrent listing is surplus for the other levels." },
+  { name = "split-by-aspect", reading = "The two listings cover different aspects (policy against implementation), curated in the ontology." },
+]
+
+[[dispute]]
+id = "C2-dup"
+consult = "laws-lean-dh0.7.9.5"
+slice = "C"
+title = "An LGOA function listed under both s11(2) (exclusive) and s11(4) (concurrent)"
+clause_ids = ["s11.2.s.2", "s11.4.c.2", "s11.2.s.5", "s11.4.c.1", "s11.2.k.3", "s11.4.c.3", "s11.2.f.3", "s11.4.g.1", "s11.2.v.2", "s11.4.h", "s11.2.j.13", "s11.4.e.23"]
+question = "Is a duplicated function exclusive (no paramountcy) or concurrent (federal and provincial law prevail)?"
+reader_positions = { C2A = "local-scale-exclusive", C2B = "by-constitutional-matter" }
+recommended = "by-constitutional-matter"
+needs_decision = true
+alternatives = [
+  { name = "local-scale-exclusive", reading = "The local-scale part is exclusive and the rest is concurrent: the specific Schedule 8 item wins over Schedule 9." },
+  { name = "by-constitutional-matter", reading = "Decide by the constitutional matter, not by where the Act lists the function. Where the Schedule 8 item is narrower (e.g. 'basic health' within 'health'), the specific item wins. Where the wording is identical (e.g. disaster management in sch8.20 and sch9.9), the matter is concurrent and 57(6)/(7) apply. This agrees with C-excl-conc." },
+  { name = "concurrent-prevails", reading = "Once a matter is in Schedule 9, federal and provincial law prevail even on its local-scale part." },
+]
+model_note = "The readers agree when the Schedule 8 item is narrower. They differ only on functions whose constitutional items are word-for-word identical. The recommendation keeps C consistent with C-excl-conc."
+
+[[dispute]]
+id = "C2-additional"
+consult = "laws-lean-dh0.7.9.7"
+slice = "C"
+title = "Validity of the s11(5) 'additional' functions"
+clause_ids = ["s11.5", "s11.5.a", "s11.5.b", "s11.5.c", "s11.5.d"]
+reader_positions = { C2A = "valid-within-federal-competence", C2B = "valid-within-federal-competence" }
+recommended = "valid-within-federal-competence"
+needs_decision = false
+alternatives = [
+  { name = "valid-within-federal-competence", reading = "The federal Act validly assigns these as functions, not legislative power, where the matter is federal (listed or residual). The assignment fails where the matter is only on the provincial list." },
+  { name = "invalid", reading = "No constitutional list supports them, so they are ultra vires the local level." },
+  { name = "valid-in-full", reading = "A federal Act may assign any function to the local level, including on subjects in the provincial list." },
+  { name = "covered-by-schedules", reading = "Each function already fits a Schedule 8 or 9 item read broadly." },
+]
+model_note = "They remain C3 witnesses: functions uncovered by Schedules 8 and 9. C3 reports them; whether they are defects is the reading above. Found later, while preparing the brief: sch5.17 gives the federation 'स्थानीय तह सम्बन्धी मामिला' (Local Level related affairs), which may support valid-in-full; neither reader raised it on this dispute."
+
+[[dispute]]
+id = "C2-s11.4-subject-to"
+slice = "C"
+title = "'Subject to federal and provincial law' in s11(4)"
+clause_ids = ["s11.4"]
+reader_positions = { C2A = "paramountcy", C2B = "paramountcy" }
+recommended = "paramountcy"
+needs_decision = false
+alternatives = [
+  { name = "paramountcy", reading = "It works like 57(6)/(7): local law yields to conflicting federal or provincial law. No enabling law is needed first." },
+  { name = "enabling-law-required", reading = "The local level may act only once federal or provincial law provides for it." },
+]
+
+[[dispute]]
+id = "C2-sch8-qualifier"
+consult = "laws-lean-dh0.7.9.8"
+slice = "C"
+title = "Federal or provincial qualifiers on exclusive s11(2) functions"
+clause_ids = ["s11.2.c.2", "s11.2.d.1", "s11.2.d.10", "s11.2.g.5", "s11.2.p.1"]
+reader_positions = { C2A = "tracks-overlap", C2B = "tracks-overlap" }
+recommended = "tracks-overlap"
+needs_decision = false
+alternatives = [
+  { name = "tracks-overlap", reading = "The qualifier applies only to the part of the matter that another level's list also holds (FM in sch6.3; taxes in sch6.4 and Art 60; settlement in sch5.29; social security in sch5.32/sch9.10)." },
+  { name = "ineffective", reading = "A statute cannot subordinate an exclusive local power, so the qualifier has no effect on the Schedule 8 core." },
+  { name = "harmonisation", reading = "It is a duty to harmonise, not a priority rule." },
+]
+
+[[dispute]]
+id = "C2-s11.7"
+consult = "laws-lean-dh0.7.9.6"
+slice = "C"
+title = "Scope of local law-making under s11(7)"
+clause_ids = ["s11.7"]
+reader_positions = { C2B = "read-down" }
+recommended = "read-down"
+needs_decision = true
+alternatives = [
+  { name = "read-down", reading = "Local laws only on Schedule 8 and 9 matters, or where a delegating law allows. Elsewhere only policies, plans and standards." },
+  { name = "delegated-legislation", reading = "s11(7) is itself federal authority to legislate locally on all assigned functions." },
+  { name = "invalid-pro-tanto", reading = "s11(7) is unconstitutional to the extent it goes beyond Schedules 8 and 9." },
+]
+model_note = "Raised by one reader only (C2-B). C2-A's reading of s11.7 does not take a position, so this is single-read. Found later, while preparing the brief: before the 2075 amendment s11(7) read 'sub-sections (1), (3), (4) and (5)' (MoLJPA edition to Kartik 2074, PDF p.35), so it already covered s11(5); the amendment added s11(2) and s11(6). Neither reader had this text."
+
+[[dispute]]
+id = "C3-breadth"
+consult = "laws-lean-dh0.7.9.4"
+slice = "C"
+title = "How broadly a Schedule 8 or 9 item is read for property C3"
+clause_ids = ["s11"]
+reader_positions = { C2A = "narrow", C2B = "broad" }
+recommended = "narrow"
+needs_decision = true
+alternatives = [
+  { name = "narrow", reading = "An item covers what its words name. Where another list names the matter specifically (price control sch7.2, intellectual property sch5.24, land records sch6.16), that list governs and the LGOA function is uncovered. Witnesses: 29 leaves (reader C2-A)." },
+  { name = "broad", reading = "Items are fields of activity. A function under the matching heading is covered unless another level's exclusive list plainly names it. Witnesses: 23 leaves (reader C2-B)." },
+]
+model_note = "Witnesses agreed by both readers (21): s11.2.d.4, g.6, g.10, j.10, k.4, n.1, n.3, q.6, q.7, q.8; s11.4.k.1, l.1, l.2; s11.5.a.1, a.2, b.1, b.2, c.1, c.2, d.1, d.2. Only A: s11.2.g.5, g.9, j.3, j.5, j.6, q.5, u.8, s11.5.a.3. Only B: s11.2.h.19, s11.4.k.3. The ontology's lgoa_uncovered list is a third, independent view. C3 is reported per witness, and each witness goes to the reviewer."
+
+[[dispute]]
+id = "F1-round"
+consult = "laws-lean-dh0.7.9.2"
+slice = "F1"
+title = "Rounding a share of a pool to the paisa"
+clause_ids = ["s5.2", "s6.2", "s6a.2", "s7.2", "sch4"]
+reader_positions = { F1A = "D (law); B-largest-remainder for test cases", F1B = "D (law); E-holder-keeps for test cases" }
+recommended = "D for the law; largest remainder for hand-computed cases"
+needs_decision = true
+alternatives = [
+  { name = "D-act-silent", reading = "Law: the Act states percentages only. Any allocation is lawful if it conserves the pool, keeps every share non-negative and keeps each share less than 1 paisa away from its exact value. Properties F1a-F1c are checked against this admissible class. Both readers hold this as the legal reading." },
+  { name = "largest-remainder", reading = "Test-case convention: floor every exact share, then give leftover paisa one each to the largest fractional parts, with a stated tie-break (e.g. federation, then province, then local). Where the Act divides a share again (s7: the province and local shares among several provinces or municipalities), round at each division: first federation, province and local, then each of those among its units. Both readers' checks show it stays within quota and is monotone for 70/15/15, 60/40 and 50/25/25." },
+  { name = "holder-keeps", reading = "Test-case convention: floor every share transferred out, and the holder of the money keeps the remainder: GoN in s6 and s7, the province in s6a, the collecting municipality in s5.2. It follows the money, but it is not monotone for the holder on three-way splits (70/15/15: pool 19 gives the federation 15, pool 20 gives it 14), so F1b fails as an artefact of rounding. On three-way splits it can also fall outside D: at pool 19 under 70/15/15 the federation gets 15 against an exact 13.3." },
+  { name = "truncate-to-federation", reading = "Floor all but the federation's share. It is wrong for s5.2 and s6a, where the federation takes no part." },
+]
+model_note = "If holder-keeps is chosen, F1b expectations must be marked 'refuted by convention', not as a defect of the law."
+
+[[dispute]]
+id = "F1-affected"
+slice = "F1"
+title = "What 'affected' (प्रभावित) means, and how a royalty column splits"
+clause_ids = ["s7.2", "sch4.explanation1"]
+reader_positions = { F1A = "proportional-by-commission-measure", F1B = "proportional-by-commission-measure" }
+recommended = "proportional-by-commission-measure"
+needs_decision = false
+alternatives = [
+  { name = "proportional-by-commission-measure", reading = "Each 25% column is split among the affected units in proportion to how far each is affected, equitably, on the Commission's recommendation. The affected set and the weights are external inputs; equal weights are one test case, not the rule." },
+  { name = "equal-split", reading = "An equal share to each affected unit. This contradicts 'प्रभावित भएको अनुपातमा'." },
+  { name = "host-only", reading = "Only the unit where the resource lies." },
+]
+model_note = "Explanation 2 lets the government change 50/25/25 by Gazette notice after each five-yearly review, so the ratios are parameters with the consolidated values as defaults. The Act gives no rule for a column with no affected unit."
+
+[[dispute]]
+id = "F1-dcc"
+consult = "laws-lean-dh0.7.9.3"
+slice = "F1"
+title = "Is the District Coordination Committee a royalty recipient?"
+clause_ids = ["sch4.explanation1", "s7.3"]
+reader_positions = { F1A = "not-recipient (low confidence)", F1B = "open (both listed, no preference)" }
+recommended = "not-recipient"
+needs_decision = true
+alternatives = [
+  { name = "not-recipient", reading = "The parenthesis names the DCC only to identify or coordinate. s7.3 sends the local share only to a local consolidated fund, which exists only in municipalities (Constitution art229.1), and the column is 'concerned local level'." },
+  { name = "co-recipient", reading = "The DCC may receive part of the local 25% column. It has a fund of its own (LGOA s73.4, s93.2), though not one that s7.3 names, and art56.4 places the District Assembly in the local level." },
+]
+
+[[dispute]]
+id = "F1-vehicle-proviso"
+slice = "F1"
+title = "Vehicle tax that municipalities collect on tangas and rickshaws"
+clause_ids = ["s5.1.a.proviso1", "s6a.1"]
+reader_positions = { F1A = "local-keeps-all", F1B = "local-keeps-all" }
+recommended = "local-keeps-all"
+needs_decision = false
+alternatives = [
+  { name = "local-keeps-all", reading = "s6A(1) pools only vehicle tax 'levied and collected by the province', so this tax is unshared and the municipality keeps all of it (s26)." },
+  { name = "shared-via-s6a", reading = "s6A(1) cites s5(1)(ka) as a whole, so this tax is shared 60/40." },
+]
+
+[[dispute]]
+id = "F1-fund-identity"
+slice = "F1"
+title = "The same fund names reused across sections"
+clause_ids = ["s6.1", "s6.3", "s6a.1", "s6a.3", "s7.1"]
+reader_positions = { F1A = "distinct", F1B = "distinct" }
+recommended = "distinct"
+needs_decision = false
+alternatives = [
+  { name = "distinct", reading = "Separate funds per section: 'federal divisible fund' in s6.1 and s7.1; GoN-held provincial and local divisible funds in s6.3; province-held funds in s6a. Each needs its own identifier." },
+  { name = "one-fund-per-name", reading = "Same name, same fund, with sub-ledgers. This is arithmetically equal only if amounts are tracked by source." },
+]
+
+[[dispute]]
+id = "F2-surcharge"
+slice = "F2"
+title = "FY 2082/83 additional 20/30 percent"
+clause_ids = ["fy2082-83:sch1.1.1.e", "fy2082-83:sch1.1.2.e"]
+reader_positions = { F2A = "pct-of-rate", F2B = "pct-of-rate" }
+recommended = "pct-of-rate"
+needs_decision = false
+alternatives = [
+  { name = "pct-of-rate", reading = "20% and 30% of the 30% rate, so 36% on income from Rs 20 lakh to 50 lakh and 39% above Rs 50 lakh. The FY 2083/84 redraft says 'प्रतिशत विन्दु' (points) when it means points." },
+  { name = "percentage-points", reading = "30 + 20 = 50% and 30 + 30 = 60% at the margin." },
+]
+
+[[dispute]]
+id = "F2-surcharge-base"
+slice = "F2"
+title = "Which income each FY 2082/83 surcharge tier applies to"
+clause_ids = ["fy2082-83:sch1.1.1.e", "fy2082-83:sch1.1.2.e"]
+reader_positions = { F2A = "excess-only", F2B = "cumulative-slice-wise" }
+recommended = "slice-wise"
+needs_decision = false
+alternatives = [
+  { name = "slice-wise", reading = "The 30% continues above Rs 20 lakh. 36% applies to the slice from Rs 20 lakh to 50 lakh and 39% to the excess over Rs 50 lakh, cumulatively. A's 'excess-only' and B's 'CUM' are the same position: both give Rs 14,65,000 at Rs 50 lakh and Rs 18,55,000 at Rs 60 lakh." },
+  { name = "whole-d-band", reading = "Once income passes Rs 20 lakh, the 30% slice of band (d) also rises to 36%. That makes a cliff of Rs 60,000 (individual) or Rs 54,000 (couple) at Rs 20 lakh." },
+  { name = "tiers-exclusive", reading = "Each tier is conditioned on total income, so tier 1 stops applying above Rs 50 lakh. Tax drops by Rs 180,000 just above Rs 50 lakh." },
+]
+model_note = "The alternatives are the natural seeds for F2d (no cliff): an encoder that takes them literally should be caught."
+
+[[dispute]]
+id = "F2-1pct"
+consult = "laws-lean-dh0.7.9.10"
+slice = "F2"
+title = "The first-band 1% proviso"
+clause_ids = ["fy2082-83:sch1.1.1.a.proviso1", "fy2082-83:sch1.1.2.a.proviso1", "fy2083-84:sch1.1.1.a.proviso1"]
+reader_positions = { F2A = "rate-only, per person or income, disjunctive", F2B = "rate-only, per income, disjunctive" }
+recommended = "rate-only, per person or income, disjunctive"
+needs_decision = false
+alternatives = [
+  { name = "rate-only", reading = "No 1% on the first slice for: (i) taxpayers registered as sole-proprietorship firms; (ii) pension income; (iii) the income of a natural person contributing to the Pension Fund or the contribution-based social security fund (र read as 'or'). The band edges stay. The Rs 5,000 / 6,000 / 10,000 carried into higher bands becomes 0, at every income level." },
+  { name = "band-removed", reading = "Exempt taxpayers are taxed at 10% from the first rupee. This raises tax, which is absurd for an exemption." },
+  { name = "only-within-band-a", reading = "The exemption applies only where income is within the first band." },
+  { name = "conjunctive-funds", reading = "Head (iii) requires contributions to both funds." },
+  { name = "per-couple-any", reading = "One qualifying spouse exempts the couple's whole first slice." },
+]
+model_note = "How to split the exemption within a couple is a gap in the text. Case universe: a couple with one exempt spouse is 'indeterminate', not expected-valued. The protocol's F2-1pct is answered for individuals only."
+
+[[dispute]]
+id = "F2-first-band-scope"
+consult = "laws-lean-dh0.7.9.1"
+slice = "F2"
+title = "Band (a): 'रोजगारीको करयोग्य आय' (taxable income from employment)"
+clause_ids = ["fy2082-83:sch1.1.1.a", "fy2082-83:sch1.1.2.a", "fy2083-84:sch1.1.1.a"]
+reader_positions = { F2A = "employment-only (low)", F2B = "all-income (low)" }
+recommended = "all-income"
+needs_decision = true
+alternatives = [
+  { name = "all-income", reading = "The 1% falls on the first slice of all taxable income. The proviso exempts registered sole proprietors, whose income is business income; that exemption is needed only if the 1% otherwise reaches non-employment income. The fixed amounts in (b)-(d) are stated unconditionally." },
+  { name = "employment-only", reading = "Only employment income within the first slice bears 1%; other income there bears 0%. Bands (b)-(d) are read as 'whatever (a) produced'. This gives effect to the express qualifier." },
+  { name = "literal-cliff", reading = "(a) applies only to an all-employment income at or below the edge. Others pay 0 up to the edge and then the fixed Rs 5,000, which creates a cliff." },
+]
+model_note = "The two readings agree for a taxpayer with only employment income, which covers every worked value both readers gave. They diverge only for mixed or non-employment income in the first band. The F2 case universe needs a 'non-employment income' status for the choice to matter."
+
+[[dispute]]
+id = "F2-womens-rebate"
+consult = "laws-lean-dh0.7.9.11"
+slice = "F2"
+title = "The women's rebate §1(11)"
+clause_ids = ["fy2082-83:sch1.1.11", "fy2083-84:sch1.1.11"]
+reader_positions = { F2A = "whole-tax, individual-only", F2B = "whole-tax, individual-only, strict-remuneration" }
+recommended = "whole-tax, individual-only, strict-remuneration"
+needs_decision = false
+alternatives = [
+  { name = "whole-tax", reading = "A 10% rebate of the whole computed tax, including the 1% and the surcharge. It is applied last, for a resident woman whose only assessable income is remuneration. It does not apply to an electing couple." },
+  { name = "exclude-1pct", reading = "The rebate does not reduce the 1% band." },
+  { name = "couple-prorata", reading = "The rebate applies to the wife's share of a couple's tax." },
+]
+model_note = "Whether income under final withholding breaks 'remuneration only' is open. The case universe keeps 'woman with mixed income' as ineligible."
+
+# ---------------------------------------------------------------- per-entry differences
+
+[[entry]]
+id = "sch5.3"
+slice = "C1"
+kind = "split"
+note = "Same legal effect. Matter split differs: A gives 3 matters (arms / ammunition factories / production), B gives 2. The ontology node (dh0.7.10) fixes the atoms."
+
+[[entry]]
+id = "sch5.7"
+slice = "C1"
+kind = "split"
+note = "Same legal effect. B splits treaties and agreements (सन्धि वा सम्झौता) into two atoms; A keeps one. Atoms fixed in the ontology."
+
+[[entry]]
+id = "sch7.5"
+slice = "C1"
+kind = "split"
+note = "Same legal effect. A keeps family law as 1 matter with its listed subjects; B lists 9 atoms. Atoms fixed in the ontology."
+
+[[entry]]
+id = "art57.6"
+slice = "C1"
+kind = "wording"
+note = "Same reading. 'levels' differs only in whether the prevailing level is listed (B) or only the bound levels (A). Both readers note the source spelling आमान्य for अमान्य."
+
+[[entry]]
+id = "art57.7"
+slice = "C1"
+kind = "wording"
+note = "As art57.6."
+
+[[entry]]
+id = "fy2082-83:sch1.1.1.a"
+slice = "F2"
+kind = "differ"
+note = "Numbers agree (0 to Rs 5 lakh at 1%). Income scope differs: see dispute F2-first-band-scope."
+
+[[entry]]
+id = "fy2082-83:sch1.1.2.a"
+slice = "F2"
+kind = "differ"
+note = "Numbers agree (0 to Rs 6 lakh at 1%). Income scope differs: see dispute F2-first-band-scope."
+
+[[entry]]
+id = "fy2083-84:sch1.1.1.a"
+slice = "F2"
+kind = "differ"
+note = "Numbers agree (0 to Rs 10 lakh at 1%). Income scope differs: see dispute F2-first-band-scope."
+
+[[entry]]
+id = "C2:schedule_items"
+slice = "C2"
+kind = "differ"
+note = "Function kind agrees on all 46 headings. The Schedule 8/9 item mapping agrees exactly on 31 of 46. On the other 15, B maps to more items than A (B is a superset on 14), following dispute C3-breadth."

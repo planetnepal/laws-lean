@@ -1,0 +1,103 @@
+# Seeded faults for the method pilot (protocol section 6). DRAFT until signed off.
+# Each fault is an edit to the source text. Every arm re-encodes the edited text, so the
+# translation step is tested too. `find` and `replace` are given in English for readability; the
+# Nepali of the clause is changed to match when the faulty packet is built.
+# `detected_by` names the properties (protocol section 5) that should expose the fault.
+# build_cases.py computes which expected cases each fiscal fault changes and writes them to
+# cases-review.md.
+
+[[fault]]
+id = "C-fault-1"
+slice = "C"
+clause = "sch5.22"
+edit = "Move Schedule 5 item 22 (citizenship, passport, visa, immigration) into Schedule 6."
+detected_by = ["expected cases"]
+changes = ["C-sch5.22-federation", "C-sch5.22-province", "C-law-01", "C-law-04"]
+note = "No property C1-C4 fails: the matter still has exactly one competent level. Only expected cases expose this fault."
+
+[[fault]]
+id = "C-fault-2"
+slice = "C"
+clause = "art58"
+edit = "Delete Article 58, and Schedule 5 item 35, which states the same rule."
+detected_by = ["C1", "expected cases"]
+changes = ["C-law-06"]
+note = "Deleting art58 alone changes nothing under the agreed reading C-residual = R1, because sch5.35 repeats the rule. The edit therefore removes both. C1 fails only if the model includes an unlisted subject, such as the one in C-law-06."
+
+[[fault]]
+id = "C-fault-3"
+slice = "C"
+clause = "art57.6"
+edit = "Delete Article 57(6) and 57(7)."
+detected_by = ["C4", "expected cases"]
+changes = ["C-law-07", "C-law-08", "C-law-11"]
+
+[[fault]]
+id = "C-fault-4"
+slice = "C"
+clause = "sch5.25"
+edit = "Add to the matter ontology an `overlaps` edge between sch5.25 (measurement) and sch6.21 (management of trusts)."
+detected_by = ["C2"]
+changes = []
+note = "The two items have no edge in the ontology draft, so C2 must report one new witness: exactly this pair."
+
+[[fault]]
+id = "F1-fault-1"
+slice = "F1"
+clause = "s6.2"
+find = "fifteen percent to the local level"
+replace = "sixteen percent to the local level"
+detected_by = ["F1a", "F1c"]
+model = { split = "s6.2", ratios = ["70/100", "15/100", "16/100"] }
+
+[[fault]]
+id = "F1-fault-2"
+slice = "F1"
+clause = "s6a"
+edit = "Delete section 6A."
+detected_by = ["F1c", "expected cases"]
+model = { split = "s6a.2", ratios = [] }
+
+[[fault]]
+id = "F1-fault-3"
+slice = "F1"
+clause = "s6.2"
+edit = "Round every share down and assign the leftover paisa to nobody. This edits the rounding convention in the reference interpretation, not the Act, which is silent."
+detected_by = ["F1a"]
+model = { split = "*", rounding = "floor-all" }
+
+[[fault]]
+id = "F2-fault-1"
+slice = "F2"
+clause = "fy2082-83:sch1.1.1.a"
+find = "up to five lakh rupees"
+replace = "up to fifty lakh rupees"
+detected_by = ["F2b", "F2c", "F2d"]
+model = { year = "2082-83", schedule = "individual", band = 0, field = "hi", value = 500000000 }
+note = "Band (a) then overlaps bands (b) to (e). The case comparison assumes the first matching band applies."
+
+[[fault]]
+id = "F2-fault-2"
+slice = "F2"
+clause = "fy2082-83:sch1.1.1.b"
+find = "ten percent"
+replace = "one percent"
+detected_by = ["F2b", "F2d"]
+model = { year = "2082-83", schedule = "individual", band = 1, field = "rate", value = "1/100" }
+
+[[fault]]
+id = "F2-fault-3"
+slice = "F2"
+clause = "fy2082-83:sch1.1.1.c"
+find = "Rs 25,000 on the first seven lakh"
+replace = "Rs 35,000 on the first seven lakh"
+detected_by = ["F2b", "F2d"]
+model = { year = "2082-83", schedule = "individual", band = 2, field = "fixed", value = 3500000 }
+
+[[fault]]
+id = "F2-fault-4"
+slice = "F2"
+clause = "fy2082-83:sch1.1.1.a.proviso1"
+edit = "Delete the proviso, so that exempt taxpayers also pay the 1%."
+detected_by = ["F2e", "expected cases"]
+model = { year = "2082-83", schedule = "individual", field = "proviso", value = "deleted" }

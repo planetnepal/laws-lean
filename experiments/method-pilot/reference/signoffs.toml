@@ -1,0 +1,1086 @@
+# Human sign-offs for the method-pilot reference (protocol §3, §4).
+# One [[signoff]] per decision. Keys used by the builders:
+#   dispute:<ID>                    a dispute in reconcile.toml; `decision` = the adopted alternative
+#   <slice>:<entry id>              one entry in interpretation.md, e.g. "F2:fy2082-83:sch1.1.1.e"
+#   C1:<schN>-items                 one schedule's item table
+#   matters:<group>:<confidence>    one block of matters-review.md, e.g. "matters:exclusive–exclusive:high"
+#   matters:lgoa_uncovered | matters:lgoa_links | matters:nodes
+#   cases:all                       the expected values in cases/ (cases-review.md)
+# Fields: id, status (signed | changed | rejected), by, on (YYYY-MM-DD), decision (optional), note (optional),
+#         rejected_edges / changed_edges (optional, for matters blocks),
+#         held_edges (optional): not signed, waiting for counsel's answer.
+#         possible_edges (optional): kept as possible overlaps only, not counted.
+# Empty until the reviewer signs. The agent never adds an entry without the reviewer's explicit decision.
+
+[[signoff]]
+id = "dispute:C-excl"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+decision = "A"
+note = "Recommendation (A): a law outside the legislature's own lists is invalid even if no other law conflicts with it. Alternative (B): it stands until it conflicts with a higher law; B-general-paramountcy is a variant that adds a general hierarchy under Art 133(1). During clean-up we went with the recommendation. Not referred to a lawyer."
+
+[[signoff]]
+id = "dispute:C-residual"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+decision = "R1"
+note = "Recommendation (R1): Article 58 and Schedule 5 item 35 are one rule stated twice, giving the federation any subject that is in no list and that the Constitution gives to no level. Alternatives: (R2) item 35 is narrower and applies only if federal law does not mention the subject either; (R3) Article 58 is wider and also covers listed subjects whose exercise the Constitution does not specify. During clean-up we went with the recommendation. Not referred to a lawyer."
+
+[[signoff]]
+id = "dispute:C-excl-excl"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+decision = "gap"
+note = "Recommendation (gap): when one subject is in two exclusive lists, both levels hold the power and the Constitution gives no rule for which law wins; Articles 57(6) and 57(7) cover only the concurrent lists, and the conflict is left to the Constitutional Bench (Art 137(2)(a)). Alternatives: (scale-partition) the subject is split by level, curated subject by subject; (general-paramountcy) Art 133(1) implies that federal law prevails over provincial, and provincial over local, on every list. During clean-up we went with the recommendation. Not referred to a lawyer."
+
+[[signoff]]
+id = "dispute:C-excl-conc"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+decision = "concurrent-operates"
+note = "Recommendation (concurrent-operates): when a subject is in an exclusive list and also in a concurrent list, the concurrent listing counts; every level it names may legislate, and conflicts follow Articles 57(6) and 57(7). Alternatives: (exclusive-prevails) the exclusive listing wins; (split-by-aspect) the two listings cover different aspects, curated subject by subject. During clean-up we went with the recommendation. Scope: overlaps between the local exclusive list (Schedule 8) and the concurrent list in Schedule 9 stay open until the lawyer answers laws-lean-dh0.7.9.5 (C2-dup)."
+
+[[signoff]]
+id = "dispute:C2-additional"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+decision = "valid-within-federal-competence"
+note = "Working reading until counsel answers laws-lean-dh0.7.9.7. Recommendation (valid-within-federal-competence): the additional functions in LGOA s11(5) are valid where the federation holds the subject and fail where only the provinces hold it; they give work to carry out, not law-making power. Alternatives: (invalid) all fail, because local power is limited to Schedules 8 and 9; (valid-in-full) a federal Act may assign any function; (covered-by-schedules) each fits a Schedule 8 or 9 item read broadly. During clean-up we went with the recommendation."
+
+[[signoff]]
+id = "dispute:C2-s11.4-subject-to"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+decision = "paramountcy"
+note = "Recommendation (paramountcy): 'subject to federal and provincial law' in LGOA s11(4) works like Articles 57(6) and 57(7). A municipality may act on a shared subject without waiting for another law, and gives way where there is a conflict. Alternative (enabling-law-required): it may act only once a federal or provincial law provides for it. During clean-up we went with the recommendation. Not referred to a lawyer."
+
+[[signoff]]
+id = "dispute:C2-sch8-qualifier"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+decision = "tracks-overlap"
+note = "Working reading until counsel answers laws-lean-dh0.7.9.8. Recommendation (tracks-overlap): where LGOA s11(2) makes an exclusive local function subject to federal or provincial law, the limit counts only for subjects that another level's list also covers. Alternatives: (ineffective) an Act cannot cut down an exclusive power, so the limit has no effect; (harmonisation) it is a duty to stay in line, not a priority rule. During clean-up we went with the recommendation. Where both lists are exclusive, the Constitution still gives no priority rule (C-excl-excl = gap); the rule comes only from the Act."
+
+[[signoff]]
+id = "dispute:F1-affected"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+decision = "proportional-by-commission-measure"
+note = "Recommendation (proportional-by-commission-measure): each 25% royalty column is split among the affected provinces or local levels in proportion to how far each is affected, using the Commission's figures, which the tools take as given. Alternatives: (equal-split) an equal share each; (host-only) all to the place where the resource lies. During clean-up we went with the recommendation. Not referred to a lawyer."
+
+[[signoff]]
+id = "dispute:F1-vehicle-proviso"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+decision = "local-keeps-all"
+note = "Recommendation (local-keeps-all): the municipality keeps all the vehicle tax it collects on tangas and rickshaws, because s6A(1) pools only tax levied and collected by the province. Alternative (shared-via-s6a): it is shared 60/40. During clean-up we went with the recommendation. Approved under the general instruction of 2026-12-15 to go with the recommendations, not reviewed one by one."
+
+[[signoff]]
+id = "dispute:F1-fund-identity"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+decision = "distinct"
+note = "Recommendation (distinct): funds with the same name in sections 6, 6A and 7 are separate funds, so each section shares only its own money. Alternative (one-fund-per-name): one fund per name. During clean-up we went with the recommendation. Approved under the general instruction of 2026-12-15 to go with the recommendations, not reviewed one by one."
+
+[[signoff]]
+id = "dispute:F2-surcharge"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+decision = "pct-of-rate"
+note = "Recommendation (pct-of-rate): the FY 2082/83 additional 20 and 30 percent are percentages of the 30% rate, giving 36% and 39%. Alternative (percentage-points): they are added to it, giving 50% and 60%. During clean-up we went with the recommendation. Approved under the general instruction of 2026-12-15 to go with the recommendations, not reviewed one by one."
+
+[[signoff]]
+id = "dispute:F2-surcharge-base"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+decision = "slice-wise"
+note = "Recommendation (slice-wise): 36% applies only to income from Rs 20 lakh to Rs 50 lakh, and 39% only to income above Rs 50 lakh. Alternatives: (whole-d-band) passing Rs 20 lakh also raises the rate on the band below; (tiers-exclusive) the first tier stops applying above Rs 50 lakh. During clean-up we went with the recommendation. Approved under the general instruction of 2026-12-15 to go with the recommendations, not reviewed one by one."
+
+[[signoff]]
+id = "dispute:F2-1pct"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+decision = "rate-only"
+note = "Working reading; the open points are with counsel as laws-lean-dh0.7.9.10. Recommendation (rate-only): the proviso removes the 1% and leaves the bands unchanged, and one qualifying head or fund is enough. Not settled: a couple with one qualifying spouse, and part-pension income. Alternatives: (band-removed) 10% from the first rupee; (only-within-band-a) the exemption is lost above the first band; (conjunctive-funds) both funds are needed; (per-couple-any) one qualifying spouse exempts the whole band. During clean-up we went with the recommendation. Approved under the general instruction of 2026-12-15 to go with the recommendations, not reviewed one by one."
+
+[[signoff]]
+id = "dispute:F2-womens-rebate"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+decision = "whole-tax"
+note = "Working reading; the open points are with counsel as laws-lean-dh0.7.9.11. Recommendation (whole-tax): a 10% rebate on the whole tax, applied last, for a woman whose only income is remuneration, and not for an electing couple. Not settled: widows treated as a couple, and income under final withholding. Alternatives: (exclude-1pct) the 1% is left out; (couple-prorata) it applies to the wife’s share. During clean-up we went with the recommendation. Approved under the general instruction of 2026-12-15 to go with the recommendations, not reviewed one by one."
+
+[[signoff]]
+id = "matters:exclusive–exclusive:high"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+held_edges = ["e001", "e003", "e012", "e028", "e071"]
+note = "36 of 41 overlaps approved; five are held because they turn on words that are with counsel: e001 (laws-lean-dh0.1.5.1), e003 (laws-lean-dh0.1.5.4), e012 and e071 (laws-lean-dh0.1.5.5), e028 (laws-lean-dh0.1.5.7). Recommendation: count policy or regulation of a subject against its operation as an overlap, because the lists do not say that policy excludes operation. Alternative: leave out those seven pairs (e015, e019, e020, e024, e031, e055, e056), on the view that policy and operation are different powers. During clean-up we went with the recommendation."
+
+[[signoff]]
+id = "matters:exclusive–exclusive:medium"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+held_edges = ["e004", "e025", "e036", "e063"]
+note = "27 of 31 overlaps approved, still marked medium confidence; four are held because they turn on words that are with counsel: e004 (laws-lean-dh0.1.5.4), e025 (laws-lean-dh0.1.5.6), e036 and e063 (laws-lean-dh0.1.5.1). Recommendation: keep pairs that differ only in scale or in how widely the words are drawn, because the Constitution does not say where one level's share ends. Alternative: read 'national', 'provincial' and 'local' as dividing lines, which would remove many of these pairs. Weakest pair: e023, trade and international trade. During clean-up we went with the recommendation."
+
+[[signoff]]
+id = "matters:exclusive–exclusive:low"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+decision = "possible-only"
+note = "None of the 23 counts as an overlap. They stay in matters.json as possible overlaps: C2 need not report them, and reporting one is not an error. Recommendation (possible-only): the subjects touch, but the words give weak support for calling them the same. Alternative (count-all): count them as overlaps like the first two blocks. Look again at e002 when counsel answers laws-lean-dh0.1.5.1, and at e030 and e089 when counsel answers laws-lean-dh0.1.5.7. During clean-up we went with the recommendation."
+
+[[signoff]]
+id = "matters:exclusive–concurrent:high"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+held_edges = ["e097", "e118", "e142", "e148", "e163", "e213"]
+note = "67 of 73 overlaps approved; six are held because they turn on words that are with counsel: e097 and e142 (laws-lean-dh0.1.5.1), e148 (laws-lean-dh0.1.5.5), e118, e163 and e213 (laws-lean-dh0.1.5.8). dispute:C-excl-conc (concurrent-operates) applies to 41 of the 67 now. For the 19 pairs between Schedules 8 and 9 and the 7 between Schedules 8 and 7 (e174, e175, e186, e187, e188, e204, e208) the overlap is recorded, but which list counts waits for laws-lean-dh0.7.9.5 (C2-dup); Schedule 7 does not name the local level, so the signed rule does not say whether the local power survives. (Correction, 2026-12-15: the request for approval said 48, counting those 7.) Recommendation: count all 67, including the 31 `overlaps` pairs that name the same subject in different words or set policy against operation. Alternative: count only the 36 `same` and `broader` pairs. During clean-up we went with the recommendation."
+
+[[signoff]]
+id = "matters:exclusive–concurrent:medium"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+held_edges = ["e121", "e191"]
+possible_edges = ["e116", "e159", "e182", "e193"]
+note = "25 of 31 overlaps approved, still marked medium confidence. Held for counsel: e121 (laws-lean-dh0.1.5.9) and e191 (laws-lean-dh0.7.9.4). Recommendation: keep the four 'physical infrastructure' (sch7.15) pairs as possible only, because the Constitution gives national highways, provincial highways and local roads their own items, and counting them would make national and provincial highways shared subjects through one general phrase. Alternative: count those four too, since roads are physical infrastructure in the ordinary sense. dispute:C-excl-conc applies to 19 of the 25 now; the six that involve Schedule 8 (e181, e199, e200, e201, e206, e209) wait for laws-lean-dh0.7.9.5 (C2-dup) on which list counts. During clean-up we went with the recommendation."
+
+[[signoff]]
+id = "matters:exclusive–concurrent:low"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+decision = "possible-only"
+note = "None of the 15 counts as an overlap. They stay in matters.json as possible overlaps: a method need not report them, and reporting one is not an error. Recommendation (possible-only): different powers over the same thing, or subjects that meet only in some situations. Alternative (count-all): count them, which would apply dispute:C-excl-conc to the federal and provincial pairs. Closest calls: e141 (quarantine and health) and e113 (health policy and medicines). Look again when counsel answers: e106 (laws-lean-dh0.1.5.2), e153 (laws-lean-dh0.1.5.6), e172 (laws-lean-dh0.1.5.1), e214 (laws-lean-dh0.1.5.9). During clean-up we went with the recommendation."
+
+[[signoff]]
+id = "matters:other:high"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+held_edges = ["e220", "e221"]
+note = "14 of 16 approved. Held for counsel: e221 (laws-lean-dh0.1.5.8) and e220 (laws-lean-dh0.1.5.9). This records that the items name the same subject; no rule is set for a subject in both Schedule 7 and Schedule 9. During clean-up we went with the recommendation."
+
+[[signoff]]
+id = "matters:other:medium"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "All 5 approved, still marked medium confidence. During clean-up we went with the recommendation."
+
+[[signoff]]
+id = "matters:other:low"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+decision = "possible-only"
+note = "None of the 4 counts; they stay as possible overlaps. Alternative (count-all): count them. During clean-up we went with the recommendation."
+
+[[signoff]]
+id = "matters:lgoa_uncovered"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Approved as uncovered: the 19 numbered functions here that both readers found uncovered, the headings s11.4.l and s11.5.a to s11.5.d, and s11.8. Held for counsel (laws-lean-dh0.7.9.4): s11.2.g.5, s11.2.g.9, s11.2.h.19, s11.2.j.3, s11.2.j.5, s11.2.j.6, s11.2.q.5, s11.2.u.8, s11.4.k.3, s11.5.a.3. Not counted, because both readers found them covered and the test cases say so: s11.2.i.9, s11.2.j.1, s11.2.j.9, s11.2.j.11, s11.2.o.12, s11.2.r.4, s11.4.b.5, s11.4.k.2. Alternative: count those 8 as uncovered too. During clean-up we went with the recommendation. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "matters:lgoa_links"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "All 40 heading links approved. They do not settle the ten functions with counsel in laws-lean-dh0.7.9.4. During clean-up we went with the recommendation. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "matters:nodes"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "All 118 items approved: each has the level and list kind of its Schedule. The English labels and the split into subjects are working labels; the English cited is always the Law Commission text, and the wording in laws-lean-dh0.1.5.1 to .9 stays with counsel. During clean-up we went with the recommendation. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C1:art57.1"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C1:art57.2"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C1:art57.3"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C1:art57.4"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C1:art57.5"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C1:art57.6"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "The readings differ only in wording; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C1:art57.7"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "The readings differ only in wording; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C1:art58"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C1:sch5"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C1:sch6"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C1:sch7"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C1:sch8"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C1:sch9"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.1"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.2"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. The items both readings name are adopted; the further items one reading adds are not settled: C3-breadth (with counsel as laws-lean-dh0.7.9.4). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.2.a"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. The items both readings name are adopted; the further items one reading adds are not settled: C3-breadth (with counsel as laws-lean-dh0.7.9.4). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.2.b"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.2.c"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.2.d"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.2.e"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.2.f"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Whether a function listed under both s11(2) and s11(4) is exclusive or shared is not settled: C2-dup (with counsel as laws-lean-dh0.7.9.5). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.2.g"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.2.h"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.2.i"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. The items both readings name are adopted; the further items one reading adds are not settled: C3-breadth (with counsel as laws-lean-dh0.7.9.4). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.2.j"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. The items both readings name are adopted; the further items one reading adds are not settled: C3-breadth (with counsel as laws-lean-dh0.7.9.4). Whether a function listed under both s11(2) and s11(4) is exclusive or shared is not settled: C2-dup (with counsel as laws-lean-dh0.7.9.5). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.2.k"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. The items both readings name are adopted; the further items one reading adds are not settled: C3-breadth (with counsel as laws-lean-dh0.7.9.4). Whether a function listed under both s11(2) and s11(4) is exclusive or shared is not settled: C2-dup (with counsel as laws-lean-dh0.7.9.5). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.2.l"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.2.m"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.2.n"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.2.o"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. The items both readings name are adopted; the further items one reading adds are not settled: C3-breadth (with counsel as laws-lean-dh0.7.9.4). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.2.p"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.2.q"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.2.r"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. The items both readings name are adopted; the further items one reading adds are not settled: C3-breadth (with counsel as laws-lean-dh0.7.9.4). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.2.s"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Whether a function listed under both s11(2) and s11(4) is exclusive or shared is not settled: C2-dup (with counsel as laws-lean-dh0.7.9.5). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.2.t"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. The items both readings name are adopted; the further items one reading adds are not settled: C3-breadth (with counsel as laws-lean-dh0.7.9.4). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.2.u"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.2.v"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Whether a function listed under both s11(2) and s11(4) is exclusive or shared is not settled: C2-dup (with counsel as laws-lean-dh0.7.9.5). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.3"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.4"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. The items both readings name are adopted; the further items one reading adds are not settled: C3-breadth (with counsel as laws-lean-dh0.7.9.4). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.4.a"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.4.b"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. The items both readings name are adopted; the further items one reading adds are not settled: C3-breadth (with counsel as laws-lean-dh0.7.9.4). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.4.c"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Whether a function listed under both s11(2) and s11(4) is exclusive or shared is not settled: C2-dup (with counsel as laws-lean-dh0.7.9.5). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.4.d"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. The items both readings name are adopted; the further items one reading adds are not settled: C3-breadth (with counsel as laws-lean-dh0.7.9.4). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.4.e"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. The items both readings name are adopted; the further items one reading adds are not settled: C3-breadth (with counsel as laws-lean-dh0.7.9.4). Whether a function listed under both s11(2) and s11(4) is exclusive or shared is not settled: C2-dup (with counsel as laws-lean-dh0.7.9.5). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.4.f"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.4.g"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Whether a function listed under both s11(2) and s11(4) is exclusive or shared is not settled: C2-dup (with counsel as laws-lean-dh0.7.9.5). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.4.h"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Whether a function listed under both s11(2) and s11(4) is exclusive or shared is not settled: C2-dup (with counsel as laws-lean-dh0.7.9.5). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.4.i"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.4.j"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.4.k"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.4.l"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.5"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. The items both readings name are adopted; the further items one reading adds are not settled: C3-breadth (with counsel as laws-lean-dh0.7.9.4). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.5.a"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. The items both readings name are adopted; the further items one reading adds are not settled: C3-breadth (with counsel as laws-lean-dh0.7.9.4). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.5.b"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.5.c"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. The items both readings name are adopted; the further items one reading adds are not settled: C3-breadth (with counsel as laws-lean-dh0.7.9.4). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.5.d"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.6"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.7"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Whether s11(7) lets a municipality make laws on every function is not settled: C2-s11.7 (with counsel as laws-lean-dh0.7.9.6). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C2:s11.8"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:s5.1"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:s5.1.a"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:s5.1.a.proviso1"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:s5.1.b"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:s5.1.c"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:s5.1.d"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:s5.2"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. How a share is rounded to the paisa is not settled: F1-round (with counsel as laws-lean-dh0.7.9.2). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:s6.1"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:s6.2"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. How a share is rounded to the paisa is not settled: F1-round (with counsel as laws-lean-dh0.7.9.2). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:s6.3"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:s6.3.a"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:s6.3.b"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:s6.4"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:s6.5"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:s6.6"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:s6a.1"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:s6a.2"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. How a share is rounded to the paisa is not settled: F1-round (with counsel as laws-lean-dh0.7.9.2). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:s6a.3"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:s6a.4"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:s6a.5"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:s6a.6"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:s7.1"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:s7.2"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. How a share is rounded to the paisa is not settled: F1-round (with counsel as laws-lean-dh0.7.9.2). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:s7.3"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Whether the District Coordination Committee receives a share is not settled: F1-dcc (with counsel as laws-lean-dh0.7.9.3). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:sch4"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. How a share is rounded to the paisa is not settled: F1-round (with counsel as laws-lean-dh0.7.9.2). Whether the District Coordination Committee receives a share is not settled: F1-dcc (with counsel as laws-lean-dh0.7.9.3). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:sch4.1"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. How a share is rounded to the paisa is not settled: F1-round (with counsel as laws-lean-dh0.7.9.2). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:sch4.2"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. How a share is rounded to the paisa is not settled: F1-round (with counsel as laws-lean-dh0.7.9.2). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:sch4.3"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. How a share is rounded to the paisa is not settled: F1-round (with counsel as laws-lean-dh0.7.9.2). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:sch4.4"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. How a share is rounded to the paisa is not settled: F1-round (with counsel as laws-lean-dh0.7.9.2). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:sch4.5"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. How a share is rounded to the paisa is not settled: F1-round (with counsel as laws-lean-dh0.7.9.2). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:sch4.explanation1"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. How a share is rounded to the paisa is not settled: F1-round (with counsel as laws-lean-dh0.7.9.2). Whether the District Coordination Committee receives a share is not settled: F1-dcc (with counsel as laws-lean-dh0.7.9.3). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F1:sch4.explanation2"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. How a share is rounded to the paisa is not settled: F1-round (with counsel as laws-lean-dh0.7.9.2). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2082-83:sch1.1.1"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2082-83:sch1.1.1.a"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "The bands and rates are adopted. Which income the first band covers is not settled: F2-first-band-scope (with counsel as laws-lean-dh0.7.9.1). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2082-83:sch1.1.1.a.proviso1"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2082-83:sch1.1.1.b"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2082-83:sch1.1.1.c"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2082-83:sch1.1.1.d"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2082-83:sch1.1.1.e"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2082-83:sch1.1.2"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2082-83:sch1.1.2.a"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "The bands and rates are adopted. Which income the first band covers is not settled: F2-first-band-scope (with counsel as laws-lean-dh0.7.9.1). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2082-83:sch1.1.2.a.proviso1"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2082-83:sch1.1.2.b"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2082-83:sch1.1.2.c"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2082-83:sch1.1.2.d"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2082-83:sch1.1.2.e"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2082-83:sch1.1.11"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2082-83:formula"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2083-84:sch1.1.1"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2083-84:sch1.1.1.a"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "The bands and rates are adopted. Which income the first band covers is not settled: F2-first-band-scope (with counsel as laws-lean-dh0.7.9.1). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2083-84:sch1.1.1.a.proviso1"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2083-84:sch1.1.1.b"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2083-84:sch1.1.1.c"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2083-84:sch1.1.1.d"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2083-84:sch1.1.1.e"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2083-84:sch1.1.2"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2083-84:sch1.1.11"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:fy2083-84:formula"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "F2:context:sch1.1-others"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "Both readings agree; adopted as written. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C1:sch5-items"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "The item table is adopted, with the split into subjects fixed in matters.json. The English cited is the Law Commission text. What items 5.4, 5.12 and 5.23 cover stays with counsel (laws-lean-dh0.1.5). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C1:sch6-items"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "The item table is adopted, with the split into subjects fixed in matters.json. The English cited is the Law Commission text. What items 6.1, 6.2, 6.4, 6.7 and 6.19 cover stays with counsel (laws-lean-dh0.1.5). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C1:sch7-items"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "The item table is adopted, with the split into subjects fixed in matters.json. The English cited is the Law Commission text. What items 7.15 and 7.23 cover stays with counsel (laws-lean-dh0.1.5). Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C1:sch8-items"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "The item table is adopted, with the split into subjects fixed in matters.json. The English cited is the Law Commission text. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "C1:sch9-items"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-15
+note = "The item table is adopted, with the split into subjects fixed in matters.json. The English cited is the Law Commission text. Approved under the general instruction of 2026-12-15 to go with the recommendation for all remaining, not reviewed one by one."
+
+[[signoff]]
+id = "cases:all"
+status = "signed"
+by = "Sandeep Puri"
+on = 2026-12-16
+note = "All 139 cases in cases-review.md approved. A separate recalculation that did not see the expected values or build_cases.py agreed on 130. Of the other 9: C-s11.2.h.19 and C-s11.4.k.3 stay uncovered on both readings (a function uncovered on the broad reading is uncovered on the narrow one too); C-law-10 and F1-royalty-no-affected-local differ in wording only; the four F2 individual-other cases under employment-only keep the unsettled range, as brief laws-lean-dh0.7.9.1 says the reading does not settle the fixed amount above the first band. F1-royalty-small-pool-three-locals keeps rounding at each division the Act makes (federation 11, P1 5, M 2/2/1); alternative: round once over every recipient (federation 10, P1 5, M 2/2/2). The written largest-remainder definition in reconcile.toml now says so. Readings still with counsel stay open in the cases until their disputes are signed. During clean-up we went with the recommendation."

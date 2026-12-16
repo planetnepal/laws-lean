@@ -1,0 +1,192 @@
+# Translation-gate record for data/corpus/np/align/review-queue.md (laws-lean-dh0.1.5).
+#
+# Policy (reviewer, 2026-12-15): the reference English is the Law Commission translation, always.
+# A literal reading by the agent or a reader is never substituted for it, because the Law
+# Commission may render the intended meaning rather than the literal words. Where a literal
+# reading differs, it is recorded under `literal_note` as an observation only. If a difference
+# could change a formal result (a matter's scope, an overlap), it is raised one at a time as a
+# question for the reviewer and a lawyer, not resolved here.
+#
+# Fields:
+#   cite_en       always "law-commission"
+#   kind          none | wording | number | scope | list-item | structure
+#   maps_to       for structural differences only: the counterpart clause to cite
+#   literal_note  the observed difference, if any (not adopted)
+#   consult       true if the difference could change a pilot result and needs a lawyer's view
+# Status: DRAFT until the reviewer signs (reviewer and reviewed_on below).
+
+reviewer = "Sandeep Puri"
+reviewed_on = 2026-12-15
+# Signed under the general instruction of 2026-12-15 to go with the recommendation for all remaining,
+# not reviewed one by one. Verdicts with consult = true are not settled: what those items cover is
+# with counsel as laws-lean-dh0.1.5.1 to .9, and the Law Commission English is cited meanwhile.
+
+[[verdict]]
+doc = "constitution-of-nepal-2072"
+ids = ["art57.2", "art57.4", "art57.5", "art58", "art59.1", "art59.3", "art59.5", "art60.4", "art60.6", "art60.7", "art134", "art134.2", "art136", "sch5.2", "sch5.18", "sch5.30", "sch7.17", "sch8.12", "sch8.14", "sch8.21", "sch9.2", "sch9.3", "sch9.4", "sch9.6"]
+cite_en = "law-commission"
+kind = "none"
+literal_note = "Flags concerned the MoLJPA or Constitute Project wording, terminology only, or were length outliers on very short items."
+consult = false
+
+[[verdict]]
+doc = "constitution-of-nepal-2072"
+ids = ["art57.6"]
+cite_en = "law-commission"
+kind = "none"
+literal_note = "Covers clause (3) or (5), as the Nepali says. 'invalid to the extent of such inconsistency' = बाझिएको हदसम्म अमान्य. The consolidated DOCX spells it आमान्य (source typo); read as अमान्य."
+consult = false
+
+[[verdict]]
+doc = "constitution-of-nepal-2072"
+ids = ["art134.1"]
+cite_en = "law-commission"
+kind = "number"
+literal_note = "Nepali has cases pending in the Supreme Court and High Courts (plural); English says 'a High Court'. No effect on the pilot."
+consult = false
+
+[[verdict]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch5.4", "sch6.1"]
+cite_en = "law-commission"
+kind = "list-item"
+literal_note = "Literal reading (not adopted): sch5.4: Central police, Armed Police Force, national intelligence and investigation, peace and security; sch6.1: Provincial police administration and peace and security. शान्ति सुरक्षा is literally 'peace and security'; 'law and order' is an accepted functional rendering. Same Nepali term in an exclusive federal and an exclusive provincial list: ontology overlap candidate for C2. Kept literal so the overlap stays visible."
+consult = true
+
+[[verdict]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch5.23"]
+cite_en = "law-commission"
+kind = "list-item"
+literal_note = "Literal reading (not adopted): Atomic energy, atmosphere and outer space. वायुमण्डल = atmosphere, अन्तरिक्ष = outer space. Law Commission 'air space and astronomy' changes both matters."
+consult = true
+
+[[verdict]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch5.25"]
+cite_en = "law-commission"
+kind = "scope"
+literal_note = "Literal reading (not adopted): Weights and measures. नाप–तौल is weights and measures (metrology); 'Measurement' is vaguer and broader."
+consult = false
+
+[[verdict]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch6.7"]
+cite_en = "law-commission"
+kind = "list-item"
+literal_note = "Literal reading (not adopted): Province-level electricity, irrigation and drinking-water services, transport. परिवहन = transport, not 'navigation'. Matters for overlap with sch5.20 (national transport policy, railways, national highways)."
+consult = true
+
+[[verdict]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch6.19"]
+cite_en = "law-commission"
+kind = "scope"
+literal_note = "Literal reading (not adopted): National forests, water use and environmental management within the Province. Law Commission drops राष्ट्रिय (national) and turns 'national forests' into 'use of forests'. Matters for overlap with sch5.27 and sch7.23."
+consult = true
+
+[[verdict]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch7.23"]
+cite_en = "law-commission"
+kind = "scope"
+literal_note = "Literal reading (not adopted): Forests, Himalaya (mountains), forest conservation areas and water use extending across provinces. उपयोग attaches to जल only (water use); the Law Commission English makes 'utilization' govern every head. Both independent readers (dh0.7.9 C1 A and B) read it this way."
+consult = true
+
+[[verdict]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch8.4"]
+cite_en = "law-commission"
+kind = "none"
+literal_note = "सम्पत्ति कर = property tax (the local integrated property tax), as the Law Commission says. The English splits सेवा शुल्क दस्तुर into 'service charge, fee'; the Nepali has no comma there. Atom count matters for the ontology only."
+consult = false
+
+[[verdict]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch9.13"]
+cite_en = "law-commission"
+kind = "scope"
+literal_note = "Literal reading (not adopted): Management of landless squatters. सुकुम्बासी means landless squatters; 'squatters' is narrower in sense. Matches LGOA s11(4)(i)."
+consult = false
+
+[[verdict]]
+doc = "federal-province-local-coordination-act-2077"
+ids = ["s5.4"]
+cite_en = "law-commission"
+kind = "structure"
+maps_to = { "en:s5.4" = "ne:s6.4" }
+literal_note = "English-only. Same content as en s6.4 (federal law not yet made on a Schedule-9 matter). The Nepali has it only as s6.4. Treat en s5.4 as a translation duplicate; cite ne s6.4 / en s6.4."
+consult = false
+
+[[verdict]]
+doc = "federal-province-local-coordination-act-2077"
+ids = ["s23.1", "s23.1.a", "s23.1.b", "s23.1.c", "s23.1.d", "s23.1.e"]
+cite_en = "law-commission"
+kind = "structure"
+maps_to = { "en:s23.1" = "ne:s23", "en:s23.1.a" = "ne:s23.a", "en:s23.1.b" = "ne:s23.b", "en:s23.1.c" = "ne:s23.c", "en:s23.1.d" = "ne:s23.d", "en:s23.1.e" = "ne:s23.e" }
+literal_note = "English numbers a sub-section (1); the Nepali lists (a)-(e) directly under s23. Content of (a)-(e) corresponds item for item. Not a pilot provision."
+consult = false
+
+[[verdict]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch5.12"]
+cite_en = "law-commission"
+kind = "list-item"
+literal_note = "Literal reading (not adopted): Cross-border and inter-provincial electricity transmission lines. अन्तरदेशीय = between countries; Law Commission 'Inland' says the opposite."
+consult = true
+
+[[verdict]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch5.11"]
+cite_en = "law-commission"
+kind = "list-item"
+literal_note = "Literal reading (not adopted): Policies and standards on the conservation and multiple use of water resources. Law Commission drops र मापदण्ड (and standards)."
+consult = false
+
+[[verdict]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch5.19"]
+cite_en = "law-commission"
+kind = "scope"
+literal_note = "Literal reading (not adopted): Aviation, international airports. हवाई उड्डयन is aviation without the 'civil' limitation the English adds."
+consult = false
+
+[[verdict]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch6.2"]
+cite_en = "law-commission"
+kind = "list-item"
+literal_note = "Literal reading (not adopted): Operation of financial institutions in line with Nepal Rastra Bank policy, cooperative institutions, foreign grants and assistance with the consent of the Centre. Law Commission adds 'banks'; the Nepali says only financial institutions. Matters for overlap with sch5.5 (central bank, banking)."
+consult = true
+
+[[verdict]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch6.4"]
+cite_en = "law-commission"
+kind = "list-item"
+literal_note = "Literal reading (not adopted): House and land registration fee, motor vehicle tax, entertainment tax, advertisement tax, tourism, tax on agricultural income, service charges and fees, penalties. The Nepali lists पर्यटन (tourism) bare; 'tax on' attaches to agricultural income. सेवा शुल्क दस्तुर has no comma."
+consult = true
+
+[[verdict]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch7.12"]
+cite_en = "law-commission"
+kind = "list-item"
+literal_note = "Literal reading (not adopted): Legal practice, auditing, engineering, medicine, Ayurvedic medicine, veterinary medicine, Amchi and other professions. चिकित्सा is the practice of medicine; English 'medicines' suggests drugs, which are sch7.9."
+consult = false
+
+[[verdict]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch7.15"]
+cite_en = "law-commission"
+kind = "list-item"
+literal_note = "Literal reading (not adopted): Industries, minerals and physical infrastructure. खनिज = minerals; 'mines' (खानी) is a different head (sch5.26, sch8.21)."
+consult = true
+
+[[verdict]]
+doc = "constitution-of-nepal-2072"
+ids = ["sch5.5", "sch8.7", "sch9.7", "sch6.20"]
+cite_en = "law-commission"
+kind = "none"
+literal_note = "Minor wording raised by one reader each (currency/monetary, plan/project, वन जंगल merged, व्यापार व्यवसाय split). No effect on matters or overlaps."
+consult = false
