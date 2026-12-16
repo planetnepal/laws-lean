@@ -84,6 +84,17 @@ def test_ne_inserted_section_and_subsection_numbers():
     assert cl["s3a"].number == "3a" and cl["s3a"].heading == "विशेष समिति"
 
 
+def test_ne_inserted_list_item_is_its_own_clause():
+    """(२क) after item (२) is a new item; before the fix its text ran on into item (२)."""
+    text = NE.replace("(२) खारेजी।", "(२) खारेजी,\n(२क) नवीकरण,\n(३) अन्य कार्य।")
+    cl = by_id(acts.parse_text(text, "t", "ne"))
+    assert cl["s5.1.b.2"].text == "खारेजी,"
+    assert cl["s5.1.b.2a"].text == "नवीकरण," and cl["s5.1.b.2a"].number == "2a"
+    assert cl["s5.1.b.2a"].parent == "s5.1.b"
+    assert cl["s5.1.b.3"].text == "अन्य कार्य।"
+    assert cl["s5.2"].parent == "s5"
+
+
 def test_ne_refs():
     cl = by_id(acts.parse_text(NE, "t", "ne"))
     assert cl["preamble"].refs == ["constitution-of-nepal-2072#art296.1"]

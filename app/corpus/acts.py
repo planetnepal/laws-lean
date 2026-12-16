@@ -343,10 +343,13 @@ class Parser:
         suf = m.group(2)
         body = m.group(3)
         clause = self._find(stack, ("let", "dot"))
-        n_ok = clause is not None and v == clause.n_items + 1
+        # An inserted item such as (११क) keeps the number of the item it follows. An inserted
+        # subsection carries a suffix too, so this reading needs the open list to be at v.
+        inserted = bool(suf) and clause is not None and v == clause.n_items
+        n_ok = inserted or (not suf and clause is not None and v == clause.n_items + 1)
         u_ok = (not suf and v == sec.last_sub + 1) or (suf and v == sec.last_sub)
         gap_u = not suf and sec.last_sub + 1 < v <= sec.last_sub + 3
-        gap_n = clause is not None and clause.n_items + 1 < v <= clause.n_items + 3
+        gap_n = not suf and clause is not None and clause.n_items + 1 < v <= clause.n_items + 3
         if n_ok and u_ok:
             choose = "n"      # an open numbered list under a clause continues in preference to a new subsection
         elif n_ok:
@@ -368,7 +371,8 @@ class Parser:
             clause.n_items = v
             while stack[-1] is not clause:
                 stack.pop()
-            u = self.new(f"{clause.id}.{v}", "item", "num", clause, str(v), page)
+            number = f"{v}{letter_id(suf) if suf else ''}"
+            u = self.new(f"{clause.id}.{number}", "item", "num", clause, number, page)
             stack.append(u)
         self._body(u, page, body)
         return u, stack
