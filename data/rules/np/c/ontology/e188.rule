@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e188"
+title = "Matter ontology edge e188: sch8.10#3 same sch7.13#4"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "same sch8.10#3 -> sch7.13#4 (high). Identical 'जैविक विविधता' (biodiversity) in sch8.10 and sch7.13."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch8.10"
+span = [0, 56]
+text = "स्थानीय बजार व्यवस्थापन, वातावरण संरक्षण र जैविक विविधता"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e188_same
+  then same(item(8, 10), item(7, 13), high)

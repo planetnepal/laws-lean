@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e007"
+title = "Matter ontology edge e007: sch5.8#3 broader sch6.3#1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "broader sch5.8#3 -> sch6.3#1 (high). Federal 'रेडियो' (radio, unqualified) contains provincial 'रेडियो ... सञ्चालन' (radio operation)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.8"
+span = [0, 67]
+text = "दूरसञ्चार, रेडियो फ्रिक्वेन्सीको बाँडफाँड, रेडियो, टेलिभिजन र हुलाक"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e007_broader
+  then broader(item(5, 8), item(6, 3), high)

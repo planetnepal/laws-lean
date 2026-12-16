@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e046"
+title = "Matter ontology edge e046: sch5.16#2 broader sch8.9#1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "broader sch5.16#2 -> sch8.9#1 (high). Unqualified federal 'स्वास्थ्य सेवा' (health services) contains 'आधारभूत स्वास्थ्य' (basic health), which is delivered as basic health services."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.16"
+span = [0, 153]
+text = "स्वास्थ्य नीति, स्वास्थ्य सेवा, स्वास्थ्य मापदण्ड, गुणस्तर र अनुगमन, राष्ट्रिय वा विशिष्ट सेवा प्रदायक अस्पताल, परम्परागत उपचार सेवा, सरुवा रोग नियन्त्रण"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e046_broader
+  then broader(item(5, 16), item(8, 9), high)

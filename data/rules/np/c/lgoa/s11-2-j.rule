@@ -1,0 +1,93 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.lgoa.s11.2.j"
+title = "LGOA s11.2.j: functions and the schedule items they name"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+notes = "Leaves, the schedule items both readers name, and the leaves both readers found uncovered (signoffs.toml C2 and matters:lgoa_uncovered)."
+
+[source]
+corpus = "np"
+document = "local-government-operation-act-2074"
+version = "2025-04-01"
+clause = "s11.2.j"
+span = [0, 54]
+text = "स्थानीय बजार व्यवस्थापन, वातावरण संरिण र जैववक ववववधता"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml C2:s11.2.j"
++++
+
+rule s11_2_j_names_sch8_10
+  then names(s11_2_j, item(8, 10))
+
+rule s11_2_j_1_function
+  then function(s11_2_j_1, s11_2_j)
+
+rule s11_2_j_2_function
+  then function(s11_2_j_2, s11_2_j)
+
+rule s11_2_j_3_function
+  then function(s11_2_j_3, s11_2_j)
+
+rule s11_2_j_4_function
+  then function(s11_2_j_4, s11_2_j)
+
+rule s11_2_j_5_function
+  then function(s11_2_j_5, s11_2_j)
+
+rule s11_2_j_6_function
+  then function(s11_2_j_6, s11_2_j)
+
+rule s11_2_j_7_function
+  then function(s11_2_j_7, s11_2_j)
+
+rule s11_2_j_8_function
+  then function(s11_2_j_8, s11_2_j)
+
+rule s11_2_j_9_function
+  then function(s11_2_j_9, s11_2_j)
+
+rule s11_2_j_10_function
+  then function(s11_2_j_10, s11_2_j)
+
+rule s11_2_j_11_function
+  then function(s11_2_j_11, s11_2_j)
+
+rule s11_2_j_12_function
+  then function(s11_2_j_12, s11_2_j)
+
+rule s11_2_j_13_function
+  then function(s11_2_j_13, s11_2_j)
+
+rule s11_2_j_14_function
+  then function(s11_2_j_14, s11_2_j)
+
+rule s11_2_j_15_function
+  then function(s11_2_j_15, s11_2_j)
+
+rule s11_2_j_16_function
+  then function(s11_2_j_16, s11_2_j)
+
+rule s11_2_j_17_function
+  then function(s11_2_j_17, s11_2_j)
+
+rule s11_2_j_18_function
+  then function(s11_2_j_18, s11_2_j)
+
+rule s11_2_j_19_function
+  then function(s11_2_j_19, s11_2_j)
+
+rule s11_2_j_10_uncovered
+  then uncovered(s11_2_j_10)

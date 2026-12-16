@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e077"
+title = "Matter ontology edge e077: sch6.7#2 overlaps sch8.11#4"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch6.7#2 -> sch8.11#4 (medium). 'प्रदेश स्तरको ... सिचाइ' vs unqualified 'सिंचाइ' (irrigation) in sch8.11."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch6.7"
+span = [0, 52]
+text = "प्रदेश स्तरको विद्युत, सिचाइ र खानेपानी सेवा, परिवहन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–exclusive:medium"
++++
+
+rule e077_overlaps
+  then overlaps(item(6, 7), item(8, 11), medium)

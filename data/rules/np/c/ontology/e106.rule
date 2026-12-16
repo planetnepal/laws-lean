@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e106"
+title = "Matter ontology edge e106: sch5.12 overlaps sch9.5#1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.12 -> sch9.5#1 (low). Transmission lines ('विद्युत प्रसारण लाइन') are part of electricity service ('विद्युत ... सेवा')."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.12"
+span = [0, 47]
+text = "अन्तरदेशीय तथा अन्तरप्रदेश विद्युत प्रसारण लाइन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:low"
++++
+
+rule e106_overlaps
+  then overlaps(item(5, 12), item(9, 5), low)

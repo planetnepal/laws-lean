@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e202"
+title = "Matter ontology edge e202: sch8.17 overlaps sch7.25"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch8.17 -> sch7.25 (low). Statistics on the unemployed ('बेरोजगार') vs 'रोजगारी र बेरोजगार सहायता' (employment and unemployment assistance)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch8.17"
+span = [0, 24]
+text = "बेरोजगारको तथ्यांक संकलन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:low"
++++
+
+rule e202_overlaps
+  then overlaps(item(8, 17), item(7, 25), low)

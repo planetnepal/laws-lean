@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e206"
+title = "Matter ontology edge e206: sch8.19#2 overlaps sch9.5#1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch8.19#2 -> sch9.5#1 (medium). 'साना जलविद्युत आयोजना' (small hydropower) vs 'विद्युत ... सेवा' (electricity services)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch8.19"
+span = [0, 47]
+text = "खानेपानी, साना जलविद्युत आयोजना, वैकल्पिक ऊर्जा"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:medium"
++++
+
+rule e206_overlaps
+  then overlaps(item(8, 19), item(9, 5), medium)

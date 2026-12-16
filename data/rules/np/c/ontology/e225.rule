@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e225"
+title = "Matter ontology edge e225: sch7.14 broader sch9.2#3"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "broader sch7.14 -> sch9.2#3 (high). 'सञ्चार माध्यम' (media) contains 'पत्रपत्रिका' (newspapers)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch7.14"
+span = [0, 22]
+text = "सञ्चार माध्यम सम्बन्धी"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e225_broader
+  then broader(item(7, 14), item(9, 2), high)

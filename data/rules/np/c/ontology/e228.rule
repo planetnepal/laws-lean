@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e228"
+title = "Matter ontology edge e228: sch7.9#1 overlaps sch9.3"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch7.9#1 -> sch9.3 (medium). 'औषधि' (drugs) vs 'स्वास्थ्य' (health)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch7.9"
+span = [0, 13]
+text = "औषधि र विषादि"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:medium"
++++
+
+rule e228_overlaps
+  then overlaps(item(7, 9), item(9, 3), medium)

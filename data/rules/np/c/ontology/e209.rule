@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e209"
+title = "Matter ontology edge e209: sch8.21#1 overlaps sch9.7#5"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch8.21#1 -> sch9.7#5 (medium). 'जलाधारको संरक्षण' (watershed conservation) vs 'जल उपयोग' (water use)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch8.21"
+span = [0, 49]
+text = "जलाधार, वन्यजन्तु, खानी तथा खनिज पदार्थको संरक्षण"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:medium"
++++
+
+rule e209_overlaps
+  then overlaps(item(8, 21), item(9, 7), medium)

@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e235"
+title = "Matter ontology edge e235: sch8.2 same sch8.15#5"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "same sch8.2 -> sch8.15#5 (high). 'सहकारी संस्था' (sch8.2) and 'सहकारी' (sch8.15) in the same local list."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch8.2"
+span = [0, 13]
+text = "सहकारी संस्था"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e235_same
+  then same(item(8, 2), item(8, 15), high)

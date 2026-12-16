@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e085"
+title = "Matter ontology edge e085: sch6.17 overlaps sch8.21#3"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch6.17 -> sch8.21#3 (medium). 'खानी अन्वेषण र व्यवस्थापन' (mine exploration and management) vs 'खानी ... को संरक्षण' (conservation of mines)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch6.17"
+span = [0, 25]
+text = "खानी अन्वेषण र व्यवस्थापन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–exclusive:medium"
++++
+
+rule e085_overlaps
+  then overlaps(item(6, 17), item(8, 21), medium)

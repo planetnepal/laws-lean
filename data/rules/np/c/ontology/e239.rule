@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e239"
+title = "Matter ontology edge e239: sch5.2#2 same sch5.1#1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "same sch5.2#2 -> sch5.1#1 (medium). 'प्रतिरक्षा' (sch5.2) and 'रक्षा' (sch5.1) both mean defence."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.2"
+span = [0, 18]
+text = "युद्ध र प्रतिरक्षा"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:medium"
++++
+
+rule e239_same
+  then same(item(5, 2), item(5, 1), medium)

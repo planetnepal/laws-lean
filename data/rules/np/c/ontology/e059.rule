@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e059"
+title = "Matter ontology edge e059: sch5.32 overlaps sch8.16"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.32 -> sch8.16 (medium). 'सामाजिक सुरक्षा' (social security) vs 'ज्येष्ठ नागरिक, अपांगता भएका व्यक्ति र अशक्तहरूको व्यवस्थापन' (care of elderly, disabled, incapacitated): social security for those groups is the main content of their management."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.32"
+span = [0, 30]
+text = "सामाजिक सुरक्षा र गरीबी निवारण"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–exclusive:medium"
++++
+
+rule e059_overlaps
+  then overlaps(item(5, 32), item(8, 16), medium)

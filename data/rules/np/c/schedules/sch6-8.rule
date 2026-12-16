@@ -1,0 +1,32 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.sch6.8"
+title = "Schedule 6, item 8: Provincial universities, higher education, libraries, museums"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch6.8"
+span = [0, 55]
+text = "प्रदेश विश्वविद्यालय, उच्च शिक्षा, पुस्तकालय, संग्रहालय"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:nodes"
++++
+
+rule sch6_8_province
+  then listed(item(6, 8), province)

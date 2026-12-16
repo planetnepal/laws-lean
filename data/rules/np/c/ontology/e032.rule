@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e032"
+title = "Matter ontology edge e032: sch5.29#1 overlaps sch6.16#1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.29#1 -> sch6.16#1 (medium). 'भूउपयोग नीति' (land use policy) vs 'भूमि व्यवस्थापन' (land management): policy vs administration of land."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.29"
+span = [0, 60]
+text = "भूउपयोग नीति, बस्ती विकास नीति, पर्यटन नीति, वातावरण अनुकूलन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–exclusive:medium"
++++
+
+rule e032_overlaps
+  then overlaps(item(5, 29), item(6, 16), medium)

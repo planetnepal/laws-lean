@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e231"
+title = "Matter ontology edge e231: sch7.22#3 overlaps sch9.2#1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch7.22#3 -> sch9.2#1 (low). 'मानव संसाधन विकास' (human resource development) vs 'शिक्षा' (education)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch7.22"
+span = [0, 56]
+text = "वैज्ञानिक अनुसन्धान, विज्ञान प्रविधि र मानव संसाधन विकास"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:low"
++++
+
+rule e231_overlaps
+  then overlaps(item(7, 22), item(9, 2), low)

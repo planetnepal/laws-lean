@@ -1,0 +1,32 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.sch5.5"
+title = "Schedule 5, item 5: Central planning, central bank, fiscal and monetary policy, currency, banking, foreign grants, aid and loans"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.5"
+span = [0, 105]
+text = "केन्द्रीय योजना, केन्द्रीय बैंक, वित्तीय नीति, मुद्रा र बैंकिङ्ग, मौद्रिक नीति, विदेशी अनुदान, सहयोग र ऋण"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:nodes"
++++
+
+rule sch5_5_federation
+  then listed(item(5, 5), federation)

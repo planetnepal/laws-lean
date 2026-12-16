@@ -1,0 +1,60 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.lgoa.s11.2.u"
+title = "LGOA s11.2.u: functions and the schedule items they name"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+notes = "Leaves, the schedule items both readers name, and the leaves both readers found uncovered (signoffs.toml C2 and matters:lgoa_uncovered)."
+
+[source]
+corpus = "np"
+document = "local-government-operation-act-2074"
+version = "2025-04-01"
+clause = "s11.2.u"
+span = [0, 47]
+text = "जलाधार, वन्यजन्तु, खानी तथा खर्नज पदाथिको संरिण"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml C2:s11.2.u"
++++
+
+rule s11_2_u_names_sch8_21
+  then names(s11_2_u, item(8, 21))
+
+rule s11_2_u_names_sch9_8
+  then names(s11_2_u, item(9, 8))
+
+rule s11_2_u_1_function
+  then function(s11_2_u_1, s11_2_u)
+
+rule s11_2_u_2_function
+  then function(s11_2_u_2, s11_2_u)
+
+rule s11_2_u_3_function
+  then function(s11_2_u_3, s11_2_u)
+
+rule s11_2_u_4_function
+  then function(s11_2_u_4, s11_2_u)
+
+rule s11_2_u_5_function
+  then function(s11_2_u_5, s11_2_u)
+
+rule s11_2_u_6_function
+  then function(s11_2_u_6, s11_2_u)
+
+rule s11_2_u_7_function
+  then function(s11_2_u_7, s11_2_u)
+
+rule s11_2_u_8_function
+  then function(s11_2_u_8, s11_2_u)

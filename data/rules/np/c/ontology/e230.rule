@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e230"
+title = "Matter ontology edge e230: sch7.12#4 overlaps sch9.3"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch7.12#4 -> sch9.3 (low). Medical professions ('चिकित्सा') vs health."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch7.12"
+span = [0, 101]
+text = "कानून व्यवसाय, लेखापरीक्षण, इन्जिनियरिङ, चिकित्सा, आयुर्वेद चिकित्सा, पशु चिकित्सा, आम्ची र अन्य पेशा"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:low"
++++
+
+rule e230_overlaps
+  then overlaps(item(7, 12), item(9, 3), low)

@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e208"
+title = "Matter ontology edge e208: sch8.20 overlaps sch7.17"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch8.20 -> sch7.17 (high). 'विपद व्यवस्थापन' vs 'विपद पूर्व तयारी, उद्धार तथा राहत र पुनर्लाभ' (preparedness, rescue, relief, recovery)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch8.20"
+span = [0, 15]
+text = "विपद व्यवस्थापन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:high"
++++
+
+rule e208_overlaps
+  then overlaps(item(8, 20), item(7, 17), high)

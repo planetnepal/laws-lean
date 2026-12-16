@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e125"
+title = "Matter ontology edge e125: sch5.28#3 overlaps sch9.1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.28#3 -> sch9.1 (high). 'सहकारी नियमन' vs 'सहकारी' (cooperatives) in sch9.1."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.28"
+span = [0, 33]
+text = "बीमा नीति, धितोपत्र, सहकारी नियमन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:high"
++++
+
+rule e125_overlaps
+  then overlaps(item(5, 28), item(9, 1), high)

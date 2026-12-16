@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e180"
+title = "Matter ontology edge e180: sch8.6#1 overlaps sch9.11#5"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch8.6#1 -> sch9.11#5 (high). 'स्थानीय तथ्यांक ... संकलन' vs unqualified 'तथ्यांक' (statistics)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch8.6"
+span = [0, 30]
+text = "स्थानीय तथ्यांक र अभिलेख संकलन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:high"
++++
+
+rule e180_overlaps
+  then overlaps(item(8, 6), item(9, 11), high)

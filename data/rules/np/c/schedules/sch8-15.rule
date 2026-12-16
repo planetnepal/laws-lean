@@ -1,0 +1,32 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.sch8.15"
+title = "Schedule 8, item 15: Agriculture and animal husbandry, agricultural production, animal health, cooperatives"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch8.15"
+span = [0, 64]
+text = "कृषि तथा पशुपालन, कृषि उत्पादन व्यवस्थापन, पशु स्वास्थ्य, सहकारी"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:nodes"
++++
+
+rule sch8_15_local
+  then listed(item(8, 15), local)

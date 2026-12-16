@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e207"
+title = "Matter ontology edge e207: sch8.20 same sch9.9"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "same sch8.20 -> sch9.9 (high). Identical 'विपद व्यवस्थापन' (disaster management) in local-exclusive sch8.20 and three-level concurrent sch9.9."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch8.20"
+span = [0, 15]
+text = "विपद व्यवस्थापन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e207_same
+  then same(item(8, 20), item(9, 9), high)

@@ -1,0 +1,38 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.sch9.11"
+title = "Schedule 9, item 11: Personal events, births, deaths, marriages, statistics"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch9.11"
+span = [0, 45]
+text = "व्यक्तिगत घटना, जन्म, मृत्यु, विवाह र तथ्यांक"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:nodes"
++++
+
+rule sch9_11_federation
+  then listed(item(9, 11), federation)
+
+rule sch9_11_province
+  then listed(item(9, 11), province)
+
+rule sch9_11_local
+  then listed(item(9, 11), local)

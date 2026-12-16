@@ -1,0 +1,35 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.sch7.7"
+title = "Schedule 7, item 7: Contracts, cooperatives, partnership, agency"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch7.7"
+span = [0, 41]
+text = "करार, सहकारी, साझेदारी र एजेन्सी सम्बन्धी"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:nodes"
++++
+
+rule sch7_7_federation
+  then listed(item(7, 7), federation)
+
+rule sch7_7_province
+  then listed(item(7, 7), province)

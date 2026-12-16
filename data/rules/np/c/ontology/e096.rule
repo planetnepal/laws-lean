@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e096"
+title = "Matter ontology edge e096: sch5.1#5 overlaps sch7.3#1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.1#5 -> sch7.3#1 (medium). 'राष्ट्रिय सुरक्षा' (national security) vs 'देशको सुरक्षासँग सम्बन्धित विषयमा निवारक नजरबन्द' (preventive detention for the security of the country)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.1"
+span = [0, 21]
+text = "रक्षा र सेना सम्बन्धी"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:medium"
++++
+
+rule e096_overlaps
+  then overlaps(item(5, 1), item(7, 3), medium)

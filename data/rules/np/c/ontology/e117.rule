@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e117"
+title = "Matter ontology edge e117: sch5.21 overlaps sch7.1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.21 -> sch7.1 (medium). Law on courts and administration of justice ('न्याय प्रशासन सम्बन्धी कानून') vs criminal and civil procedure and evidence ('फौजदारी तथा देवानी कार्यविधि र प्रमाण')."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.21"
+span = [0, 73]
+text = "सर्वोच्च अदालत, उच्च अदालत, जिल्ला अदालत तथा न्याय प्रशासन सम्बन्धी कानून"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:medium"
++++
+
+rule e117_overlaps
+  then overlaps(item(5, 21), item(7, 1), medium)

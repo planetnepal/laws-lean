@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e053"
+title = "Matter ontology edge e053: sch5.27#1 overlaps sch8.10#2"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.27#1 -> sch8.10#2 (medium). 'राष्ट्रिय तथा अन्तर्राष्ट्रिय वातावरण व्यवस्थापन' vs unqualified 'वातावरण संरक्षण' in sch8.10 (only 'बजार' is 'स्थानीय')."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.27"
+span = [0, 135]
+text = "राष्ट्रिय तथा अन्तर्राष्ट्रिय वातावरण व्यवस्थापन, राष्ट्रिय निकुञ्ज, वन्यजन्तु आरक्ष तथा सिमसार क्षेत्र, राष्ट्रिय वन नीति, कार्बन सेवा"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–exclusive:medium"
++++
+
+rule e053_overlaps
+  then overlaps(item(5, 27), item(8, 10), medium)

@@ -1,0 +1,42 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.lgoa.s11.5.c"
+title = "LGOA s11.5.c: functions and the schedule items they name"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+notes = "Leaves, the schedule items both readers name, and the leaves both readers found uncovered (signoffs.toml C2 and matters:lgoa_uncovered)."
+
+[source]
+corpus = "np"
+document = "local-government-operation-act-2074"
+version = "2025-04-01"
+clause = "s11.5.c"
+span = [0, 12]
+text = "यातायात सेवा"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml C2:s11.5.c"
++++
+
+rule s11_5_c_1_function
+  then function(s11_5_c_1, s11_5_c)
+
+rule s11_5_c_2_function
+  then function(s11_5_c_2, s11_5_c)
+
+rule s11_5_c_1_uncovered
+  then uncovered(s11_5_c_1)
+
+rule s11_5_c_2_uncovered
+  then uncovered(s11_5_c_2)

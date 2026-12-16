@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e234"
+title = "Matter ontology edge e234: sch9.6#4 same sch9.14"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "same sch9.6#4 -> sch9.14 (high). 'प्राकृतिक स्रोतबाट प्राप्त रोयल्टी' appears twice in Schedule 9 (items 6 and 14)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch9.6"
+span = [0, 85]
+text = "सेवा शुल्क, दस्तुर, दण्ड जरिवाना तथा प्राकृतिक स्रोतबाट प्राप्त रोयल्टी, पर्यटन शुल्क"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e234_same
+  then same(item(9, 6), item(9, 14), high)

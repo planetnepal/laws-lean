@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e222"
+title = "Matter ontology edge e222: sch7.17 same sch9.9"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "same sch7.17 -> sch9.9 (medium). Disaster preparedness, rescue, relief and recovery vs 'विपद व्यवस्थापन' (disaster management): the four phases make up disaster management."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch7.17"
+span = [0, 72]
+text = "प्राकृतिक तथा गैर प्राकृतिक विपद पूर्व तयारी, उद्धार तथा राहत र पुनर्लाभ"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:medium"
++++
+
+rule e222_same
+  then same(item(7, 17), item(9, 9), medium)

@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e126"
+title = "Matter ontology edge e126: sch7.24#1 broader sch5.29#1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "broader sch7.24#1 -> sch5.29#1 (high). 'भूमि नीति' (land policy) contains 'भूउपयोग नीति' (land use policy): an exclusive federal atom sits inside a concurrent one."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch7.24"
+span = [0, 29]
+text = "भूमि नीति र सो सम्बन्धी कानून"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e126_broader
+  then broader(item(7, 24), item(5, 29), high)

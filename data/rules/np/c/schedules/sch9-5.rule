@@ -1,0 +1,38 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.sch9.5"
+title = "Schedule 9, item 5: Services such as electricity, drinking water, irrigation"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch9.5"
+span = [0, 39]
+text = "विद्युत, खानेपानी, सिंचाइ जस्ता सेवाहरू"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:nodes"
++++
+
+rule sch9_5_federation
+  then listed(item(9, 5), federation)
+
+rule sch9_5_province
+  then listed(item(9, 5), province)
+
+rule sch9_5_local
+  then listed(item(9, 5), local)

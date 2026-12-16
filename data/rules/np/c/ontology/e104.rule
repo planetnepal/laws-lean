@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e104"
+title = "Matter ontology edge e104: sch5.11 overlaps sch9.7#5"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.11 -> sch9.7#5 (high). Water resource policy vs 'जल उपयोग' (water use) in sch9.7."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.11"
+span = [0, 59]
+text = "जलस्रोतको संरक्षण र बहुआयामिक उपयोग सम्बन्धी नीति र मापदण्ड"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:high"
++++
+
+rule e104_overlaps
+  then overlaps(item(5, 11), item(9, 7), high)

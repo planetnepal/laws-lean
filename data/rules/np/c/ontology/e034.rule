@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e034"
+title = "Matter ontology edge e034: sch5.34 overlaps sch6.18#3"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.34 -> sch6.18#3 (low). Ancient monuments and archaeological sites ('पुरातात्विक महत्वका स्थान र प्राचीन स्मारक') are cultural heritage; 'संस्कृति ... को संरक्षण' (protection of culture) can reach them."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.34"
+span = [0, 42]
+text = "पुरातात्विक महत्वका स्थान र प्राचीन स्मारक"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–exclusive:low"
++++
+
+rule e034_overlaps
+  then overlaps(item(5, 34), item(6, 18), low)

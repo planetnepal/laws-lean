@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e064"
+title = "Matter ontology edge e064: sch6.2#2 same sch8.2"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "same sch6.2#2 -> sch8.2 (high). Identical words 'सहकारी संस्था' (cooperative institutions) in the provincial and the local exclusive lists, unqualified in both."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch6.2"
+span = [0, 117]
+text = "नेपाल राष्ट्र बैंकको नीति अनुरुप वित्तीय संस्थाहरुको सञ्चालन, सहकारी संस्था, केन्द्रको सहमतिमा वैदेशिक अनुदान र सहयोग"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e064_same
+  then same(item(6, 2), item(8, 2), high)

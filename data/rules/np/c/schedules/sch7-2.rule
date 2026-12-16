@@ -1,0 +1,35 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.sch7.2"
+title = "Schedule 7, item 2: Supply, distribution, price control, quality and monitoring of essential goods and services"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch7.2"
+span = [0, 73]
+text = "आवश्यक वस्तु तथा सेवाको आपूर्ति, वितरण, मूल्य नियन्त्रण, गुणस्तर र अनुगमन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:nodes"
++++
+
+rule sch7_2_federation
+  then listed(item(7, 2), federation)
+
+rule sch7_2_province
+  then listed(item(7, 2), province)

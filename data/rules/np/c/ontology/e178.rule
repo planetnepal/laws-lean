@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e178"
+title = "Matter ontology edge e178: sch8.4#6 same sch9.6#5"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "same sch8.4#6 -> sch9.6#5 (high). Identical 'पर्यटन शुल्क' (tourism fee) in local-exclusive sch8.4 and concurrent sch9.6."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch8.4"
+span = [0, 195]
+text = "स्थानीय कर (सम्पत्ति कर, घर बहाल कर, घर जग्गा रजिष्ट्रेशन शुल्क, सवारी साधन कर), सेवा शुल्क दस्तुर, पर्यटन शुल्क, विज्ञापन कर, व्यवसाय कर, भूमिकर (मालपोत), दण्ड जरिवाना, मनोरञ्जन कर, मालपोत संकलन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e178_same
+  then same(item(8, 4), item(9, 6), high)

@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e045"
+title = "Matter ontology edge e045: sch5.14#2 overlaps sch8.11#4"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.14#2 -> sch8.11#4 (low). 'केन्द्रीय स्तरका ठूला ... सिंचाइ ... आयोजना' vs unqualified 'सिंचाइ' in sch8.11. The qualifier on the federal side separates them only if 'large central' can be decided."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.14"
+span = [0, 64]
+text = "केन्द्रीय स्तरका ठूला विद्युत, सिंचाइ र अन्य आयोजना तथा परियोजना"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–exclusive:low"
++++
+
+rule e045_overlaps
+  then overlaps(item(5, 14), item(8, 11), low)

@@ -1,0 +1,32 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.sch8.2"
+title = "Schedule 8, item 2: Cooperative institutions"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch8.2"
+span = [0, 13]
+text = "सहकारी संस्था"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:nodes"
++++
+
+rule sch8_2_local
+  then listed(item(8, 2), local)

@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e091"
+title = "Matter ontology edge e091: sch6.20#2 overlaps sch8.15#2"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch6.20#2 -> sch8.15#2 (high). 'पशु विकास' (livestock development) vs 'पशुपालन' (animal husbandry)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch6.20"
+span = [0, 70]
+text = "कृषि तथा पशु विकास, कलकारखाना, औद्योगिकीकरण, व्यापार व्यवसाय, यातायात,"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–exclusive:high"
++++
+
+rule e091_overlaps
+  then overlaps(item(6, 20), item(8, 15), high)

@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e107"
+title = "Matter ontology edge e107: sch5.13 overlaps sch9.11#5"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.13 -> sch9.11#5 (medium). 'केन्द्रीय तथ्यांक' (central statistics) vs unqualified 'तथ्यांक' (statistics) in sch9.11."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.13"
+span = [0, 62]
+text = "केन्द्रीय तथ्यांक (राष्ट्रिय र अन्तर्राष्ट्रिय मानक र गुणस्तर)"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:medium"
++++
+
+rule e107_overlaps
+  then overlaps(item(5, 13), item(9, 11), medium)

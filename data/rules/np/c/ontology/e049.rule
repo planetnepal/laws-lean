@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e049"
+title = "Matter ontology edge e049: sch5.17#3 overlaps sch8.5"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.17#3 -> sch8.5 (medium). 'स्थानीय तह सम्बन्धी मामिला' vs 'स्थानीय सेवाको व्यवस्थापन' (management of local services/staff)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.17"
+span = [0, 71]
+text = "संघीय संसद, संघीय कार्यपालिका, स्थानीय तह सम्बन्धी मामिला, विशेष संरचना"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–exclusive:medium"
++++
+
+rule e049_overlaps
+  then overlaps(item(5, 17), item(8, 5), medium)

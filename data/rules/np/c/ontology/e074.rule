@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e074"
+title = "Matter ontology edge e074: sch6.5#2 overlaps sch8.5"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch6.5#2 -> sch8.5 (low). 'अन्य सरकारी सेवा' (other government services) vs 'स्थानीय सेवा' (local service)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch6.5"
+span = [0, 38]
+text = "प्रदेश निजामती सेवा र अन्य सरकारी सेवा"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–exclusive:low"
++++
+
+rule e074_overlaps
+  then overlaps(item(6, 5), item(8, 5), low)

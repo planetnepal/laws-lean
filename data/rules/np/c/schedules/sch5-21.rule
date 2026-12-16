@@ -1,0 +1,32 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.sch5.21"
+title = "Schedule 5, item 21: Law on Supreme, High and District Courts and administration of justice"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.21"
+span = [0, 73]
+text = "सर्वोच्च अदालत, उच्च अदालत, जिल्ला अदालत तथा न्याय प्रशासन सम्बन्धी कानून"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:nodes"
++++
+
+rule sch5_21_federation
+  then listed(item(5, 21), federation)

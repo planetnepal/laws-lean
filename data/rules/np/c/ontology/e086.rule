@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e086"
+title = "Matter ontology edge e086: sch6.18 overlaps sch8.22"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch6.18 -> sch8.22 (high). 'भाषा, लिपि, संस्कृति, ललितकला र धर्मको संरक्षण र प्रयोग' vs 'भाषा, संस्कृति र ललितकलाको संरक्षण र विकास': the same three subjects (language, culture, fine arts) with the same verb 'संरक्षण' (protection) in two exclusive lists."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch6.18"
+span = [0, 55]
+text = "भाषा, लिपि, संस्कृति, ललितकला र धर्मको संरक्षण र प्रयोग"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–exclusive:high"
++++
+
+rule e086_overlaps
+  then overlaps(item(6, 18), item(8, 22), high)

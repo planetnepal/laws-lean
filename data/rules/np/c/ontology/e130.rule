@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e130"
+title = "Matter ontology edge e130: sch5.29#2 overlaps sch9.13"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.29#2 -> sch9.13 (low). 'बस्ती विकास नीति' (settlement development policy) vs 'सुकुम्बासी व्यवस्थापन' (resettling squatters)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.29"
+span = [0, 60]
+text = "भूउपयोग नीति, बस्ती विकास नीति, पर्यटन नीति, वातावरण अनुकूलन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:low"
++++
+
+rule e130_overlaps
+  then overlaps(item(5, 29), item(9, 13), low)

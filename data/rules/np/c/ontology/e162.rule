@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e162"
+title = "Matter ontology edge e162: sch6.16#1 overlaps sch7.6"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch6.16#1 -> sch7.6 (low). Land management vs 'सम्पत्ति प्राप्ति, अधिग्रहण' (acquisition and requisition of property), mostly of land."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch6.16"
+span = [0, 31]
+text = "भूमि व्यवस्थापन, जग्गाको अभिलेख"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:low"
++++
+
+rule e162_overlaps
+  then overlaps(item(6, 16), item(7, 6), low)

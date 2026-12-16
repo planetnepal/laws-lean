@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e173"
+title = "Matter ontology edge e173: sch9.1 broader sch8.2"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "broader sch9.1 -> sch8.2 (high). 'सहकारी' (cooperatives) contains 'सहकारी संस्था' (cooperative institutions)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch9.1"
+span = [0, 6]
+text = "सहकारी"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e173_broader
+  then broader(item(9, 1), item(8, 2), high)

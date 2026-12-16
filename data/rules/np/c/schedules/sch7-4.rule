@@ -1,0 +1,35 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.sch7.4"
+title = "Schedule 7, item 4: Inter-provincial transfer of accused, detainees and prisoners"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch7.4"
+span = [0, 65]
+text = "एक प्रदेशबाट अर्को प्रदेशमा अभियुक्त, थुनुवा र कैदीको स्थानान्तरण"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:nodes"
++++
+
+rule sch7_4_federation
+  then listed(item(7, 4), federation)
+
+rule sch7_4_province
+  then listed(item(7, 4), province)

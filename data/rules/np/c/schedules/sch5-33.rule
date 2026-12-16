@@ -1,0 +1,32 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.sch5.33"
+title = "Schedule 5, item 33: Constitutional bodies, commissions of national importance"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.33"
+span = [0, 45]
+text = "संवैधानिक निकायहरू, राष्ट्रिय महत्वका आयोगहरू"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:nodes"
++++
+
+rule sch5_33_federation
+  then listed(item(5, 33), federation)

@@ -1,0 +1,38 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.sch9.13"
+title = "Schedule 9, item 13: Squatter management"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch9.13"
+span = [0, 21]
+text = "सुकुम्बासी व्यवस्थापन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:nodes"
++++
+
+rule sch9_13_federation
+  then listed(item(9, 13), federation)
+
+rule sch9_13_province
+  then listed(item(9, 13), province)
+
+rule sch9_13_local
+  then listed(item(9, 13), local)

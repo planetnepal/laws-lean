@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e062"
+title = "Matter ontology edge e062: sch5.18#4 overlaps sch8.15#4"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.18#4 -> sch8.15#4 (low). 'क्वारेन्टाइन' (quarantine, incl. animal quarantine at borders) vs 'पशु स्वास्थ्य' (animal health)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.18"
+span = [0, 55]
+text = "अन्तर्राष्ट्रिय व्यापार, विनिमय, बन्दरगाह, क्वारेन्टाइन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–exclusive:low"
++++
+
+rule e062_overlaps
+  then overlaps(item(5, 18), item(8, 15), low)

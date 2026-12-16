@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e139"
+title = "Matter ontology edge e139: sch5.34 overlaps sch9.12"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.34 -> sch9.12 (high). 'पुरातात्विक महत्वका स्थान र प्राचीन स्मारक' vs 'पुरातत्व, प्राचीन स्मारक': ancient monuments named in both; archaeological sites are part of archaeology."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.34"
+span = [0, 42]
+text = "पुरातात्विक महत्वका स्थान र प्राचीन स्मारक"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:high"
++++
+
+rule e139_overlaps
+  then overlaps(item(5, 34), item(9, 12), high)

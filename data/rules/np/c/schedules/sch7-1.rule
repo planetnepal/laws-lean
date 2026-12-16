@@ -1,0 +1,35 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.sch7.1"
+title = "Schedule 7, item 1: Criminal and civil procedure, evidence and oaths"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch7.1"
+span = [0, 106]
+text = "फौजदारी तथा देवानी कार्यविधि र प्रमाण र शपथ (कानूनी मान्यता, सार्वजनिक कार्य र अभिलेख र न्यायिक प्रक्रिया)"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:nodes"
++++
+
+rule sch7_1_federation
+  then listed(item(7, 1), federation)
+
+rule sch7_1_province
+  then listed(item(7, 1), province)

@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e009"
+title = "Matter ontology edge e009: sch5.8#4 broader sch6.3#3"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "broader sch5.8#4 -> sch6.3#3 (high). Federal 'टेलिभिजन' (television, unqualified) contains provincial 'टेलिभिजन सञ्चालन' (television operation)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.8"
+span = [0, 67]
+text = "दूरसञ्चार, रेडियो फ्रिक्वेन्सीको बाँडफाँड, रेडियो, टेलिभिजन र हुलाक"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e009_broader
+  then broader(item(5, 8), item(6, 3), high)

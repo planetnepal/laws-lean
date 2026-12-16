@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e110"
+title = "Matter ontology edge e110: sch9.3 broader sch5.16"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "broader sch9.3 -> sch5.16 (high). Unqualified 'स्वास्थ्य' (health) contains every atom of sch5.16 (health policy, services, standards, hospitals, traditional treatment, communicable disease control). A whole federal exclusive item sits inside a concurrent matter."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch9.3"
+span = [0, 9]
+text = "स्वास्थ्य"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e110_broader
+  then broader(item(9, 3), item(5, 16), high)

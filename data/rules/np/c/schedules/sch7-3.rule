@@ -1,0 +1,35 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.sch7.3"
+title = "Schedule 7, item 3: Preventive detention for national security, prison and custody management, peace and security"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch7.3"
+span = [0, 107]
+text = "देशको सुरक्षासँग सम्बन्धित विषयमा निवारक नजरबन्द, कारागार तथा हिरासत व्यवस्थापन र शान्ति सुरक्षाको व्यवस्था"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:nodes"
++++
+
+rule sch7_3_federation
+  then listed(item(7, 3), federation)
+
+rule sch7_3_province
+  then listed(item(7, 3), province)

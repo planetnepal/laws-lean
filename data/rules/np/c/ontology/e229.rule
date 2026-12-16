@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e229"
+title = "Matter ontology edge e229: sch7.10#2 overlaps sch9.3"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch7.10#2 -> sch9.3 (high). 'परिवार नियोजन' (family planning) is a health service ('स्वास्थ्य')."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch7.10"
+span = [0, 42]
+text = "योजना, परिवार नियोजन र जनसंख्या व्यवस्थापन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e229_overlaps
+  then overlaps(item(7, 10), item(9, 3), high)

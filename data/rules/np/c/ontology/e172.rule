@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e172"
+title = "Matter ontology edge e172: sch8.1 overlaps sch7.3#4"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch8.1 -> sch7.3#4 (low). Town police ('नगर प्रहरी') serve peace and security ('शान्ति सुरक्षाको व्यवस्था')."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch8.1"
+span = [0, 10]
+text = "नगर प्रहरी"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:low"
++++
+
+rule e172_overlaps
+  then overlaps(item(8, 1), item(7, 3), low)

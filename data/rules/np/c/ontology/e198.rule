@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e198"
+title = "Matter ontology edge e198: sch8.15#4 overlaps sch7.12#6"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch8.15#4 -> sch7.12#6 (low). 'पशु स्वास्थ्य' (animal health) vs 'पशु चिकित्सा' (veterinary profession)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch8.15"
+span = [0, 64]
+text = "कृषि तथा पशुपालन, कृषि उत्पादन व्यवस्थापन, पशु स्वास्थ्य, सहकारी"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:low"
++++
+
+rule e198_overlaps
+  then overlaps(item(8, 15), item(7, 12), low)

@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e145"
+title = "Matter ontology edge e145: sch6.3 overlaps sch7.14"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch6.3 -> sch7.14 (high). Radio, FM and TV operation are means of communication ('सञ्चार माध्यम')."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch6.3"
+span = [0, 32]
+text = "रेडियो, एफ. एम, टेलिभिजन सञ्चालन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:high"
++++
+
+rule e145_overlaps
+  then overlaps(item(6, 3), item(7, 14), high)

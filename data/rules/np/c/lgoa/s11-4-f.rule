@@ -1,0 +1,51 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.lgoa.s11.4.f"
+title = "LGOA s11.4.f: functions and the schedule items they name"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+notes = "Leaves, the schedule items both readers name, and the leaves both readers found uncovered (signoffs.toml C2 and matters:lgoa_uncovered)."
+
+[source]
+corpus = "np"
+document = "local-government-operation-act-2074"
+version = "2025-04-01"
+clause = "s11.4.f"
+span = [0, 29]
+text = "सामाजजक सुरिा र गररबी र्नवारण"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml C2:s11.4.f"
++++
+
+rule s11_4_f_names_sch9_10
+  then names(s11_4_f, item(9, 10))
+
+rule s11_4_f_1_function
+  then function(s11_4_f_1, s11_4_f)
+
+rule s11_4_f_2_function
+  then function(s11_4_f_2, s11_4_f)
+
+rule s11_4_f_3_function
+  then function(s11_4_f_3, s11_4_f)
+
+rule s11_4_f_4_function
+  then function(s11_4_f_4, s11_4_f)
+
+rule s11_4_f_5_function
+  then function(s11_4_f_5, s11_4_f)
+
+rule s11_4_f_6_function
+  then function(s11_4_f_6, s11_4_f)

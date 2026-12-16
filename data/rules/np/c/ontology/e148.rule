@@ -1,0 +1,28 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e148"
+title = "Matter ontology edge e148: sch6.4#5 overlaps sch9.6#5"
+encoding = "deontic"
+status = "llm-suggested"
+priority = 100
+kind = "definition"
+notes = "overlaps sch6.4#5 -> sch9.6#5 (high). Bare 'पर्यटन' tax head (sch6.4) vs 'पर्यटन शुल्क' (sch9.6). Held for counsel; see signoffs.toml."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch6.4"
+span = [0, 122]
+text = "घर जग्गा रजिष्ट्रेशन शुल्क, सवारी साधन कर, मनोरञ्जन कर, विज्ञापन कर, पर्यटन, कृषि आयमा कर, सेवा शुल्क दस्तुर, दण्ड जरिवाना"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
++++
+
+rule e148_overlaps
+  then overlaps(item(6, 4), item(9, 6), high)

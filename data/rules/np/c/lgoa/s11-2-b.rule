@@ -1,0 +1,57 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.lgoa.s11.2.b"
+title = "LGOA s11.2.b: functions and the schedule items they name"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+notes = "Leaves, the schedule items both readers name, and the leaves both readers found uncovered (signoffs.toml C2 and matters:lgoa_uncovered)."
+
+[source]
+corpus = "np"
+document = "local-government-operation-act-2074"
+version = "2025-04-01"
+clause = "s11.2.b"
+span = [0, 13]
+text = "सहकारी संस्था"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml C2:s11.2.b"
++++
+
+rule s11_2_b_names_sch8_2
+  then names(s11_2_b, item(8, 2))
+
+rule s11_2_b_names_sch9_1
+  then names(s11_2_b, item(9, 1))
+
+rule s11_2_b_1_function
+  then function(s11_2_b_1, s11_2_b)
+
+rule s11_2_b_2_function
+  then function(s11_2_b_2, s11_2_b)
+
+rule s11_2_b_3_function
+  then function(s11_2_b_3, s11_2_b)
+
+rule s11_2_b_4_function
+  then function(s11_2_b_4, s11_2_b)
+
+rule s11_2_b_5_function
+  then function(s11_2_b_5, s11_2_b)
+
+rule s11_2_b_6_function
+  then function(s11_2_b_6, s11_2_b)
+
+rule s11_2_b_7_function
+  then function(s11_2_b_7, s11_2_b)

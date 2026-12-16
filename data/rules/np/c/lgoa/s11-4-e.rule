@@ -1,0 +1,111 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.lgoa.s11.4.e"
+title = "LGOA s11.4.e: functions and the schedule items they name"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+notes = "Leaves, the schedule items both readers name, and the leaves both readers found uncovered (signoffs.toml C2 and matters:lgoa_uncovered)."
+
+[source]
+corpus = "np"
+document = "local-government-operation-act-2074"
+version = "2025-04-01"
+clause = "s11.4.e"
+span = [0, 79]
+text = "वन, जङ्गल, वन्यजन्तु, चराचुरुङ्गी, जल उपयोग, वातावरण, पयािवरण तथा जैववक ववववधता"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml C2:s11.4.e"
++++
+
+rule s11_4_e_names_sch9_7
+  then names(s11_4_e, item(9, 7))
+
+rule s11_4_e_1_function
+  then function(s11_4_e_1, s11_4_e)
+
+rule s11_4_e_2_function
+  then function(s11_4_e_2, s11_4_e)
+
+rule s11_4_e_3_function
+  then function(s11_4_e_3, s11_4_e)
+
+rule s11_4_e_4_function
+  then function(s11_4_e_4, s11_4_e)
+
+rule s11_4_e_5_function
+  then function(s11_4_e_5, s11_4_e)
+
+rule s11_4_e_6_function
+  then function(s11_4_e_6, s11_4_e)
+
+rule s11_4_e_7_function
+  then function(s11_4_e_7, s11_4_e)
+
+rule s11_4_e_8_function
+  then function(s11_4_e_8, s11_4_e)
+
+rule s11_4_e_9_function
+  then function(s11_4_e_9, s11_4_e)
+
+rule s11_4_e_10_function
+  then function(s11_4_e_10, s11_4_e)
+
+rule s11_4_e_11_function
+  then function(s11_4_e_11, s11_4_e)
+
+rule s11_4_e_12_function
+  then function(s11_4_e_12, s11_4_e)
+
+rule s11_4_e_13_function
+  then function(s11_4_e_13, s11_4_e)
+
+rule s11_4_e_14_function
+  then function(s11_4_e_14, s11_4_e)
+
+rule s11_4_e_15_function
+  then function(s11_4_e_15, s11_4_e)
+
+rule s11_4_e_16_function
+  then function(s11_4_e_16, s11_4_e)
+
+rule s11_4_e_17_function
+  then function(s11_4_e_17, s11_4_e)
+
+rule s11_4_e_18_function
+  then function(s11_4_e_18, s11_4_e)
+
+rule s11_4_e_19_function
+  then function(s11_4_e_19, s11_4_e)
+
+rule s11_4_e_20_function
+  then function(s11_4_e_20, s11_4_e)
+
+rule s11_4_e_21_function
+  then function(s11_4_e_21, s11_4_e)
+
+rule s11_4_e_22_function
+  then function(s11_4_e_22, s11_4_e)
+
+rule s11_4_e_23_function
+  then function(s11_4_e_23, s11_4_e)
+
+rule s11_4_e_24_function
+  then function(s11_4_e_24, s11_4_e)
+
+rule s11_4_e_25_function
+  then function(s11_4_e_25, s11_4_e)
+
+rule s11_4_e_26_function
+  then function(s11_4_e_26, s11_4_e)

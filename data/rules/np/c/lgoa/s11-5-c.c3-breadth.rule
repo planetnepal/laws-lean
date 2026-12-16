@@ -1,0 +1,28 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.lgoa.s11.5.c.c3-breadth"
+title = "LGOA s11.5.c: points one reader alone holds (C3-breadth)"
+encoding = "deontic"
+status = "llm-suggested"
+priority = 100
+kind = "competence"
+notes = "Held for counsel (C3-breadth, laws-lean-dh0.7.9.4): the schedule items or uncovered leaves only one reader found. Lean keeps them as the narrow and broad readings."
+
+[source]
+corpus = "np"
+document = "local-government-operation-act-2074"
+version = "2025-04-01"
+clause = "s11.5.c"
+span = [0, 12]
+text = "यातायात सेवा"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
++++
+
+rule s11_5_c_names_sch9_15_reader_b
+  then names_reader_b(s11_5_c, item(9, 15))

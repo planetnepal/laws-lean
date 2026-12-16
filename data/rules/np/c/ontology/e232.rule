@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e232"
+title = "Matter ontology edge e232: sch7.24 overlaps sch9.13"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch7.24 -> sch9.13 (medium). Land policy and law vs squatter management ('सुकुम्बासी व्यवस्थापन')."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch7.24"
+span = [0, 29]
+text = "भूमि नीति र सो सम्बन्धी कानून"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:medium"
++++
+
+rule e232_overlaps
+  then overlaps(item(7, 24), item(9, 13), medium)

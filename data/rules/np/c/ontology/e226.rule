@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e226"
+title = "Matter ontology edge e226: sch7.5#1 overlaps sch9.11#4"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch7.5#1 -> sch9.11#4 (medium). Marriage law ('विवाह ... सम्बन्धी कानून') vs registration and statistics of marriages ('विवाह')."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch7.5"
+span = [0, 148]
+text = "पारिवारिक मामिला (विवाह, सम्पत्ति हस्तान्तरण, सम्बन्ध विच्छेद, लोपोन्मुख, टुहुरा, धर्मपुत्र, धर्मपुत्री उत्तराधिकार र संयुक्त परिवार) सम्बन्धी कानून"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:medium"
++++
+
+rule e226_overlaps
+  then overlaps(item(7, 5), item(9, 11), medium)

@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e146"
+title = "Matter ontology edge e146: sch6.4#7 same sch9.6#1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "same sch6.4#7 -> sch9.6#1 (high). 'सेवा शुल्क दस्तुर' in sch6.4 and 'सेवा शुल्क, दस्तुर' in sch9.6."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch6.4"
+span = [0, 122]
+text = "घर जग्गा रजिष्ट्रेशन शुल्क, सवारी साधन कर, मनोरञ्जन कर, विज्ञापन कर, पर्यटन, कृषि आयमा कर, सेवा शुल्क दस्तुर, दण्ड जरिवाना"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e146_same
+  then same(item(6, 4), item(9, 6), high)

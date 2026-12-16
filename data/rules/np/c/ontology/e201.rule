@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e201"
+title = "Matter ontology edge e201: sch8.17 overlaps sch9.11#5"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch8.17 -> sch9.11#5 (medium). 'बेरोजगारको तथ्यांक संकलन' vs unqualified 'तथ्यांक'."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch8.17"
+span = [0, 24]
+text = "बेरोजगारको तथ्यांक संकलन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:medium"
++++
+
+rule e201_overlaps
+  then overlaps(item(8, 17), item(9, 11), medium)

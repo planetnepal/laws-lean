@@ -1,0 +1,35 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.sch7.5"
+title = "Schedule 7, item 5: Family-affairs law"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch7.5"
+span = [0, 148]
+text = "पारिवारिक मामिला (विवाह, सम्पत्ति हस्तान्तरण, सम्बन्ध विच्छेद, लोपोन्मुख, टुहुरा, धर्मपुत्र, धर्मपुत्री उत्तराधिकार र संयुक्त परिवार) सम्बन्धी कानून"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:nodes"
++++
+
+rule sch7_5_federation
+  then listed(item(7, 5), federation)
+
+rule sch7_5_province
+  then listed(item(7, 5), province)

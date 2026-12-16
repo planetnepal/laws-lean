@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e210"
+title = "Matter ontology edge e210: sch8.21#2 overlaps sch9.7#3"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch8.21#2 -> sch9.7#3 (high). 'वन्यजन्तु ... को संरक्षण' (wildlife conservation) vs 'वन्यजन्तु' (wildlife)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch8.21"
+span = [0, 49]
+text = "जलाधार, वन्यजन्तु, खानी तथा खनिज पदार्थको संरक्षण"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:high"
++++
+
+rule e210_overlaps
+  then overlaps(item(8, 21), item(9, 7), high)

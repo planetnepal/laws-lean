@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e157"
+title = "Matter ontology edge e157: sch9.3 broader sch6.9"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "broader sch9.3 -> sch6.9 (high). 'स्वास्थ्य' (health) contains 'स्वास्थ्य सेवा' (health services)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch9.3"
+span = [0, 9]
+text = "स्वास्थ्य"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e157_broader
+  then broader(item(9, 3), item(6, 9), high)

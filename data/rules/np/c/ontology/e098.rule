@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e098"
+title = "Matter ontology edge e098: sch5.5#1 overlaps sch7.10#1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.5#1 -> sch7.10#1 (high). 'केन्द्रीय योजना' (central planning) vs unqualified 'योजना' (planning) in sch7.10."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.5"
+span = [0, 105]
+text = "केन्द्रीय योजना, केन्द्रीय बैंक, वित्तीय नीति, मुद्रा र बैंकिङ्ग, मौद्रिक नीति, विदेशी अनुदान, सहयोग र ऋण"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:high"
++++
+
+rule e098_overlaps
+  then overlaps(item(5, 5), item(7, 10), high)

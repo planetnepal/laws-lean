@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e057"
+title = "Matter ontology edge e057: sch5.29#2 overlaps sch8.7"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.29#2 -> sch8.7 (low). 'बस्ती विकास नीति' (settlement development policy) vs 'स्थानीय स्तरका विकास आयोजना' (local development projects), which include settlement projects. Policy vs projects."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.29"
+span = [0, 60]
+text = "भूउपयोग नीति, बस्ती विकास नीति, पर्यटन नीति, वातावरण अनुकूलन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–exclusive:low"
++++
+
+rule e057_overlaps
+  then overlaps(item(5, 29), item(8, 7), low)

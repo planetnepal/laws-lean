@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e075"
+title = "Matter ontology edge e075: sch6.6 overlaps sch8.6#1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch6.6 -> sch8.6#1 (low). 'प्रदेश तथ्यांक' (provincial statistics) is largely built from 'स्थानीय तथ्यांक' (local statistics) of units within the province; the qualifiers otherwise separate them."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch6.6"
+span = [0, 14]
+text = "प्रदेश तथ्यांक"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–exclusive:low"
++++
+
+rule e075_overlaps
+  then overlaps(item(6, 6), item(8, 6), low)

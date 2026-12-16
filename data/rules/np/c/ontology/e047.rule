@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e047"
+title = "Matter ontology edge e047: sch5.16#1 overlaps sch8.9#1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.16#1 -> sch8.9#1 (medium). 'स्वास्थ्य नीति', 'मापदण्ड, गुणस्तर र अनुगमन' (policy, standards, quality, monitoring) vs local 'आधारभूत स्वास्थ्य': policy vs delivery."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.16"
+span = [0, 153]
+text = "स्वास्थ्य नीति, स्वास्थ्य सेवा, स्वास्थ्य मापदण्ड, गुणस्तर र अनुगमन, राष्ट्रिय वा विशिष्ट सेवा प्रदायक अस्पताल, परम्परागत उपचार सेवा, सरुवा रोग नियन्त्रण"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–exclusive:medium"
++++
+
+rule e047_overlaps
+  then overlaps(item(5, 16), item(8, 9), medium)

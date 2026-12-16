@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e102"
+title = "Matter ontology edge e102: sch5.9#9 overlaps sch9.6#5"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.9#9 -> sch9.6#5 (high). 'पर्यटन दस्तुर' (sch5.9) vs 'पर्यटन शुल्क' (sch9.6)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.9"
+span = [0, 159]
+text = "भन्सार, अन्तःशुल्क, मूल्य अभिवृद्धि कर, संस्थागत आयकर, व्यक्तिगत आयकर, पारिश्रमिक कर, राहदानी शुल्क, भिसा शुल्क, पर्यटन दस्तुर, सेवा शुल्क दस्तुर, दण्ड जरिबाना"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:high"
++++
+
+rule e102_overlaps
+  then overlaps(item(5, 9), item(9, 6), high)

@@ -1,0 +1,72 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.lgoa.s11.2.a"
+title = "LGOA s11.2.a: functions and the schedule items they name"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+notes = "Leaves, the schedule items both readers name, and the leaves both readers found uncovered (signoffs.toml C2 and matters:lgoa_uncovered)."
+
+[source]
+corpus = "np"
+document = "local-government-operation-act-2074"
+version = "2025-04-01"
+clause = "s11.2.a"
+span = [0, 10]
+text = "नगर प्रहरी"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml C2:s11.2.a"
++++
+
+rule s11_2_a_names_sch8_1
+  then names(s11_2_a, item(8, 1))
+
+rule s11_2_a_1_function
+  then function(s11_2_a_1, s11_2_a)
+
+rule s11_2_a_2_a_function
+  then function(s11_2_a_2_a, s11_2_a)
+
+rule s11_2_a_2_b_function
+  then function(s11_2_a_2_b, s11_2_a)
+
+rule s11_2_a_2_c_function
+  then function(s11_2_a_2_c, s11_2_a)
+
+rule s11_2_a_2_d_function
+  then function(s11_2_a_2_d, s11_2_a)
+
+rule s11_2_a_2_e_function
+  then function(s11_2_a_2_e, s11_2_a)
+
+rule s11_2_a_2_f_function
+  then function(s11_2_a_2_f, s11_2_a)
+
+rule s11_2_a_2_g_function
+  then function(s11_2_a_2_g, s11_2_a)
+
+rule s11_2_a_2_h_function
+  then function(s11_2_a_2_h, s11_2_a)
+
+rule s11_2_a_2_i_function
+  then function(s11_2_a_2_i, s11_2_a)
+
+rule s11_2_a_2_j_function
+  then function(s11_2_a_2_j, s11_2_a)
+
+rule s11_2_a_2_k_function
+  then function(s11_2_a_2_k, s11_2_a)
+
+rule s11_2_a_2_l_function
+  then function(s11_2_a_2_l, s11_2_a)

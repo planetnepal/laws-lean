@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e156"
+title = "Matter ontology edge e156: sch6.8#4 same sch9.12#3"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "same sch6.8#4 -> sch9.12#3 (high). Unqualified 'संग्रहालय' (museums) in provincial-exclusive sch6.8 and concurrent sch9.12."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch6.8"
+span = [0, 55]
+text = "प्रदेश विश्वविद्यालय, उच्च शिक्षा, पुस्तकालय, संग्रहालय"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e156_same
+  then same(item(6, 8), item(9, 12), high)

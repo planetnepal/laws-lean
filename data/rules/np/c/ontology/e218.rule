@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e218"
+title = "Matter ontology edge e218: sch7.13 overlaps sch9.7"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch7.13 -> sch9.7 (high). 'वातावरण संरक्षण, जैविक विविधता' (sch7.13) vs 'वातावरण, ... जैविक विविधता' (sch9.7)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch7.13"
+span = [0, 56]
+text = "प्रदेश सीमा नदी, जलमार्ग, वातावरण संरक्षण, जैविक विविधता"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e218_overlaps
+  then overlaps(item(7, 13), item(9, 7), high)

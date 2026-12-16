@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e200"
+title = "Matter ontology edge e200: sch8.16 overlaps sch7.11#1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch8.16 -> sch7.11#1 (medium). Management of elderly, disabled and incapacitated persons vs 'सामाजिक सुरक्षा' in sch7.11."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch8.16"
+span = [0, 60]
+text = "ज्येष्ठ नागरिक, अपांगता भएका व्यक्ति र अशक्तहरूको व्यवस्थापन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:medium"
++++
+
+rule e200_overlaps
+  then overlaps(item(8, 16), item(7, 11), medium)

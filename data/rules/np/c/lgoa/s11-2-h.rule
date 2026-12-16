@@ -1,0 +1,105 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.lgoa.s11.2.h"
+title = "LGOA s11.2.h: functions and the schedule items they name"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+notes = "Leaves, the schedule items both readers name, and the leaves both readers found uncovered (signoffs.toml C2 and matters:lgoa_uncovered)."
+
+[source]
+corpus = "np"
+document = "local-government-operation-act-2074"
+version = "2025-04-01"
+clause = "s11.2.h"
+span = [0, 24]
+text = "आधारभूत र माध्यर्मक जशिा"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml C2:s11.2.h"
++++
+
+rule s11_2_h_names_sch8_8
+  then names(s11_2_h, item(8, 8))
+
+rule s11_2_h_names_sch9_2
+  then names(s11_2_h, item(9, 2))
+
+rule s11_2_h_1_function
+  then function(s11_2_h_1, s11_2_h)
+
+rule s11_2_h_2_function
+  then function(s11_2_h_2, s11_2_h)
+
+rule s11_2_h_3_function
+  then function(s11_2_h_3, s11_2_h)
+
+rule s11_2_h_4_function
+  then function(s11_2_h_4, s11_2_h)
+
+rule s11_2_h_5_function
+  then function(s11_2_h_5, s11_2_h)
+
+rule s11_2_h_6_function
+  then function(s11_2_h_6, s11_2_h)
+
+rule s11_2_h_7_function
+  then function(s11_2_h_7, s11_2_h)
+
+rule s11_2_h_8_function
+  then function(s11_2_h_8, s11_2_h)
+
+rule s11_2_h_9_function
+  then function(s11_2_h_9, s11_2_h)
+
+rule s11_2_h_10_function
+  then function(s11_2_h_10, s11_2_h)
+
+rule s11_2_h_11_function
+  then function(s11_2_h_11, s11_2_h)
+
+rule s11_2_h_12_function
+  then function(s11_2_h_12, s11_2_h)
+
+rule s11_2_h_13_function
+  then function(s11_2_h_13, s11_2_h)
+
+rule s11_2_h_14_function
+  then function(s11_2_h_14, s11_2_h)
+
+rule s11_2_h_15_function
+  then function(s11_2_h_15, s11_2_h)
+
+rule s11_2_h_16_function
+  then function(s11_2_h_16, s11_2_h)
+
+rule s11_2_h_17_function
+  then function(s11_2_h_17, s11_2_h)
+
+rule s11_2_h_18_function
+  then function(s11_2_h_18, s11_2_h)
+
+rule s11_2_h_19_function
+  then function(s11_2_h_19, s11_2_h)
+
+rule s11_2_h_20_function
+  then function(s11_2_h_20, s11_2_h)
+
+rule s11_2_h_21_function
+  then function(s11_2_h_21, s11_2_h)
+
+rule s11_2_h_22_function
+  then function(s11_2_h_22, s11_2_h)
+
+rule s11_2_h_23_function
+  then function(s11_2_h_23, s11_2_h)

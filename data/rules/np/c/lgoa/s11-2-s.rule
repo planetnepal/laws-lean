@@ -1,0 +1,57 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.lgoa.s11.2.s"
+title = "LGOA s11.2.s: functions and the schedule items they name"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+notes = "Leaves, the schedule items both readers name, and the leaves both readers found uncovered (signoffs.toml C2 and matters:lgoa_uncovered)."
+
+[source]
+corpus = "np"
+document = "local-government-operation-act-2074"
+version = "2025-04-01"
+clause = "s11.2.s"
+span = [0, 46]
+text = "खानेपानी, साना जलववद्युत आयोजना, वैकजल्पक उजाि"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml C2:s11.2.s"
++++
+
+rule s11_2_s_names_sch8_19
+  then names(s11_2_s, item(8, 19))
+
+rule s11_2_s_names_sch9_5
+  then names(s11_2_s, item(9, 5))
+
+rule s11_2_s_1_function
+  then function(s11_2_s_1, s11_2_s)
+
+rule s11_2_s_2_function
+  then function(s11_2_s_2, s11_2_s)
+
+rule s11_2_s_3_function
+  then function(s11_2_s_3, s11_2_s)
+
+rule s11_2_s_4_function
+  then function(s11_2_s_4, s11_2_s)
+
+rule s11_2_s_5_function
+  then function(s11_2_s_5, s11_2_s)
+
+rule s11_2_s_6_function
+  then function(s11_2_s_6, s11_2_s)
+
+rule s11_2_s_7_function
+  then function(s11_2_s_7, s11_2_s)

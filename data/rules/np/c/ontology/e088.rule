@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e088"
+title = "Matter ontology edge e088: sch6.19#2 overlaps sch8.21#1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch6.19#2 -> sch8.21#1 (medium). 'प्रदेशभित्रको ... जल उपयोग' (water use within the province) vs 'जलाधारको संरक्षण' (watershed conservation)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch6.19"
+span = [0, 59]
+text = "प्रदेशभित्रको राष्ट्रिय वन, जल उपयोग तथा वातावरण व्यवस्थापन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–exclusive:medium"
++++
+
+rule e088_overlaps
+  then overlaps(item(6, 19), item(8, 21), medium)

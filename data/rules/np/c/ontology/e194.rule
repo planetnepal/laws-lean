@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e194"
+title = "Matter ontology edge e194: sch8.12#4 overlaps sch7.1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch8.12#4 -> sch7.1 (low). Local courts ('स्थानीय अदालत') apply procedure and evidence ('कार्यविधि र प्रमाण')."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch8.12"
+span = [0, 79]
+text = "गाउँ सभा, नगर सभा, जिल्ला सभा, स्थानीय अदालत, मेलमिलाप र मध्यस्थताको व्यवस्थापन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:low"
++++
+
+rule e194_overlaps
+  then overlaps(item(8, 12), item(7, 1), low)

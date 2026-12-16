@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e215"
+title = "Matter ontology edge e215: sch7.7#2 same sch9.1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "same sch7.7#2 -> sch9.1 (high). 'सहकारी' (cooperatives) in sch7.7 and sch9.1."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch7.7"
+span = [0, 41]
+text = "करार, सहकारी, साझेदारी र एजेन्सी सम्बन्धी"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e215_same
+  then same(item(7, 7), item(9, 1), high)

@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e141"
+title = "Matter ontology edge e141: sch5.18#4 overlaps sch9.3"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.18#4 -> sch9.3 (low). 'क्वारेन्टाइन' (quarantine) is a public-health measure; sch9.3 'स्वास्थ्य'."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.18"
+span = [0, 55]
+text = "अन्तर्राष्ट्रिय व्यापार, विनिमय, बन्दरगाह, क्वारेन्टाइन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:low"
++++
+
+rule e141_overlaps
+  then overlaps(item(5, 18), item(9, 3), low)

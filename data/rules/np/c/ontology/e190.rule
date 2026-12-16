@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e190"
+title = "Matter ontology edge e190: sch8.10#2 overlaps sch9.7#6"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch8.10#2 -> sch9.7#6 (high). 'वातावरण संरक्षण' vs 'वातावरण' (environment)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch8.10"
+span = [0, 56]
+text = "स्थानीय बजार व्यवस्थापन, वातावरण संरक्षण र जैविक विविधता"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:high"
++++
+
+rule e190_overlaps
+  then overlaps(item(8, 10), item(9, 7), high)

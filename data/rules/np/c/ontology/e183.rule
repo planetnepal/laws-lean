@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e183"
+title = "Matter ontology edge e183: sch8.7 overlaps sch7.10#1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch8.7 -> sch7.10#1 (low). Local development projects vs unqualified 'योजना' (planning)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch8.7"
+span = [0, 43]
+text = "स्थानीय स्तरका विकास आयोजना तथा परियोजनाहरू"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:low"
++++
+
+rule e183_overlaps
+  then overlaps(item(8, 7), item(7, 10), low)

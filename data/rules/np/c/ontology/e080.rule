@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e080"
+title = "Matter ontology edge e080: sch6.9 broader sch8.9#1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "broader sch6.9 -> sch8.9#1 (high). Unqualified provincial 'स्वास्थ्य सेवा' (health services) contains 'आधारभूत स्वास्थ्य' (basic health)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch6.9"
+span = [0, 14]
+text = "स्वास्थ्य सेवा"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e080_broader
+  then broader(item(6, 9), item(8, 9), high)

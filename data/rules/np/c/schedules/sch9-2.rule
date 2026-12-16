@@ -1,0 +1,38 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.sch9.2"
+title = "Schedule 9, item 2: Education, sports, newspapers"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch9.2"
+span = [0, 28]
+text = "शिक्षा, खेलकूद र पत्रपत्रिका"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:nodes"
++++
+
+rule sch9_2_federation
+  then listed(item(9, 2), federation)
+
+rule sch9_2_province
+  then listed(item(9, 2), province)
+
+rule sch9_2_local
+  then listed(item(9, 2), local)

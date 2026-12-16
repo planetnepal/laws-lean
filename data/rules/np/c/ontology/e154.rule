@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e154"
+title = "Matter ontology edge e154: sch9.2#1 broader sch6.8#2"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "broader sch9.2#1 -> sch6.8#2 (high). 'शिक्षा' (education) contains 'उच्च शिक्षा' (higher education)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch9.2"
+span = [0, 28]
+text = "शिक्षा, खेलकूद र पत्रपत्रिका"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e154_broader
+  then broader(item(9, 2), item(6, 8), high)

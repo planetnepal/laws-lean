@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e204"
+title = "Matter ontology edge e204: sch8.19#1 same sch7.18#2"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "same sch8.19#1 -> sch7.18#2 (high). Identical 'खानेपानी' (drinking water) in local-exclusive sch8.19 and federal-provincial concurrent sch7.18."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch8.19"
+span = [0, 47]
+text = "खानेपानी, साना जलविद्युत आयोजना, वैकल्पिक ऊर्जा"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e204_same
+  then same(item(8, 19), item(7, 18), high)

@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e132"
+title = "Matter ontology edge e132: sch5.30#2 overlaps sch7.5"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.30#2 -> sch7.5 (high). Family law ('पारिवारिक मामिला ... सम्बन्धी कानून': marriage, divorce, succession, adoption) is civil law ('देवानी कानून')."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.30"
+span = [0, 31]
+text = "फौजदारी, देवानी कानूनको निर्माण"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:high"
++++
+
+rule e132_overlaps
+  then overlaps(item(5, 30), item(7, 5), high)

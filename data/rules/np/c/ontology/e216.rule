@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e216"
+title = "Matter ontology edge e216: sch7.11#1 same sch9.10#1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "same sch7.11#1 -> sch9.10#1 (high). 'सामाजिक सुरक्षा' in sch7.11 and sch9.10."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch7.11"
+span = [0, 108]
+text = "सामाजिक सुरक्षा र रोजगारी, ट्रेड युनियन, औद्योगिक विवादको समाधान, श्रमिकका हक, अधिकार र विवाद सम्बन्धी कार्य"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e216_same
+  then same(item(7, 11), item(9, 10), high)

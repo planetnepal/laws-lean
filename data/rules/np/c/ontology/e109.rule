@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e109"
+title = "Matter ontology edge e109: sch5.15 overlaps sch9.2#1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.15 -> sch9.2#1 (high). Universities, academies and university standards are education ('शिक्षा')."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.15"
+span = [0, 111]
+text = "केन्द्रीय विश्वविद्यालय, केन्द्रीयस्तरका प्रज्ञा प्रतिष्ठान, विश्वविद्यालय मापदण्ड र नियमन, केन्द्रीय पुस्तकालय"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:high"
++++
+
+rule e109_overlaps
+  then overlaps(item(5, 15), item(9, 2), high)

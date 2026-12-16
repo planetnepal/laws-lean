@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e100"
+title = "Matter ontology edge e100: sch5.9#10 same sch9.6#1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "same sch5.9#10 -> sch9.6#1 (high). 'सेवा शुल्क दस्तुर' (federal exclusive) vs 'सेवा शुल्क, दस्तुर' (sch9.6, concurrent): same levies."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.9"
+span = [0, 159]
+text = "भन्सार, अन्तःशुल्क, मूल्य अभिवृद्धि कर, संस्थागत आयकर, व्यक्तिगत आयकर, पारिश्रमिक कर, राहदानी शुल्क, भिसा शुल्क, पर्यटन दस्तुर, सेवा शुल्क दस्तुर, दण्ड जरिबाना"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e100_same
+  then same(item(5, 9), item(9, 6), high)

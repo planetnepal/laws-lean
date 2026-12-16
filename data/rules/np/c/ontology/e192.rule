@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e192"
+title = "Matter ontology edge e192: sch8.11#4 overlaps sch9.5#3"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch8.11#4 -> sch9.5#3 (high). Unqualified 'सिंचाइ' (irrigation) vs 'सिंचाइ जस्ता सेवा' (irrigation services)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch8.11"
+span = [0, 42]
+text = "स्थानीय सडक, ग्रामीण सडक, कृषि सडक, सिंचाइ"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:high"
++++
+
+rule e192_overlaps
+  then overlaps(item(8, 11), item(9, 5), high)

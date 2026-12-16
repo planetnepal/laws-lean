@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e152"
+title = "Matter ontology edge e152: sch6.7#3 overlaps sch7.18#2"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch6.7#3 -> sch7.18#2 (high). 'खानेपानी सेवा' (drinking water services) vs 'खानेपानी' (drinking water)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch6.7"
+span = [0, 52]
+text = "प्रदेश स्तरको विद्युत, सिचाइ र खानेपानी सेवा, परिवहन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:high"
++++
+
+rule e152_overlaps
+  then overlaps(item(6, 7), item(7, 18), high)

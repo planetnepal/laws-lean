@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e119"
+title = "Matter ontology edge e119: sch9.8 broader sch5.26"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "broader sch9.8 -> sch5.26 (high). 'खानी तथा खनिज' (mines and minerals) contains 'खानी उत्खनन' (mine excavation)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch9.8"
+span = [0, 13]
+text = "खानी तथा खनिज"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:other:high"
++++
+
+rule e119_broader
+  then broader(item(9, 8), item(5, 26), high)

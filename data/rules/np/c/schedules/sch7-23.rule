@@ -1,0 +1,35 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.sch7.23"
+title = "Schedule 7, item 23: Inter-provincial forests, mountains, conservation areas and water use"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch7.23"
+span = [0, 69]
+text = "अन्तरप्रादेशिक रूपमा फैलिएको जंगल, हिमाल, वन संरक्षण क्षेत्र जल उपयोग"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:nodes"
++++
+
+rule sch7_23_federation
+  then listed(item(7, 23), federation)
+
+rule sch7_23_province
+  then listed(item(7, 23), province)

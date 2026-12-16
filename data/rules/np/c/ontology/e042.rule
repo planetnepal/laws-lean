@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e042"
+title = "Matter ontology edge e042: sch5.11#1 overlaps sch8.21#1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.11#1 -> sch8.21#1 (medium). 'जलस्रोतको संरक्षण ... नीति र मापदण्ड' (water resource conservation policy and standards) vs 'जलाधारको संरक्षण' (watershed conservation): policy vs implementation."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.11"
+span = [0, 59]
+text = "जलस्रोतको संरक्षण र बहुआयामिक उपयोग सम्बन्धी नीति र मापदण्ड"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–exclusive:medium"
++++
+
+rule e042_overlaps
+  then overlaps(item(5, 11), item(8, 21), medium)

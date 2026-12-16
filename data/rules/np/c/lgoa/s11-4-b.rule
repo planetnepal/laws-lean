@@ -1,0 +1,84 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.lgoa.s11.4.b"
+title = "LGOA s11.4.b: functions and the schedule items they name"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "competence"
+notes = "Leaves, the schedule items both readers name, and the leaves both readers found uncovered (signoffs.toml C2 and matters:lgoa_uncovered)."
+
+[source]
+corpus = "np"
+document = "local-government-operation-act-2074"
+version = "2025-04-01"
+clause = "s11.4.b"
+span = [0, 9]
+text = "स्वास्थ्य"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml C2:s11.4.b"
++++
+
+rule s11_4_b_names_sch9_3
+  then names(s11_4_b, item(9, 3))
+
+rule s11_4_b_1_function
+  then function(s11_4_b_1, s11_4_b)
+
+rule s11_4_b_2_function
+  then function(s11_4_b_2, s11_4_b)
+
+rule s11_4_b_3_function
+  then function(s11_4_b_3, s11_4_b)
+
+rule s11_4_b_4_function
+  then function(s11_4_b_4, s11_4_b)
+
+rule s11_4_b_5_function
+  then function(s11_4_b_5, s11_4_b)
+
+rule s11_4_b_6_function
+  then function(s11_4_b_6, s11_4_b)
+
+rule s11_4_b_7_function
+  then function(s11_4_b_7, s11_4_b)
+
+rule s11_4_b_8_function
+  then function(s11_4_b_8, s11_4_b)
+
+rule s11_4_b_9_function
+  then function(s11_4_b_9, s11_4_b)
+
+rule s11_4_b_10_function
+  then function(s11_4_b_10, s11_4_b)
+
+rule s11_4_b_11_function
+  then function(s11_4_b_11, s11_4_b)
+
+rule s11_4_b_12_function
+  then function(s11_4_b_12, s11_4_b)
+
+rule s11_4_b_13_function
+  then function(s11_4_b_13, s11_4_b)
+
+rule s11_4_b_14_function
+  then function(s11_4_b_14, s11_4_b)
+
+rule s11_4_b_15_function
+  then function(s11_4_b_15, s11_4_b)
+
+rule s11_4_b_16_function
+  then function(s11_4_b_16, s11_4_b)
+
+rule s11_4_b_17_function
+  then function(s11_4_b_17, s11_4_b)

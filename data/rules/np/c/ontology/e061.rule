@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e061"
+title = "Matter ontology edge e061: sch5.20#1 overlaps sch8.11"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.20#1 -> sch8.11 (low). 'राष्ट्रिय यातायात नीति' (national transport policy) vs 'स्थानीय सडक, ग्रामीण सडक, कृषि सडक' (local roads). Policy vs road networks."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.20"
+span = [0, 63]
+text = "राष्ट्रिय यातायात नीति, रेल तथा राष्ट्रिय लोकमार्गको व्यवस्थापन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–exclusive:low"
++++
+
+rule e061_overlaps
+  then overlaps(item(5, 20), item(8, 11), low)

@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e026"
+title = "Matter ontology edge e026: sch5.20#2 overlaps sch6.20#7"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.20#2 -> sch6.20#7 (medium). 'रेल ... को व्यवस्थापन' (railway management) is a transport mode; provincial 'यातायात' is unqualified."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.20"
+span = [0, 63]
+text = "राष्ट्रिय यातायात नीति, रेल तथा राष्ट्रिय लोकमार्गको व्यवस्थापन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–exclusive:medium"
++++
+
+rule e026_overlaps
+  then overlaps(item(5, 20), item(6, 20), medium)

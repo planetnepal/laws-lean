@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e179"
+title = "Matter ontology edge e179: sch8.4#4 overlaps sch9.15"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch8.4#4 -> sch9.15 (low). 'सवारी साधन कर' (vehicle tax) vs 'सवारी साधन अनुमति' (vehicle permits)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch8.4"
+span = [0, 195]
+text = "स्थानीय कर (सम्पत्ति कर, घर बहाल कर, घर जग्गा रजिष्ट्रेशन शुल्क, सवारी साधन कर), सेवा शुल्क दस्तुर, पर्यटन शुल्क, विज्ञापन कर, व्यवसाय कर, भूमिकर (मालपोत), दण्ड जरिवाना, मनोरञ्जन कर, मालपोत संकलन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:low"
++++
+
+rule e179_overlaps
+  then overlaps(item(8, 4), item(9, 15), low)

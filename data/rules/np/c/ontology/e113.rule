@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e113"
+title = "Matter ontology edge e113: sch5.16#1 overlaps sch7.9#1"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.16#1 -> sch7.9#1 (low). Health policy and standards vs 'औषधि' (drugs)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.16"
+span = [0, 153]
+text = "स्वास्थ्य नीति, स्वास्थ्य सेवा, स्वास्थ्य मापदण्ड, गुणस्तर र अनुगमन, राष्ट्रिय वा विशिष्ट सेवा प्रदायक अस्पताल, परम्परागत उपचार सेवा, सरुवा रोग नियन्त्रण"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:low"
++++
+
+rule e113_overlaps
+  then overlaps(item(5, 16), item(7, 9), low)

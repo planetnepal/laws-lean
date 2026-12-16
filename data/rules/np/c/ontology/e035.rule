@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e035"
+title = "Matter ontology edge e035: sch5.7#5 overlaps sch6.19#2"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.7#5 -> sch6.19#2 (low). 'अन्तर्राष्ट्रिय सीमा नदी' (international boundary rivers) flow through provinces; 'प्रदेशभित्रको ... जल उपयोग' (water use within the province) can reach their water."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.7"
+span = [0, 118]
+text = "अन्तर्राष्ट्रिय सन्धि वा सम्झौता, सुपुर्दगी, पारस्परिक कानूनी सहायता र अन्तर्राष्ट्रिय सीमा, अन्तर्राष्ट्रिय सीमा नदी,"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–exclusive:low"
++++
+
+rule e035_overlaps
+  then overlaps(item(5, 7), item(6, 19), low)

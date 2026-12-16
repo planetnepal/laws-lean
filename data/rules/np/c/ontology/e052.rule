@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e052"
+title = "Matter ontology edge e052: sch5.26 overlaps sch8.21#3"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.26 -> sch8.21#3 (medium). 'खानी उत्खनन' (mine excavation) vs 'खानी ... को संरक्षण' (conservation of mines): conservation limits excavation of the same mines."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.26"
+span = [0, 11]
+text = "खानी उत्खनन"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–exclusive:medium"
++++
+
+rule e052_overlaps
+  then overlaps(item(5, 26), item(8, 21), medium)

@@ -1,0 +1,33 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e103"
+title = "Matter ontology edge e103: sch5.11 overlaps sch7.23#4"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+notes = "overlaps sch5.11 -> sch7.23#4 (high). Water resource policy ('जलस्रोत ... नीति र मापदण्ड') vs 'अन्तरप्रादेशिक रूपमा फैलिएको ... जल उपयोग' (inter-provincial water use)."
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.11"
+span = [0, 59]
+text = "जलस्रोतको संरक्षण र बहुआयामिक उपयोग सम्बन्धी नीति र मापदण्ड"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml matters:exclusive–concurrent:high"
++++
+
+rule e103_overlaps
+  then overlaps(item(5, 11), item(7, 23), high)
