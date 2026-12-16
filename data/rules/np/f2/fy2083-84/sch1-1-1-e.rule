@@ -1,0 +1,38 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ita.fy2083-84.sch1.1.1.e"
+title = "Income Tax Act Schedule 1, sch1.1.1.e, FY 2083/84"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+
+[source]
+corpus = "np"
+document = "np-income-tax-act-2058"
+version = "2026-07-17"
+clause = "sch1.1.1.e"
+span = [0, 139]
+text = "चामलस लाि रुपैयााँभन्त्दा बढी करयोग्य आय भएमा बवढ भए जमि करयोग्य आयमा िण्ड (घ) बमोखजम लागेको करको दरमा थप दुई प्रमिशि ववन्त्दुले अमिररि कर।"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml F2:fy2083-84:sch1.1.1.e"
++++
+
+rule fy2083_84_individual_surcharge_above_tier1
+  then surcharge_above(fy2083_84, individual, tier1, 4000000)
+
+rule fy2083_84_individual_surcharge_rate_tier1_pct_of_rate
+  then surcharge_rate(fy2083_84, individual, tier1, pct_of_rate, 29)
+
+rule fy2083_84_individual_surcharge_rate_tier1_percentage_points
+  then surcharge_rate(fy2083_84, individual, tier1, percentage_points, 29)

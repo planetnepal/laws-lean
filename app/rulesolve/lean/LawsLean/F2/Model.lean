@@ -9,64 +9,9 @@
   the women's rebate (× 9/10) is exact as well because every such tax is a multiple of 10 milli-paisa.
   So no rounding happens anywhere: the Act states none (fy2082-83:formula, rounding = none stated).
 -/
-import LawsLean.Default
+import LawsLean.F2.Data
 
 namespace LawsLean.F2
-
-/-- One band table, as the Schedule states it: edges in paisa, marginal rates in milli-paisa per
-    paisa (10 = 1%), and the fixed amounts in paisa that clauses (b)–(d) state at their lower edge. -/
-structure Sched where
-  E : Int      -- upper edge of band (a)            [sch1.1.1.a / sch1.1.2.a]
-  B : Int      -- upper edge of band (b)            [sch1.1.1.b / sch1.1.2.b]
-  C : Int      -- upper edge of band (c)            [sch1.1.1.c / sch1.1.2.c]
-  D : Int      -- upper edge of band (d)            [sch1.1.1.d / sch1.1.2.d]
-  G : Int      -- second surcharge threshold        [sch1.1.1.e / sch1.1.2.e]
-  rA : Int     -- band (a) rate (milli per paisa)
-  rB : Int
-  rC : Int
-  rD : Int
-  fixB : Int   -- "Rs 5,000 on the first 5 lakh as per clause (a)"   (paisa)
-  fixC : Int   -- "Rs 25,000 on the first 7 lakh as per clause (b)"  (paisa)
-  fixD : Int   -- "Rs 85,000 on the first 10 lakh as per clause (c)" (paisa)
-  aPart : Int  -- the part of fixB/fixC/fixD that is "as per clause (a)" (paisa): Rs 5,000 / 6,000
-  tier2 : Bool -- clause (e) has a second tier above G (FY 2082/83); FY 2083/84 has one tier only
-  e1Pct : Int  -- (e) tier-1 marginal rate under F2-surcharge = pct-of-rate        (milli per paisa)
-  e1Pp : Int   -- (e) tier-1 marginal rate under F2-surcharge = percentage-points
-  e2Pct : Int  -- (e) tier-2 marginal rate, pct-of-rate
-  e2Pp : Int   -- (e) tier-2 marginal rate, percentage-points
-  fy : String  -- clause-ID prefix of the year ("fy2082-83" / "fy2083-84")
-  deriving Repr, DecidableEq
-
-/-- the income year a computation is for -/
-inductive FY | fy2082_83 | fy2083_84
-  deriving Repr, DecidableEq, Inhabited
-
-/-- fy2082-83:sch1.1.1 (a)–(e): individual schedule -/
-def indiv : Sched :=
-  { E := 50000000, B := 70000000, C := 100000000, D := 200000000, G := 500000000
-    rA := 10, rB := 100, rC := 200, rD := 300
-    fixB := 500000, fixC := 2500000, fixD := 8500000, aPart := 500000
-    tier2 := true, e1Pct := 360, e1Pp := 500, e2Pct := 390, e2Pp := 600, fy := "fy2082-83" }
-
-/-- fy2082-83:sch1.1.2 (a)–(e): couple schedule (election under s.50) -/
-def couple : Sched :=
-  { E := 60000000, B := 80000000, C := 110000000, D := 200000000, G := 500000000
-    rA := 10, rB := 100, rC := 200, rD := 300
-    fixB := 600000, fixC := 2600000, fixD := 8600000, aPart := 600000
-    tier2 := true, e1Pct := 360, e1Pp := 500, e2Pct := 390, e2Pp := 600, fy := "fy2082-83" }
-
-/-- fy2083-84:sch1.1.1 (a)–(e): one table for individuals and couples (§1(2) deleted by Finance
-    Act 2083, fy2083-84:sch1.1.2).  (a) 1% to 10 lakh; (b) Rs 10,000 + 10% to 15 lakh;
-    (c) Rs 60,000 + 20% to 25 lakh; (d) Rs 2,60,000 + 27%, no upper limit; (e) above 40 lakh the
-    (d) rate plus 2 percentage points on the excess (express 'प्रतिशत विन्दु', so 29% under either
-    reading of the FY 2082/83 F2-surcharge dispute).  `D` is the 40-lakh threshold of (e): band
-    (d) continues above it at 27% and (e) adds 2 points on the excess, which is the same as a 29%
-    slice above D.  There is no second tier: `G := D` is unused (tier2 = false). -/
-def sched8384 : Sched :=
-  { E := 100000000, B := 150000000, C := 250000000, D := 400000000, G := 400000000
-    rA := 10, rB := 100, rC := 200, rD := 270
-    fixB := 1000000, fixC := 6000000, fixD := 26000000, aPart := 1000000
-    tier2 := false, e1Pct := 290, e1Pp := 290, e2Pct := 290, e2Pp := 290, fy := "fy2083-84" }
 
 /-- the table for a year and status (FY 2083/84: the same table for both) -/
 def Sched.forYear : FY → Bool → Sched

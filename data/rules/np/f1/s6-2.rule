@@ -1,0 +1,41 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.igfa.s6.2"
+title = "IGFA s6(2): federal divisible fund, 70% federation, 15% provinces, 15% local levels"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+
+[source]
+corpus = "np"
+document = "np-igfa-2074"
+version = "2019-03-03"
+clause = "s6.2"
+span = [0, 160]
+text = "उपदफा (१) बमोजजम सङ्घीय विभाज्य कोषमा जम्मा भएको रकममध्ये सत्तरी प्रमतशत नेपाल सरकारलाई, पन्र प्रमतशत प्रदेशलाई र पन्र प्रमतशत स्थानीय तहलाई बााँडफााँट गररनेछ ।"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml F1:s6.2"
++++
+
+rule s6_2_share_federation
+  then share(s6_2, federation, 70)
+
+rule s6_2_share_province
+  then share(s6_2, province, 15)
+
+rule s6_2_share_local
+  then share(s6_2, local, 15)
+
+rule s6_2_holder
+  then holder(s6_2, federation)

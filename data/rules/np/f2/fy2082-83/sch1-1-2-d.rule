@@ -1,0 +1,38 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ita.fy2082-83.sch1.1.2.d"
+title = "Income Tax Act Schedule 1, sch1.1.2.d, FY 2082/83"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+
+[source]
+corpus = "np"
+document = "np-income-tax-act-2058"
+version = "2025-07-17"
+clause = "sch1.1.2.d"
+span = [0, 179]
+text = "एघार लाख रुपैयााँभन्दा बढी तर बीस लाख रुपैयााँसम्म करयोग्य आय भएमा खण्ड (ग) बमोशजम एघार लाख रुपैयााँसम्म छयासी हजार रुपैयााँ र एघार लाख रुपैयााँभन्दा बढी करयोग्य आयमा तीस प्रमतित,"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml F2:fy2082-83:sch1.1.2.d"
++++
+
+rule fy2082_83_couple_band_to_d
+  then band_to(fy2082_83, couple, d, 2000000)
+
+rule fy2082_83_couple_rate_d
+  then rate(fy2082_83, couple, d, 30)
+
+rule fy2082_83_couple_fixed_d
+  then fixed(fy2082_83, couple, d, 86000)

@@ -10,39 +10,9 @@
     * largest-remainder and holder-keeps (the two test-case conventions) as functions;
     * floor-all (used only by seeded fault F1-fault-3).
 -/
-import LawsLean.Default
+import LawsLean.F1.Data
 
 namespace LawsLean.F1
-
-/-- Dispute F1-round (pending) -/
-inductive Round | actSilent | largestRemainder | holderKeeps | floorAll
-  deriving Repr, DecidableEq, Inhabited
-
-/-- Dispute F1-dcc (pending) -/
-inductive Dcc | notRecipient | coRecipient
-  deriving Repr, DecidableEq, Inhabited
-
-/-- A division of a pool among recipients, as the Act states it: recipient names in tie-break
-    order (federation, then province, then local), numerators over `den`, and the holder of the
-    money (who keeps the remainder under holder-keeps). -/
-structure Split where
-  names : List String
-  num : List Int
-  den : Int
-  holder : Nat
-  deriving Repr
-
-/-- IGFA s5(2): collecting municipality deposits 60% locally, 40% to the province (monthly).
-    Holder: the collecting municipality (index 1). -/
-def s5_2 : Split := { names := ["province", "local"], num := [40, 60], den := 100, holder := 1 }
-/-- IGFA s6(2): federal divisible fund, 70% GoN, 15% provinces, 15% local levels. Holder: GoN. -/
-def s6_2 : Split := { names := ["federation", "province", "local"], num := [70, 15, 15], den := 100, holder := 0 }
-/-- IGFA s6A(2): provincial divisible fund (vehicle tax), 60% province, 40% local levels.
-    Holder: the province. -/
-def s6a_2 : Split := { names := ["province", "local"], num := [60, 40], den := 100, holder := 0 }
-/-- IGFA s7(2) with Schedule 4 rows 1–5 (all 50/25/25 as consolidated; explanation 2 lets a
-    Gazette notice change them, so they are parameters). Holder: GoN. -/
-def s7_2 : Split := { names := ["federation", "province", "local"], num := [50, 25, 25], den := 100, holder := 0 }
 
 /-- floor of each exact share pool × n / d (pool ≥ 0, d > 0) -/
 def floors (pool : Int) (num : List Int) (den : Int) : List Int := num.map fun n => pool * n / den

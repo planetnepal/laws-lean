@@ -1,0 +1,38 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.igfa.s6a.2"
+title = "IGFA s6A(2): provincial divisible fund (vehicle tax), 60% province, 40% local levels"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+
+[source]
+corpus = "np"
+document = "np-igfa-2074"
+version = "2019-03-03"
+clause = "s6a.2"
+span = [0, 140]
+text = "उपदफा (१) बमोजजम प्रदेश विभाज्य कोषामा जम्मा भएको रकममध्ये साठ्ठी प्रमतशत प्रदेश सरकारलाई र र्ालीस प्रमतशत स्थानीय तहलाई बााँडफााँट गररनेछ ।"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml F1:s6a.2"
++++
+
+rule s6a_2_share_province
+  then share(s6a_2, province, 60)
+
+rule s6a_2_share_local
+  then share(s6a_2, local, 40)
+
+rule s6a_2_holder
+  then holder(s6a_2, province)

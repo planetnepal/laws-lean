@@ -1,0 +1,41 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.igfa.s7.2"
+title = "IGFA s7(2) with Schedule 4 rows 1-5: royalties, 50% federation, 25% province, 25% local"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+
+[source]
+corpus = "np"
+document = "np-igfa-2074"
+version = "2019-03-03"
+clause = "s7.2"
+span = [0, 104]
+text = "उपदफा (१) बमोजजमको कोषमा रहेको रोयल्टीको बााँडफााँट नेपाल सरकारले अनुसूर्ी -४ बमोजजम िावषिक रूपमा गनेछ ।"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml F1:s7.2"
++++
+
+rule s7_2_share_federation
+  then share(s7_2, federation, 50)
+
+rule s7_2_share_province
+  then share(s7_2, province, 25)
+
+rule s7_2_share_local
+  then share(s7_2, local, 25)
+
+rule s7_2_holder
+  then holder(s7_2, federation)

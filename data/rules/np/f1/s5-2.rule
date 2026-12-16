@@ -1,0 +1,38 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.igfa.s5.2"
+title = "IGFA s5(2): the collecting municipality deposits 60% locally and 40% to the province"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+
+[source]
+corpus = "np"
+document = "np-igfa-2074"
+version = "2019-03-03"
+clause = "s5.2"
+span = [0, 212]
+text = "उपदफा (१) को खण्ड (ख), (ग) र (घ) बमोजजमको करबाट उठेको रकममध्ये साठ्ठी प्रमतशत रकम गाउाँपामलका िा नगरपामलकाले स्थानीय सजञ् र्त कोषमा जम्मा गरी र्ालीस प्रमतशत रकम मामसक रुपमा प्रदेश सजञ् र्त कोषमा जम्मा गनुि पनेछ ।"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml F1:s5.2"
++++
+
+rule s5_2_share_province
+  then share(s5_2, province, 40)
+
+rule s5_2_share_local
+  then share(s5_2, local, 60)
+
+rule s5_2_holder
+  then holder(s5_2, local)

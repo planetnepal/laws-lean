@@ -40,7 +40,9 @@ def test_every_signed_case(built):
     assert wrong == []
 
 
-def test_generated_data_is_current():
-    """LawsLean/C/Data.lean is exactly what lean_gen makes from data/rules/np/c/."""
+@pytest.mark.parametrize("slice_", ["C", "F1", "F2"])
+def test_generated_data_is_current(slice_):
+    """LawsLean/<slice>/Data.lean is exactly what lean_gen makes from data/rules/np/<slice>/."""
     from app.rulesolve import lean_gen
-    assert lean_gen.DATA_C.read_text(encoding="utf-8") == lean_gen.generate_c()
+    gen, path = lean_gen.TARGETS[slice_]
+    assert path.read_text(encoding="utf-8") == gen()

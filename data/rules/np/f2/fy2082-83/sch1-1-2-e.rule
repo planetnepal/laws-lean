@@ -1,0 +1,47 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ita.fy2082-83.sch1.1.2.e"
+title = "Income Tax Act Schedule 1, sch1.1.2.e, FY 2082/83"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+
+[source]
+corpus = "np"
+document = "np-income-tax-act-2058"
+version = "2025-07-17"
+clause = "sch1.1.2.e"
+span = [0, 239]
+text = "बीस लाख रुपैयााँभन्दा बढी पचास लाख रुपैयााँसम्म करयोग्य आय भएमा खण्ड (घ) बमोशजम लागेको करको दरमा थप बीस प्रमतित र पचास लाख रुपैयााँभन्दा बढी करयोग्य आय भएमा बढी भए जमत करयोग्य आयको खण्ड (घ) बमोशजम लागेको करको दरमा थप तीस प्रमतित अमतररि कर।"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml F2:fy2082-83:sch1.1.2.e"
++++
+
+rule fy2082_83_couple_surcharge_above_tier1
+  then surcharge_above(fy2082_83, couple, tier1, 2000000)
+
+rule fy2082_83_couple_surcharge_rate_tier1_pct_of_rate
+  then surcharge_rate(fy2082_83, couple, tier1, pct_of_rate, 36)
+
+rule fy2082_83_couple_surcharge_rate_tier1_percentage_points
+  then surcharge_rate(fy2082_83, couple, tier1, percentage_points, 50)
+
+rule fy2082_83_couple_surcharge_above_tier2
+  then surcharge_above(fy2082_83, couple, tier2, 5000000)
+
+rule fy2082_83_couple_surcharge_rate_tier2_pct_of_rate
+  then surcharge_rate(fy2082_83, couple, tier2, pct_of_rate, 39)
+
+rule fy2082_83_couple_surcharge_rate_tier2_percentage_points
+  then surcharge_rate(fy2082_83, couple, tier2, percentage_points, 60)
