@@ -1,4 +1,4 @@
-# Seeded faults for the method pilot (protocol section 6). DRAFT until signed off.
+# Seeded faults for the method pilot (protocol section 6). Signed off with the cases on 2026-12-16.
 # Each fault is an edit to the source text. Every arm re-encodes the edited text, so the
 # translation step is tested too. `find` and `replace` are given in English for readability; the
 # Nepali of the clause is changed to match when the faulty packet is built.

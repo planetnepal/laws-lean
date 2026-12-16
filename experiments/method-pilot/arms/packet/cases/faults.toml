@@ -1,0 +1,72 @@
+# Seeded faults (protocol section 6). Apply each only after your FY 2082/83 encoding is frozen;
+# see BRIEF.md, phase 2. Each is an edit to the source text: re-encode the edited text.
+
+[[fault]]
+id = "C-fault-1"
+slice = "C"
+clause = "sch5.22"
+edit = "Move Schedule 5 item 22 (citizenship, passport, visa, immigration) into Schedule 6."
+
+[[fault]]
+id = "C-fault-2"
+slice = "C"
+clause = "art58"
+edit = "Delete Article 58, and Schedule 5 item 35, which states the same rule."
+
+[[fault]]
+id = "C-fault-3"
+slice = "C"
+clause = "art57.6"
+edit = "Delete Article 57(6) and 57(7)."
+
+[[fault]]
+id = "C-fault-4"
+slice = "C"
+clause = "sch5.25"
+edit = "Add to the matter ontology an `overlaps` edge between sch5.25 (measurement) and sch6.21 (management of trusts)."
+
+[[fault]]
+id = "F1-fault-1"
+slice = "F1"
+clause = "s6.2"
+find = "fifteen percent to the local level"
+replace = "sixteen percent to the local level"
+
+[[fault]]
+id = "F1-fault-2"
+slice = "F1"
+clause = "s6a"
+edit = "Delete section 6A."
+
+[[fault]]
+id = "F1-fault-3"
+slice = "F1"
+clause = "s6.2"
+edit = "Round every share down and assign the leftover paisa to nobody. This edits the rounding convention in the reference interpretation, not the Act, which is silent."
+
+[[fault]]
+id = "F2-fault-1"
+slice = "F2"
+clause = "fy2082-83:sch1.1.1.a"
+find = "up to five lakh rupees"
+replace = "up to fifty lakh rupees"
+
+[[fault]]
+id = "F2-fault-2"
+slice = "F2"
+clause = "fy2082-83:sch1.1.1.b"
+find = "ten percent"
+replace = "one percent"
+
+[[fault]]
+id = "F2-fault-3"
+slice = "F2"
+clause = "fy2082-83:sch1.1.1.c"
+find = "Rs 25,000 on the first seven lakh"
+replace = "Rs 35,000 on the first seven lakh"
+
+[[fault]]
+id = "F2-fault-4"
+slice = "F2"
+clause = "fy2082-83:sch1.1.1.a.proviso1"
+edit = "Delete the proviso, so that exempt taxpayers also pay the 1%."

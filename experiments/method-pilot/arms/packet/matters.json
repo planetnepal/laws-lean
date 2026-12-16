@@ -1,0 +1,5990 @@
+{
+ "version": "draft-1",
+ "atom_index_base": 1,
+ "nodes": [
+  {
+   "id": "sch5.1",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.1",
+     "sch5.1.a",
+     "sch5.1.b"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 rows 2-4"
+   },
+   "label_en": "Defence and army (incl. national unity, territorial integrity, national security)",
+   "atoms": [
+    "defence",
+    "army",
+    "protection of national unity",
+    "protection of territorial integrity",
+    "national security"
+   ],
+   "qualifiers": [
+    "national"
+   ],
+   "is_residual": false,
+   "note": "Sub-items sch5.1.a (राष्ट्रिय एकता र भौगोलिक अखण्डताको संरक्षण) and sch5.1.b (राष्ट्रिय सुरक्षा सम्बन्धी) folded in."
+  },
+  {
+   "id": "sch5.2",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.2"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 5"
+   },
+   "label_en": "War and defence",
+   "atoms": [
+    "war",
+    "defence (pratiraksha)"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.3",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.3"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 6"
+   },
+   "label_en": "Arms and ammunition factories and production",
+   "atoms": [
+    "arms and ammunition factories",
+    "arms and ammunition production"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.4",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.4"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 7"
+   },
+   "label_en": "Central police, armed police, national intelligence, peace and security",
+   "atoms": [
+    "central police",
+    "Armed Police Force",
+    "national intelligence",
+    "national investigation",
+    "peace and security (shanti suraksha)"
+   ],
+   "qualifiers": [
+    "central",
+    "national"
+   ],
+   "is_residual": false,
+   "note": "शान्ति सुरक्षा stands unqualified at the end of the item."
+  },
+  {
+   "id": "sch5.5",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.5"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 8"
+   },
+   "label_en": "Central planning, central bank, fiscal and monetary policy, currency, banking, foreign grants, aid and loans",
+   "atoms": [
+    "central planning",
+    "central bank",
+    "financial (fiscal) policy",
+    "currency",
+    "banking",
+    "monetary policy",
+    "foreign grants",
+    "foreign aid",
+    "foreign loans"
+   ],
+   "qualifiers": [
+    "central",
+    "policy",
+    "foreign"
+   ],
+   "is_residual": false,
+   "note": "मुद्रा र बैंकिङ्ग is 'currency and banking'; the Law Commission English renders 'monetary and banking'."
+  },
+  {
+   "id": "sch5.6",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.6"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 9"
+   },
+   "label_en": "Foreign and diplomatic affairs, international relations, UN",
+   "atoms": [
+    "foreign affairs",
+    "diplomatic affairs",
+    "international relations",
+    "United Nations matters"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.7",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.7"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 10"
+   },
+   "label_en": "International treaties, extradition, mutual legal assistance, international borders and boundary rivers",
+   "atoms": [
+    "international treaties or agreements",
+    "extradition",
+    "mutual legal assistance",
+    "international border",
+    "international boundary rivers"
+   ],
+   "qualifiers": [
+    "international"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.8",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.8"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 11"
+   },
+   "label_en": "Telecommunications, radio frequency allocation, radio, television, post",
+   "atoms": [
+    "telecommunications",
+    "radio frequency allocation",
+    "radio",
+    "television",
+    "postal service"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.9",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.9"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 12"
+   },
+   "label_en": "Federal taxes and fees (customs, excise, VAT, income taxes, passport/visa/tourism fees, service fees, penalties)",
+   "atoms": [
+    "customs",
+    "excise duty",
+    "value added tax",
+    "corporate income tax",
+    "individual income tax",
+    "remuneration tax",
+    "passport fee",
+    "visa fee",
+    "tourism fee (paryatan dastur)",
+    "service charge and fee",
+    "penalty and fine"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.10",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.10"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 13"
+   },
+   "label_en": "Federal civil service, judicial service, other government services",
+   "atoms": [
+    "federal civil service",
+    "judicial service",
+    "other government services"
+   ],
+   "qualifiers": [
+    "federal"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.11",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.11"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 14"
+   },
+   "label_en": "Policy and standards on conservation and multi-purpose use of water resources",
+   "atoms": [
+    "policy and standards on conservation of water resources",
+    "policy and standards on multi-purpose use of water resources"
+   ],
+   "qualifiers": [
+    "policy",
+    "standards"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.12",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.12"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 15"
+   },
+   "label_en": "Cross-border and inter-provincial electricity transmission lines",
+   "atoms": [
+    "cross-border electricity transmission lines",
+    "inter-provincial electricity transmission lines"
+   ],
+   "qualifiers": [
+    "cross-border",
+    "inter-provincial"
+   ],
+   "is_residual": false,
+   "note": "अन्तरदेशीय means cross-border (between countries); the Law Commission English says 'Inland'."
+  },
+  {
+   "id": "sch5.13",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.13"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 16"
+   },
+   "label_en": "Central statistics (national and international standards and quality)",
+   "atoms": [
+    "central statistics (national and international standards and quality)"
+   ],
+   "qualifiers": [
+    "central",
+    "standards"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.14",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.14"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 17"
+   },
+   "label_en": "Central-level large electricity, irrigation and other projects",
+   "atoms": [
+    "central-level large electricity projects",
+    "central-level large irrigation projects",
+    "other central-level large projects"
+   ],
+   "qualifiers": [
+    "central-level",
+    "large"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.15",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.15"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 18"
+   },
+   "label_en": "Central universities and academies, university standards and regulation, central library",
+   "atoms": [
+    "central universities",
+    "central-level academies",
+    "university standards",
+    "university regulation",
+    "central library"
+   ],
+   "qualifiers": [
+    "central",
+    "standards",
+    "regulation"
+   ],
+   "is_residual": false,
+   "note": "विश्वविद्यालय मापदण्ड र नियमन is not qualified by केन्द्रीय."
+  },
+  {
+   "id": "sch5.16",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.16"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 19"
+   },
+   "label_en": "Health policy, services, standards, national hospitals, traditional treatment, communicable disease control",
+   "atoms": [
+    "health policy",
+    "health services",
+    "health standards",
+    "health quality",
+    "health monitoring",
+    "national or specialised service-provider hospitals",
+    "traditional treatment services",
+    "communicable disease control"
+   ],
+   "qualifiers": [
+    "policy",
+    "standards",
+    "national"
+   ],
+   "is_residual": false,
+   "note": "स्वास्थ्य सेवा and परम्परागत उपचार सेवा are unqualified."
+  },
+  {
+   "id": "sch5.17",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.17"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 20"
+   },
+   "label_en": "Federal Parliament, Federal Executive, local-level affairs, special structures",
+   "atoms": [
+    "Federal Parliament",
+    "Federal Executive",
+    "local-level affairs",
+    "special structures"
+   ],
+   "qualifiers": [
+    "federal"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.18",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.18"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 21"
+   },
+   "label_en": "International trade, exchange, ports, quarantine",
+   "atoms": [
+    "international trade",
+    "exchange",
+    "ports",
+    "quarantine"
+   ],
+   "qualifiers": [
+    "international"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.19",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.19"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 22"
+   },
+   "label_en": "Civil aviation, international airports",
+   "atoms": [
+    "civil aviation",
+    "international airports"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.20",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.20"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 23"
+   },
+   "label_en": "National transport policy, railway and national highway management",
+   "atoms": [
+    "national transport policy",
+    "railway management",
+    "national highway management"
+   ],
+   "qualifiers": [
+    "national",
+    "policy"
+   ],
+   "is_residual": false,
+   "note": "रेल is not qualified by राष्ट्रिय in the Nepali; 'management of railways' covers all railways."
+  },
+  {
+   "id": "sch5.21",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.21"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 24"
+   },
+   "label_en": "Law on Supreme, High and District Courts and administration of justice",
+   "atoms": [
+    "law on the Supreme Court",
+    "law on High Courts",
+    "law on District Courts",
+    "law on administration of justice"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.22",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.22"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 25"
+   },
+   "label_en": "Citizenship, passports, visas, immigration",
+   "atoms": [
+    "citizenship",
+    "passports",
+    "visas",
+    "immigration"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.23",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.23"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 26"
+   },
+   "label_en": "Atomic energy, atmosphere, outer space",
+   "atoms": [
+    "atomic energy",
+    "atmosphere (air space)",
+    "outer space"
+   ],
+   "qualifiers": [],
+   "is_residual": false,
+   "note": "अन्तरिक्ष is outer space; the Law Commission English says 'astronomy'."
+  },
+  {
+   "id": "sch5.24",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.24"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 27"
+   },
+   "label_en": "Intellectual property",
+   "atoms": [
+    "intellectual property (incl. patents, designs, trademarks and copyright)"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.25",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.25"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 28"
+   },
+   "label_en": "Weights and measures",
+   "atoms": [
+    "weights and measures"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.26",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.26"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 29"
+   },
+   "label_en": "Mine excavation",
+   "atoms": [
+    "mine excavation"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.27",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.27"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 30"
+   },
+   "label_en": "National/international environment management, national parks, wildlife reserves, wetlands, national forest policy, carbon services",
+   "atoms": [
+    "national and international environment management",
+    "national parks",
+    "wildlife reserves",
+    "wetland areas",
+    "national forest policy",
+    "carbon services"
+   ],
+   "qualifiers": [
+    "national",
+    "international",
+    "policy"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.28",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.28"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 31"
+   },
+   "label_en": "Insurance policy, securities, cooperative regulation",
+   "atoms": [
+    "insurance policy",
+    "securities",
+    "cooperative regulation"
+   ],
+   "qualifiers": [
+    "policy",
+    "regulation"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.29",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.29"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 32"
+   },
+   "label_en": "Land use, settlement development and tourism policy; environmental adaptation",
+   "atoms": [
+    "land use policy",
+    "settlement development policy",
+    "tourism policy",
+    "environmental adaptation"
+   ],
+   "qualifiers": [
+    "policy"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.30",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.30"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 33"
+   },
+   "label_en": "Making of criminal and civil law",
+   "atoms": [
+    "making of criminal law",
+    "making of civil law"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.31",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.31"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 34"
+   },
+   "label_en": "Security printing",
+   "atoms": [
+    "security printing"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.32",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.32"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 35"
+   },
+   "label_en": "Social security and poverty alleviation",
+   "atoms": [
+    "social security",
+    "poverty alleviation"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.33",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.33"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 36"
+   },
+   "label_en": "Constitutional bodies, commissions of national importance",
+   "atoms": [
+    "constitutional bodies",
+    "commissions of national importance"
+   ],
+   "qualifiers": [
+    "of national importance"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.34",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.34"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 37"
+   },
+   "label_en": "Archaeological sites and ancient monuments",
+   "atoms": [
+    "sites of archaeological importance",
+    "ancient monuments"
+   ],
+   "qualifiers": [
+    "of archaeological importance"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch5.35",
+   "schedule": "sch5",
+   "levels": [
+    "federation"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch5.35"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 4 row 38"
+   },
+   "label_en": "Residual: matters in no list, and matters not specified in the Constitution and federal law",
+   "atoms": [
+    "any matter not mentioned in the federal, provincial or local lists or the concurrent lists",
+    "any matter not specified in this Constitution and federal law"
+   ],
+   "qualifiers": [
+    "residual"
+   ],
+   "is_residual": true,
+   "note": "Joined by तथा; art58 joins its two limbs with वा and does not mention federal law. See notes.md."
+  },
+  {
+   "id": "sch6.1",
+   "schedule": "sch6",
+   "levels": [
+    "province"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch6.1"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 5 row 2"
+   },
+   "label_en": "Provincial police administration, peace and security",
+   "atoms": [
+    "provincial police administration",
+    "peace and security (shanti suraksha)"
+   ],
+   "qualifiers": [
+    "provincial"
+   ],
+   "is_residual": false,
+   "note": "Whether प्रदेश qualifies शान्ति सुरक्षा as well as प्रहरी प्रशासन is unclear."
+  },
+  {
+   "id": "sch6.2",
+   "schedule": "sch6",
+   "levels": [
+    "province"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch6.2"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 5 row 3"
+   },
+   "label_en": "Financial institutions under NRB policy, cooperative institutions, foreign grants and aid with the Centre's consent",
+   "atoms": [
+    "operation of financial institutions in line with Nepal Rastra Bank policy",
+    "cooperative institutions",
+    "foreign grants with the Centre's consent",
+    "foreign aid with the Centre's consent"
+   ],
+   "qualifiers": [
+    "in line with NRB policy",
+    "with the Centre's consent"
+   ],
+   "is_residual": false,
+   "note": "Law Commission English adds 'banks'; Nepali says वित्तीय संस्थाहरु only."
+  },
+  {
+   "id": "sch6.3",
+   "schedule": "sch6",
+   "levels": [
+    "province"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch6.3"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 5 row 4"
+   },
+   "label_en": "Operation of radio, FM, television",
+   "atoms": [
+    "radio operation",
+    "FM operation",
+    "television operation"
+   ],
+   "qualifiers": [
+    "operation"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch6.4",
+   "schedule": "sch6",
+   "levels": [
+    "province"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch6.4"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 5 row 5"
+   },
+   "label_en": "Provincial taxes and fees (registration fee, vehicle, entertainment, advertisement taxes, tourism, agricultural income tax, service fees, penalties)",
+   "atoms": [
+    "house and land registration fee",
+    "vehicle tax",
+    "entertainment tax",
+    "advertisement tax",
+    "tourism (as a tax head)",
+    "tax on agricultural income",
+    "service charge and fee",
+    "penalty and fine"
+   ],
+   "qualifiers": [],
+   "is_residual": false,
+   "note": "पर्यटन stands bare in the Nepali list of taxes; English 'tax on tourism'."
+  },
+  {
+   "id": "sch6.5",
+   "schedule": "sch6",
+   "levels": [
+    "province"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch6.5"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 5 row 6"
+   },
+   "label_en": "Provincial civil service and other government services",
+   "atoms": [
+    "provincial civil service",
+    "other government services"
+   ],
+   "qualifiers": [
+    "provincial"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch6.6",
+   "schedule": "sch6",
+   "levels": [
+    "province"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch6.6"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 5 row 7"
+   },
+   "label_en": "Provincial statistics",
+   "atoms": [
+    "provincial statistics"
+   ],
+   "qualifiers": [
+    "provincial"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch6.7",
+   "schedule": "sch6",
+   "levels": [
+    "province"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch6.7"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 5 row 8"
+   },
+   "label_en": "Province-level electricity, irrigation and drinking water services; transport",
+   "atoms": [
+    "province-level electricity services",
+    "province-level irrigation services",
+    "province-level drinking water services",
+    "transport (parivahan)"
+   ],
+   "qualifiers": [
+    "province-level"
+   ],
+   "is_residual": false,
+   "note": "परिवहन means transport/conveyance; the Law Commission English says 'navigation'."
+  },
+  {
+   "id": "sch6.8",
+   "schedule": "sch6",
+   "levels": [
+    "province"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch6.8"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 5 row 9"
+   },
+   "label_en": "Provincial universities, higher education, libraries, museums",
+   "atoms": [
+    "provincial universities",
+    "higher education",
+    "libraries",
+    "museums"
+   ],
+   "qualifiers": [
+    "provincial"
+   ],
+   "is_residual": false,
+   "note": "पुस्तकालय and संग्रहालय are unqualified."
+  },
+  {
+   "id": "sch6.9",
+   "schedule": "sch6",
+   "levels": [
+    "province"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch6.9"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 5 row 10"
+   },
+   "label_en": "Health services",
+   "atoms": [
+    "health services"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch6.10",
+   "schedule": "sch6",
+   "levels": [
+    "province"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch6.10"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 5 row 11"
+   },
+   "label_en": "Provincial Assembly and Council of Ministers",
+   "atoms": [
+    "Provincial Assembly",
+    "Provincial Council of Ministers"
+   ],
+   "qualifiers": [
+    "provincial"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch6.11",
+   "schedule": "sch6",
+   "levels": [
+    "province"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch6.11"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 5 row 12"
+   },
+   "label_en": "Intra-provincial trade",
+   "atoms": [
+    "intra-provincial trade"
+   ],
+   "qualifiers": [
+    "within the province"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch6.12",
+   "schedule": "sch6",
+   "levels": [
+    "province"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch6.12"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 5 row 13"
+   },
+   "label_en": "Provincial highways",
+   "atoms": [
+    "provincial highways"
+   ],
+   "qualifiers": [
+    "provincial"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch6.13",
+   "schedule": "sch6",
+   "levels": [
+    "province"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch6.13"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 5 row 14"
+   },
+   "label_en": "Provincial Bureau of Investigation",
+   "atoms": [
+    "Provincial Bureau of Investigation"
+   ],
+   "qualifiers": [
+    "provincial"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch6.14",
+   "schedule": "sch6",
+   "levels": [
+    "province"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch6.14"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 5 row 15"
+   },
+   "label_en": "Physical management and other necessary matters of provincial government offices",
+   "atoms": [
+    "physical management of provincial government offices",
+    "other necessary matters of provincial government offices"
+   ],
+   "qualifiers": [
+    "provincial"
+   ],
+   "is_residual": false,
+   "note": "'अन्य आवश्यक विषय' is tied to provincial offices; not treated as a residual clause."
+  },
+  {
+   "id": "sch6.15",
+   "schedule": "sch6",
+   "levels": [
+    "province"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch6.15"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 5 row 16"
+   },
+   "label_en": "Provincial Public Service Commission",
+   "atoms": [
+    "Provincial Public Service Commission"
+   ],
+   "qualifiers": [
+    "provincial"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch6.16",
+   "schedule": "sch6",
+   "levels": [
+    "province"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch6.16"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 5 row 17"
+   },
+   "label_en": "Land management, land records",
+   "atoms": [
+    "land management",
+    "land records"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch6.17",
+   "schedule": "sch6",
+   "levels": [
+    "province"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch6.17"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 5 row 18"
+   },
+   "label_en": "Mine exploration and management",
+   "atoms": [
+    "mine exploration",
+    "mine management"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch6.18",
+   "schedule": "sch6",
+   "levels": [
+    "province"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch6.18"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 5 row 19"
+   },
+   "label_en": "Protection and use of language, script, culture, fine arts, religion",
+   "atoms": [
+    "protection and use of language",
+    "protection and use of script",
+    "protection and use of culture",
+    "protection and use of fine arts",
+    "protection and use of religion"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch6.19",
+   "schedule": "sch6",
+   "levels": [
+    "province"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch6.19"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 5 row 20"
+   },
+   "label_en": "National forests, water use and environment management within the province",
+   "atoms": [
+    "national forests within the province",
+    "water use within the province",
+    "environment management within the province"
+   ],
+   "qualifiers": [
+    "within the province"
+   ],
+   "is_residual": false,
+   "note": "Nepali has राष्ट्रिय वन (national forests) within the province; the Law Commission English drops 'national'."
+  },
+  {
+   "id": "sch6.20",
+   "schedule": "sch6",
+   "levels": [
+    "province"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch6.20"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 5 row 21"
+   },
+   "label_en": "Agricultural and livestock development, factories, industrialisation, trade, business, transport",
+   "atoms": [
+    "agricultural development",
+    "livestock development",
+    "factories",
+    "industrialisation",
+    "trade",
+    "business",
+    "transport (yatayat)"
+   ],
+   "qualifiers": [],
+   "is_residual": false,
+   "note": "व्यापार व्यवसाय and यातायात are unqualified."
+  },
+  {
+   "id": "sch6.21",
+   "schedule": "sch6",
+   "levels": [
+    "province"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch6.21"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 5 row 22"
+   },
+   "label_en": "Guthi (trust) management",
+   "atoms": [
+    "Guthi (trust) management"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch7.1",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.1"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 2"
+   },
+   "label_en": "Criminal and civil procedure, evidence and oaths",
+   "atoms": [
+    "criminal procedure",
+    "civil procedure",
+    "evidence",
+    "oaths (legal recognition, public acts and records, judicial proceedings)"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch7.2",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.2"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 3"
+   },
+   "label_en": "Supply, distribution, price control, quality and monitoring of essential goods and services",
+   "atoms": [
+    "supply of essential goods and services",
+    "distribution of essential goods and services",
+    "price control of essential goods and services",
+    "quality of essential goods and services",
+    "monitoring of essential goods and services"
+   ],
+   "qualifiers": [
+    "essential"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch7.3",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.3"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 4"
+   },
+   "label_en": "Preventive detention for national security, prison and custody management, peace and security",
+   "atoms": [
+    "preventive detention in matters of national security",
+    "prison management",
+    "custody (detention) management",
+    "arrangement for peace and security"
+   ],
+   "qualifiers": [
+    "national security"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch7.4",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.4"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 5"
+   },
+   "label_en": "Inter-provincial transfer of accused, detainees and prisoners",
+   "atoms": [
+    "inter-provincial transfer of accused persons",
+    "inter-provincial transfer of detainees",
+    "inter-provincial transfer of prisoners"
+   ],
+   "qualifiers": [
+    "inter-provincial"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch7.5",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.5"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 6"
+   },
+   "label_en": "Family-affairs law",
+   "atoms": [
+    "law on marriage",
+    "law on property transfer (family)",
+    "law on divorce",
+    "law on endangered (lopönmukh) persons",
+    "law on orphans",
+    "law on adopted sons",
+    "law on adopted daughters",
+    "law on succession",
+    "law on joint family"
+   ],
+   "qualifiers": [
+    "law"
+   ],
+   "is_residual": false,
+   "note": "लोपोन्मुख (endangered/near-extinct) is rendered 'persons on the verge of extinction'."
+  },
+  {
+   "id": "sch7.6",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.6"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 7"
+   },
+   "label_en": "Acquisition and requisition of property, creation of property rights",
+   "atoms": [
+    "acquisition of property",
+    "requisition of property",
+    "creation of rights in property"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch7.7",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.7"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 8"
+   },
+   "label_en": "Contracts, cooperatives, partnership, agency",
+   "atoms": [
+    "contracts",
+    "cooperatives",
+    "partnership",
+    "agency"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch7.8",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.8"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 9"
+   },
+   "label_en": "Bankruptcy and insolvency",
+   "atoms": [
+    "bankruptcy",
+    "insolvency"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch7.9",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.9"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 10"
+   },
+   "label_en": "Drugs and pesticides",
+   "atoms": [
+    "drugs (medicines)",
+    "pesticides"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch7.10",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.10"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 11"
+   },
+   "label_en": "Planning, family planning, population management",
+   "atoms": [
+    "planning",
+    "family planning",
+    "population management"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch7.11",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.11"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 12"
+   },
+   "label_en": "Social security, employment, trade unions, industrial disputes, labour rights",
+   "atoms": [
+    "social security",
+    "employment",
+    "trade unions",
+    "settlement of industrial disputes",
+    "labour rights and disputes"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch7.12",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.12"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 13"
+   },
+   "label_en": "Professions (law, audit, engineering, medicine, Ayurveda, veterinary, Amchi, others)",
+   "atoms": [
+    "legal profession",
+    "auditing",
+    "engineering",
+    "medical profession",
+    "Ayurvedic medicine",
+    "veterinary medicine",
+    "Amchi",
+    "other professions"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch7.13",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.13"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 14"
+   },
+   "label_en": "Provincial boundary rivers, waterways, environment protection, biodiversity",
+   "atoms": [
+    "provincial boundary rivers",
+    "waterways",
+    "environment protection",
+    "biological diversity"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch7.14",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.14"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 15"
+   },
+   "label_en": "Means of communication (media)",
+   "atoms": [
+    "means of communication (media)"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch7.15",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.15"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 16"
+   },
+   "label_en": "Industry, minerals, physical infrastructure",
+   "atoms": [
+    "industry",
+    "minerals",
+    "physical infrastructure"
+   ],
+   "qualifiers": [],
+   "is_residual": false,
+   "note": "खनिज is minerals; the Law Commission English says 'mines'."
+  },
+  {
+   "id": "sch7.16",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.16"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 17"
+   },
+   "label_en": "Casinos and lotteries",
+   "atoms": [
+    "casinos",
+    "lotteries"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch7.17",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.17"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 18"
+   },
+   "label_en": "Disaster preparedness, rescue, relief and recovery",
+   "atoms": [
+    "preparedness for natural and non-natural disasters",
+    "rescue and relief",
+    "recovery"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch7.18",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.18"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 19"
+   },
+   "label_en": "Tourism, drinking water, sanitation",
+   "atoms": [
+    "tourism",
+    "drinking water",
+    "sanitation"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch7.19",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.19"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 20"
+   },
+   "label_en": "Motion pictures, cinema halls, sports",
+   "atoms": [
+    "motion pictures",
+    "cinema halls",
+    "sports"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch7.20",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.20"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 21"
+   },
+   "label_en": "Insurance business operation and management",
+   "atoms": [
+    "operation and management of insurance business"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch7.21",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.21"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 22"
+   },
+   "label_en": "Poverty alleviation and industrialisation",
+   "atoms": [
+    "poverty alleviation",
+    "industrialisation"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch7.22",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.22"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 23"
+   },
+   "label_en": "Scientific research, science and technology, human resource development",
+   "atoms": [
+    "scientific research",
+    "science and technology",
+    "human resource development"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch7.23",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.23"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 24"
+   },
+   "label_en": "Inter-provincial forests, mountains, conservation areas and water use",
+   "atoms": [
+    "inter-provincial forests",
+    "inter-provincial Himalaya (mountains)",
+    "inter-provincial forest conservation areas",
+    "inter-provincial water use"
+   ],
+   "qualifiers": [
+    "inter-provincial"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch7.24",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.24"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 25"
+   },
+   "label_en": "Land policy and land law",
+   "atoms": [
+    "land policy",
+    "law on land"
+   ],
+   "qualifiers": [
+    "policy",
+    "law"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch7.25",
+   "schedule": "sch7",
+   "levels": [
+    "federation",
+    "province"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch7.25"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 6 row 26"
+   },
+   "label_en": "Employment and unemployment assistance",
+   "atoms": [
+    "employment",
+    "unemployment assistance"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch8.1",
+   "schedule": "sch8",
+   "levels": [
+    "local"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch8.1"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 7 row 2"
+   },
+   "label_en": "Town police",
+   "atoms": [
+    "town police"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch8.2",
+   "schedule": "sch8",
+   "levels": [
+    "local"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch8.2"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 7 row 3"
+   },
+   "label_en": "Cooperative institutions",
+   "atoms": [
+    "cooperative institutions"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch8.3",
+   "schedule": "sch8",
+   "levels": [
+    "local"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch8.3"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 7 row 4"
+   },
+   "label_en": "FM operation",
+   "atoms": [
+    "FM operation"
+   ],
+   "qualifiers": [
+    "operation"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch8.4",
+   "schedule": "sch8",
+   "levels": [
+    "local"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch8.4"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 7 row 5"
+   },
+   "label_en": "Local taxes, service fees, tourism fee, penalties, land revenue",
+   "atoms": [
+    "property tax",
+    "house rent tax",
+    "house and land registration fee",
+    "vehicle tax",
+    "service charge and fee",
+    "tourism fee",
+    "advertisement tax",
+    "business tax",
+    "land tax (land revenue)",
+    "penalty and fine",
+    "entertainment tax",
+    "land revenue collection"
+   ],
+   "qualifiers": [
+    "local"
+   ],
+   "is_residual": false,
+   "note": "स्थानीय कर (...) brackets the first four; the rest follow outside the bracket."
+  },
+  {
+   "id": "sch8.5",
+   "schedule": "sch8",
+   "levels": [
+    "local"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch8.5"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 7 row 6"
+   },
+   "label_en": "Management of local services",
+   "atoms": [
+    "management of local services"
+   ],
+   "qualifiers": [
+    "local"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch8.6",
+   "schedule": "sch8",
+   "levels": [
+    "local"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch8.6"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 7 row 7"
+   },
+   "label_en": "Collection of local statistics and records",
+   "atoms": [
+    "collection of local statistics",
+    "collection of local records"
+   ],
+   "qualifiers": [
+    "local"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch8.7",
+   "schedule": "sch8",
+   "levels": [
+    "local"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch8.7"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 7 row 8"
+   },
+   "label_en": "Local-level development projects",
+   "atoms": [
+    "local-level development projects (ayojana)",
+    "local-level development projects (pariyojana)"
+   ],
+   "qualifiers": [
+    "local-level"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch8.8",
+   "schedule": "sch8",
+   "levels": [
+    "local"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch8.8"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 7 row 9"
+   },
+   "label_en": "Basic and secondary education",
+   "atoms": [
+    "basic education",
+    "secondary education"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch8.9",
+   "schedule": "sch8",
+   "levels": [
+    "local"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch8.9"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 7 row 10"
+   },
+   "label_en": "Basic health and sanitation",
+   "atoms": [
+    "basic health",
+    "sanitation"
+   ],
+   "qualifiers": [
+    "basic"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch8.10",
+   "schedule": "sch8",
+   "levels": [
+    "local"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch8.10"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 7 row 11"
+   },
+   "label_en": "Local market management, environment protection, biodiversity",
+   "atoms": [
+    "local market management",
+    "environment protection",
+    "biological diversity"
+   ],
+   "qualifiers": [
+    "local"
+   ],
+   "is_residual": false,
+   "note": "Only बजार is qualified by स्थानीय; वातावरण संरक्षण and जैविक विविधता are unqualified."
+  },
+  {
+   "id": "sch8.11",
+   "schedule": "sch8",
+   "levels": [
+    "local"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch8.11"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 7 row 12"
+   },
+   "label_en": "Local, rural and agricultural roads, irrigation",
+   "atoms": [
+    "local roads",
+    "rural roads",
+    "agricultural roads",
+    "irrigation"
+   ],
+   "qualifiers": [
+    "local",
+    "rural"
+   ],
+   "is_residual": false,
+   "note": "सिंचाइ is unqualified."
+  },
+  {
+   "id": "sch8.12",
+   "schedule": "sch8",
+   "levels": [
+    "local"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch8.12"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 7 row 13"
+   },
+   "label_en": "Rural Municipal, Municipal and District Assemblies, local courts, mediation and arbitration",
+   "atoms": [
+    "Rural Municipal Assembly",
+    "Municipal Assembly",
+    "District Assembly",
+    "local courts",
+    "management of mediation",
+    "management of arbitration"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch8.13",
+   "schedule": "sch8",
+   "levels": [
+    "local"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch8.13"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 7 row 14"
+   },
+   "label_en": "Local records management",
+   "atoms": [
+    "local records management"
+   ],
+   "qualifiers": [
+    "local"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch8.14",
+   "schedule": "sch8",
+   "levels": [
+    "local"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch8.14"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 7 row 15"
+   },
+   "label_en": "Distribution of house and land ownership certificates",
+   "atoms": [
+    "distribution of house and land ownership certificates"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch8.15",
+   "schedule": "sch8",
+   "levels": [
+    "local"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch8.15"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 7 row 16"
+   },
+   "label_en": "Agriculture and animal husbandry, agricultural production, animal health, cooperatives",
+   "atoms": [
+    "agriculture",
+    "animal husbandry",
+    "agricultural production management",
+    "animal health",
+    "cooperatives"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch8.16",
+   "schedule": "sch8",
+   "levels": [
+    "local"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch8.16"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 7 row 17"
+   },
+   "label_en": "Management of senior citizens, persons with disabilities, the incapacitated",
+   "atoms": [
+    "management of senior citizens",
+    "management of persons with disabilities",
+    "management of the incapacitated"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch8.17",
+   "schedule": "sch8",
+   "levels": [
+    "local"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch8.17"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 7 row 18"
+   },
+   "label_en": "Collection of statistics on the unemployed",
+   "atoms": [
+    "collection of statistics on the unemployed"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch8.18",
+   "schedule": "sch8",
+   "levels": [
+    "local"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch8.18"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 7 row 19"
+   },
+   "label_en": "Management, operation and control of agricultural extension",
+   "atoms": [
+    "management of agricultural extension",
+    "operation of agricultural extension",
+    "control of agricultural extension"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch8.19",
+   "schedule": "sch8",
+   "levels": [
+    "local"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch8.19"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 7 row 20"
+   },
+   "label_en": "Drinking water, small hydropower, alternative energy",
+   "atoms": [
+    "drinking water",
+    "small hydropower projects",
+    "alternative energy"
+   ],
+   "qualifiers": [
+    "small"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch8.20",
+   "schedule": "sch8",
+   "levels": [
+    "local"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch8.20"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 7 row 21"
+   },
+   "label_en": "Disaster management",
+   "atoms": [
+    "disaster management"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch8.21",
+   "schedule": "sch8",
+   "levels": [
+    "local"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch8.21"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 7 row 22"
+   },
+   "label_en": "Conservation of watersheds, wildlife, mines and minerals",
+   "atoms": [
+    "conservation of watersheds",
+    "conservation of wildlife",
+    "conservation of mines",
+    "conservation of minerals"
+   ],
+   "qualifiers": [
+    "conservation"
+   ],
+   "is_residual": false
+  },
+  {
+   "id": "sch8.22",
+   "schedule": "sch8",
+   "levels": [
+    "local"
+   ],
+   "list_kind": "exclusive",
+   "source": {
+    "clause_ids": [
+     "sch8.22"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 7 row 23"
+   },
+   "label_en": "Protection and development of language, culture, fine arts",
+   "atoms": [
+    "protection and development of language",
+    "protection and development of culture",
+    "protection and development of fine arts"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch9.1",
+   "schedule": "sch9",
+   "levels": [
+    "federation",
+    "province",
+    "local"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch9.1"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 8 row 2"
+   },
+   "label_en": "Cooperatives",
+   "atoms": [
+    "cooperatives"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch9.2",
+   "schedule": "sch9",
+   "levels": [
+    "federation",
+    "province",
+    "local"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch9.2"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 8 row 3"
+   },
+   "label_en": "Education, sports, newspapers",
+   "atoms": [
+    "education",
+    "sports",
+    "newspapers"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch9.3",
+   "schedule": "sch9",
+   "levels": [
+    "federation",
+    "province",
+    "local"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch9.3"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 8 row 4"
+   },
+   "label_en": "Health",
+   "atoms": [
+    "health"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch9.4",
+   "schedule": "sch9",
+   "levels": [
+    "federation",
+    "province",
+    "local"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch9.4"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 8 row 5"
+   },
+   "label_en": "Agriculture",
+   "atoms": [
+    "agriculture"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch9.5",
+   "schedule": "sch9",
+   "levels": [
+    "federation",
+    "province",
+    "local"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch9.5"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 8 row 6"
+   },
+   "label_en": "Services such as electricity, drinking water, irrigation",
+   "atoms": [
+    "electricity services",
+    "drinking water services",
+    "irrigation services"
+   ],
+   "qualifiers": [],
+   "is_residual": false,
+   "note": "जस्ता (such as) makes the list open: other comparable utility services fall in."
+  },
+  {
+   "id": "sch9.6",
+   "schedule": "sch9",
+   "levels": [
+    "federation",
+    "province",
+    "local"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch9.6"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 8 row 7"
+   },
+   "label_en": "Service charges, fees, penalties, natural-resource royalty, tourism fee",
+   "atoms": [
+    "service charge",
+    "fee (dastur)",
+    "penalty and fine",
+    "royalty from natural resources",
+    "tourism fee"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch9.7",
+   "schedule": "sch9",
+   "levels": [
+    "federation",
+    "province",
+    "local"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch9.7"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 8 row 8"
+   },
+   "label_en": "Forests, wildlife, birds, water use, environment, ecology, biodiversity",
+   "atoms": [
+    "forests",
+    "jungle",
+    "wildlife",
+    "birds",
+    "water use",
+    "environment",
+    "ecology",
+    "biological diversity"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch9.8",
+   "schedule": "sch9",
+   "levels": [
+    "federation",
+    "province",
+    "local"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch9.8"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 8 row 9"
+   },
+   "label_en": "Mines and minerals",
+   "atoms": [
+    "mines",
+    "minerals"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch9.9",
+   "schedule": "sch9",
+   "levels": [
+    "federation",
+    "province",
+    "local"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch9.9"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 8 row 10"
+   },
+   "label_en": "Disaster management",
+   "atoms": [
+    "disaster management"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch9.10",
+   "schedule": "sch9",
+   "levels": [
+    "federation",
+    "province",
+    "local"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch9.10"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 8 row 11"
+   },
+   "label_en": "Social security and poverty alleviation",
+   "atoms": [
+    "social security",
+    "poverty alleviation"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch9.11",
+   "schedule": "sch9",
+   "levels": [
+    "federation",
+    "province",
+    "local"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch9.11"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 8 row 12"
+   },
+   "label_en": "Personal events, births, deaths, marriages, statistics",
+   "atoms": [
+    "personal events",
+    "births",
+    "deaths",
+    "marriages",
+    "statistics"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch9.12",
+   "schedule": "sch9",
+   "levels": [
+    "federation",
+    "province",
+    "local"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch9.12"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 8 row 13"
+   },
+   "label_en": "Archaeology, ancient monuments, museums",
+   "atoms": [
+    "archaeology",
+    "ancient monuments",
+    "museums"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch9.13",
+   "schedule": "sch9",
+   "levels": [
+    "federation",
+    "province",
+    "local"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch9.13"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 8 row 14"
+   },
+   "label_en": "Squatter management",
+   "atoms": [
+    "squatter (sukumbasi) management"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch9.14",
+   "schedule": "sch9",
+   "levels": [
+    "federation",
+    "province",
+    "local"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch9.14"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 8 row 15"
+   },
+   "label_en": "Royalty from natural resources",
+   "atoms": [
+    "royalty from natural resources"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  },
+  {
+   "id": "sch9.15",
+   "schedule": "sch9",
+   "levels": [
+    "federation",
+    "province",
+    "local"
+   ],
+   "list_kind": "concurrent",
+   "source": {
+    "clause_ids": [
+     "sch9.15"
+    ],
+    "file": "data/corpus/np/raw/constitution-of-nepal-2072/ne-moljpa-consolidated-2nd-amendment.docx",
+    "locator": "table 8 row 16"
+   },
+   "label_en": "Vehicle permits",
+   "atoms": [
+    "vehicle permits"
+   ],
+   "qualifiers": [],
+   "is_residual": false
+  }
+ ],
+ "edges": [
+  {
+   "id": "e001",
+   "kind": "overlaps",
+   "from": "sch5.4#5",
+   "to": "sch6.1#2",
+   "rationale": "Both lists name 'शान्ति सुरक्षा' (peace and security). In sch5.4 it is unqualified; in sch6.1 it follows 'प्रदेश प्रहरी प्रशासन र', and whether 'प्रदेश' reaches it is unclear. Either way the same subject sits in two exclusive lists.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e002",
+   "kind": "overlaps",
+   "from": "sch5.1#5",
+   "to": "sch6.1#2",
+   "rationale": "'राष्ट्रिय सुरक्षा' (national security, sch5.1.b) and 'शान्ति सुरक्षा' (internal peace and security) differ in scope, but grave internal disorder engages both; only partly overlapping.",
+   "confidence": "low",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e003",
+   "kind": "overlaps",
+   "from": "sch5.5#5",
+   "to": "sch6.2#1",
+   "rationale": "'बैंकिङ्ग' (banking) is federal; sch6.2 gives the province 'वित्तीय संस्थाहरुको सञ्चालन' (operation of financial institutions) 'नेपाल राष्ट्र बैंकको नीति अनुरुप' (in line with NRB policy). Operation of a bank-type institution is banking; the qualifier subordinates but does not separate the subject.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e004",
+   "kind": "overlaps",
+   "from": "sch5.5#6",
+   "to": "sch6.2#1",
+   "rationale": "'मौद्रिक नीति' / 'केन्द्रीय बैंक' is policy; sch6.2 is operation of financial institutions under that policy: policy vs implementation of the same subject.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e005",
+   "kind": "broader",
+   "from": "sch5.5#7",
+   "to": "sch6.2#3",
+   "rationale": "Federal 'विदेशी अनुदान' (foreign grants) contains the provincial 'केन्द्रको सहमतिमा वैदेशिक अनुदान' (foreign grants with the Centre's consent). The consent qualifier narrows but the matter is the same, so a grant to a province falls in both exclusive lists.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e006",
+   "kind": "broader",
+   "from": "sch5.5#8",
+   "to": "sch6.2#4",
+   "rationale": "Federal 'सहयोग' (foreign aid, governed by 'विदेशी') contains the provincial 'केन्द्रको सहमतिमा ... सहयोग' (aid with the Centre's consent).",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e007",
+   "kind": "broader",
+   "from": "sch5.8#3",
+   "to": "sch6.3#1",
+   "rationale": "Federal 'रेडियो' (radio, unqualified) contains provincial 'रेडियो ... सञ्चालन' (radio operation).",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e008",
+   "kind": "broader",
+   "from": "sch5.8#3",
+   "to": "sch6.3#2",
+   "rationale": "FM ('एफ. एम') is a kind of radio; federal 'रेडियो' contains provincial 'एफ. एम सञ्चालन'.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e009",
+   "kind": "broader",
+   "from": "sch5.8#4",
+   "to": "sch6.3#3",
+   "rationale": "Federal 'टेलिभिजन' (television, unqualified) contains provincial 'टेलिभिजन सञ्चालन' (television operation).",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e010",
+   "kind": "same",
+   "from": "sch5.9#10",
+   "to": "sch6.4#7",
+   "rationale": "Identical words 'सेवा शुल्क दस्तुर' (service charge and fee) in both exclusive revenue items, with no level qualifier in either.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e011",
+   "kind": "same",
+   "from": "sch5.9#11",
+   "to": "sch6.4#8",
+   "rationale": "Identical words 'दण्ड जरिबाना' / 'दण्ड जरिवाना' (penalty and fine) in both exclusive revenue items.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e012",
+   "kind": "overlaps",
+   "from": "sch5.9#9",
+   "to": "sch6.4#5",
+   "rationale": "Federal 'पर्यटन दस्तुर' (tourism fee) and provincial bare 'पर्यटन' in a list of taxes (tax on tourism): both are levies on tourism.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e013",
+   "kind": "overlaps",
+   "from": "sch5.9#5",
+   "to": "sch6.4#6",
+   "rationale": "Federal 'व्यक्तिगत आयकर' (individual income tax) and provincial 'कृषि आयमा कर' (tax on agricultural income): an individual's farm income is income, so the tax bases intersect.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e014",
+   "kind": "overlaps",
+   "from": "sch5.10#3",
+   "to": "sch6.5#2",
+   "rationale": "Both say 'अन्य सरकारी सेवा' (other government services). In sch5.10 'संघीय' qualifies 'निजामती सेवा' and in sch6.5 'प्रदेश' qualifies 'निजामती सेवा'; whether either reaches 'अन्य सरकारी सेवा' is unclear.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e015",
+   "kind": "overlaps",
+   "from": "sch5.11",
+   "to": "sch6.19#2",
+   "rationale": "Federal 'जलस्रोतको संरक्षण र बहुआयामिक उपयोग सम्बन्धी नीति र मापदण्ड' (policy and standards on conservation and use of water resources) vs provincial 'प्रदेशभित्रको ... जल उपयोग' (water use within the province): policy vs use of the same resource.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e016",
+   "kind": "overlaps",
+   "from": "sch5.11#2",
+   "to": "sch6.7",
+   "rationale": "Multi-purpose use ('बहुआयामिक उपयोग') of water resources covers hydropower, irrigation and drinking water; sch6.7 gives the province 'विद्युत, सिचाइ र खानेपानी सेवा'. Policy vs services; weak.",
+   "confidence": "low",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e017",
+   "kind": "overlaps",
+   "from": "sch5.13",
+   "to": "sch6.6",
+   "rationale": "'केन्द्रीय तथ्यांक (राष्ट्रिय र अन्तर्राष्ट्रिय मानक र गुणस्तर)' puts statistical standards and quality in the federal list; 'प्रदेश तथ्यांक' must meet them. Standards vs production; the level qualifiers otherwise separate them.",
+   "confidence": "low",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e018",
+   "kind": "overlaps",
+   "from": "sch5.14",
+   "to": "sch6.7",
+   "rationale": "'केन्द्रीय स्तरका ठूला विद्युत, सिंचाइ ... आयोजना' vs 'प्रदेश स्तरको विद्युत, सिचाइ ... सेवा'. The qualifiers are meant to partition, but the text gives no criterion for 'central-level large'; a large project inside one province can satisfy both.",
+   "confidence": "low",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e019",
+   "kind": "overlaps",
+   "from": "sch5.15#3",
+   "to": "sch6.8#1",
+   "rationale": "'विश्वविद्यालय मापदण्ड र नियमन' (university standards and regulation) is not qualified by 'केन्द्रीय', so it reaches 'प्रदेश विश्वविद्यालय' (provincial universities): regulation vs institution.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e020",
+   "kind": "overlaps",
+   "from": "sch5.15#4",
+   "to": "sch6.8#1",
+   "rationale": "University regulation ('नियमन') reaches provincial universities as well.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e021",
+   "kind": "same",
+   "from": "sch5.16#2",
+   "to": "sch6.9",
+   "rationale": "Identical words 'स्वास्थ्य सेवा' (health services), unqualified, in both the federal and the provincial exclusive lists.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e022",
+   "kind": "overlaps",
+   "from": "sch5.16#1",
+   "to": "sch6.9",
+   "rationale": "'स्वास्थ्य नीति' and 'स्वास्थ्य मापदण्ड, गुणस्तर र अनुगमन' (policy, standards, quality, monitoring) vs provincial 'स्वास्थ्य सेवा': policy vs delivery of health services.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e023",
+   "kind": "overlaps",
+   "from": "sch5.18#1",
+   "to": "sch6.20#5",
+   "rationale": "Provincial 'व्यापार' (trade) in sch6.20 is unqualified (unlike sch6.11 'प्रदेशभित्रको व्यापार'), so it reaches 'अन्तर्राष्ट्रिय व्यापार'.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e024",
+   "kind": "overlaps",
+   "from": "sch5.20#1",
+   "to": "sch6.20#7",
+   "rationale": "'राष्ट्रिय यातायात नीति' (national transport policy) vs unqualified provincial 'यातायात' (transport): policy vs subject.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e025",
+   "kind": "overlaps",
+   "from": "sch5.20#1",
+   "to": "sch6.7#4",
+   "rationale": "'राष्ट्रिय यातायात नीति' vs provincial 'परिवहन' (transport/conveyance): policy vs subject.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e026",
+   "kind": "overlaps",
+   "from": "sch5.20#2",
+   "to": "sch6.20#7",
+   "rationale": "'रेल ... को व्यवस्थापन' (railway management) is a transport mode; provincial 'यातायात' is unqualified.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e027",
+   "kind": "overlaps",
+   "from": "sch5.26",
+   "to": "sch6.17",
+   "rationale": "'खानी उत्खनन' (mine excavation) vs 'खानी अन्वेषण र व्यवस्थापन' (mine exploration and management). Excavation is part of managing a mine, so the same mines are in both exclusive lists.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e028",
+   "kind": "overlaps",
+   "from": "sch5.27#5",
+   "to": "sch6.19#1",
+   "rationale": "'राष्ट्रिय वन नीति' (national forest policy) vs 'प्रदेशभित्रको राष्ट्रिय वन' (national forests within the province): policy vs administration of the same forests.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e029",
+   "kind": "overlaps",
+   "from": "sch5.27#1",
+   "to": "sch6.19#3",
+   "rationale": "'राष्ट्रिय तथा अन्तर्राष्ट्रिय वातावरण व्यवस्थापन' vs 'प्रदेशभित्रको ... वातावरण व्यवस्थापन': national-scale environment management includes each province's territory.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e030",
+   "kind": "overlaps",
+   "from": "sch5.27#2",
+   "to": "sch6.19#1",
+   "rationale": "National parks and wildlife reserves ('राष्ट्रिय निकुञ्ज, वन्यजन्तु आरक्ष') lie on national forest land inside provinces; the qualifiers mostly separate them.",
+   "confidence": "low",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e031",
+   "kind": "overlaps",
+   "from": "sch5.28#3",
+   "to": "sch6.2#2",
+   "rationale": "'सहकारी नियमन' (regulation of cooperatives) vs provincial 'सहकारी संस्था' (cooperative institutions): regulation vs the institutions.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e032",
+   "kind": "overlaps",
+   "from": "sch5.29#1",
+   "to": "sch6.16#1",
+   "rationale": "'भूउपयोग नीति' (land use policy) vs 'भूमि व्यवस्थापन' (land management): policy vs administration of land.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e033",
+   "kind": "overlaps",
+   "from": "sch5.29#4",
+   "to": "sch6.19#3",
+   "rationale": "'वातावरण अनुकूलन' (environmental/climate adaptation) vs 'प्रदेशभित्रको ... वातावरण व्यवस्थापन': adaptation measures are environment management.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e034",
+   "kind": "overlaps",
+   "from": "sch5.34",
+   "to": "sch6.18#3",
+   "rationale": "Ancient monuments and archaeological sites ('पुरातात्विक महत्वका स्थान र प्राचीन स्मारक') are cultural heritage; 'संस्कृति ... को संरक्षण' (protection of culture) can reach them.",
+   "confidence": "low",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e035",
+   "kind": "overlaps",
+   "from": "sch5.7#5",
+   "to": "sch6.19#2",
+   "rationale": "'अन्तर्राष्ट्रिय सीमा नदी' (international boundary rivers) flow through provinces; 'प्रदेशभित्रको ... जल उपयोग' (water use within the province) can reach their water.",
+   "confidence": "low",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e036",
+   "kind": "overlaps",
+   "from": "sch5.4#5",
+   "to": "sch8.1",
+   "rationale": "'नगर प्रहरी' (town police) is a police force whose role is local order; 'शान्ति सुरक्षा' in sch5.4 is unqualified.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e037",
+   "kind": "broader",
+   "from": "sch5.8#3",
+   "to": "sch8.3",
+   "rationale": "Federal 'रेडियो' (radio, unqualified) contains local 'एफ. एम सञ्चालन' (FM operation).",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e038",
+   "kind": "same",
+   "from": "sch5.9#10",
+   "to": "sch8.4#5",
+   "rationale": "Identical words 'सेवा शुल्क दस्तुर' in the federal list and outside the 'स्थानीय कर (...)' bracket in sch8.4.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e039",
+   "kind": "same",
+   "from": "sch5.9#11",
+   "to": "sch8.4#10",
+   "rationale": "Identical words 'दण्ड जरिबाना' / 'दण्ड जरिवाना' (penalty and fine) in both exclusive lists.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e040",
+   "kind": "overlaps",
+   "from": "sch5.9#9",
+   "to": "sch8.4#6",
+   "rationale": "'पर्यटन दस्तुर' (federal) and 'पर्यटन शुल्क' (local) are both tourism fees; दस्तुर and शुल्क are near-synonyms.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e041",
+   "kind": "overlaps",
+   "from": "sch5.10#3",
+   "to": "sch8.5",
+   "rationale": "Unqualified 'अन्य सरकारी सेवा' (other government services) vs 'स्थानीय सेवाको व्यवस्थापन' (local services): local service is a government service.",
+   "confidence": "low",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e042",
+   "kind": "overlaps",
+   "from": "sch5.11#1",
+   "to": "sch8.21#1",
+   "rationale": "'जलस्रोतको संरक्षण ... नीति र मापदण्ड' (water resource conservation policy and standards) vs 'जलाधारको संरक्षण' (watershed conservation): policy vs implementation.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e043",
+   "kind": "overlaps",
+   "from": "sch5.11#2",
+   "to": "sch8.19",
+   "rationale": "Multi-purpose use of water resources covers drinking water and small hydropower ('खानेपानी, साना जलविद्युत'). Policy and standards vs projects and services.",
+   "confidence": "low",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e044",
+   "kind": "overlaps",
+   "from": "sch5.13",
+   "to": "sch8.6#1",
+   "rationale": "Federal statistical standards ('राष्ट्रिय र अन्तर्राष्ट्रिय मानक र गुणस्तर') govern 'स्थानीय तथ्यांक ... संकलन'. Standards vs collection.",
+   "confidence": "low",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e045",
+   "kind": "overlaps",
+   "from": "sch5.14#2",
+   "to": "sch8.11#4",
+   "rationale": "'केन्द्रीय स्तरका ठूला ... सिंचाइ ... आयोजना' vs unqualified 'सिंचाइ' in sch8.11. The qualifier on the federal side separates them only if 'large central' can be decided.",
+   "confidence": "low",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e046",
+   "kind": "broader",
+   "from": "sch5.16#2",
+   "to": "sch8.9#1",
+   "rationale": "Unqualified federal 'स्वास्थ्य सेवा' (health services) contains 'आधारभूत स्वास्थ्य' (basic health), which is delivered as basic health services.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e047",
+   "kind": "overlaps",
+   "from": "sch5.16#1",
+   "to": "sch8.9#1",
+   "rationale": "'स्वास्थ्य नीति', 'मापदण्ड, गुणस्तर र अनुगमन' (policy, standards, quality, monitoring) vs local 'आधारभूत स्वास्थ्य': policy vs delivery.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e048",
+   "kind": "overlaps",
+   "from": "sch5.17#3",
+   "to": "sch8.12",
+   "rationale": "'स्थानीय तह सम्बन्धी मामिला' (local-level affairs) is federal; sch8.12 gives the local level its own 'गाउँ सभा, नगर सभा, जिल्ला सभा' (assemblies) and local courts. Local institutions are local-level affairs.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e049",
+   "kind": "overlaps",
+   "from": "sch5.17#3",
+   "to": "sch8.5",
+   "rationale": "'स्थानीय तह सम्बन्धी मामिला' vs 'स्थानीय सेवाको व्यवस्थापन' (management of local services/staff).",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e050",
+   "kind": "overlaps",
+   "from": "sch5.21#4",
+   "to": "sch8.12#4",
+   "rationale": "'न्याय प्रशासन सम्बन्धी कानून' (law on administration of justice) vs 'स्थानीय अदालत' (local courts): local courts administer justice.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e051",
+   "kind": "overlaps",
+   "from": "sch5.21#4",
+   "to": "sch8.12#5",
+   "rationale": "'न्याय प्रशासन सम्बन्धी कानून' vs 'मेलमिलाप र मध्यस्थताको व्यवस्थापन' (mediation and arbitration): dispute resolution is part of the administration of justice.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e052",
+   "kind": "overlaps",
+   "from": "sch5.26",
+   "to": "sch8.21#3",
+   "rationale": "'खानी उत्खनन' (mine excavation) vs 'खानी ... को संरक्षण' (conservation of mines): conservation limits excavation of the same mines.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e053",
+   "kind": "overlaps",
+   "from": "sch5.27#1",
+   "to": "sch8.10#2",
+   "rationale": "'राष्ट्रिय तथा अन्तर्राष्ट्रिय वातावरण व्यवस्थापन' vs unqualified 'वातावरण संरक्षण' in sch8.10 (only 'बजार' is 'स्थानीय').",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e054",
+   "kind": "overlaps",
+   "from": "sch5.27#3",
+   "to": "sch8.21#2",
+   "rationale": "'वन्यजन्तु आरक्ष' (wildlife reserves) vs 'वन्यजन्तु ... को संरक्षण' (wildlife conservation): conservation of wildlife inside reserves.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e055",
+   "kind": "overlaps",
+   "from": "sch5.28#3",
+   "to": "sch8.2",
+   "rationale": "'सहकारी नियमन' (regulation of cooperatives) vs local 'सहकारी संस्था' (cooperative institutions): regulation vs institutions.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e056",
+   "kind": "overlaps",
+   "from": "sch5.28#3",
+   "to": "sch8.15#5",
+   "rationale": "'सहकारी नियमन' vs 'सहकारी' (cooperatives) in sch8.15.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e057",
+   "kind": "overlaps",
+   "from": "sch5.29#2",
+   "to": "sch8.7",
+   "rationale": "'बस्ती विकास नीति' (settlement development policy) vs 'स्थानीय स्तरका विकास आयोजना' (local development projects), which include settlement projects. Policy vs projects.",
+   "confidence": "low",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e058",
+   "kind": "overlaps",
+   "from": "sch5.29#4",
+   "to": "sch8.10#2",
+   "rationale": "'वातावरण अनुकूलन' (environmental adaptation) vs unqualified 'वातावरण संरक्षण' (environment protection).",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e059",
+   "kind": "overlaps",
+   "from": "sch5.32",
+   "to": "sch8.16",
+   "rationale": "'सामाजिक सुरक्षा' (social security) vs 'ज्येष्ठ नागरिक, अपांगता भएका व्यक्ति र अशक्तहरूको व्यवस्थापन' (care of elderly, disabled, incapacitated): social security for those groups is the main content of their management.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e060",
+   "kind": "overlaps",
+   "from": "sch5.34",
+   "to": "sch8.22#2",
+   "rationale": "Ancient monuments ('प्राचीन स्मारक') are cultural heritage; 'संस्कृति ... को संरक्षण' (protection of culture) can reach them.",
+   "confidence": "low",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e061",
+   "kind": "overlaps",
+   "from": "sch5.20#1",
+   "to": "sch8.11",
+   "rationale": "'राष्ट्रिय यातायात नीति' (national transport policy) vs 'स्थानीय सडक, ग्रामीण सडक, कृषि सडक' (local roads). Policy vs road networks.",
+   "confidence": "low",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e062",
+   "kind": "overlaps",
+   "from": "sch5.18#4",
+   "to": "sch8.15#4",
+   "rationale": "'क्वारेन्टाइन' (quarantine, incl. animal quarantine at borders) vs 'पशु स्वास्थ्य' (animal health).",
+   "confidence": "low",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e063",
+   "kind": "overlaps",
+   "from": "sch6.1",
+   "to": "sch8.1",
+   "rationale": "'प्रदेश प्रहरी प्रशासन र शान्ति सुरक्षा' (provincial police and peace and security) vs 'नगर प्रहरी' (town police): two police forces with overlapping order-keeping roles.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e064",
+   "kind": "same",
+   "from": "sch6.2#2",
+   "to": "sch8.2",
+   "rationale": "Identical words 'सहकारी संस्था' (cooperative institutions) in the provincial and the local exclusive lists, unqualified in both.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e065",
+   "kind": "overlaps",
+   "from": "sch6.2#2",
+   "to": "sch8.15#5",
+   "rationale": "'सहकारी संस्था' (provincial) vs 'सहकारी' (cooperatives) in local sch8.15.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e066",
+   "kind": "same",
+   "from": "sch6.3#2",
+   "to": "sch8.3",
+   "rationale": "Identical 'एफ. एम ... सञ्चालन' (FM operation) in the provincial and local exclusive lists.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e067",
+   "kind": "same",
+   "from": "sch6.4#1",
+   "to": "sch8.4#3",
+   "rationale": "Identical 'घर जग्गा रजिष्ट्रेशन शुल्क' (house and land registration fee) in sch6.4 and sch8.4.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e068",
+   "kind": "same",
+   "from": "sch6.4#2",
+   "to": "sch8.4#4",
+   "rationale": "Identical 'सवारी साधन कर' (vehicle tax) in sch6.4 and sch8.4.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e069",
+   "kind": "same",
+   "from": "sch6.4#3",
+   "to": "sch8.4#11",
+   "rationale": "Identical 'मनोरञ्जन कर' (entertainment tax) in sch6.4 and sch8.4.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e070",
+   "kind": "same",
+   "from": "sch6.4#4",
+   "to": "sch8.4#7",
+   "rationale": "Identical 'विज्ञापन कर' (advertisement tax) in sch6.4 and sch8.4.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e071",
+   "kind": "overlaps",
+   "from": "sch6.4#5",
+   "to": "sch8.4#6",
+   "rationale": "Provincial bare 'पर्यटन' (tourism, as a tax head) vs local 'पर्यटन शुल्क' (tourism fee).",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e072",
+   "kind": "same",
+   "from": "sch6.4#7",
+   "to": "sch8.4#5",
+   "rationale": "Identical 'सेवा शुल्क दस्तुर' (service charge and fee) in sch6.4 and sch8.4.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e073",
+   "kind": "same",
+   "from": "sch6.4#8",
+   "to": "sch8.4#10",
+   "rationale": "Identical 'दण्ड जरिवाना' (penalty and fine) in sch6.4 and sch8.4.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e074",
+   "kind": "overlaps",
+   "from": "sch6.5#2",
+   "to": "sch8.5",
+   "rationale": "'अन्य सरकारी सेवा' (other government services) vs 'स्थानीय सेवा' (local service).",
+   "confidence": "low",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e075",
+   "kind": "overlaps",
+   "from": "sch6.6",
+   "to": "sch8.6#1",
+   "rationale": "'प्रदेश तथ्यांक' (provincial statistics) is largely built from 'स्थानीय तथ्यांक' (local statistics) of units within the province; the qualifiers otherwise separate them.",
+   "confidence": "low",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e076",
+   "kind": "overlaps",
+   "from": "sch6.7#3",
+   "to": "sch8.19#1",
+   "rationale": "'प्रदेश स्तरको ... खानेपानी सेवा' vs unqualified 'खानेपानी' (drinking water) in sch8.19. No criterion separates province-level from local schemes.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e077",
+   "kind": "overlaps",
+   "from": "sch6.7#2",
+   "to": "sch8.11#4",
+   "rationale": "'प्रदेश स्तरको ... सिचाइ' vs unqualified 'सिंचाइ' (irrigation) in sch8.11.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e078",
+   "kind": "overlaps",
+   "from": "sch6.7#1",
+   "to": "sch8.19#2",
+   "rationale": "'प्रदेश स्तरको विद्युत' (province-level electricity) vs 'साना जलविद्युत आयोजना' (small hydropower): both generate electricity; no line is drawn.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e079",
+   "kind": "overlaps",
+   "from": "sch6.7#1",
+   "to": "sch8.19#3",
+   "rationale": "'प्रदेश स्तरको विद्युत' vs 'वैकल्पिक ऊर्जा' (alternative energy, e.g. solar), which supplies electricity.",
+   "confidence": "low",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e080",
+   "kind": "broader",
+   "from": "sch6.9",
+   "to": "sch8.9#1",
+   "rationale": "Unqualified provincial 'स्वास्थ्य सेवा' (health services) contains 'आधारभूत स्वास्थ्य' (basic health).",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e081",
+   "kind": "overlaps",
+   "from": "sch6.11",
+   "to": "sch8.10#1",
+   "rationale": "'प्रदेशभित्रको व्यापार' (intra-provincial trade) vs 'स्थानीय बजार व्यवस्थापन' (local market management): local markets are places of intra-provincial trade.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e082",
+   "kind": "overlaps",
+   "from": "sch6.16",
+   "to": "sch8.14",
+   "rationale": "'भूमि व्यवस्थापन, जग्गाको अभिलेख' (land management, land records) vs 'घर जग्गा धनी पुर्जा वितरण' (distribution of land ownership certificates): certificates are issued from land records.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e083",
+   "kind": "overlaps",
+   "from": "sch6.16#2",
+   "to": "sch8.13",
+   "rationale": "'जग्गाको अभिलेख' (land records) vs 'स्थानीय अभिलेख व्यवस्थापन' (local records management) where local records include land registers.",
+   "confidence": "low",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e084",
+   "kind": "overlaps",
+   "from": "sch6.16#1",
+   "to": "sch8.4#12",
+   "rationale": "'भूमि व्यवस्थापन' (land management) traditionally includes land revenue administration; sch8.4 gives 'मालपोत संकलन' (land revenue collection) to the local level.",
+   "confidence": "low",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e085",
+   "kind": "overlaps",
+   "from": "sch6.17",
+   "to": "sch8.21#3",
+   "rationale": "'खानी अन्वेषण र व्यवस्थापन' (mine exploration and management) vs 'खानी ... को संरक्षण' (conservation of mines).",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e086",
+   "kind": "overlaps",
+   "from": "sch6.18",
+   "to": "sch8.22",
+   "rationale": "'भाषा, लिपि, संस्कृति, ललितकला र धर्मको संरक्षण र प्रयोग' vs 'भाषा, संस्कृति र ललितकलाको संरक्षण र विकास': the same three subjects (language, culture, fine arts) with the same verb 'संरक्षण' (protection) in two exclusive lists.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e087",
+   "kind": "overlaps",
+   "from": "sch6.19#3",
+   "to": "sch8.10#2",
+   "rationale": "'प्रदेशभित्रको ... वातावरण व्यवस्थापन' (environment management within the province) vs unqualified 'वातावरण संरक्षण' (environment protection) in sch8.10.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e088",
+   "kind": "overlaps",
+   "from": "sch6.19#2",
+   "to": "sch8.21#1",
+   "rationale": "'प्रदेशभित्रको ... जल उपयोग' (water use within the province) vs 'जलाधारको संरक्षण' (watershed conservation).",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e089",
+   "kind": "overlaps",
+   "from": "sch6.19#1",
+   "to": "sch8.21#2",
+   "rationale": "National forests within the province ('प्रदेशभित्रको राष्ट्रिय वन') are the main wildlife habitat; 'वन्यजन्तु ... को संरक्षण' (wildlife conservation) operates in them.",
+   "confidence": "low",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e090",
+   "kind": "overlaps",
+   "from": "sch6.20#1",
+   "to": "sch8.15#1",
+   "rationale": "'कृषि ... विकास' (agricultural development) vs 'कृषि' (agriculture) and 'कृषि उत्पादन व्यवस्थापन' in sch8.15: same subject.",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e091",
+   "kind": "overlaps",
+   "from": "sch6.20#2",
+   "to": "sch8.15#2",
+   "rationale": "'पशु विकास' (livestock development) vs 'पशुपालन' (animal husbandry).",
+   "confidence": "high",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e092",
+   "kind": "overlaps",
+   "from": "sch6.20#1",
+   "to": "sch8.18",
+   "rationale": "'कृषि ... विकास' (agricultural development) vs 'कृषि प्रसारको व्यवस्थापन, संचालन र नियन्त्रण' (agricultural extension), a means of agricultural development.",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e093",
+   "kind": "overlaps",
+   "from": "sch6.20#5",
+   "to": "sch8.10#1",
+   "rationale": "Unqualified 'व्यापार' (trade) vs 'स्थानीय बजार व्यवस्थापन' (local market management).",
+   "confidence": "medium",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e094",
+   "kind": "overlaps",
+   "from": "sch6.20#7",
+   "to": "sch8.11",
+   "rationale": "Unqualified 'यातायात' (transport) vs 'स्थानीय सडक, ग्रामीण सडक, कृषि सडक' (local roads): roads are transport infrastructure.",
+   "confidence": "low",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e095",
+   "kind": "overlaps",
+   "from": "sch6.20#3",
+   "to": "sch8.15#3",
+   "rationale": "'कलकारखाना' (factories) vs 'कृषि उत्पादन व्यवस्थापन' where agro-processing plants are factories.",
+   "confidence": "low",
+   "property_impact": "C2"
+  },
+  {
+   "id": "e096",
+   "kind": "overlaps",
+   "from": "sch5.1#5",
+   "to": "sch7.3#1",
+   "rationale": "'राष्ट्रिय सुरक्षा' (national security) vs 'देशको सुरक्षासँग सम्बन्धित विषयमा निवारक नजरबन्द' (preventive detention for the security of the country).",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e097",
+   "kind": "overlaps",
+   "from": "sch5.4#5",
+   "to": "sch7.3#4",
+   "rationale": "'शान्ति सुरक्षा' (sch5.4) vs 'शान्ति सुरक्षाको व्यवस्था' (arrangement for peace and security, sch7.3): the same subject is federal-exclusive and federal-provincial concurrent.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e098",
+   "kind": "overlaps",
+   "from": "sch5.5#1",
+   "to": "sch7.10#1",
+   "rationale": "'केन्द्रीय योजना' (central planning) vs unqualified 'योजना' (planning) in sch7.10.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e099",
+   "kind": "overlaps",
+   "from": "sch5.8",
+   "to": "sch7.14",
+   "rationale": "Telecommunications, radio, television ('दूरसञ्चार, ... रेडियो, टेलिभिजन') are means of communication ('सञ्चार माध्यम').",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e100",
+   "kind": "same",
+   "from": "sch5.9#10",
+   "to": "sch9.6#1",
+   "rationale": "'सेवा शुल्क दस्तुर' (federal exclusive) vs 'सेवा शुल्क, दस्तुर' (sch9.6, concurrent): same levies.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e101",
+   "kind": "same",
+   "from": "sch5.9#11",
+   "to": "sch9.6#3",
+   "rationale": "'दण्ड जरिबाना' in sch5.9 and sch9.6.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e102",
+   "kind": "overlaps",
+   "from": "sch5.9#9",
+   "to": "sch9.6#5",
+   "rationale": "'पर्यटन दस्तुर' (sch5.9) vs 'पर्यटन शुल्क' (sch9.6).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e103",
+   "kind": "overlaps",
+   "from": "sch5.11",
+   "to": "sch7.23#4",
+   "rationale": "Water resource policy ('जलस्रोत ... नीति र मापदण्ड') vs 'अन्तरप्रादेशिक रूपमा फैलिएको ... जल उपयोग' (inter-provincial water use).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e104",
+   "kind": "overlaps",
+   "from": "sch5.11",
+   "to": "sch9.7#5",
+   "rationale": "Water resource policy vs 'जल उपयोग' (water use) in sch9.7.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e105",
+   "kind": "overlaps",
+   "from": "sch5.11",
+   "to": "sch7.13#2",
+   "rationale": "Water resource conservation and use vs 'प्रदेश सीमा नदी, जलमार्ग' (provincial boundary rivers, waterways).",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e106",
+   "kind": "overlaps",
+   "from": "sch5.12",
+   "to": "sch9.5#1",
+   "rationale": "Transmission lines ('विद्युत प्रसारण लाइन') are part of electricity service ('विद्युत ... सेवा').",
+   "confidence": "low",
+   "property_impact": "none"
+  },
+  {
+   "id": "e107",
+   "kind": "overlaps",
+   "from": "sch5.13",
+   "to": "sch9.11#5",
+   "rationale": "'केन्द्रीय तथ्यांक' (central statistics) vs unqualified 'तथ्यांक' (statistics) in sch9.11.",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e108",
+   "kind": "overlaps",
+   "from": "sch5.14",
+   "to": "sch9.5",
+   "rationale": "Large electricity and irrigation projects ('ठूला विद्युत, सिंचाइ ... आयोजना') vs 'विद्युत, खानेपानी, सिंचाइ जस्ता सेवाहरू'.",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e109",
+   "kind": "overlaps",
+   "from": "sch5.15",
+   "to": "sch9.2#1",
+   "rationale": "Universities, academies and university standards are education ('शिक्षा').",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e110",
+   "kind": "broader",
+   "from": "sch9.3",
+   "to": "sch5.16",
+   "rationale": "Unqualified 'स्वास्थ्य' (health) contains every atom of sch5.16 (health policy, services, standards, hospitals, traditional treatment, communicable disease control). A whole federal exclusive item sits inside a concurrent matter.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e111",
+   "kind": "overlaps",
+   "from": "sch5.16#7",
+   "to": "sch7.12",
+   "rationale": "'परम्परागत उपचार सेवा' (traditional treatment services) vs 'आयुर्वेद चिकित्सा, ... आम्ची' (Ayurveda and Amchi professions).",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e112",
+   "kind": "overlaps",
+   "from": "sch5.16#1",
+   "to": "sch7.10#2",
+   "rationale": "Health policy and services vs 'परिवार नियोजन' (family planning), which is a health service.",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e113",
+   "kind": "overlaps",
+   "from": "sch5.16#1",
+   "to": "sch7.9#1",
+   "rationale": "Health policy and standards vs 'औषधि' (drugs).",
+   "confidence": "low",
+   "property_impact": "none"
+  },
+  {
+   "id": "e114",
+   "kind": "overlaps",
+   "from": "sch5.18#1",
+   "to": "sch7.2#1",
+   "rationale": "International trade vs 'आवश्यक वस्तु तथा सेवाको आपूर्ति' (supply of essential goods), much of which is imported.",
+   "confidence": "low",
+   "property_impact": "none"
+  },
+  {
+   "id": "e115",
+   "kind": "overlaps",
+   "from": "sch5.20#1",
+   "to": "sch9.15",
+   "rationale": "'राष्ट्रिय यातायात नीति' (national transport policy) vs 'सवारी साधन अनुमति' (vehicle permits).",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e116",
+   "kind": "overlaps",
+   "from": "sch5.20",
+   "to": "sch7.15#3",
+   "rationale": "Railways and national highways ('रेल तथा राष्ट्रिय लोकमार्ग') are physical infrastructure ('भौतिक पूर्वाधार').",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e117",
+   "kind": "overlaps",
+   "from": "sch5.21",
+   "to": "sch7.1",
+   "rationale": "Law on courts and administration of justice ('न्याय प्रशासन सम्बन्धी कानून') vs criminal and civil procedure and evidence ('फौजदारी तथा देवानी कार्यविधि र प्रमाण').",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e118",
+   "kind": "overlaps",
+   "from": "sch5.26",
+   "to": "sch7.15#2",
+   "rationale": "'खानी उत्खनन' (mine excavation) vs 'खनिज' (minerals).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e119",
+   "kind": "broader",
+   "from": "sch9.8",
+   "to": "sch5.26",
+   "rationale": "'खानी तथा खनिज' (mines and minerals) contains 'खानी उत्खनन' (mine excavation).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e120",
+   "kind": "overlaps",
+   "from": "sch5.27#1",
+   "to": "sch7.13#3",
+   "rationale": "'राष्ट्रिय तथा अन्तर्राष्ट्रिय वातावरण व्यवस्थापन' vs 'वातावरण संरक्षण' (environment protection) in sch7.13.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e121",
+   "kind": "overlaps",
+   "from": "sch5.27",
+   "to": "sch7.23",
+   "rationale": "National parks, reserves and forest policy vs 'अन्तरप्रादेशिक रूपमा फैलिएको जंगल, हिमाल, वन संरक्षण क्षेत्र' (inter-provincial forests, mountains, conservation areas).",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e122",
+   "kind": "overlaps",
+   "from": "sch5.27",
+   "to": "sch9.7",
+   "rationale": "Environment management, national parks, wildlife reserves, wetlands, forest policy vs 'वन, जंगल, वन्यजन्तु, ... वातावरण, पर्यावरण तथा जैविक विविधता'.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e123",
+   "kind": "overlaps",
+   "from": "sch5.28#1",
+   "to": "sch7.20",
+   "rationale": "'बीमा नीति' (insurance policy) vs 'बीमा व्यवसाय सञ्चालन र व्यवस्थापन' (insurance business operation): policy vs operation.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e124",
+   "kind": "overlaps",
+   "from": "sch5.28#3",
+   "to": "sch7.7#2",
+   "rationale": "'सहकारी नियमन' (cooperative regulation) vs 'सहकारी' (cooperatives) in sch7.7.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e125",
+   "kind": "overlaps",
+   "from": "sch5.28#3",
+   "to": "sch9.1",
+   "rationale": "'सहकारी नियमन' vs 'सहकारी' (cooperatives) in sch9.1.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e126",
+   "kind": "broader",
+   "from": "sch7.24#1",
+   "to": "sch5.29#1",
+   "rationale": "'भूमि नीति' (land policy) contains 'भूउपयोग नीति' (land use policy): an exclusive federal atom sits inside a concurrent one.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e127",
+   "kind": "overlaps",
+   "from": "sch5.29#3",
+   "to": "sch7.18#1",
+   "rationale": "'पर्यटन नीति' (tourism policy) vs 'पर्यटन' (tourism).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e128",
+   "kind": "overlaps",
+   "from": "sch5.29#4",
+   "to": "sch7.13#3",
+   "rationale": "'वातावरण अनुकूलन' (environmental adaptation) vs 'वातावरण संरक्षण'.",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e129",
+   "kind": "overlaps",
+   "from": "sch5.29#4",
+   "to": "sch9.7#6",
+   "rationale": "'वातावरण अनुकूलन' vs 'वातावरण' (environment).",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e130",
+   "kind": "overlaps",
+   "from": "sch5.29#2",
+   "to": "sch9.13",
+   "rationale": "'बस्ती विकास नीति' (settlement development policy) vs 'सुकुम्बासी व्यवस्थापन' (resettling squatters).",
+   "confidence": "low",
+   "property_impact": "none"
+  },
+  {
+   "id": "e131",
+   "kind": "overlaps",
+   "from": "sch5.30",
+   "to": "sch7.1",
+   "rationale": "'फौजदारी, देवानी कानूनको निर्माण' (making of criminal and civil law) vs 'फौजदारी तथा देवानी कार्यविधि' (criminal and civil procedure). Procedure is law-making in the same field.",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e132",
+   "kind": "overlaps",
+   "from": "sch5.30#2",
+   "to": "sch7.5",
+   "rationale": "Family law ('पारिवारिक मामिला ... सम्बन्धी कानून': marriage, divorce, succession, adoption) is civil law ('देवानी कानून').",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e133",
+   "kind": "overlaps",
+   "from": "sch5.30#2",
+   "to": "sch7.6",
+   "rationale": "Property acquisition and creation of property rights are civil-law subjects.",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e134",
+   "kind": "overlaps",
+   "from": "sch5.30#2",
+   "to": "sch7.7",
+   "rationale": "Contracts, partnership and agency ('करार, ... साझेदारी र एजेन्सी') are civil-law subjects.",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e135",
+   "kind": "overlaps",
+   "from": "sch5.30#2",
+   "to": "sch7.8",
+   "rationale": "Bankruptcy and insolvency ('टाट पल्टेको र दामासाही') are civil-law subjects.",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e136",
+   "kind": "same",
+   "from": "sch5.32",
+   "to": "sch9.10",
+   "rationale": "Identical words 'सामाजिक सुरक्षा र गरीबी निवारण' in federal-exclusive sch5.32 and three-level concurrent sch9.10.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e137",
+   "kind": "same",
+   "from": "sch5.32#1",
+   "to": "sch7.11#1",
+   "rationale": "'सामाजिक सुरक्षा' (social security) in sch5.32 and sch7.11.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e138",
+   "kind": "same",
+   "from": "sch5.32#2",
+   "to": "sch7.21#1",
+   "rationale": "'गरीबी निवारण' (poverty alleviation) in sch5.32 and sch7.21.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e139",
+   "kind": "overlaps",
+   "from": "sch5.34",
+   "to": "sch9.12",
+   "rationale": "'पुरातात्विक महत्वका स्थान र प्राचीन स्मारक' vs 'पुरातत्व, प्राचीन स्मारक': ancient monuments named in both; archaeological sites are part of archaeology.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e140",
+   "kind": "same",
+   "from": "sch5.34#2",
+   "to": "sch9.12#2",
+   "rationale": "'प्राचीन स्मारक' (ancient monuments) in sch5.34 and sch9.12.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e141",
+   "kind": "overlaps",
+   "from": "sch5.18#4",
+   "to": "sch9.3",
+   "rationale": "'क्वारेन्टाइन' (quarantine) is a public-health measure; sch9.3 'स्वास्थ्य'.",
+   "confidence": "low",
+   "property_impact": "none"
+  },
+  {
+   "id": "e142",
+   "kind": "overlaps",
+   "from": "sch6.1#2",
+   "to": "sch7.3#4",
+   "rationale": "'शान्ति सुरक्षा' (sch6.1, provincial exclusive) vs 'शान्ति सुरक्षाको व्यवस्था' (sch7.3, concurrent).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e143",
+   "kind": "overlaps",
+   "from": "sch6.2#2",
+   "to": "sch7.7#2",
+   "rationale": "'सहकारी संस्था' vs 'सहकारी' (cooperatives) in sch7.7.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e144",
+   "kind": "broader",
+   "from": "sch9.1",
+   "to": "sch6.2#2",
+   "rationale": "'सहकारी' (cooperatives) contains 'सहकारी संस्था' (cooperative institutions).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e145",
+   "kind": "overlaps",
+   "from": "sch6.3",
+   "to": "sch7.14",
+   "rationale": "Radio, FM and TV operation are means of communication ('सञ्चार माध्यम').",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e146",
+   "kind": "same",
+   "from": "sch6.4#7",
+   "to": "sch9.6#1",
+   "rationale": "'सेवा शुल्क दस्तुर' in sch6.4 and 'सेवा शुल्क, दस्तुर' in sch9.6.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e147",
+   "kind": "same",
+   "from": "sch6.4#8",
+   "to": "sch9.6#3",
+   "rationale": "'दण्ड जरिवाना' in sch6.4 and sch9.6.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e148",
+   "kind": "overlaps",
+   "from": "sch6.4#5",
+   "to": "sch9.6#5",
+   "rationale": "Bare 'पर्यटन' tax head (sch6.4) vs 'पर्यटन शुल्क' (sch9.6).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e149",
+   "kind": "overlaps",
+   "from": "sch6.4#2",
+   "to": "sch9.15",
+   "rationale": "'सवारी साधन कर' (vehicle tax) vs 'सवारी साधन अनुमति' (vehicle permits): different instruments on the same object; permits are often fee-bearing.",
+   "confidence": "low",
+   "property_impact": "none"
+  },
+  {
+   "id": "e150",
+   "kind": "overlaps",
+   "from": "sch6.6",
+   "to": "sch9.11#5",
+   "rationale": "'प्रदेश तथ्यांक' vs unqualified 'तथ्यांक' (statistics) in sch9.11.",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e151",
+   "kind": "overlaps",
+   "from": "sch6.7",
+   "to": "sch9.5",
+   "rationale": "'प्रदेश स्तरको विद्युत, सिचाइ र खानेपानी सेवा' vs 'विद्युत, खानेपानी, सिंचाइ जस्ता सेवाहरू': the same three services, qualified vs unqualified.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e152",
+   "kind": "overlaps",
+   "from": "sch6.7#3",
+   "to": "sch7.18#2",
+   "rationale": "'खानेपानी सेवा' (drinking water services) vs 'खानेपानी' (drinking water).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e153",
+   "kind": "overlaps",
+   "from": "sch6.7#4",
+   "to": "sch9.15",
+   "rationale": "'परिवहन' (transport) vs 'सवारी साधन अनुमति' (vehicle permits).",
+   "confidence": "low",
+   "property_impact": "none"
+  },
+  {
+   "id": "e154",
+   "kind": "broader",
+   "from": "sch9.2#1",
+   "to": "sch6.8#2",
+   "rationale": "'शिक्षा' (education) contains 'उच्च शिक्षा' (higher education).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e155",
+   "kind": "overlaps",
+   "from": "sch6.8#1",
+   "to": "sch9.2#1",
+   "rationale": "Provincial universities are education institutions ('शिक्षा').",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e156",
+   "kind": "same",
+   "from": "sch6.8#4",
+   "to": "sch9.12#3",
+   "rationale": "Unqualified 'संग्रहालय' (museums) in provincial-exclusive sch6.8 and concurrent sch9.12.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e157",
+   "kind": "broader",
+   "from": "sch9.3",
+   "to": "sch6.9",
+   "rationale": "'स्वास्थ्य' (health) contains 'स्वास्थ्य सेवा' (health services).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e158",
+   "kind": "overlaps",
+   "from": "sch6.11",
+   "to": "sch7.2",
+   "rationale": "'प्रदेशभित्रको व्यापार' (intra-provincial trade) vs 'आवश्यक वस्तु तथा सेवाको आपूर्ति, वितरण, मूल्य नियन्त्रण' (supply, distribution, price control of essential goods).",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e159",
+   "kind": "overlaps",
+   "from": "sch6.12",
+   "to": "sch7.15#3",
+   "rationale": "Provincial highways ('प्रदेश लोकमार्ग') are physical infrastructure ('भौतिक पूर्वाधार').",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e160",
+   "kind": "overlaps",
+   "from": "sch6.16",
+   "to": "sch7.24",
+   "rationale": "'भूमि व्यवस्थापन, जग्गाको अभिलेख' vs 'भूमि नीति र सो सम्बन्धी कानून': administration vs policy and law of land.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e161",
+   "kind": "overlaps",
+   "from": "sch6.16#1",
+   "to": "sch9.13",
+   "rationale": "'भूमि व्यवस्थापन' (land management) vs 'सुकुम्बासी व्यवस्थापन' (squatter management), which is the allocation of land to the landless.",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e162",
+   "kind": "overlaps",
+   "from": "sch6.16#1",
+   "to": "sch7.6",
+   "rationale": "Land management vs 'सम्पत्ति प्राप्ति, अधिग्रहण' (acquisition and requisition of property), mostly of land.",
+   "confidence": "low",
+   "property_impact": "none"
+  },
+  {
+   "id": "e163",
+   "kind": "overlaps",
+   "from": "sch6.17",
+   "to": "sch7.15#2",
+   "rationale": "Mine exploration and management vs 'खनिज' (minerals).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e164",
+   "kind": "broader",
+   "from": "sch9.8",
+   "to": "sch6.17",
+   "rationale": "'खानी तथा खनिज' contains 'खानी अन्वेषण र व्यवस्थापन'.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e165",
+   "kind": "overlaps",
+   "from": "sch6.19",
+   "to": "sch9.7",
+   "rationale": "'प्रदेशभित्रको राष्ट्रिय वन, जल उपयोग तथा वातावरण व्यवस्थापन' vs 'वन, ... जल उपयोग, वातावरण': the same three subjects, qualified vs unqualified.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e166",
+   "kind": "overlaps",
+   "from": "sch6.19#3",
+   "to": "sch7.13#3",
+   "rationale": "'वातावरण व्यवस्थापन' vs 'वातावरण संरक्षण'.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e167",
+   "kind": "broader",
+   "from": "sch9.4",
+   "to": "sch6.20#1",
+   "rationale": "'कृषि' (agriculture) contains 'कृषि ... विकास' (agricultural development).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e168",
+   "kind": "overlaps",
+   "from": "sch6.20#3",
+   "to": "sch7.15#1",
+   "rationale": "'कलकारखाना' (factories) vs 'उद्योग' (industry).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e169",
+   "kind": "same",
+   "from": "sch6.20#4",
+   "to": "sch7.21#2",
+   "rationale": "'औद्योगिकीकरण' / 'औद्योगीकरण' (industrialisation) in provincial-exclusive sch6.20 and concurrent sch7.21.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e170",
+   "kind": "overlaps",
+   "from": "sch6.20#7",
+   "to": "sch9.15",
+   "rationale": "Unqualified 'यातायात' (transport) vs 'सवारी साधन अनुमति' (vehicle permits).",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e171",
+   "kind": "overlaps",
+   "from": "sch6.20#5",
+   "to": "sch7.2",
+   "rationale": "Unqualified 'व्यापार' (trade) vs supply, distribution and price control of essential goods.",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e172",
+   "kind": "overlaps",
+   "from": "sch8.1",
+   "to": "sch7.3#4",
+   "rationale": "Town police ('नगर प्रहरी') serve peace and security ('शान्ति सुरक्षाको व्यवस्था').",
+   "confidence": "low",
+   "property_impact": "none"
+  },
+  {
+   "id": "e173",
+   "kind": "broader",
+   "from": "sch9.1",
+   "to": "sch8.2",
+   "rationale": "'सहकारी' (cooperatives) contains 'सहकारी संस्था' (cooperative institutions).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e174",
+   "kind": "overlaps",
+   "from": "sch8.2",
+   "to": "sch7.7#2",
+   "rationale": "'सहकारी संस्था' vs 'सहकारी' in sch7.7.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e175",
+   "kind": "overlaps",
+   "from": "sch8.3",
+   "to": "sch7.14",
+   "rationale": "FM operation ('एफ. एम सञ्चालन') is a means of communication ('सञ्चार माध्यम').",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e176",
+   "kind": "same",
+   "from": "sch8.4#5",
+   "to": "sch9.6#1",
+   "rationale": "'सेवा शुल्क दस्तुर' (sch8.4) and 'सेवा शुल्क, दस्तुर' (sch9.6).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e177",
+   "kind": "same",
+   "from": "sch8.4#10",
+   "to": "sch9.6#3",
+   "rationale": "'दण्ड जरिवाना' in sch8.4 and sch9.6.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e178",
+   "kind": "same",
+   "from": "sch8.4#6",
+   "to": "sch9.6#5",
+   "rationale": "Identical 'पर्यटन शुल्क' (tourism fee) in local-exclusive sch8.4 and concurrent sch9.6.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e179",
+   "kind": "overlaps",
+   "from": "sch8.4#4",
+   "to": "sch9.15",
+   "rationale": "'सवारी साधन कर' (vehicle tax) vs 'सवारी साधन अनुमति' (vehicle permits).",
+   "confidence": "low",
+   "property_impact": "none"
+  },
+  {
+   "id": "e180",
+   "kind": "overlaps",
+   "from": "sch8.6#1",
+   "to": "sch9.11#5",
+   "rationale": "'स्थानीय तथ्यांक ... संकलन' vs unqualified 'तथ्यांक' (statistics).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e181",
+   "kind": "overlaps",
+   "from": "sch8.6#2",
+   "to": "sch9.11#1",
+   "rationale": "Local records collection ('अभिलेख संकलन') vs registration of personal events ('व्यक्तिगत घटना').",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e182",
+   "kind": "overlaps",
+   "from": "sch8.7",
+   "to": "sch7.15#3",
+   "rationale": "Local development projects ('विकास आयोजना तथा परियोजना') are largely physical infrastructure ('भौतिक पूर्वाधार').",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e183",
+   "kind": "overlaps",
+   "from": "sch8.7",
+   "to": "sch7.10#1",
+   "rationale": "Local development projects vs unqualified 'योजना' (planning).",
+   "confidence": "low",
+   "property_impact": "none"
+  },
+  {
+   "id": "e184",
+   "kind": "broader",
+   "from": "sch9.2#1",
+   "to": "sch8.8",
+   "rationale": "'शिक्षा' (education) contains 'आधारभूत र माध्यमिक शिक्षा'.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e185",
+   "kind": "broader",
+   "from": "sch9.3",
+   "to": "sch8.9#1",
+   "rationale": "'स्वास्थ्य' (health) contains 'आधारभूत स्वास्थ्य' (basic health).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e186",
+   "kind": "same",
+   "from": "sch8.9#2",
+   "to": "sch7.18#3",
+   "rationale": "'सरसफाइ' (sanitation) in local-exclusive sch8.9 and federal-provincial concurrent sch7.18.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e187",
+   "kind": "same",
+   "from": "sch8.10#2",
+   "to": "sch7.13#3",
+   "rationale": "Identical 'वातावरण संरक्षण' (environment protection), unqualified, in local-exclusive sch8.10 and federal-provincial concurrent sch7.13.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e188",
+   "kind": "same",
+   "from": "sch8.10#3",
+   "to": "sch7.13#4",
+   "rationale": "Identical 'जैविक विविधता' (biodiversity) in sch8.10 and sch7.13.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e189",
+   "kind": "same",
+   "from": "sch8.10#3",
+   "to": "sch9.7#8",
+   "rationale": "Identical 'जैविक विविधता' in sch8.10 and sch9.7.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e190",
+   "kind": "overlaps",
+   "from": "sch8.10#2",
+   "to": "sch9.7#6",
+   "rationale": "'वातावरण संरक्षण' vs 'वातावरण' (environment).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e191",
+   "kind": "overlaps",
+   "from": "sch8.10#1",
+   "to": "sch7.2",
+   "rationale": "'स्थानीय बजार व्यवस्थापन' vs supply, distribution, price control and quality of essential goods.",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e192",
+   "kind": "overlaps",
+   "from": "sch8.11#4",
+   "to": "sch9.5#3",
+   "rationale": "Unqualified 'सिंचाइ' (irrigation) vs 'सिंचाइ जस्ता सेवा' (irrigation services).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e193",
+   "kind": "overlaps",
+   "from": "sch8.11",
+   "to": "sch7.15#3",
+   "rationale": "Local, rural and agricultural roads are physical infrastructure ('भौतिक पूर्वाधार').",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e194",
+   "kind": "overlaps",
+   "from": "sch8.12#4",
+   "to": "sch7.1",
+   "rationale": "Local courts ('स्थानीय अदालत') apply procedure and evidence ('कार्यविधि र प्रमाण').",
+   "confidence": "low",
+   "property_impact": "none"
+  },
+  {
+   "id": "e195",
+   "kind": "same",
+   "from": "sch8.15#1",
+   "to": "sch9.4",
+   "rationale": "'कृषि' (agriculture) in local-exclusive sch8.15 and concurrent sch9.4.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e196",
+   "kind": "broader",
+   "from": "sch9.4",
+   "to": "sch8.15#3",
+   "rationale": "'कृषि' contains 'कृषि उत्पादन व्यवस्थापन' (agricultural production management).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e197",
+   "kind": "broader",
+   "from": "sch9.1",
+   "to": "sch8.15#5",
+   "rationale": "'सहकारी' in sch9.1 and sch8.15; sch9.1 is at least as broad.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e198",
+   "kind": "overlaps",
+   "from": "sch8.15#4",
+   "to": "sch7.12#6",
+   "rationale": "'पशु स्वास्थ्य' (animal health) vs 'पशु चिकित्सा' (veterinary profession).",
+   "confidence": "low",
+   "property_impact": "none"
+  },
+  {
+   "id": "e199",
+   "kind": "overlaps",
+   "from": "sch8.16",
+   "to": "sch9.10#1",
+   "rationale": "Management of elderly, disabled and incapacitated persons vs 'सामाजिक सुरक्षा' (social security).",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e200",
+   "kind": "overlaps",
+   "from": "sch8.16",
+   "to": "sch7.11#1",
+   "rationale": "Management of elderly, disabled and incapacitated persons vs 'सामाजिक सुरक्षा' in sch7.11.",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e201",
+   "kind": "overlaps",
+   "from": "sch8.17",
+   "to": "sch9.11#5",
+   "rationale": "'बेरोजगारको तथ्यांक संकलन' vs unqualified 'तथ्यांक'.",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e202",
+   "kind": "overlaps",
+   "from": "sch8.17",
+   "to": "sch7.25",
+   "rationale": "Statistics on the unemployed ('बेरोजगार') vs 'रोजगारी र बेरोजगार सहायता' (employment and unemployment assistance).",
+   "confidence": "low",
+   "property_impact": "none"
+  },
+  {
+   "id": "e203",
+   "kind": "broader",
+   "from": "sch9.4",
+   "to": "sch8.18",
+   "rationale": "'कृषि' contains 'कृषि प्रसार' (agricultural extension).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e204",
+   "kind": "same",
+   "from": "sch8.19#1",
+   "to": "sch7.18#2",
+   "rationale": "Identical 'खानेपानी' (drinking water) in local-exclusive sch8.19 and federal-provincial concurrent sch7.18.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e205",
+   "kind": "overlaps",
+   "from": "sch8.19#1",
+   "to": "sch9.5#2",
+   "rationale": "'खानेपानी' vs 'खानेपानी ... जस्ता सेवा' (drinking water services).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e206",
+   "kind": "overlaps",
+   "from": "sch8.19#2",
+   "to": "sch9.5#1",
+   "rationale": "'साना जलविद्युत आयोजना' (small hydropower) vs 'विद्युत ... सेवा' (electricity services).",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e207",
+   "kind": "same",
+   "from": "sch8.20",
+   "to": "sch9.9",
+   "rationale": "Identical 'विपद व्यवस्थापन' (disaster management) in local-exclusive sch8.20 and three-level concurrent sch9.9.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e208",
+   "kind": "overlaps",
+   "from": "sch8.20",
+   "to": "sch7.17",
+   "rationale": "'विपद व्यवस्थापन' vs 'विपद पूर्व तयारी, उद्धार तथा राहत र पुनर्लाभ' (preparedness, rescue, relief, recovery).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e209",
+   "kind": "overlaps",
+   "from": "sch8.21#1",
+   "to": "sch9.7#5",
+   "rationale": "'जलाधारको संरक्षण' (watershed conservation) vs 'जल उपयोग' (water use).",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e210",
+   "kind": "overlaps",
+   "from": "sch8.21#2",
+   "to": "sch9.7#3",
+   "rationale": "'वन्यजन्तु ... को संरक्षण' (wildlife conservation) vs 'वन्यजन्तु' (wildlife).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e211",
+   "kind": "broader",
+   "from": "sch9.8",
+   "to": "sch8.21#3",
+   "rationale": "'खानी तथा खनिज' contains 'खानी ... को संरक्षण'.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e212",
+   "kind": "broader",
+   "from": "sch9.8",
+   "to": "sch8.21#4",
+   "rationale": "'खानी तथा खनिज' contains 'खनिज पदार्थको संरक्षण'.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e213",
+   "kind": "overlaps",
+   "from": "sch8.21#4",
+   "to": "sch7.15#2",
+   "rationale": "'खनिज पदार्थको संरक्षण' (mineral conservation) vs 'खनिज' (minerals).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e214",
+   "kind": "overlaps",
+   "from": "sch8.21#2",
+   "to": "sch7.23#3",
+   "rationale": "Wildlife conservation vs inter-provincial forest conservation areas ('वन संरक्षण क्षेत्र').",
+   "confidence": "low",
+   "property_impact": "none"
+  },
+  {
+   "id": "e215",
+   "kind": "same",
+   "from": "sch7.7#2",
+   "to": "sch9.1",
+   "rationale": "'सहकारी' (cooperatives) in sch7.7 and sch9.1.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e216",
+   "kind": "same",
+   "from": "sch7.11#1",
+   "to": "sch9.10#1",
+   "rationale": "'सामाजिक सुरक्षा' in sch7.11 and sch9.10.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e217",
+   "kind": "same",
+   "from": "sch7.21#1",
+   "to": "sch9.10#2",
+   "rationale": "'गरीबी निवारण' in sch7.21 and sch9.10.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e218",
+   "kind": "overlaps",
+   "from": "sch7.13",
+   "to": "sch9.7",
+   "rationale": "'वातावरण संरक्षण, जैविक विविधता' (sch7.13) vs 'वातावरण, ... जैविक विविधता' (sch9.7).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e219",
+   "kind": "same",
+   "from": "sch7.13#4",
+   "to": "sch9.7#8",
+   "rationale": "'जैविक विविधता' in sch7.13 and sch9.7.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e220",
+   "kind": "overlaps",
+   "from": "sch7.23",
+   "to": "sch9.7",
+   "rationale": "Inter-provincial forests and water use vs 'वन, जंगल, ... जल उपयोग'.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e221",
+   "kind": "overlaps",
+   "from": "sch7.15#2",
+   "to": "sch9.8",
+   "rationale": "'खनिज' (minerals) vs 'खानी तथा खनिज'.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e222",
+   "kind": "same",
+   "from": "sch7.17",
+   "to": "sch9.9",
+   "rationale": "Disaster preparedness, rescue, relief and recovery vs 'विपद व्यवस्थापन' (disaster management): the four phases make up disaster management.",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e223",
+   "kind": "overlaps",
+   "from": "sch7.18#2",
+   "to": "sch9.5#2",
+   "rationale": "'खानेपानी' vs 'खानेपानी ... जस्ता सेवा'.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e224",
+   "kind": "same",
+   "from": "sch7.19#3",
+   "to": "sch9.2#2",
+   "rationale": "'खेलकूद' (sports) in sch7.19 and sch9.2.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e225",
+   "kind": "broader",
+   "from": "sch7.14",
+   "to": "sch9.2#3",
+   "rationale": "'सञ्चार माध्यम' (media) contains 'पत्रपत्रिका' (newspapers).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e226",
+   "kind": "overlaps",
+   "from": "sch7.5#1",
+   "to": "sch9.11#4",
+   "rationale": "Marriage law ('विवाह ... सम्बन्धी कानून') vs registration and statistics of marriages ('विवाह').",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e227",
+   "kind": "overlaps",
+   "from": "sch7.5#5",
+   "to": "sch9.11#1",
+   "rationale": "Adoption law vs personal events (adoption is registered as a personal event).",
+   "confidence": "low",
+   "property_impact": "none"
+  },
+  {
+   "id": "e228",
+   "kind": "overlaps",
+   "from": "sch7.9#1",
+   "to": "sch9.3",
+   "rationale": "'औषधि' (drugs) vs 'स्वास्थ्य' (health).",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e229",
+   "kind": "overlaps",
+   "from": "sch7.10#2",
+   "to": "sch9.3",
+   "rationale": "'परिवार नियोजन' (family planning) is a health service ('स्वास्थ्य').",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e230",
+   "kind": "overlaps",
+   "from": "sch7.12#4",
+   "to": "sch9.3",
+   "rationale": "Medical professions ('चिकित्सा') vs health.",
+   "confidence": "low",
+   "property_impact": "none"
+  },
+  {
+   "id": "e231",
+   "kind": "overlaps",
+   "from": "sch7.22#3",
+   "to": "sch9.2#1",
+   "rationale": "'मानव संसाधन विकास' (human resource development) vs 'शिक्षा' (education).",
+   "confidence": "low",
+   "property_impact": "none"
+  },
+  {
+   "id": "e232",
+   "kind": "overlaps",
+   "from": "sch7.24",
+   "to": "sch9.13",
+   "rationale": "Land policy and law vs squatter management ('सुकुम्बासी व्यवस्थापन').",
+   "confidence": "medium",
+   "property_impact": "none"
+  },
+  {
+   "id": "e233",
+   "kind": "overlaps",
+   "from": "sch7.2",
+   "to": "sch9.5",
+   "rationale": "Supply and price control of essential services vs electricity, water and irrigation services.",
+   "confidence": "low",
+   "property_impact": "none"
+  },
+  {
+   "id": "e234",
+   "kind": "same",
+   "from": "sch9.6#4",
+   "to": "sch9.14",
+   "rationale": "'प्राकृतिक स्रोतबाट प्राप्त रोयल्टी' appears twice in Schedule 9 (items 6 and 14).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e235",
+   "kind": "same",
+   "from": "sch8.2",
+   "to": "sch8.15#5",
+   "rationale": "'सहकारी संस्था' (sch8.2) and 'सहकारी' (sch8.15) in the same local list.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e236",
+   "kind": "same",
+   "from": "sch7.11#2",
+   "to": "sch7.25#1",
+   "rationale": "'रोजगारी' (employment) appears in sch7.11 and sch7.25.",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e237",
+   "kind": "broader",
+   "from": "sch6.20#5",
+   "to": "sch6.11",
+   "rationale": "Unqualified 'व्यापार' (sch6.20) contains 'प्रदेशभित्रको व्यापार' (sch6.11).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e238",
+   "kind": "overlaps",
+   "from": "sch8.6#2",
+   "to": "sch8.13",
+   "rationale": "'स्थानीय ... अभिलेख संकलन' (collection of local records) vs 'स्थानीय अभिलेख व्यवस्थापन' (local records management).",
+   "confidence": "high",
+   "property_impact": "none"
+  },
+  {
+   "id": "e239",
+   "kind": "same",
+   "from": "sch5.2#2",
+   "to": "sch5.1#1",
+   "rationale": "'प्रतिरक्षा' (sch5.2) and 'रक्षा' (sch5.1) both mean defence.",
+   "confidence": "medium",
+   "property_impact": "none"
+  }
+ ],
+ "lgoa_links": [
+  {
+   "lgoa": "s11.1",
+   "kind": "covered_by",
+   "items": [
+    "sch8.1",
+    "sch8.2",
+    "sch8.3",
+    "sch8.4",
+    "sch8.5",
+    "sch8.6",
+    "sch8.7",
+    "sch8.8",
+    "sch8.9",
+    "sch8.10",
+    "sch8.11",
+    "sch8.12",
+    "sch8.13",
+    "sch8.14",
+    "sch8.15",
+    "sch8.16",
+    "sch8.17",
+    "sch8.18",
+    "sch8.19",
+    "sch8.20",
+    "sch8.21",
+    "sch8.22"
+   ],
+   "rationale": "'एकल अधिकार संविधानको अनुसूची-८ मा उल्लेख भए बमोजिम हुनेछ': restates art57(4); covers Schedule 8 as a whole.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.2.a",
+   "kind": "covered_by",
+   "items": [
+    "sch8.1"
+   ],
+   "rationale": "Heading 'नगर प्रहरी' = sch8.1 'नगर प्रहरी'. Leaves a.2.a-l are tasks for which town police may be mobilised.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.2.b",
+   "kind": "covered_by",
+   "items": [
+    "sch8.2",
+    "sch9.1"
+   ],
+   "rationale": "'सहकारी संस्था' = sch8.2; b.4 coordination with national and provincial federations also touches sch9.1.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.2.c",
+   "kind": "covered_by",
+   "items": [
+    "sch8.3"
+   ],
+   "rationale": "'एफ.एम. सञ्चालन' = sch8.3; c.1 caps it at 100 watts, c.2 is 'प्रदेश कानूनको अधीनमा'.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.2.d",
+   "kind": "covered_by",
+   "items": [
+    "sch8.4",
+    "sch9.6",
+    "sch9.14"
+   ],
+   "rationale": "'स्थानीय कर, सेवा शुल्क तथा दस्तुर' follows sch8.4; d.6 (sale/export fees on stone, sand, timber) and d.3 (adventure-tourism fees) also fall under sch9.6. d.4 (herbs, scrap, animal tax) is listed as uncovered.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.2.e",
+   "kind": "covered_by",
+   "items": [
+    "sch8.5"
+   ],
+   "rationale": "'स्थानीय सेवाको व्यवस्थापन' = sch8.5; e.2 manages staff adjusted under art302(2).",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.2.f",
+   "kind": "covered_by",
+   "items": [
+    "sch8.6",
+    "sch9.11"
+   ],
+   "rationale": "'स्थानीय तथ्याङ्क र अभिलेख सङ्कलन' = sch8.6; f.3 (birth, death, marriage, divorce, migration registration) is sch9.11.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.2.g",
+   "kind": "partly_covered_by",
+   "items": [
+    "sch8.7"
+   ],
+   "rationale": "'स्थानीयस्तरका विकास आयोजना तथा परियोजना' = sch8.7, but g.5, g.6, g.9 (urban development, building regulation, settlement policy) and g.10 (contractor licensing) go beyond projects.",
+   "confidence": "medium"
+  },
+  {
+   "lgoa": "s11.2.h",
+   "kind": "covered_by",
+   "items": [
+    "sch8.8",
+    "sch9.2"
+   ],
+   "rationale": "'आधारभूत र माध्यमिक शिक्षा' = sch8.8; h.1 (early childhood, non-formal, open, special education), h.3 (technical/vocational), h.17 (tuition, coaching) fall in sch9.2 'शिक्षा'. h.19 libraries is listed as uncovered.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.2.i",
+   "kind": "covered_by",
+   "items": [
+    "sch8.9",
+    "sch9.3"
+   ],
+   "rationale": "'आधारभूत स्वास्थ्य र सरसफाई' = sch8.9; i.3 hospitals, i.8 blood transfusion, i.11 family planning are within sch9.3 'स्वास्थ्य'. i.9 pharmacies is listed as uncovered.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.2.j",
+   "kind": "partly_covered_by",
+   "items": [
+    "sch8.10",
+    "sch9.7"
+   ],
+   "rationale": "Heading = sch8.10, and j.12-j.19 (environment, biodiversity, pollution, waste) fit sch8.10/sch9.7. j.1, j.3, j.5, j.6, j.9, j.10, j.11 (local trade, prices, firm registration, intellectual property, consumer protection) are wider than 'बजार व्यवस्थापन'.",
+   "confidence": "medium"
+  },
+  {
+   "lgoa": "s11.2.k",
+   "kind": "covered_by",
+   "items": [
+    "sch8.11"
+   ],
+   "rationale": "'स्थानीय सडक, ग्रामीण सडक, कृषि सडक र सिँचाइ' = sch8.11; k.4 traffic safety is listed as uncovered.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.2.l",
+   "kind": "covered_by",
+   "items": [
+    "sch8.12"
+   ],
+   "rationale": "'गाउँ सभा, नगर सभा, मेलमिलाप र मध्यस्थताको व्यवस्थापन' = sch8.12 (minus district assembly and local courts).",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.2.m",
+   "kind": "covered_by",
+   "items": [
+    "sch8.13",
+    "sch8.6"
+   ],
+   "rationale": "'स्थानीय अभिलेख व्यवस्थापन' = sch8.13; m.2 data collection also sch8.6.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.2.n",
+   "kind": "partly_covered_by",
+   "items": [
+    "sch8.14"
+   ],
+   "rationale": "'जग्गा धनी दर्ता प्रमाणपुर्जा वितरण' = sch8.14 (n.2, n.6). n.1 (survey maps, plot division, registration, mutation) and n.3 (land classification register) are land records (sch6.16).",
+   "confidence": "medium"
+  },
+  {
+   "lgoa": "s11.2.o",
+   "kind": "covered_by",
+   "items": [
+    "sch8.15",
+    "sch9.4"
+   ],
+   "rationale": "'कृषि तथा पशुपालन, कृषि उत्पादन व्यवस्थापन, पशु स्वास्थ्य, सहकारी' = sch8.15 verbatim; sch9.4 'कृषि'.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.2.p",
+   "kind": "covered_by",
+   "items": [
+    "sch8.16",
+    "sch9.10"
+   ],
+   "rationale": "'जेष्ठ नागरिक, अपाङ्गता भएका व्यक्ति र अशक्तहरूको व्यवस्थापन' = sch8.16; p.1, p.2 social security implementation are sch9.10.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.2.q",
+   "kind": "partly_covered_by",
+   "items": [
+    "sch8.17",
+    "sch9.11"
+   ],
+   "rationale": "'बेरोजगारको तथ्याङ्क सङ्कलन' = sch8.17 for q.1-q.4 (data). q.5-q.8 (employment information centre, foreign-employment training, reintegration, use of returnee skills) are employment services, not statistics.",
+   "confidence": "medium"
+  },
+  {
+   "lgoa": "s11.2.r",
+   "kind": "covered_by",
+   "items": [
+    "sch8.18",
+    "sch9.4"
+   ],
+   "rationale": "'कृषि प्रसारको व्यवस्थापन, सञ्चालन र नियन्त्रण' = sch8.18 verbatim; sch9.4. r.4 (seeds, fertiliser, chemicals, medicines) also touches sch7.9.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.2.s",
+   "kind": "covered_by",
+   "items": [
+    "sch8.19",
+    "sch9.5"
+   ],
+   "rationale": "'खानेपानी, साना जलविद्युत आयोजना, वैकल्पिक ऊर्जा' = sch8.19; s.3 caps hydropower at 1 MW; s.5 local electricity distribution is sch9.5.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.2.t",
+   "kind": "covered_by",
+   "items": [
+    "sch8.20",
+    "sch9.9"
+   ],
+   "rationale": "'विपद् व्यवस्थापन' = sch8.20 = sch9.9; t.11क (ambulance, fire engine) added 2081.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.2.u",
+   "kind": "covered_by",
+   "items": [
+    "sch8.21",
+    "sch9.7",
+    "sch9.8"
+   ],
+   "rationale": "'जलाधार, वन्यजन्तु, खानी तथा खनिज पदार्थको संरक्षण' = sch8.21; u.7 (survey, excavation and use permits for stone, gravel, sand, clay, slate) goes beyond conservation and rests on sch9.8 'खानी तथा खनिज'.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.2.v",
+   "kind": "covered_by",
+   "items": [
+    "sch8.22",
+    "sch9.12"
+   ],
+   "rationale": "'भाषा, संस्कृति र ललितकलाको संरक्षण र विकास' = sch8.22; v.2 archaeology, monuments, museums = sch9.12.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.3",
+   "kind": "covered_by",
+   "items": [
+    "sch9.1",
+    "sch9.2",
+    "sch9.3",
+    "sch9.4",
+    "sch9.5",
+    "sch9.6",
+    "sch9.7",
+    "sch9.8",
+    "sch9.9",
+    "sch9.10",
+    "sch9.11",
+    "sch9.12",
+    "sch9.13",
+    "sch9.14",
+    "sch9.15"
+   ],
+   "rationale": "'साझा अधिकार संविधानको अनुसूची-९ मा उल्लेख भए बमोजिम हुनेछ': restates art57(5); covers Schedule 9 as a whole.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.4.a",
+   "kind": "covered_by",
+   "items": [
+    "sch9.2"
+   ],
+   "rationale": "'खेलकुद र पत्रपत्रिका' = sch9.2 'खेलकूद र पत्रपत्रिका'.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.4.b",
+   "kind": "covered_by",
+   "items": [
+    "sch9.3"
+   ],
+   "rationale": "'स्वास्थ्य' = sch9.3; b.4 health insurance also sch9.10. b.5 minimum drug prices is listed as uncovered.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.4.c",
+   "kind": "covered_by",
+   "items": [
+    "sch9.5"
+   ],
+   "rationale": "'विद्युत, खानेपानी तथा सिँचाइ जस्ता सेवाहरू' = sch9.5 verbatim.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.4.d",
+   "kind": "covered_by",
+   "items": [
+    "sch9.6",
+    "sch9.14"
+   ],
+   "rationale": "Heading = sch9.6 verbatim; royalty collection = sch9.14.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.4.e",
+   "kind": "covered_by",
+   "items": [
+    "sch9.7"
+   ],
+   "rationale": "Heading = sch9.7 verbatim; e.16 world-heritage monuments touches sch9.12.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.4.f",
+   "kind": "covered_by",
+   "items": [
+    "sch9.10"
+   ],
+   "rationale": "'सामाजिक सुरक्षा र गरिबी निवारण' = sch9.10.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.4.g",
+   "kind": "covered_by",
+   "items": [
+    "sch9.11"
+   ],
+   "rationale": "'व्यक्तिगत घटना, जन्म, मृत्यु, विवाह र तथ्याङ्क' = sch9.11.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.4.h",
+   "kind": "covered_by",
+   "items": [
+    "sch9.12"
+   ],
+   "rationale": "'पुरातत्त्व, प्राचीन स्मारक र सङ्ग्रहालय' = sch9.12 (heading has no numbered leaves).",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.4.i",
+   "kind": "covered_by",
+   "items": [
+    "sch9.13"
+   ],
+   "rationale": "'सुकुम्बासी व्यवस्थापन' = sch9.13.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.4.j",
+   "kind": "covered_by",
+   "items": [
+    "sch9.14",
+    "sch9.6"
+   ],
+   "rationale": "'प्राकृतिक स्रोतबाट प्राप्त रोयल्टी' = sch9.14 (= sch9.6 atom 4).",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.4.k",
+   "kind": "partly_covered_by",
+   "items": [
+    "sch9.15"
+   ],
+   "rationale": "Heading 'सवारी साधन अनुमति' = sch9.15, but k.1 (transport management policy), k.2 (public transport routes, fares, service quality) and k.3 (green transport) are transport generally, which is sch6.20 'यातायात' / sch5.20.",
+   "confidence": "medium"
+  },
+  {
+   "lgoa": "s11.4.l",
+   "kind": "not_covered",
+   "items": [],
+   "rationale": "'सङ्घ, संस्था दर्ता तथा नवीकरण' (registration of associations and organisations; added 2075) matches no Schedule 8 or 9 item.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.5.a",
+   "kind": "not_covered",
+   "items": [],
+   "rationale": "'भूमि व्यवस्थापन' is the wording of sch6.16 (provincial exclusive); a.1 land-use policy and a.2 settlement development are sch5.29 (federal policy). Only a.3 touches sch9.13.",
+   "confidence": "medium"
+  },
+  {
+   "lgoa": "s11.5.b",
+   "kind": "not_covered",
+   "items": [],
+   "rationale": "'सञ्चार सेवा': internet, telecentre, cable and wireless TV licensing fall in sch5.8 (telecom, TV), sch6.3 and sch7.14; sch8.3 covers FM only.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.5.c",
+   "kind": "not_covered",
+   "items": [],
+   "rationale": "'यातायात सेवा': mass transit and urban rail fall in sch5.20 (railway management) and sch6.20 (transport); sch9.15 covers vehicle permits only.",
+   "confidence": "high"
+  },
+  {
+   "lgoa": "s11.5.d",
+   "kind": "not_covered",
+   "items": [],
+   "rationale": "'लघु, घरेलु तथा साना उद्योग': industry is sch7.15 (federal-provincial) and sch6.20 (factories, industrialisation); no Schedule 8 or 9 item names industry.",
+   "confidence": "high"
+  }
+ ],
+ "lgoa_uncovered": [
+  {
+   "lgoa": "s11.4.l",
+   "reason": "Registration and renewal of associations and organisations ('सङ्घ, संस्था दर्ता तथा नवीकरण'); in no list at all, so art58 / sch5.35 residual (federal).",
+   "nearest_items": [],
+   "confidence": "high",
+   "listed_elsewhere": [
+    "art58",
+    "sch5.35"
+   ]
+  },
+  {
+   "lgoa": "s11.5.a",
+   "reason": "Land management heading uses the wording of provincial-exclusive sch6.16 'भूमि व्यवस्थापन'.",
+   "nearest_items": [
+    "sch9.13",
+    "sch8.14"
+   ],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch6.16",
+    "sch5.29",
+    "sch7.24"
+   ]
+  },
+  {
+   "lgoa": "s11.5.a.1",
+   "reason": "Local land-use policy ('भू-उपयोग नीति') is sch5.29 'भूउपयोग नीति' (federal exclusive) and within sch7.24 'भूमि नीति'.",
+   "nearest_items": [
+    "sch8.7"
+   ],
+   "confidence": "high",
+   "listed_elsewhere": [
+    "sch5.29",
+    "sch7.24"
+   ]
+  },
+  {
+   "lgoa": "s11.5.a.2",
+   "reason": "Planned settlement development and land pooling ('व्यवस्थित बस्ती विकास', 'जग्गाको एकीकरण'): sch5.29 settlement development policy, sch6.16 land management.",
+   "nearest_items": [
+    "sch8.7",
+    "sch9.13"
+   ],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch5.29",
+    "sch6.16"
+   ]
+  },
+  {
+   "lgoa": "s11.5.a.3",
+   "reason": "Unplanned settlement management ('अव्यवस्थित बसोबास व्यवस्थापन') is close to sch9.13 squatter management, but not the same: not all unplanned settlers are landless.",
+   "nearest_items": [
+    "sch9.13"
+   ],
+   "confidence": "low",
+   "listed_elsewhere": [
+    "sch6.16"
+   ]
+  },
+  {
+   "lgoa": "s11.5.b",
+   "reason": "Communication services heading.",
+   "nearest_items": [
+    "sch8.3"
+   ],
+   "confidence": "high",
+   "listed_elsewhere": [
+    "sch5.8",
+    "sch6.3",
+    "sch7.14"
+   ]
+  },
+  {
+   "lgoa": "s11.5.b.1",
+   "reason": "Licensing internet service, telecentres, cable and wireless TV ('इन्टरनेट सेवा, टेलिसेन्टर, केबुल तथा तारविहीन टेलिभिजन प्रसारणको अनुमति'): telecom and TV are sch5.8; TV operation sch6.3.",
+   "nearest_items": [
+    "sch8.3"
+   ],
+   "confidence": "high",
+   "listed_elsewhere": [
+    "sch5.8",
+    "sch6.3",
+    "sch7.14"
+   ]
+  },
+  {
+   "lgoa": "s11.5.b.2",
+   "reason": "Development and promotion of information technology: sch7.22 'विज्ञान प्रविधि' (federal-provincial).",
+   "nearest_items": [],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch7.22"
+   ]
+  },
+  {
+   "lgoa": "s11.5.c",
+   "reason": "Transport services heading.",
+   "nearest_items": [
+    "sch9.15"
+   ],
+   "confidence": "high",
+   "listed_elsewhere": [
+    "sch5.20",
+    "sch6.20"
+   ]
+  },
+  {
+   "lgoa": "s11.5.c.1",
+   "reason": "Mass transit policy and regulation (bus, trolley bus, tram): transport ('यातायात') is sch6.20; national transport policy sch5.20.",
+   "nearest_items": [
+    "sch9.15",
+    "sch8.11"
+   ],
+   "confidence": "high",
+   "listed_elsewhere": [
+    "sch6.20",
+    "sch5.20"
+   ]
+  },
+  {
+   "lgoa": "s11.5.c.2",
+   "reason": "Urban rail operation on national rail infrastructure: 'रेल ... को व्यवस्थापन' is sch5.20 (federal exclusive).",
+   "nearest_items": [],
+   "confidence": "high",
+   "listed_elsewhere": [
+    "sch5.20"
+   ]
+  },
+  {
+   "lgoa": "s11.5.d",
+   "reason": "Micro, cottage and small industries heading.",
+   "nearest_items": [
+    "sch8.7"
+   ],
+   "confidence": "high",
+   "listed_elsewhere": [
+    "sch7.15",
+    "sch6.20"
+   ]
+  },
+  {
+   "lgoa": "s11.5.d.1",
+   "reason": "Registration, renewal, cancellation and regulation of micro, cottage and small industries: industry is sch7.15 'उद्योग', sch6.20 'कलकारखाना, औद्योगिकीकरण'.",
+   "nearest_items": [],
+   "confidence": "high",
+   "listed_elsewhere": [
+    "sch7.15",
+    "sch6.20"
+   ]
+  },
+  {
+   "lgoa": "s11.5.d.2",
+   "reason": "Entrepreneurship development: industrialisation sch7.21 / sch6.20.",
+   "nearest_items": [],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch7.21",
+    "sch6.20"
+   ]
+  },
+  {
+   "lgoa": "s11.2.d.4",
+   "reason": "Tax on herbs, scrap and animals ('जडीबुटी, कवाडी र जीवजन्तु कर'): not among the named heads of sch8.4 or sch9.6; arguably 'व्यवसाय कर' (business tax).",
+   "nearest_items": [
+    "sch8.4",
+    "sch9.6"
+   ],
+   "confidence": "medium",
+   "listed_elsewhere": []
+  },
+  {
+   "lgoa": "s11.2.g.5",
+   "reason": "Urban development, settlement development and building policy and law ('शहरी विकास, बस्ती विकास र भवन सम्बन्धी नीति, कानून'): settlement development policy is sch5.29; sch8.7 covers projects only.",
+   "nearest_items": [
+    "sch8.7"
+   ],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch5.29"
+   ]
+  },
+  {
+   "lgoa": "s11.2.g.6",
+   "reason": "Building permits under the national building code: no item names building control; at most sch8.5 local services.",
+   "nearest_items": [
+    "sch8.7",
+    "sch8.5"
+   ],
+   "confidence": "low",
+   "listed_elsewhere": []
+  },
+  {
+   "lgoa": "s11.2.g.9",
+   "reason": "Safe settlement development policy and programmes: sch5.29 'बस्ती विकास नीति'.",
+   "nearest_items": [
+    "sch8.7"
+   ],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch5.29"
+   ]
+  },
+  {
+   "lgoa": "s11.2.g.10",
+   "reason": "Issue, renewal and cancellation of 'घ' class contractor licences: regulation of a trade/profession (sch7.12 'अन्य पेशा', sch6.20 'व्यवसाय').",
+   "nearest_items": [
+    "sch8.7"
+   ],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch7.12",
+    "sch6.20"
+   ]
+  },
+  {
+   "lgoa": "s11.2.h.19",
+   "reason": "Local libraries and reading rooms ('स्थानीय पुस्तकालय र वाचनालय'): 'पुस्तकालय' is unqualified in provincial-exclusive sch6.8; sch9.2 'शिक्षा' is only arguable.",
+   "nearest_items": [
+    "sch9.2",
+    "sch8.8"
+   ],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch6.8",
+    "sch5.15"
+   ]
+  },
+  {
+   "lgoa": "s11.2.i.9",
+   "reason": "Pharmacy licensing and regulation ('औषधि पसल सञ्चालन, अनुमति'): drugs are sch7.9 'औषधि' (federal-provincial), not basic health.",
+   "nearest_items": [
+    "sch9.3",
+    "sch8.9"
+   ],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch7.9"
+   ]
+  },
+  {
+   "lgoa": "s11.2.j.1",
+   "reason": "Local trade, supply and consumer-rights policy and law: trade is sch6.11 / sch6.20; supply and quality of goods sch7.2.",
+   "nearest_items": [
+    "sch8.10"
+   ],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch6.11",
+    "sch6.20",
+    "sch7.2"
+   ]
+  },
+  {
+   "lgoa": "s11.2.j.3",
+   "reason": "Production, supply and export forecasting and price fixing of local goods: 'मूल्य नियन्त्रण' is sch7.2.",
+   "nearest_items": [
+    "sch8.10"
+   ],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch7.2"
+   ]
+  },
+  {
+   "lgoa": "s11.2.j.5",
+   "reason": "Price and quality monitoring and regulation of local goods and services: sch7.2 'मूल्य नियन्त्रण, गुणस्तर र अनुगमन'.",
+   "nearest_items": [
+    "sch8.10"
+   ],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch7.2"
+   ]
+  },
+  {
+   "lgoa": "s11.2.j.6",
+   "reason": "Registration, licensing and cancellation of local trading firms: trade and business are sch6.11 / sch6.20 (provincial exclusive).",
+   "nearest_items": [
+    "sch8.10",
+    "sch8.4"
+   ],
+   "confidence": "high",
+   "listed_elsewhere": [
+    "sch6.11",
+    "sch6.20"
+   ]
+  },
+  {
+   "lgoa": "s11.2.j.9",
+   "reason": "Promotion and regulation of local trade: sch6.11 'प्रदेशभित्रको व्यापार'.",
+   "nearest_items": [
+    "sch8.10"
+   ],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch6.11"
+   ]
+  },
+  {
+   "lgoa": "s11.2.j.10",
+   "reason": "Protection, promotion and recording of local intellectual property ('स्थानीय बौद्धिक सम्पत्ति'): sch5.24 (federal exclusive).",
+   "nearest_items": [
+    "sch8.22"
+   ],
+   "confidence": "high",
+   "listed_elsewhere": [
+    "sch5.24"
+   ]
+  },
+  {
+   "lgoa": "s11.2.j.11",
+   "reason": "Consumer awareness, consumer registers and quality testing of goods and services: sch7.2.",
+   "nearest_items": [
+    "sch8.10"
+   ],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch7.2"
+   ]
+  },
+  {
+   "lgoa": "s11.2.k.4",
+   "reason": "Traffic safety management and regulation ('यातायात सुरक्षा'): transport is sch6.20 / sch5.20; sch8.11 covers roads, not traffic.",
+   "nearest_items": [
+    "sch8.11",
+    "sch9.15"
+   ],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch6.20",
+    "sch5.20"
+   ]
+  },
+  {
+   "lgoa": "s11.2.n.1",
+   "reason": "Local land survey maps, plot division, registration, transfer and mutation ('नाप नक्सा, कित्ताकाट, ... रजिष्ट्रेशन नामसारी तथा दाखिल खारेज'): land records are sch6.16; sch8.14 covers only certificate distribution.",
+   "nearest_items": [
+    "sch8.14",
+    "sch8.4"
+   ],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch6.16"
+   ]
+  },
+  {
+   "lgoa": "s11.2.n.3",
+   "reason": "Register of land by classification ('भूमिको वर्गीकरण अनुसारको लगत'): land records / land management, sch6.16.",
+   "nearest_items": [
+    "sch8.14",
+    "sch8.13"
+   ],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch6.16",
+    "sch5.29"
+   ]
+  },
+  {
+   "lgoa": "s11.2.o.12",
+   "reason": "Livestock insurance and credit facilitation: insurance is sch7.20 / sch5.28; facilitation only.",
+   "nearest_items": [
+    "sch8.15",
+    "sch9.4"
+   ],
+   "confidence": "low",
+   "listed_elsewhere": [
+    "sch7.20"
+   ]
+  },
+  {
+   "lgoa": "s11.2.q.5",
+   "reason": "Employment information centre: employment is sch7.11 / sch7.25; sch8.17 is statistics only.",
+   "nearest_items": [
+    "sch8.17"
+   ],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch7.11",
+    "sch7.25"
+   ]
+  },
+  {
+   "lgoa": "s11.2.q.6",
+   "reason": "Financial literacy and skills training for people leaving for foreign employment: sch7.11 employment, sch7.22 human resource development.",
+   "nearest_items": [
+    "sch8.17",
+    "sch9.2"
+   ],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch7.11",
+    "sch7.22"
+   ]
+  },
+  {
+   "lgoa": "s11.2.q.7",
+   "reason": "Social reintegration of returnees from foreign employment: sch7.11 employment / social security.",
+   "nearest_items": [
+    "sch8.17",
+    "sch9.10"
+   ],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch7.11"
+   ]
+  },
+  {
+   "lgoa": "s11.2.q.8",
+   "reason": "Use of returnees' knowledge, skill and entrepreneurship: sch7.11 / sch7.25 employment.",
+   "nearest_items": [
+    "sch8.17"
+   ],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch7.11",
+    "sch7.25"
+   ]
+  },
+  {
+   "lgoa": "s11.2.r.4",
+   "reason": "Supply, use and regulation of seeds, breeds, fertiliser, chemicals and medicines: pesticides and drugs are sch7.9; covered by sch9.4 'कृषि' only if read broadly.",
+   "nearest_items": [
+    "sch8.18",
+    "sch9.4"
+   ],
+   "confidence": "low",
+   "listed_elsewhere": [
+    "sch7.9"
+   ]
+  },
+  {
+   "lgoa": "s11.2.u.8",
+   "reason": "Publication of geological maps ('भौगर्भिक नक्सा प्रकाशन'): no item names survey or mapping; sch9.8 only by extension.",
+   "nearest_items": [
+    "sch8.21",
+    "sch9.8"
+   ],
+   "confidence": "low",
+   "listed_elsewhere": []
+  },
+  {
+   "lgoa": "s11.4.b.5",
+   "reason": "Minimum price fixing for medicines and medical products: sch7.9 'औषधि' and sch7.2 'मूल्य नियन्त्रण' (both federal-provincial).",
+   "nearest_items": [
+    "sch9.3"
+   ],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch7.9",
+    "sch7.2"
+   ]
+  },
+  {
+   "lgoa": "s11.4.k.1",
+   "reason": "Local transport management policy and law: 'यातायात' is sch6.20; sch9.15 covers vehicle permits only.",
+   "nearest_items": [
+    "sch9.15"
+   ],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch6.20",
+    "sch5.20"
+   ]
+  },
+  {
+   "lgoa": "s11.4.k.2",
+   "reason": "Public transport routes, permits, fares and service quality: route permits are close to sch9.15; fares and service quality are transport regulation (sch6.20).",
+   "nearest_items": [
+    "sch9.15"
+   ],
+   "confidence": "low",
+   "listed_elsewhere": [
+    "sch6.20"
+   ]
+  },
+  {
+   "lgoa": "s11.4.k.3",
+   "reason": "Promotion of green and inclusive transport systems: transport, sch6.20.",
+   "nearest_items": [
+    "sch9.15",
+    "sch9.7"
+   ],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch6.20"
+   ]
+  },
+  {
+   "lgoa": "s11.8",
+   "reason": "Sister relations with a foreign local government, with prior federal approval after provincial consultation: international relations are sch5.6; works only as a federally permitted function.",
+   "nearest_items": [],
+   "confidence": "medium",
+   "listed_elsewhere": [
+    "sch5.6"
+   ]
+  }
+ ]
+}

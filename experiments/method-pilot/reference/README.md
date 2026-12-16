@@ -5,8 +5,8 @@ They are frozen before any encoding starts (protocol §3). Tasks:
 - `laws-lean-dh0.7.9`: the reference interpretation;
 - `laws-lean-dh0.7.10`: the matter ontology.
 
-**Status: DRAFT, awaiting human sign-off.** Nothing here binds an encoder until `signoffs.toml`
-records the decision.
+**Status:** signed off in `signoffs.toml`, except six disputes that are with counsel
+(`consult/`). Until each is signed, encoders keep all its named alternatives as switchable readings.
 
 ## Files
 
