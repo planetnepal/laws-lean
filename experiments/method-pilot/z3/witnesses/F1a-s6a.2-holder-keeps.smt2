@@ -1,0 +1,23 @@
+; F1a s6a.2 holder-keeps
+(set-option :produce-unsat-cores true)
+(declare-fun pool_a () Int)
+(declare-fun floor_a_province () Int)
+(declare-fun |rule!s6a.2:floor| () Bool)
+(declare-fun floor_a_local () Int)
+(declare-fun share_a_local () Int)
+(declare-fun rule!F1-round=holder-keeps@s6a.2 () Bool)
+(declare-fun share_a_province () Int)
+(assert (>= pool_a 0))
+(assert (let ((a!1 (and (<= (* 5 floor_a_province) (* 3 pool_a))
+                (< (* 3 pool_a) (+ (* 5 floor_a_province) 5)))))
+  (=> |rule!s6a.2:floor| a!1)))
+(assert (let ((a!1 (and (<= (* 5 floor_a_local) (* 2 pool_a))
+                (< (* 2 pool_a) (+ (* 5 floor_a_local) 5)))))
+  (=> |rule!s6a.2:floor| a!1)))
+(assert (=> rule!F1-round=holder-keeps@s6a.2 (= share_a_local floor_a_local)))
+(assert (=> rule!F1-round=holder-keeps@s6a.2
+    (= share_a_province (- pool_a (+ share_a_local)))))
+(assert (distinct (+ share_a_province share_a_local) pool_a))
+
+(check-sat-assuming (|rule!s6a.2:floor| rule!F1-round=holder-keeps@s6a.2))
+(get-unsat-core)

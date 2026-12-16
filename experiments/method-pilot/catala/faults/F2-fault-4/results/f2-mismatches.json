@@ -1,0 +1,286 @@
+[
+ {
+  "id": "F2-2082-83-individual-exempt-1",
+  "kind": "expected",
+  "readings": {},
+  "ours": {
+   "tax": "1/100"
+  },
+  "expected": {
+   "tax": 0
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\"}; {\"F2-first-band-scope\": \"employment-only\"}; {\"F2-first-band-scope\": \"literal-cliff\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-exempt-49999999",
+  "kind": "expected",
+  "readings": {},
+  "ours": {
+   "tax": "49999999/100"
+  },
+  "expected": {
+   "tax": 0
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\"}; {\"F2-first-band-scope\": \"employment-only\"}; {\"F2-first-band-scope\": \"literal-cliff\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-exempt-50000000",
+  "kind": "expected",
+  "readings": {},
+  "ours": {
+   "tax": 500000
+  },
+  "expected": {
+   "tax": 0
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\"}; {\"F2-first-band-scope\": \"employment-only\"}; {\"F2-first-band-scope\": \"literal-cliff\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-exempt-50000001",
+  "kind": "expected",
+  "readings": {},
+  "ours": {
+   "tax": "5000001/10"
+  },
+  "expected": {
+   "tax": "1/10"
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\"}; {\"F2-first-band-scope\": \"employment-only\"}; {\"F2-first-band-scope\": \"literal-cliff\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-exempt-69999999",
+  "kind": "expected",
+  "readings": {},
+  "ours": {
+   "tax": "24999999/10"
+  },
+  "expected": {
+   "tax": "19999999/10"
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\"}; {\"F2-first-band-scope\": \"employment-only\"}; {\"F2-first-band-scope\": \"literal-cliff\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-exempt-70000000",
+  "kind": "expected",
+  "readings": {},
+  "ours": {
+   "tax": 2500000
+  },
+  "expected": {
+   "tax": 2000000
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\"}; {\"F2-first-band-scope\": \"employment-only\"}; {\"F2-first-band-scope\": \"literal-cliff\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-exempt-70000001",
+  "kind": "expected",
+  "readings": {},
+  "ours": {
+   "tax": "12500001/5"
+  },
+  "expected": {
+   "tax": "10000001/5"
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\"}; {\"F2-first-band-scope\": \"employment-only\"}; {\"F2-first-band-scope\": \"literal-cliff\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-exempt-99999999",
+  "kind": "expected",
+  "readings": {},
+  "ours": {
+   "tax": "42499999/5"
+  },
+  "expected": {
+   "tax": "39999999/5"
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\"}; {\"F2-first-band-scope\": \"employment-only\"}; {\"F2-first-band-scope\": \"literal-cliff\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-exempt-100000000",
+  "kind": "expected",
+  "readings": {},
+  "ours": {
+   "tax": 8500000
+  },
+  "expected": {
+   "tax": 8000000
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\"}; {\"F2-first-band-scope\": \"employment-only\"}; {\"F2-first-band-scope\": \"literal-cliff\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-exempt-100000001",
+  "kind": "expected",
+  "readings": {},
+  "ours": {
+   "tax": "85000003/10"
+  },
+  "expected": {
+   "tax": "80000003/10"
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\"}; {\"F2-first-band-scope\": \"employment-only\"}; {\"F2-first-band-scope\": \"literal-cliff\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-exempt-199999999",
+  "kind": "expected",
+  "readings": {},
+  "ours": {
+   "tax": "384999997/10"
+  },
+  "expected": {
+   "tax": "379999997/10"
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\"}; {\"F2-first-band-scope\": \"employment-only\"}; {\"F2-first-band-scope\": \"literal-cliff\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-exempt-200000000",
+  "kind": "expected",
+  "readings": {},
+  "ours": {
+   "tax": 38500000
+  },
+  "expected": {
+   "tax": 38000000
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\"}; {\"F2-first-band-scope\": \"employment-only\"}; {\"F2-first-band-scope\": \"literal-cliff\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-exempt-200000001",
+  "kind": "expected",
+  "readings": {
+   "F2-surcharge": "pct-of-rate"
+  },
+  "ours": {
+   "tax": "962500009/25"
+  },
+  "expected": {
+   "tax": "950000009/25"
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"pct-of-rate\"}; {\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"pct-of-rate\"}; {\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"pct-of-rate\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-exempt-200000001",
+  "kind": "expected_not_adopted",
+  "readings": {
+   "F2-surcharge": "percentage-points"
+  },
+  "ours": {
+   "tax": "77000001/2"
+  },
+  "expected": {
+   "tax": "76000001/2"
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"percentage-points\"}; {\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"percentage-points\"}; {\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"percentage-points\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-exempt-499999999",
+  "kind": "expected",
+  "readings": {
+   "F2-surcharge": "pct-of-rate"
+  },
+  "ours": {
+   "tax": "3662499991/25"
+  },
+  "expected": {
+   "tax": "3649999991/25"
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"pct-of-rate\"}; {\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"pct-of-rate\"}; {\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"pct-of-rate\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-exempt-499999999",
+  "kind": "expected_not_adopted",
+  "readings": {
+   "F2-surcharge": "percentage-points"
+  },
+  "ours": {
+   "tax": "376999999/2"
+  },
+  "expected": {
+   "tax": "375999999/2"
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"percentage-points\"}; {\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"percentage-points\"}; {\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"percentage-points\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-exempt-500000000",
+  "kind": "expected",
+  "readings": {
+   "F2-surcharge": "pct-of-rate"
+  },
+  "ours": {
+   "tax": 146500000
+  },
+  "expected": {
+   "tax": 146000000
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"pct-of-rate\"}; {\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"pct-of-rate\"}; {\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"pct-of-rate\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-exempt-500000000",
+  "kind": "expected_not_adopted",
+  "readings": {
+   "F2-surcharge": "percentage-points"
+  },
+  "ours": {
+   "tax": 188500000
+  },
+  "expected": {
+   "tax": 188000000
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"percentage-points\"}; {\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"percentage-points\"}; {\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"percentage-points\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-exempt-500000001",
+  "kind": "expected",
+  "readings": {
+   "F2-surcharge": "pct-of-rate"
+  },
+  "ours": {
+   "tax": "14650000039/100"
+  },
+  "expected": {
+   "tax": "14600000039/100"
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"pct-of-rate\"}; {\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"pct-of-rate\"}; {\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"pct-of-rate\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-exempt-500000001",
+  "kind": "expected_not_adopted",
+  "readings": {
+   "F2-surcharge": "percentage-points"
+  },
+  "ours": {
+   "tax": "942500003/5"
+  },
+  "expected": {
+   "tax": "940000003/5"
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"percentage-points\"}; {\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"percentage-points\"}; {\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"percentage-points\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-exempt-100000000000",
+  "kind": "expected",
+  "readings": {
+   "F2-surcharge": "pct-of-rate"
+  },
+  "ours": {
+   "tax": 38951500000
+  },
+  "expected": {
+   "tax": 38951000000
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"pct-of-rate\"}; {\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"pct-of-rate\"}; {\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"pct-of-rate\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-exempt-100000000000",
+  "kind": "expected_not_adopted",
+  "readings": {
+   "F2-surcharge": "percentage-points"
+  },
+  "ours": {
+   "tax": 59888500000
+  },
+  "expected": {
+   "tax": 59888000000
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"percentage-points\"}; {\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"percentage-points\"}; {\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"percentage-points\"}): all agree"
+ }
+]

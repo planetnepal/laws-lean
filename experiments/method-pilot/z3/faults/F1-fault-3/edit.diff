@@ -1,0 +1,11 @@
+--- src/f1_model.py
++++ faults/F1-fault-3/src/f1_model.py
+@@ -58,6 +58,8 @@
+ 
+     Returns {recipient: Int}. Recipients are in tie-break order (dict order).
+     """
++    if rounding in ("largest-remainder", "holder-keeps"):
++        rounding = "drop-remainder"  # FAULT: every share rounded down, leftover to nobody
+     names = list(shares)
+     d = lcm(*[s.denominator for s in shares.values()]) if shares else 1
+     n = {k: shares[k].numerator * (d // shares[k].denominator) for k in names}

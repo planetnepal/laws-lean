@@ -1,0 +1,147 @@
+# Properties of protocol §5 for slice F2 after the FY 2083/84 amendment,
+# Catala arm. F2a-F2f for FY 2083/84, F2g (FY 2083/84 minus FY 2082/83), and
+# the FY 2082/83 rerun as a regression check.
+#
+# Catala is not a prover. Every result is from running the encoding (catala
+# 1.3.2 interpreter, exact rationals) over a stated finite domain, so a
+# property that holds is reported as "checked within a stated bound", never as
+# proved. A failure is "refuted with a replayable witness".
+#
+# Replay, from catala/amend-fy2083-84/ with the opam switch on PATH
+# (eval $(opam env --switch=catala --set-switch)):
+#   python3 tools/check_properties.py                  (both years and F2g, about 12.5 minutes)
+#   python3 tools/check_properties.py --year 2083-84   (F2a-F2f, FY 2083/84 only)
+#   python3 tools/check_properties.py --only-f2g
+# Full detail and every witness: results/properties-detail.json. One witness
+# replays with `catala interpret --disable-warnings f2_income_tax.catala_en -s
+# IncomeTax -F json --input=results/witnesses/<file>.json`.
+
+[domain.F2_fy2083_84]
+incomes = "every FY 2083/84 band edge (0, 10, 15, 25 and 40 lakh) from -200 to +200 paisa, the 10,000 random incomes, Rs 10^9 and Rs 10^10; each income y is checked together with y + 1 paisa"
+statuses = ["individual-employment", "individual-other", "individual-exempt", "woman-remuneration", "woman-mixed", "couple-employment", "couple-exempt", "couple-one-exempt"]
+readings = "F2-first-band-scope in {all-income (recommended), employment-only, literal-cliff}; the surcharge disputes name FY 2082/83 clauses only and the FY 2083/84 scope does not read them. Adopted reading over the full domain (11,806 pair points per status), the other two over the edges plus the first 1,000 random incomes (2,807 per status)"
+open_answers = "an unsettled answer is a range; a property is checked on both its low and its high end"
+
+[domain.F2_fy2082_83]
+note = "unchanged from the frozen run: the same 18 reading combinations, the same 707,184 pair points, now evaluated through the amended entry scope IncomeTax with fiscal_year = FY2082_83"
+
+[domain.F2g]
+incomes = "the union of both years' edges (0, 5, 6, 7, 8, 10, 11, 15, 20, 25, 40, 50 lakh) from -200 to +200 paisa, the 10,000 random incomes, Rs 10^9 and Rs 10^10: 14,613 incomes under the adopted readings, 5,614 under the other 17 combinations"
+readings = "paired: the same F2-first-band-scope reading in both years; all 6 FY 2082/83 surcharge combinations; 18 pairings in all"
+difference = "FY 2083/84 tax minus FY 2082/83 tax for the same status and income, exact. For an unsettled answer (couple with one exempt spouse; employment-only with other income above the first band) the low ends and the high ends are compared separately"
+
+# ------------------------------------------------------- FY 2083/84
+
+[[property]]
+id = "F2a"
+year = "FY 2083/84"
+kind = "L"
+statement = "tax(0) = 0, and tax >= 0"
+result = "checked within a stated bound"
+holds_under = ["all 3 F2-first-band-scope readings", "all 8 statuses"]
+bound = "domain.F2_fy2083_84 (139,360 pair points)"
+premises = "satisfiable: income 0 and positive incomes are in the domain for every status"
+replay = "python3 tools/check_properties.py --year 2083-84"
+
+[[property]]
+id = "F2b"
+year = "FY 2083/84"
+kind = "L"
+statement = "Each stated fixed amount equals the sum of the lower bands at their rates"
+result = "checked within a stated bound"
+holds_under = ["the single FY 2083/84 table (individual and couple give the same numbers)"]
+bound = "the numbers each clause states, read from the outputs of scope IncomeTaxFY2083_84 and compared exactly: edges meet ((a) upper = (b) lower = 10 lakh, (b) upper = (c) lower = 15 lakh, (c) upper = (d) lower = 25 lakh); Rs 10,000 = 1% of 10 lakh; Rs 60,000 = 10,000 + 10% of 5 lakh; Rs 2,60,000 = 60,000 + 20% of 10 lakh. Clause (d) has no upper edge; clause (e) starts inside it (40 lakh > 25 lakh) and its marginal rate is the (d) rate plus the stated points (29% = 27% + 2)."
+premises = "satisfiable: both statuses evaluated"
+replay = "python3 tools/check_properties.py --year 2083-84"
+
+[[property]]
+id = "F2c"
+year = "FY 2083/84"
+kind = "O"
+statement = "tax is non-decreasing in income, for every status"
+result = "checked within a stated bound"
+holds_under = ["all 3 F2-first-band-scope readings", "all 8 statuses"]
+bound = "domain.F2_fy2083_84: y -> y+1 at every domain point and between consecutive points of the sorted domain"
+premises = "satisfiable: every status has increasing income pairs"
+replay = "python3 tools/check_properties.py --year 2083-84"
+
+[[property]]
+id = "F2d"
+year = "FY 2083/84"
+kind = "O"
+statement = "No cliff: one more paisa never raises tax by more than the top marginal rate (29%) x 1 paisa"
+result = "checked within a stated bound"
+holds_under = ["F2-first-band-scope=all-income (recommended), all 8 statuses"]
+bound = "domain.F2_fy2083_84, top rate 29/100; for unsettled answers both ends"
+premises = "satisfiable: every status has y, y+1 pairs at every edge"
+replay = "python3 tools/check_properties.py --year 2083-84"
+
+[[property]]
+id = "F2d"
+year = "FY 2083/84"
+kind = "O"
+statement = "No cliff"
+result = "refuted with a replayable witness"
+fails_under = ["F2-first-band-scope=literal-cliff (pending)", "F2-first-band-scope=employment-only (pending), upper end of the open range"]
+witness = "literal-cliff, individual-other (all other income): tax at Rs 10 lakh = 0, one paisa more = Rs 10,000.001 (jump Rs 10,000, twice the FY 2082/83 cliff of Rs 5,000); woman-mixed the same. employment-only, individual-other: 0 -> unsettled [0.1 paisa, Rs 10,000.001]; woman-mixed: Rs 9,000 -> unsettled [Rs 9,000.001, Rs 10,000.001]"
+replay = "catala interpret --disable-warnings f2_income_tax.catala_en -s IncomeTax -F json --input=results/witnesses/F2d-5.json then F2d-6.json (literal-cliff); F2d-1.json then F2d-2.json (employment-only)"
+cause = "the law under those pending readings: the Rs 10,000 that clause (b) states 'as per clause (a)' is carried even where clause (a) charged less. Only statuses with non-employment income in the first band are affected; the amendment doubled the edge, so it doubled the cliff. For counsel (laws-lean-dh0.7.9.1)."
+
+[[property]]
+id = "F2e"
+year = "FY 2083/84"
+kind = "L"
+statement = "The first-band proviso lowers tax by exactly the 1% band amount for exempt taxpayers"
+result = "checked within a stated bound"
+holds_under = ["all 3 F2-first-band-scope readings", "individual (exempt vs not, all-employment income)", "couple (both spouses exempt vs neither)"]
+bound = "domain.F2_fy2083_84: tax(not exempt) - tax(exempt) = 1/100 x min(y, 10 lakh) for an individual and for a couple alike, exactly, at 58,880 points"
+premises = "satisfiable: 58,874 of those points have an exempt taxpayer with positive income"
+not_covered = "a couple with one exempt spouse: the text leaves the split open, now over one 10 lakh band, so the encoding answers 'unsettled' (F2-1pct)"
+replay = "python3 tools/check_properties.py --year 2083-84"
+
+[[property]]
+id = "F2f"
+year = "FY 2083/84"
+kind = "L"
+statement = "The women's rebate applies only to resident women whose income is solely remuneration"
+result = "checked within a stated bound"
+holds_under = ["adopted readings"]
+bound = "a woman compared with an otherwise identical man at 391 incomes (edge neighbourhoods thinned to 1 in 20, plus 300 random incomes) x schedule {individual, couple} x income mix {all remuneration, Rs 1 lakh other + rest remuneration, all other} x first-band exempt {no, yes}: 4,692 comparisons. Her tax is exactly 9/10 of his when she is an individual with only remuneration, and equal to his otherwise (a woman in a couple included)."
+premises = "satisfiable: 780 eligible women and 3,900 ineligible women with positive income"
+residence = "non-residents are outside the scope by an assertion (fy2083-84 sch1.1.1 covers residents), so residence is not varied"
+replay = "python3 tools/check_properties.py --year 2083-84"
+
+# ------------------------------------------------------- F2g
+
+[[property]]
+id = "F2g"
+kind = "O"
+statement = "The year-over-year difference FY 2083/84 - FY 2082/83, as a function of income and status"
+result = "checked within a stated bound"
+holds_under = ["all 18 pairings of readings (domain.F2g)"]
+finding = "No status pays more in FY 2083/84 at any income in the domain, under any pairing of readings: 0 points with a positive difference (low ends and high ends compared separately). The difference is zero up to the FY 2082/83 first-band edge and negative from one paisa above it."
+regions_adopted = [
+  "individual-employment, individual-other, individual-exempt, woman-remuneration, woman-mixed: zero for 0 <= y <= Rs 5 lakh; negative for every y > Rs 5 lakh (from 5 lakh + 1 paisa, the next domain point, to Rs 10^10)",
+  "couple-employment, couple-exempt: zero for 0 <= y <= Rs 6 lakh; negative for every y > Rs 6 lakh",
+  "couple-one-exempt (unsettled in both years): low ends and high ends each zero up to Rs 6 lakh and negative above",
+]
+regions_pending = "employment-only and literal-cliff (paired in both years): the same regions, zero up to 5 lakh (individuals, women) or 6 lakh (couples), negative above, for every status"
+worked_values_adopted_paisa = { "individual_7_lakh" = -1800000, "individual_10_lakh" = -7500000, "individual_20_lakh" = -22500000, "individual_50_lakh" = -51000000, "couple_7_lakh" = -900000, "couple_10_lakh" = -5600000, "couple_20_lakh" = -19600000, "couple_50_lakh" = -48100000 }
+worked_values_note = "equal to the yoy values that interpretation.md (fy2083-84:formula) gives at those incomes"
+slope_far_out = "above Rs 50 lakh the difference falls by 10 paisa per rupee for individuals and couples (29% against 39%), 9 for an eligible woman, so the largest saving in the domain is at Rs 10^10: Rs 1,00,00,10,000.00 for an individual"
+witness = "most negative point under adopted readings, individual-employment at Rs 10^10: FY 2083/84 results/witnesses/F2g-233.json, FY 2082/83 F2g-234.json"
+replay = "python3 tools/check_properties.py --only-f2g; one point: catala interpret --disable-warnings f2_income_tax.catala_en -s IncomeTax -F json --input=results/witnesses/F2g-233.json then F2g-234.json"
+premises = "satisfiable: every status has incomes on both sides of every edge of both years"
+beyond_the_bound = "not checked by Catala, an argument from the encoding's shape: each year's tax is linear between consecutive edges of the union, so the difference is linear on each piece and its sign on the whole piece follows from the edge neighbourhoods sampled at both ends; that would extend the finding to every income. It is an argument, not a proof."
+not_a_rise = "couple-one-exempt, if the open split of the first band were resolved one way in FY 2082/83 (spouse's exemption covers the whole band) and the other way in FY 2083/84 (it covers none), FY 2083/84 would be up to Rs 6,000 higher for incomes up to about Rs 6.6 lakh. That pairs different answers to the same gap; it is reported in properties-detail.json and not counted as a rise."
+
+# ------------------------------------------------------- FY 2082/83 rerun
+
+[[property]]
+id = "F2a-F2f"
+year = "FY 2082/83"
+kind = "L/O"
+statement = "regression: every FY 2082/83 property rerun through the amended encoding"
+result = "unchanged"
+finding = "the same result for every property as the frozen run (../results/properties.toml): the same points checked (F2a/F2c/F2d 707,184; F2e 231,192; F2f 5,652; F2b both schedules) and the same failing reading combinations: F2c fails only under tiers-exclusive; F2d fails under whole-d-band and, at the first-band edge for non-employment income, under employment-only and literal-cliff; F2a, F2b, F2e, F2f hold."
+replay = "python3 tools/check_properties.py --year 2082-83"

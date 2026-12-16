@@ -1,0 +1,77 @@
+# Lean 4 arm — F2 properties for FY 2083/84, and F2g. Proofs in LawsLean/F2/PropsFY8384.lean.
+# Replay: `lake build LawsLean && lake env lean Axioms.lean` (or `lake env lean LawsLean/F2/PropsFY8384.lean`).
+# Axioms of every theorem (150 in all, 60 new): results/axioms.txt — only propext, Quot.sound, Classical.choice.
+# The FY 2082/83 properties (LawsLean/F2/Props.lean) still hold unchanged in statement; see amendment.toml.
+
+[premises]
+result = "satisfiable"
+theorems = ["premises_exempt_exists_8384", "premises_woman_exists_8384", "premises_couple_exists_8384", "premises_income"]
+
+[deletion_of_s1_2]
+statement = "FY 2083/84: couple tax = individual tax at every income (couple-employment = individual-employment, couple-exempt = individual-exempt)"
+result = "proved"
+theorems = ["couple_eq_indiv_8384", "coupleExempt_eq_indivExempt_8384"]
+
+[F2a]
+kind = "L"
+result = "proved"
+year = "FY 2083/84"
+readings = "adopted (rate-only, whole-tax; first-band-scope all-income)"
+scope = "every income >= 0; individual-employment, individual-other, individual-exempt, woman-remuneration, woman-mixed, couple-employment, couple-exempt (tax(0) = 0 for all eight statuses)"
+theorems = ["f2a_zero_8384", "f2a_nonneg_*_8384"]
+
+[F2b]
+kind = "L"
+result = "proved"
+year = "FY 2083/84"
+statement = "Rs 10,000 = 1% x 10 lakh; Rs 60,000 = 10,000 + 10% x 5 lakh; Rs 2,60,000 = 60,000 + 20% x 10 lakh (one table, both statuses)"
+theorems = ["f2b_8384", "bands_ordered_8384"]
+
+[F2c]
+kind = "O"
+result = "proved for both years"
+year = "FY 2083/84 (FY 2082/83: Props.lean, unchanged)"
+scope = "all 0 <= y1 <= y2, every settled status; also first-band-scope employment-only and literal-cliff for individual-other and woman-mixed"
+theorems = ["f2c_*_8384"]
+note = "the FY 2082/83 surcharge disputes (and the tiers-exclusive counterexample) do not arise in FY 2083/84: (e) expressly adds 2 points on the excess over 40 lakh"
+
+[F2d]
+kind = "O"
+result = "proved under the adopted readings (top rate 29% = 290 milli-paisa per paisa); refuted under two pending first-band-scope alternatives"
+year = "FY 2083/84"
+scope = "every y >= 0, every settled status"
+counterexamples = [
+  "literal-cliff: individual-other, 100000000 -> 100000001 paisa, tax rises by Rs 10,000.001 (f2d_refuted_literalCliff_8384)",
+  "employment-only, stated amount carried (max end of the range): same edge, same jump (f2d_refuted_employmentOnly_8384)",
+]
+cause = "the law's wording under those readings; the cliff moved from Rs 5 lakh to Rs 10 lakh and doubled; no rounding"
+replay = "#eval Status.indivOther.tax {scope := .literalCliff} 100000001 .fy2083_84"
+
+[F2e]
+kind = "L"
+result = "proved"
+year = "FY 2083/84"
+statement = "tax(not exempt, y) - tax(exempt, y) = 1% x min(y, 10 lakh), individual and couple, every y >= 0"
+theorems = ["f2e_indiv_8384", "f2e_couple_8384"]
+note = "couple-one-exempt stays a gap (range), not proved"
+
+[F2f]
+kind = "L"
+result = "proved"
+year = "both"
+statement = "f2f_only_eligible quantifies over every taxpayer (any table), so it covers FY 2083/84 unchanged; new non-vacuity witness"
+theorems = ["f2f_only_eligible", "f2f_applies_witness_8384"]
+
+[F2g]
+kind = "O"
+result = "proved"
+statement = "yoy(st, y) = tax_FY2083/84(st, y) - tax_FY2082/83(st, y), adopted readings"
+zero = "0 <= y <= Rs 5 lakh (50,000,000 paisa) for individual-employment, individual-other, individual-exempt, woman-remuneration, woman-mixed; 0 <= y <= Rs 6 lakh (60,000,000 paisa) for couple-employment, couple-exempt"
+negative = "every y above those edges, for the same statuses (strict)"
+positive = "nowhere: no status pays more in FY 2083/84 at any income (f2g_never_more)"
+alternatives = "never positive also under first-band-scope employment-only and literal-cliff (individual-other, woman-mixed), under the FY 2082/83 percentage-points surcharge (individual-employment), and for couple-one-exempt at either end of the apportionment gap when both years use the same apportionment"
+marginal_difference_individual = "5-7L -9 pts; 7-10L -19; 10-15L -20; 15-20L -10; 20-25L -16; 25-40L -9; 40-50L -7; >50L -10 (non-exempt)"
+marginal_difference_couple = "6-8L -9 pts; 8-10L -19; 10-11L -10; 11-15L -20; 15-20L -10; 20-25L -16; 25-40L -9; 40-50L -7; >50L -10 (non-exempt)"
+worked_values = "the interpretation's yoy table (individual and couple, Rs 0 to 60 lakh) reproduced exactly: f2g_worked_values (decide)"
+theorems = ["f2g_zero_*", "f2g_neg_*", "f2g_nonpos_*", "f2g_never_more", "f2g_worked_values"]
+manual_proof = "f2g_never_more, 27 lines (23 proof lines): case split over the seven statuses reusing the per-status lemmas; f2g_nonpos_coupleOneExempt needs `cases e` before f2auto (1 line)"

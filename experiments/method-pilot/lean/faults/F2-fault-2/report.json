@@ -1,0 +1,50 @@
+{
+ "fault": "F2-fault-2",
+ "lib_build_rc": 1,
+ "property_errors": [
+  "error: LawsLean/F2/Props.lean:52:55: Tactic `decide` proved that the proposition",
+  "error: LawsLean/F2/Props.lean:91:122: omega could not prove the goal:",
+  "error: LawsLean/F2/Props.lean:92:107: omega could not prove the goal:",
+  "error: LawsLean/F2/Props.lean:93:110: omega could not prove the goal:",
+  "error: LawsLean/F2/Props.lean:94:119: omega could not prove the goal:",
+  "error: LawsLean/F2/Props.lean:95:107: omega could not prove the goal:",
+  "error: LawsLean/F2/Props.lean:99:134: omega could not prove the goal:",
+  "error: LawsLean/F2/Props.lean:108:24: Tactic `decide` proved that the proposition",
+  "error: LawsLean/F2/Props.lean:117:24: Tactic `decide` proved that the proposition",
+  "error: LawsLean/F2/Props.lean:122:2: omega could not prove the goal:"
+ ],
+ "exe_build_rc": 0,
+ "exe_build_tail": "",
+ "cases": {
+  "match": 929,
+  "mismatch": [
+   "F2-2082-83-individual-employment-50000001",
+   "F2-2082-83-individual-employment-69999999",
+   "F2-2082-83-individual-employment-70000000",
+   "F2-2082-83-individual-other-50000001",
+   "F2-2082-83-individual-other-50000001",
+   "F2-2082-83-individual-other-50000001",
+   "F2-2082-83-individual-other-69999999",
+   "F2-2082-83-individual-other-69999999",
+   "F2-2082-83-individual-other-69999999",
+   "F2-2082-83-individual-other-70000000",
+   "F2-2082-83-individual-other-70000000",
+   "F2-2082-83-individual-other-70000000",
+   "F2-2082-83-individual-exempt-50000001",
+   "F2-2082-83-individual-exempt-69999999",
+   "F2-2082-83-individual-exempt-70000000",
+   "F2-2082-83-woman-remuneration-50000001",
+   "F2-2082-83-woman-remuneration-69999999",
+   "F2-2082-83-woman-remuneration-70000000",
+   "F2-2082-83-woman-mixed-50000001",
+   "F2-2082-83-woman-mixed-50000001",
+   "F2-2082-83-woman-mixed-50000001",
+   "F2-2082-83-woman-mixed-69999999",
+   "F2-2082-83-woman-mixed-69999999",
+   "F2-2082-83-woman-mixed-69999999",
+   "F2-2082-83-woman-mixed-70000000",
+   "F2-2082-83-woman-mixed-70000000",
+   "F2-2082-83-woman-mixed-70000000"
+  ]
+ }
+}

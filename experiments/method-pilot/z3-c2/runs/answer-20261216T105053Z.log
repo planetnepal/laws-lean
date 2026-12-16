@@ -1,0 +1,7 @@
+2026-12-16T10:50:53Z START answer: src/answer.py
+2026-12-16T10:51:00Z model built: 79711 facts, 118 items, 297 functions (6.51s)
+2026-12-16T10:54:23Z c-matters.jsonl: 354 cases in 203.45s
+2026-12-16T10:55:27Z c-functions.jsonl: 297 cases in 63.18s
+2026-12-16T10:55:57Z c-laws.jsonl: 12 cases in 30.12s
+2026-12-16T10:55:57Z expected entries: 675; match 645; mismatch 30 (of which unsettled 2, unsupported 0); not-adopted entries: 8, match 7; total 303.3s
+2026-12-16T10:55:57Z END answer rc=0 duration=304s

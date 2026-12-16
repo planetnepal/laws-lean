@@ -1,0 +1,118 @@
+# Property results, clingo arm, amendment test: F2 for FY 2083/84 (F2a-F2f) and F2g (FY 2083/84 - FY 2082/83).
+# Result classes: proved | refuted | checked-within-bound | timeout-unknown | not-attempted.
+# Every check first shows its premise is satisfiable (premise_sat). Replay commands run from the repo root.
+# Slices C and F1 are unchanged by the amendment; their results stay in ../results/properties.toml.
+
+[F2]
+year = "2083-84"
+bound = "every income from 0 to 10,001 lakh rupees (0 to 1.0001x10^11 paisa), exhaustively, via the block model: each paisa step is one of into-block, within-block, out-of-block"
+failures_by_reading = {
+  "adopted (first-band-scope=all-income)" = { f2a = 0, f2b = 0, f2c = 0, f2d = 0, f2e = 0, ambiguous = 0, atoms = 4318882, max_atoms_one_grounding = 839847, ground_s = 5.493, solve_s = 3.281 },
+  "first-band-scope=employment-only" = { f2a = 0, f2b = 0, f2c = 0, f2d = 2, f2e = 0, ambiguous = 0, atoms = 5138962, max_atoms_one_grounding = 969866, ground_s = 6.349, solve_s = 3.843 },
+  "first-band-scope=literal-cliff" = { f2a = 0, f2b = 0, f2c = 0, f2d = 2, f2e = 0, ambiguous = 0, atoms = 4318884, max_atoms_one_grounding = 839847, ground_s = 5.375, solve_s = 3.212 },
+  "womens-rebate=exclude-1pct" = { f2a = 0, f2b = 0, f2c = 0, f2d = 0, f2e = 0, ambiguous = 0, atoms = 4318882, max_atoms_one_grounding = 839847, ground_s = 5.396, solve_s = 3.191 },
+  "observation: surcharge=percentage-points" = { f2a = 0, f2b = 0, f2c = 0, f2d = 0, f2e = 0, ambiguous = 0, atoms = 4318882, max_atoms_one_grounding = 839847, ground_s = 5.248, solve_s = 3.205 },
+  "observation: surcharge-base=whole-d-band" = { f2a = 0, f2b = 0, f2c = 0, f2d = 0, f2e = 0, ambiguous = 0, atoms = 4318882, max_atoms_one_grounding = 839847, ground_s = 5.29, solve_s = 3.206 },
+  "observation: surcharge-base=tiers-exclusive" = { f2a = 0, f2b = 0, f2c = 0, f2d = 0, f2e = 0, ambiguous = 0, atoms = 4318894, max_atoms_one_grounding = 839849, ground_s = 5.321, solve_s = 3.349 },
+  "observation: 1pct=only-within-band-a" = { f2a = 0, f2b = 0, f2c = 0, f2d = 3, f2e = 39964, ambiguous = 0, atoms = 4338867, max_atoms_one_grounding = 859830, ground_s = 5.686, solve_s = 3.42 },
+}
+fy2082_83_rerun_same_as_frozen = true  # results/props_f2.fy2082-83.json, every count equal to ../results/props_f2.json (f2b_premise now counts both years' 12 stated amounts)
+note = "The F2-surcharge and F2-surcharge-base rows are FY 2082/83 disputes; for FY 2083/84 they equal the adopted row, which checks that they do not leak into the new year."
+
+[F2a]
+kind = "L"
+result = "checked-within-bound"
+year = "2083-84"
+bound = "every income from 0 to 10,001 lakh rupees (0 to 1.0001x10^11 paisa), exhaustively, via the block model: each paisa step is one of into-block, within-block, out-of-block"
+readings = ["adopted", "F2-first-band-scope: all three", "F2-womens-rebate: both"]
+premise_sat = true
+failures = 0
+replay = ".venv/bin/python experiments/method-pilot/clingo/amend-fy2083-84/tools/props_f2.py 2083-84  # atoms f2a_fail/4"
+
+[F2b]
+kind = "L"
+result = "proved"
+year = "2083-84"
+readings = ["any (law only)"]
+premise_sat = true
+failures = 0
+note = "The three stated fixed amounts (Rs 10,000 / 60,000 / 2,60,000; the couple table is the same table since sch1.1.2 is deleted) equal the lower bands at their rates. Checked together with the six FY 2082/83 amounts (12 premises, 0 failures). Finite check over the stated facts."
+replay = ".venv/bin/python experiments/method-pilot/clingo/amend-fy2083-84/tools/props_f2.py 2083-84  # atoms f2b_fail/4"
+
+[F2c]
+kind = "O"
+result = "checked-within-bound"
+year = "2083-84"
+bound = "every income from 0 to 10,001 lakh rupees (0 to 1.0001x10^11 paisa), exhaustively, via the block model: each paisa step is one of into-block, within-block, out-of-block"
+premise_sat = true
+failures = { adopted = 0, employment_only = 0, literal_cliff = 0, only_within_band_a = 0 }
+note = "Non-decreasing for all 8 statuses under the adopted readings and every alternative. FY 2083/84 has one surcharge tier with an express base, so the FY 2082/83 tiers-exclusive drop has no counterpart."
+replay = ".venv/bin/python experiments/method-pilot/clingo/amend-fy2083-84/tools/props_f2.py 2083-84  # atoms f2c_fail(Status,Variant,Q,Step,DeltaRs)"
+
+[F2d]
+kind = "O"
+result = "checked-within-bound (adopted: no cliff); refuted under pending alternatives employment-only and literal-cliff"
+year = "2083-84"
+bound = "every income from 0 to 10,001 lakh rupees (0 to 1.0001x10^11 paisa), exhaustively, via the block model: each paisa step is one of into-block, within-block, out-of-block"
+failures_adopted = 0
+top_marginal_rate = "[['couple_employment', '29000'], ['couple_exempt', '29000'], ['couple_one_exempt', '29000'], ['individual_employment', '29000'], ['individual_exempt', '29000'], ['individual_other', '29000']]"  # 10^-5 per paisa: 29% (26.1% for the rebated woman)
+witness_employment_only = "[['individual_other', 'v(no,stated)', '10', 'into_block', '10000'], ['woman_mixed', 'v(no,stated)', '10', 'into_block', '1000']]"
+witness_literal_cliff = "[['individual_other', 'v(no,stated)', '10', 'into_block', '10000'], ['woman_mixed', 'v(no,stated)', '10', 'into_block', '10000']]"
+witness_only_within_band_a_alternative = "[['couple_exempt', 'v(yes,stated)', '10', 'into_block', '10000'], ['couple_one_exempt', 'v(yes,stated)', '10', 'into_block', '10000'], ['individual_exempt', 'v(yes,stated)', '10', 'into_block', '10000']]"
+cause = "the reading, not rounding: as in FY 2082/83, under employment-only (stated-figure variant) and literal-cliff the fixed amount of clause (b) arrives in one step at the band-(a) edge, now Rs 10,000 at Rs 10 lakh (Rs 1,000 for woman-mixed under employment-only). The amendment doubled the cliff because it doubled the first band."
+replay = ".venv/bin/python experiments/method-pilot/clingo/amend-fy2083-84/tools/props_f2.py 2083-84  # atoms f2d_fail(Status,Variant,Q,Step,DeltaRs)"
+
+[F2e]
+kind = "L"
+result = "checked-within-bound"
+year = "2083-84"
+bound = "every income from 0 to 10,001 lakh rupees (0 to 1.0001x10^11 paisa), exhaustively, via the block model: each paisa step is one of into-block, within-block, out-of-block"
+readings = ["F2-1pct=rate-only (signed)"]
+premise_sat = true
+failures = 0
+failures_only_within_band_a_alternative = 39964
+note = "Compared individual-exempt with individual-employment and couple-exempt with couple-employment at every block edge and every slope; saving = 1% x min(y, Rs 10 lakh) for both statuses."
+replay = ".venv/bin/python experiments/method-pilot/clingo/amend-fy2083-84/tools/props_f2.py 2083-84  # atoms f2e_fail/6"
+
+[F2f]
+kind = "L"
+result = "proved"
+years = ["2082-83", "2083-84"]
+readings = ["F2-womens-rebate=whole-tax (signed)"]
+premise_sat = true
+premise_model = "['other_blocks(t,0)', 'resident(t)', 'female(t)', 'rebate_eligible(t)', 'sched(s(fy2082_83,individual))']"
+counterexample = "None"
+note = "The solver chooses the year as well as sex, residence, table (individual/couple) and income mix, looking for a taxpayer who gets the rebate without being a resident woman with remuneration only, or as a couple: none exists in either year (UNSAT). Finite attribute space."
+replay = ".venv/bin/python experiments/method-pilot/clingo/amend-fy2083-84/tools/props_f2.py 2083-84  # check_f2f: enc/f2.lp + enc/props_f2f.lp with ':- not bad.' is UNSAT"
+
+[F2g]
+kind = "O"
+result = "checked-within-bound: no status pays more in FY 2083/84 at any income (0 positive points or blocks under every reading run)"
+bound = "every income from 0 to 10,001 lakh rupees (0 to 1.0001x10^11 paisa), exhaustively, via the block model: each paisa step is one of into-block, within-block, out-of-block"
+readings = ["adopted (all signed readings, F2-first-band-scope=all-income)"]
+premise_sat = true
+summary = "Under the adopted readings the difference FY 2083/84 - FY 2082/83 is zero up to the old first-band edge (Rs 5 lakh for individual statuses, Rs 6 lakh for couple statuses, edge included) and negative at every income above it, for all 8 statuses; it never changes sign inside a block. It falls to -Rs 5,10,000 at Rs 50 lakh (individual; -4,81,000 couple; -4,59,000 rebated woman) and then by a further Rs 10,000 per lakh (39% - 29%; 9,000 for the rebated woman) without limit."
+by_status_adopted = {
+  "individual-employment v(no,stated)" = { ranges = ["[Rs 0, Rs 500000] zero", "(Rs 500000, Rs 1000100000] negative"], positive = 0, sign_changes_inside_block = 0, diff_rs_at_lakh = "{'0': 0, '5': 0, '7': -18000, '10': -75000, '20': -225000, '50': -510000, '60': -610000}", tail_from_50_lakh = "-510000 Rs at Rs 50 lakh, -10000 Rs per lakh after", tail_fail = 0 },
+  "individual-other v(no,stated)" = { ranges = ["[Rs 0, Rs 500000] zero", "(Rs 500000, Rs 1000100000] negative"], positive = 0, sign_changes_inside_block = 0, diff_rs_at_lakh = "{'0': 0, '5': 0, '7': -18000, '10': -75000, '20': -225000, '50': -510000, '60': -610000}", tail_from_50_lakh = "-510000 Rs at Rs 50 lakh, -10000 Rs per lakh after", tail_fail = 0 },
+  "individual-exempt v(yes,computed)" = { ranges = ["[Rs 0, Rs 500000] zero", "(Rs 500000, Rs 1000100000] negative"], positive = 0, sign_changes_inside_block = 0, diff_rs_at_lakh = "{'0': 0, '5': 0, '7': -20000, '10': -80000, '20': -230000, '50': -515000, '60': -615000}", tail_from_50_lakh = "-515000 Rs at Rs 50 lakh, -10000 Rs per lakh after", tail_fail = 0 },
+  "woman-remuneration v(no,stated)" = { ranges = ["[Rs 0, Rs 500000] zero", "(Rs 500000, Rs 1000100000] negative"], positive = 0, sign_changes_inside_block = 0, diff_rs_at_lakh = "{'0': 0, '5': 0, '7': -16200, '10': -67500, '20': -202500, '50': -459000, '60': -549000}", tail_from_50_lakh = "-459000 Rs at Rs 50 lakh, -9000 Rs per lakh after", tail_fail = 0 },
+  "woman-mixed v(no,stated)" = { ranges = ["[Rs 0, Rs 500000] zero", "(Rs 500000, Rs 1000100000] negative"], positive = 0, sign_changes_inside_block = 0, diff_rs_at_lakh = "{'0': 0, '5': 0, '7': -18000, '10': -75000, '20': -225000, '50': -510000, '60': -610000}", tail_from_50_lakh = "-510000 Rs at Rs 50 lakh, -10000 Rs per lakh after", tail_fail = 0 },
+  "couple-employment v(no,stated)" = { ranges = ["[Rs 0, Rs 600000] zero", "(Rs 600000, Rs 1000100000] negative"], positive = 0, sign_changes_inside_block = 0, diff_rs_at_lakh = "{'0': 0, '5': 0, '7': -9000, '10': -56000, '20': -196000, '50': -481000, '60': -581000}", tail_from_50_lakh = "-481000 Rs at Rs 50 lakh, -10000 Rs per lakh after", tail_fail = 0 },
+  "couple-exempt v(yes,computed)" = { ranges = ["[Rs 0, Rs 600000] zero", "(Rs 600000, Rs 1000100000] negative"], positive = 0, sign_changes_inside_block = 0, diff_rs_at_lakh = "{'0': 0, '5': 0, '7': -10000, '10': -60000, '20': -200000, '50': -485000, '60': -585000}", tail_from_50_lakh = "-485000 Rs at Rs 50 lakh, -10000 Rs per lakh after", tail_fail = 0 },
+  "couple-one-exempt v(no,stated)" = { ranges = ["[Rs 0, Rs 600000] zero", "(Rs 600000, Rs 1000100000] negative"], positive = 0, sign_changes_inside_block = 0, diff_rs_at_lakh = "{'0': 0, '5': 0, '7': -9000, '10': -56000, '20': -196000, '50': -481000, '60': -581000}", tail_from_50_lakh = "-481000 Rs at Rs 50 lakh, -10000 Rs per lakh after", tail_fail = 0 },
+  "couple-one-exempt v(yes,computed)" = { ranges = ["[Rs 0, Rs 600000] zero", "(Rs 600000, Rs 1000100000] negative"], positive = 0, sign_changes_inside_block = 0, diff_rs_at_lakh = "{'0': 0, '5': 0, '7': -10000, '10': -60000, '20': -200000, '50': -485000, '60': -585000}", tail_from_50_lakh = "-485000 Rs at Rs 50 lakh, -10000 Rs per lakh after", tail_fail = 0 },
+}
+other_readings = {
+  "first-band-scope=employment-only" = { positive = 0, zero_ranges = ["[Rs 0, Rs 500000] zero", "[Rs 0, Rs 600000] zero"], atoms = 6818580, ground_s = 8.848 },
+  "first-band-scope=literal-cliff" = { positive = 0, zero_ranges = ["[Rs 0, Rs 500000] zero", "[Rs 0, Rs 600000] zero"], atoms = 5378346, ground_s = 7.051 },
+  "womens-rebate=exclude-1pct" = { positive = 0, zero_ranges = ["[Rs 0, Rs 500000] zero", "[Rs 0, Rs 600000] zero"], atoms = 5378346, ground_s = 7.092 },
+  "observation: FY 2082/83 surcharge=percentage-points" = { positive = 0, zero_ranges = ["[Rs 0, Rs 500000] zero", "[Rs 0, Rs 600000] zero"], atoms = 5378346, ground_s = 7.153 },
+  "observation: 1pct=only-within-band-a" = { positive = 0, zero_ranges = ["[Rs 0, Rs 500000] zero", "[Rs 0, Rs 600000] zero"], atoms = 5378346, ground_s = 7.664 },
+}
+positive_points_all_readings = 0
+matches_reference_worked_values = true  # interpretation fy2083-84:formula yoy_* for individual and couple at Rs 0, 5, 7, 10, 20, 50, 60 lakh
+pairing = "Each year is run as its own status of the same taxpayer; variants (exemption option x carry source) are paired by the same name, so couple-one-exempt compares the same apportionment in both years."
+tail = "Beyond Rs 50 lakh (the last finite edge of either year) both schedules are linear; clingo checks the slope difference is constant from Rs 50 lakh to the bound (tail_fail = 0) and negative, so the sign holds for every income. That last step (no rule mentions a number above Rs 50 lakh) is an argument about the program, outside clingo."
+replay = ".venv/bin/python experiments/method-pilot/clingo/amend-fy2083-84/tools/props_f2g.py  # atoms dat/4, dopen/5, f2g_pos/5 (none), f2g_cross/5 (none), f2g_tail/4"
+

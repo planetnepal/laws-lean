@@ -1,0 +1,90 @@
+'LawsLean.C.ontology_levels_match_art57' does not depend on any axioms
+'LawsLean.C.schedule_sizes' does not depend on any axioms
+'LawsLean.C.edges_between_items' does not depend on any axioms
+'LawsLean.C.c1_listed' depends on axioms: [propext, Classical.choice]
+'LawsLean.C.c1_unlisted' depends on axioms: [propext, Classical.choice]
+'LawsLean.C.c1_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.C.c1_art58_alone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.C.c1_art58_unlisted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.C.c2_premise_nonempty' does not depend on any axioms
+'LawsLean.C.c2_refuted' does not depend on any axioms
+'LawsLean.C.c2_by_kind' does not depend on any axioms
+'LawsLean.C.c2_by_conf' does not depend on any axioms
+'LawsLean.C.c3_premise' does not depend on any axioms
+'LawsLean.C.c3_refuted_narrow' does not depend on any axioms
+'LawsLean.C.c3_refuted_broad' does not depend on any axioms
+'LawsLean.C.c3_both' does not depend on any axioms
+'LawsLean.C.c3_items_in_8_9' does not depend on any axioms
+'LawsLean.C.c4_premise' does not depend on any axioms
+'LawsLean.C.c4_proved' depends on axioms: [propext, Classical.choice]
+'LawsLean.C.c4_excl_excl_gap' depends on axioms: [propext, Classical.choice]
+'LawsLean.F1.premises_pool' does not depend on any axioms
+'LawsLean.F1.f1c_ratios' does not depend on any axioms
+'LawsLean.F1.f1a_lr_s5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F1.f1a_lr_s6_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F1.f1a_lr_s6a_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F1.f1a_lr_s7_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F1.f1a_hk_s5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F1.f1a_hk_s6_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F1.f1a_hk_s6a_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F1.f1a_hk_s7_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F1.f1c_lr_s5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F1.f1c_lr_s6_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F1.f1c_lr_s6a_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F1.f1c_lr_s7_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F1.f1c_hk_s5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F1.f1c_hk_s6a_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F1.f1b_lr_s5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F1.f1b_lr_s6a_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F1.f1b_lr_s6_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F1.f1b_lr_s7_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F1.f1b_hk_s5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F1.f1b_hk_s6a_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F1.f1b_refuted_hk_s6_2' depends on axioms: [propext, Classical.choice]
+'LawsLean.F1.f1c_refuted_hk_s6_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F1.f1b_refuted_hk_s7_2' depends on axioms: [propext, Classical.choice]
+'LawsLean.F1.f1c_refuted_hk_s7_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F1.royalty_units_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.premises_income' does not depend on any axioms
+'LawsLean.F2.premises_exempt_exists' does not depend on any axioms
+'LawsLean.F2.premises_woman_exists' does not depend on any axioms
+'LawsLean.F2.f2a_zero' depends on axioms: [propext, Classical.choice]
+'LawsLean.F2.f2a_nonneg_indivEmployment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2a_nonneg_indivOther' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2a_nonneg_indivExempt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2a_nonneg_womanRem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2a_nonneg_womanMixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2a_nonneg_coupleEmployment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2a_nonneg_coupleExempt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2b_indiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2b_couple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.bands_ordered' does not depend on any axioms
+'LawsLean.F2.f2c_indivEmployment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2c_indivOther' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2c_indivExempt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2c_womanRem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2c_womanMixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2c_coupleEmployment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2c_coupleExempt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2c_indivOther_employmentOnly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2c_indivOther_literalCliff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2c_womanMixed_employmentOnly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2c_womanMixed_literalCliff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2c_indivEmployment_pp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2d_indivEmployment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2d_indivOther' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2d_indivExempt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2d_womanRem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2d_womanMixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2d_coupleEmployment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2d_coupleExempt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2d_indivEmployment_pp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2d_refuted_literalCliff' depends on axioms: [propext, Classical.choice]
+'LawsLean.F2.f2d_refuted_employmentOnly' depends on axioms: [propext, Classical.choice]
+'LawsLean.F2.f2d_indivOther_employmentOnly_produced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2d_refuted_wholeDBand' depends on axioms: [propext, Classical.choice]
+'LawsLean.F2.f2c_refuted_tiersExclusive' depends on axioms: [propext, Classical.choice]
+'LawsLean.F2.f2e_indiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2e_couple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2f_only_eligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LawsLean.F2.f2f_applies_witness' depends on axioms: [propext, Classical.choice]

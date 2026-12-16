@@ -1,0 +1,3071 @@
+{
+ "F2": {
+  "errors": [],
+  "F2e_premise_exempt_positive_income": 231156,
+  "F2f_premise": {
+   "eligible_positive_income": 940,
+   "ineligible_women_positive_income": 4700
+  },
+  "domain": {
+   "adopted_readings_pairs": 13411,
+   "other_readings_pairs": 4411,
+   "edges": [
+    0,
+    50000000,
+    60000000,
+    70000000,
+    80000000,
+    100000000,
+    110000000,
+    200000000,
+    500000000
+   ],
+   "edge_neighbourhood": "every edge -200..+200 paisa",
+   "random": "all 10,000 random incomes (adopted readings), first 1,000 (other readings)",
+   "large": [
+    100000000000,
+    1000000000000
+   ],
+   "reading_combinations": 18,
+   "statuses": [
+    "individual-employment",
+    "individual-other",
+    "individual-exempt",
+    "woman-remuneration",
+    "woman-mixed",
+    "couple-employment",
+    "couple-exempt",
+    "couple-one-exempt"
+   ]
+  }
+ },
+ "summary": {
+  "F2a": {
+   "checked_points": 707184,
+   "failing_readings": [],
+   "witnesses": {}
+  },
+  "F2c": {
+   "checked_points": 707184,
+   "failing_readings": [
+    "{\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"tiers-exclusive\"}",
+    "{\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"tiers-exclusive\"}",
+    "{\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"tiers-exclusive\"}",
+    "{\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"tiers-exclusive\"}",
+    "{\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"tiers-exclusive\"}",
+    "{\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"tiers-exclusive\"}"
+   ],
+   "witnesses": {
+    "{\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"tiers-exclusive\"}": [
+     [
+      "individual-employment",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "146500000"
+        },
+        "next_tax": {
+         "Settled": "12850000039/100"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-2.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-3.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-other",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "146500000"
+        },
+        "next_tax": {
+         "Settled": "12850000039/100"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-4.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-5.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "146000000"
+        },
+        "next_tax": {
+         "Settled": "12800000039/100"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-6.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-7.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-remuneration",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "131850000"
+        },
+        "next_tax": {
+         "Settled": "115650000351/1000"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-8.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-9.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-mixed",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "146500000"
+        },
+        "next_tax": {
+         "Settled": "12850000039/100"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-10.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-11.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-employment",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "143600000"
+        },
+        "next_tax": {
+         "Settled": "12560000039/100"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-12.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-13.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "143000000"
+        },
+        "next_tax": {
+         "Settled": "12500000039/100"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-14.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-15.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-one-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Unsettled": {
+          "low": "143000000",
+          "high": "143600000"
+         }
+        },
+        "next_tax": {
+         "Unsettled": {
+          "low": "12500000039/100",
+          "high": "12560000039/100"
+         }
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-16.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-17.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"tiers-exclusive\"}": [
+     [
+      "individual-employment",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "188500000"
+        },
+        "next_tax": {
+         "Settled": "642500003/5"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-18.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-19.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-other",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "188500000"
+        },
+        "next_tax": {
+         "Settled": "642500003/5"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-20.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-21.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "188000000"
+        },
+        "next_tax": {
+         "Settled": "640000003/5"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-22.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-23.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-remuneration",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "169650000"
+        },
+        "next_tax": {
+         "Settled": "5782500027/50"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-24.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-25.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-mixed",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "188500000"
+        },
+        "next_tax": {
+         "Settled": "642500003/5"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-26.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-27.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-employment",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "185600000"
+        },
+        "next_tax": {
+         "Settled": "628000003/5"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-28.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-29.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "185000000"
+        },
+        "next_tax": {
+         "Settled": "625000003/5"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-30.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-31.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-one-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Unsettled": {
+          "low": "185000000",
+          "high": "185600000"
+         }
+        },
+        "next_tax": {
+         "Unsettled": {
+          "low": "625000003/5",
+          "high": "628000003/5"
+         }
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-32.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-33.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"tiers-exclusive\"}": [
+     [
+      "individual-employment",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "146500000"
+        },
+        "next_tax": {
+         "Settled": "12850000039/100"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-34.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-35.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-other",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Unsettled": {
+          "low": "146000000",
+          "high": "146500000"
+         }
+        },
+        "next_tax": {
+         "Unsettled": {
+          "low": "12800000039/100",
+          "high": "12850000039/100"
+         }
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-36.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-37.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "146000000"
+        },
+        "next_tax": {
+         "Settled": "12800000039/100"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-38.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-39.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-remuneration",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "131850000"
+        },
+        "next_tax": {
+         "Settled": "115650000351/1000"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-40.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-41.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-mixed",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Unsettled": {
+          "low": "146400000",
+          "high": "146500000"
+         }
+        },
+        "next_tax": {
+         "Unsettled": {
+          "low": "12840000039/100",
+          "high": "12850000039/100"
+         }
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-42.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-43.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-employment",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "143600000"
+        },
+        "next_tax": {
+         "Settled": "12560000039/100"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-44.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-45.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "143000000"
+        },
+        "next_tax": {
+         "Settled": "12500000039/100"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-46.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-47.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-one-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Unsettled": {
+          "low": "143000000",
+          "high": "143600000"
+         }
+        },
+        "next_tax": {
+         "Unsettled": {
+          "low": "12500000039/100",
+          "high": "12560000039/100"
+         }
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-48.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-49.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"tiers-exclusive\"}": [
+     [
+      "individual-employment",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "188500000"
+        },
+        "next_tax": {
+         "Settled": "642500003/5"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-50.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-51.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-other",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Unsettled": {
+          "low": "188000000",
+          "high": "188500000"
+         }
+        },
+        "next_tax": {
+         "Unsettled": {
+          "low": "640000003/5",
+          "high": "642500003/5"
+         }
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-52.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-53.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "188000000"
+        },
+        "next_tax": {
+         "Settled": "640000003/5"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-54.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-55.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-remuneration",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "169650000"
+        },
+        "next_tax": {
+         "Settled": "5782500027/50"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-56.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-57.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-mixed",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Unsettled": {
+          "low": "188400000",
+          "high": "188500000"
+         }
+        },
+        "next_tax": {
+         "Unsettled": {
+          "low": "642000003/5",
+          "high": "642500003/5"
+         }
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-58.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-59.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-employment",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "185600000"
+        },
+        "next_tax": {
+         "Settled": "628000003/5"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-60.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-61.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "185000000"
+        },
+        "next_tax": {
+         "Settled": "625000003/5"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-62.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-63.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-one-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Unsettled": {
+          "low": "185000000",
+          "high": "185600000"
+         }
+        },
+        "next_tax": {
+         "Unsettled": {
+          "low": "625000003/5",
+          "high": "628000003/5"
+         }
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-64.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-65.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"tiers-exclusive\"}": [
+     [
+      "individual-employment",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "146500000"
+        },
+        "next_tax": {
+         "Settled": "12850000039/100"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-66.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-67.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-other",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "146500000"
+        },
+        "next_tax": {
+         "Settled": "12850000039/100"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-68.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-69.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "146000000"
+        },
+        "next_tax": {
+         "Settled": "12800000039/100"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-70.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-71.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-remuneration",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "131850000"
+        },
+        "next_tax": {
+         "Settled": "115650000351/1000"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-72.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-73.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-mixed",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "146500000"
+        },
+        "next_tax": {
+         "Settled": "12850000039/100"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-74.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-75.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-employment",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "143600000"
+        },
+        "next_tax": {
+         "Settled": "12560000039/100"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-76.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-77.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "143000000"
+        },
+        "next_tax": {
+         "Settled": "12500000039/100"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-78.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-79.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-one-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Unsettled": {
+          "low": "143000000",
+          "high": "143600000"
+         }
+        },
+        "next_tax": {
+         "Unsettled": {
+          "low": "12500000039/100",
+          "high": "12560000039/100"
+         }
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-80.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-81.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"tiers-exclusive\"}": [
+     [
+      "individual-employment",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "188500000"
+        },
+        "next_tax": {
+         "Settled": "642500003/5"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-82.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-83.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-other",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "188500000"
+        },
+        "next_tax": {
+         "Settled": "642500003/5"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-84.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-85.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "188000000"
+        },
+        "next_tax": {
+         "Settled": "640000003/5"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-86.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-87.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-remuneration",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "169650000"
+        },
+        "next_tax": {
+         "Settled": "5782500027/50"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-88.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-89.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-mixed",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "188500000"
+        },
+        "next_tax": {
+         "Settled": "642500003/5"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-90.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-91.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-employment",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "185600000"
+        },
+        "next_tax": {
+         "Settled": "628000003/5"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-92.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-93.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "185000000"
+        },
+        "next_tax": {
+         "Settled": "625000003/5"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-94.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-95.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-one-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Unsettled": {
+          "low": "185000000",
+          "high": "185600000"
+         }
+        },
+        "next_tax": {
+         "Unsettled": {
+          "low": "625000003/5",
+          "high": "628000003/5"
+         }
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-96.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-97.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ]
+   }
+  },
+  "F2d": {
+   "checked_points": 707184,
+   "failing_readings": [
+    "{\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"slice-wise\"}",
+    "{\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"tiers-exclusive\"}",
+    "{\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"whole-d-band\"}",
+    "{\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"slice-wise\"}",
+    "{\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"tiers-exclusive\"}",
+    "{\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"whole-d-band\"}",
+    "{\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"slice-wise\"}",
+    "{\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"tiers-exclusive\"}",
+    "{\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"whole-d-band\"}",
+    "{\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"slice-wise\"}",
+    "{\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"tiers-exclusive\"}",
+    "{\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"whole-d-band\"}",
+    "{\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"slice-wise\"}",
+    "{\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"tiers-exclusive\"}",
+    "{\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"whole-d-band\"}",
+    "{\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"slice-wise\"}",
+    "{\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"tiers-exclusive\"}",
+    "{\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"whole-d-band\"}"
+   ],
+   "witnesses": {
+    "{\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"slice-wise\"}": [
+     [
+      "individual-employment",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-98.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-99.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-other",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-100.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-101.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-exempt",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "200000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "10000001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-102.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-103.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-remuneration",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "630000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "112500009/50"
+        },
+        "jump": "81000009/50",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-104.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-105.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-mixed",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-106.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-107.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"whole-d-band\"}": [
+     [
+      "individual-employment",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-108.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-109.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-other",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-110.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-111.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-exempt",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "200000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "10000001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-112.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-113.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-remuneration",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "630000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "112500009/50"
+        },
+        "jump": "81000009/50",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-114.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-115.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-mixed",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-116.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-117.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-employment",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Settled": "35600000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "1025000009/25"
+        },
+        "jump": "135000009/25",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-118.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-119.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-exempt",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Settled": "35000000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "1010000009/25"
+        },
+        "jump": "135000009/25",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-120.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-121.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-one-exempt",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Unsettled": {
+          "low": "35000000",
+          "high": "35600000"
+         }
+        },
+        "tax_plus_1_paisa": {
+         "Unsettled": {
+          "low": "1010000009/25",
+          "high": "1025000009/25"
+         }
+        },
+        "jump": "135000009/25",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-122.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-123.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"tiers-exclusive\"}": [
+     [
+      "individual-employment",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-124.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-125.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-other",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-126.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-127.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-exempt",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "200000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "10000001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-128.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-129.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-remuneration",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "630000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "112500009/50"
+        },
+        "jump": "81000009/50",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-130.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-131.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-mixed",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-132.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-133.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"slice-wise\"}": [
+     [
+      "individual-employment",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-134.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-135.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-other",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-136.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-137.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-exempt",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "200000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "10000001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-138.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-139.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-remuneration",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "630000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "112500009/50"
+        },
+        "jump": "81000009/50",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-140.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-141.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-mixed",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-142.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-143.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"whole-d-band\"}": [
+     [
+      "individual-employment",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-144.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-145.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-other",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-146.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-147.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-exempt",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "200000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "10000001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-148.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-149.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-remuneration",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "630000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "112500009/50"
+        },
+        "jump": "81000009/50",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-150.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-151.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-mixed",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-152.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-153.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-employment",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Settled": "35600000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "107200001/2"
+        },
+        "jump": "36000001/2",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-154.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-155.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-exempt",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Settled": "35000000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "106000001/2"
+        },
+        "jump": "36000001/2",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-156.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-157.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-one-exempt",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Unsettled": {
+          "low": "35000000",
+          "high": "35600000"
+         }
+        },
+        "tax_plus_1_paisa": {
+         "Unsettled": {
+          "low": "106000001/2",
+          "high": "107200001/2"
+         }
+        },
+        "jump": "36000001/2",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-158.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-159.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"tiers-exclusive\"}": [
+     [
+      "individual-employment",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-160.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-161.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-other",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-162.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-163.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-exempt",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "200000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "10000001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-164.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-165.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-remuneration",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "630000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "112500009/50"
+        },
+        "jump": "81000009/50",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-166.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-167.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-mixed",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-168.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-169.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"slice-wise\"}": [
+     [
+      "individual-employment",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-170.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-171.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-other",
+      [
+       {
+        "income": 50000000,
+        "tax": {
+         "Settled": "0"
+        },
+        "tax_plus_1_paisa": {
+         "Unsettled": {
+          "low": "1/100",
+          "high": "50000001/100"
+         }
+        },
+        "jump": "50000001/100",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-172.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-173.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-exempt",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "200000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "10000001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-174.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-175.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-remuneration",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "630000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "112500009/50"
+        },
+        "jump": "81000009/50",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-176.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-177.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-mixed",
+      [
+       {
+        "income": 50000000,
+        "tax": {
+         "Settled": "400000"
+        },
+        "tax_plus_1_paisa": {
+         "Unsettled": {
+          "low": "40000001/100",
+          "high": "50000001/100"
+         }
+        },
+        "jump": "10000001/100",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-178.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-179.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"whole-d-band\"}": [
+     [
+      "individual-employment",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-180.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-181.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-other",
+      [
+       {
+        "income": 50000000,
+        "tax": {
+         "Settled": "0"
+        },
+        "tax_plus_1_paisa": {
+         "Unsettled": {
+          "low": "1/100",
+          "high": "50000001/100"
+         }
+        },
+        "jump": "50000001/100",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-182.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-183.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-exempt",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "200000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "10000001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-184.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-185.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-remuneration",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "630000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "112500009/50"
+        },
+        "jump": "81000009/50",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-186.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-187.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-mixed",
+      [
+       {
+        "income": 50000000,
+        "tax": {
+         "Settled": "400000"
+        },
+        "tax_plus_1_paisa": {
+         "Unsettled": {
+          "low": "40000001/100",
+          "high": "50000001/100"
+         }
+        },
+        "jump": "10000001/100",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-188.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-189.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-employment",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Settled": "35600000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "1025000009/25"
+        },
+        "jump": "135000009/25",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-190.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-191.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-exempt",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Settled": "35000000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "1010000009/25"
+        },
+        "jump": "135000009/25",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-192.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-193.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-one-exempt",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Unsettled": {
+          "low": "35000000",
+          "high": "35600000"
+         }
+        },
+        "tax_plus_1_paisa": {
+         "Unsettled": {
+          "low": "1010000009/25",
+          "high": "1025000009/25"
+         }
+        },
+        "jump": "135000009/25",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-194.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-195.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"tiers-exclusive\"}": [
+     [
+      "individual-employment",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-196.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-197.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-other",
+      [
+       {
+        "income": 50000000,
+        "tax": {
+         "Settled": "0"
+        },
+        "tax_plus_1_paisa": {
+         "Unsettled": {
+          "low": "1/100",
+          "high": "50000001/100"
+         }
+        },
+        "jump": "50000001/100",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-198.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-199.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-exempt",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "200000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "10000001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-200.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-201.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-remuneration",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "630000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "112500009/50"
+        },
+        "jump": "81000009/50",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-202.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-203.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-mixed",
+      [
+       {
+        "income": 50000000,
+        "tax": {
+         "Settled": "400000"
+        },
+        "tax_plus_1_paisa": {
+         "Unsettled": {
+          "low": "40000001/100",
+          "high": "50000001/100"
+         }
+        },
+        "jump": "10000001/100",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-204.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-205.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"slice-wise\"}": [
+     [
+      "individual-employment",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-206.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-207.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-other",
+      [
+       {
+        "income": 50000000,
+        "tax": {
+         "Settled": "0"
+        },
+        "tax_plus_1_paisa": {
+         "Unsettled": {
+          "low": "1/100",
+          "high": "50000001/100"
+         }
+        },
+        "jump": "50000001/100",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-208.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-209.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-exempt",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "200000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "10000001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-210.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-211.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-remuneration",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "630000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "112500009/50"
+        },
+        "jump": "81000009/50",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-212.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-213.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-mixed",
+      [
+       {
+        "income": 50000000,
+        "tax": {
+         "Settled": "400000"
+        },
+        "tax_plus_1_paisa": {
+         "Unsettled": {
+          "low": "40000001/100",
+          "high": "50000001/100"
+         }
+        },
+        "jump": "10000001/100",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-214.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-215.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"whole-d-band\"}": [
+     [
+      "individual-employment",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-216.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-217.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-other",
+      [
+       {
+        "income": 50000000,
+        "tax": {
+         "Settled": "0"
+        },
+        "tax_plus_1_paisa": {
+         "Unsettled": {
+          "low": "1/100",
+          "high": "50000001/100"
+         }
+        },
+        "jump": "50000001/100",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-218.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-219.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-exempt",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "200000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "10000001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-220.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-221.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-remuneration",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "630000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "112500009/50"
+        },
+        "jump": "81000009/50",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-222.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-223.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-mixed",
+      [
+       {
+        "income": 50000000,
+        "tax": {
+         "Settled": "400000"
+        },
+        "tax_plus_1_paisa": {
+         "Unsettled": {
+          "low": "40000001/100",
+          "high": "50000001/100"
+         }
+        },
+        "jump": "10000001/100",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-224.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-225.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-employment",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Settled": "35600000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "107200001/2"
+        },
+        "jump": "36000001/2",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-226.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-227.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-exempt",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Settled": "35000000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "106000001/2"
+        },
+        "jump": "36000001/2",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-228.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-229.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-one-exempt",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Unsettled": {
+          "low": "35000000",
+          "high": "35600000"
+         }
+        },
+        "tax_plus_1_paisa": {
+         "Unsettled": {
+          "low": "106000001/2",
+          "high": "107200001/2"
+         }
+        },
+        "jump": "36000001/2",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-230.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-231.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"tiers-exclusive\"}": [
+     [
+      "individual-employment",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-232.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-233.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-other",
+      [
+       {
+        "income": 50000000,
+        "tax": {
+         "Settled": "0"
+        },
+        "tax_plus_1_paisa": {
+         "Unsettled": {
+          "low": "1/100",
+          "high": "50000001/100"
+         }
+        },
+        "jump": "50000001/100",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-234.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-235.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-exempt",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "200000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "10000001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-236.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-237.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-remuneration",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "630000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "112500009/50"
+        },
+        "jump": "81000009/50",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-238.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-239.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-mixed",
+      [
+       {
+        "income": 50000000,
+        "tax": {
+         "Settled": "400000"
+        },
+        "tax_plus_1_paisa": {
+         "Unsettled": {
+          "low": "40000001/100",
+          "high": "50000001/100"
+         }
+        },
+        "jump": "10000001/100",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-240.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-241.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"slice-wise\"}": [
+     [
+      "individual-employment",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-242.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-243.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-other",
+      [
+       {
+        "income": 50000000,
+        "tax": {
+         "Settled": "0"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "50000001/100"
+        },
+        "jump": "50000001/100",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-244.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-245.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-exempt",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "200000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "10000001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-246.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-247.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-remuneration",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "630000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "112500009/50"
+        },
+        "jump": "81000009/50",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-248.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-249.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-mixed",
+      [
+       {
+        "income": 50000000,
+        "tax": {
+         "Settled": "0"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "50000001/100"
+        },
+        "jump": "50000001/100",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-250.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-251.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"whole-d-band\"}": [
+     [
+      "individual-employment",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-252.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-253.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-other",
+      [
+       {
+        "income": 50000000,
+        "tax": {
+         "Settled": "0"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "50000001/100"
+        },
+        "jump": "50000001/100",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-254.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-255.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-exempt",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "200000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "10000001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-256.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-257.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-remuneration",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "630000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "112500009/50"
+        },
+        "jump": "81000009/50",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-258.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-259.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-mixed",
+      [
+       {
+        "income": 50000000,
+        "tax": {
+         "Settled": "0"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "50000001/100"
+        },
+        "jump": "50000001/100",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-260.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-261.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-employment",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Settled": "35600000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "1025000009/25"
+        },
+        "jump": "135000009/25",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-262.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-263.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-exempt",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Settled": "35000000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "1010000009/25"
+        },
+        "jump": "135000009/25",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-264.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-265.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-one-exempt",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Unsettled": {
+          "low": "35000000",
+          "high": "35600000"
+         }
+        },
+        "tax_plus_1_paisa": {
+         "Unsettled": {
+          "low": "1010000009/25",
+          "high": "1025000009/25"
+         }
+        },
+        "jump": "135000009/25",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-266.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-267.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"tiers-exclusive\"}": [
+     [
+      "individual-employment",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-268.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-269.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-other",
+      [
+       {
+        "income": 50000000,
+        "tax": {
+         "Settled": "0"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "50000001/100"
+        },
+        "jump": "50000001/100",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-270.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-271.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-exempt",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "200000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "10000001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-272.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-273.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-remuneration",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "630000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "112500009/50"
+        },
+        "jump": "81000009/50",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-274.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-275.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-mixed",
+      [
+       {
+        "income": 50000000,
+        "tax": {
+         "Settled": "0"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "50000001/100"
+        },
+        "jump": "50000001/100",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-276.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-277.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"slice-wise\"}": [
+     [
+      "individual-employment",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-278.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-279.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-other",
+      [
+       {
+        "income": 50000000,
+        "tax": {
+         "Settled": "0"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "50000001/100"
+        },
+        "jump": "50000001/100",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-280.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-281.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-exempt",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "200000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "10000001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-282.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-283.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-remuneration",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "630000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "112500009/50"
+        },
+        "jump": "81000009/50",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-284.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-285.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-mixed",
+      [
+       {
+        "income": 50000000,
+        "tax": {
+         "Settled": "0"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "50000001/100"
+        },
+        "jump": "50000001/100",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-286.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-287.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"whole-d-band\"}": [
+     [
+      "individual-employment",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-288.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-289.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-other",
+      [
+       {
+        "income": 50000000,
+        "tax": {
+         "Settled": "0"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "50000001/100"
+        },
+        "jump": "50000001/100",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-290.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-291.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-exempt",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "200000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "10000001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-292.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-293.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-remuneration",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "630000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "112500009/50"
+        },
+        "jump": "81000009/50",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-294.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-295.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-mixed",
+      [
+       {
+        "income": 50000000,
+        "tax": {
+         "Settled": "0"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "50000001/100"
+        },
+        "jump": "50000001/100",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-296.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-297.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-employment",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Settled": "35600000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "107200001/2"
+        },
+        "jump": "36000001/2",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-298.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-299.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-exempt",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Settled": "35000000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "106000001/2"
+        },
+        "jump": "36000001/2",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-300.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-301.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "couple-one-exempt",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Unsettled": {
+          "low": "35000000",
+          "high": "35600000"
+         }
+        },
+        "tax_plus_1_paisa": {
+         "Unsettled": {
+          "low": "106000001/2",
+          "high": "107200001/2"
+         }
+        },
+        "jump": "36000001/2",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-302.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-303.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"tiers-exclusive\"}": [
+     [
+      "individual-employment",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "700000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "12500001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-304.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-305.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-other",
+      [
+       {
+        "income": 50000000,
+        "tax": {
+         "Settled": "0"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "50000001/100"
+        },
+        "jump": "50000001/100",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-306.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-307.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "individual-exempt",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "200000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "10000001/5"
+        },
+        "jump": "9000001/5",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-308.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-309.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-remuneration",
+      [
+       {
+        "income": 70000000,
+        "tax": {
+         "Settled": "630000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "112500009/50"
+        },
+        "jump": "81000009/50",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-310.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-311.json' (run in F2-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "woman-mixed",
+      [
+       {
+        "income": 50000000,
+        "tax": {
+         "Settled": "0"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "50000001/100"
+        },
+        "jump": "50000001/100",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-312.json' (run in F2-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-313.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ]
+   }
+  },
+  "F2e": {
+   "checked_points": 231192,
+   "failing_readings": [],
+   "witnesses": {}
+  },
+  "F2f": {
+   "checked_points": 5652,
+   "failing_readings": [],
+   "witnesses": {}
+  },
+  "F2b": {
+   "checked_points": 2,
+   "failing_readings": [
+    "all"
+   ],
+   "witnesses": {
+    "all": [
+     [
+      "both schedules",
+      [
+       {
+        "schedule": "Individual",
+        "check": "fixed (c) = fixed (b) + (b) rate x (b) band",
+        "values": {
+         "band_a_upper": "50000000",
+         "band_b_lower": "50000000",
+         "band_b_upper": "70000000",
+         "band_c_lower": "70000000",
+         "band_c_upper": "100000000",
+         "band_d_lower": "100000000",
+         "stated_fixed_b": "500000",
+         "stated_fixed_c": "2500000",
+         "stated_fixed_d": "8500000",
+         "rate_a": "1/100",
+         "rate_b": "1/100",
+         "rate_c": "1/5"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2b-1.json' (run in F2-fault-2/)"
+       }
+      ]
+     ]
+    ]
+   }
+  }
+ }
+}

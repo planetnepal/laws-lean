@@ -1,0 +1,25 @@
+2026-12-16T11:04:41Z log file: <repo>/experiments/method-pilot/z3/faults/C-fault-1/runs/cases.log
+2026-12-16T11:04:41Z C matters: start
+2026-12-16T11:04:45Z C matters: done
+2026-12-16T11:04:45Z C functions: start
+2026-12-16T11:04:45Z C functions: done
+2026-12-16T11:04:45Z C laws: start
+2026-12-16T11:05:08Z C laws: done
+2026-12-16T11:05:08Z F1: start
+2026-12-16T11:05:08Z F1: done
+2026-12-16T11:05:08Z F2: start
+2026-12-16T11:05:10Z F2: done
+2026-12-16T11:05:10Z answers=956 mismatches=4 unsettled=52 unsupported=0 time=28.7s
+2026-12-16T11:05:10Z DONE
+2026-12-16T11:05:10Z log file: <repo>/experiments/method-pilot/z3/faults/C-fault-1/runs/properties.log
+2026-12-16T11:05:10Z C properties
+2026-12-16T11:05:11Z   C1: premises=sat negation=unsat t=0.020s core=['art57.1', 'art57.2', 'art57.3', 'art57.4', 'art57.5', 'art58', 'power:def', 'residual:def']
+2026-12-16T11:05:12Z   C2: premises=sat negation=sat t=0.034s core=[]
+2026-12-16T11:05:14Z   C3-narrow: premises=sat negation=sat t=0.001s core=[]
+2026-12-16T11:05:14Z   C3-broad: premises=sat negation=sat t=0.000s core=[]
+2026-12-16T11:05:15Z   C4-listed: premises=sat negation=unsat t=0.036s core=['art57.6', 'art57.7', 'closure:art109/art197/art221.2/art226.1', 'power:def', 'sch7', 'sch8']
+2026-12-16T11:05:15Z   C4-shared-exclusive: premises=sat negation=sat t=0.068s core=[]
+2026-12-16T11:05:17Z 6 results; max time 0.068s; over 60 s: 0; total 7.7s
+2026-12-16T11:05:17Z DONE
+
+--- stderr ---

@@ -1,0 +1,9 @@
+2026-12-16T11:07:11Z START props: src/props.py
+2026-12-16T11:07:18Z model built (6.8s)
+2026-12-16T11:08:21Z premises: ['sat']
+2026-12-16T11:10:48Z C1 closed unsat open ['unsat', 'unsat', 'unsat'] without art58: open sat nodes unsat
+2026-12-16T11:10:55Z C2 witnesses 67 (5.3s)
+2026-12-16T11:11:03Z C3 narrow 29 broad 23 both 21
+2026-12-16T11:11:46Z C4a unsat C4b gap:101, general-paramountcy:0, scale-partition:101
+2026-12-16T11:11:46Z done in 275.3s
+2026-12-16T11:11:46Z END props rc=0 duration=275s

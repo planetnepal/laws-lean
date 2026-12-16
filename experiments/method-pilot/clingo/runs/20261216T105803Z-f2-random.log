@@ -1,0 +1,10 @@
+2026-12-16T10:58:03Z  log: <repo>/experiments/method-pilot/clingo/runs/20261216T105803Z-f2-random.log
+2026-12-16T10:58:03Z  random status=individual-employment incomes=10000 atoms=153654 ground=0.111s solve=0.018s
+2026-12-16T10:58:04Z  random status=individual-other incomes=10000 atoms=153654 ground=0.105s solve=0.018s
+2026-12-16T10:58:05Z  random status=individual-exempt incomes=10000 atoms=153654 ground=0.12s solve=0.018s
+2026-12-16T10:58:07Z  random status=woman-remuneration incomes=10000 atoms=153657 ground=0.114s solve=0.018s
+2026-12-16T10:58:08Z  random status=woman-mixed incomes=10000 atoms=153655 ground=0.103s solve=0.018s
+2026-12-16T10:58:09Z  random status=couple-employment incomes=10000 atoms=153655 ground=0.124s solve=0.018s
+2026-12-16T10:58:10Z  random status=couple-exempt incomes=10000 atoms=153655 ground=0.116s solve=0.019s
+2026-12-16T10:58:12Z  random status=couple-one-exempt incomes=10000 atoms=264872 ground=0.2s solve=0.033s
+2026-12-16T10:58:13Z  random.tsv: 80000 rows, total atoms 1340456, 10.76s

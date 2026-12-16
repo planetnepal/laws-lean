@@ -1,0 +1,36 @@
+2026-12-16T11:11:54Z log file: <repo>/experiments/method-pilot/z3/runs/faults.log
+2026-12-16T11:11:54Z C-fault-1: start
+2026-12-16T11:11:54Z C-fault-1: exit=not rerun 0.0s
+2026-12-16T11:11:54Z C-fault-1: detected=True cases=4 props_changed=0 missing=0 by=[]
+2026-12-16T11:11:54Z C-fault-2: start
+2026-12-16T11:11:54Z C-fault-2: exit=not rerun 0.0s
+2026-12-16T11:11:54Z C-fault-2: detected=True cases=4 props_changed=1 missing=0 by=['C1']
+2026-12-16T11:11:54Z C-fault-3: start
+2026-12-16T11:11:54Z C-fault-3: exit=not rerun 0.0s
+2026-12-16T11:11:54Z C-fault-3: detected=True cases=59 props_changed=1 missing=0 by=['C4']
+2026-12-16T11:11:54Z C-fault-4: start
+2026-12-16T11:11:54Z C-fault-4: exit=not rerun 0.0s
+2026-12-16T11:11:54Z C-fault-4: detected=True cases=2 props_changed=2 missing=0 by=['C2', 'C4']
+2026-12-16T11:11:54Z F1-fault-1: start
+2026-12-16T11:11:54Z F1-fault-1: exit=not rerun 0.0s
+2026-12-16T11:11:54Z F1-fault-1: detected=True cases=5 props_changed=0 missing=0 by=[]
+2026-12-16T11:11:54Z F1-fault-2: start
+2026-12-16T11:11:54Z F1-fault-2: exit=not rerun 0.0s
+2026-12-16T11:11:54Z F1-fault-2: detected=True cases=9 props_changed=0 missing=12 by=[]
+2026-12-16T11:11:54Z F1-fault-3: start
+2026-12-16T11:11:54Z F1-fault-3: exit=not rerun 0.0s
+2026-12-16T11:11:54Z F1-fault-3: detected=True cases=30 props_changed=28 missing=0 by=['F1a', 'F1b', 'F1c']
+2026-12-16T11:11:54Z F2-fault-1: start
+2026-12-16T11:11:54Z F2-fault-1: exit=not rerun 0.0s
+2026-12-16T11:11:54Z F2-fault-1: detected=True cases=130 props_changed=43 missing=0 by=['F2b', 'F2c', 'F2d']
+2026-12-16T11:11:54Z F2-fault-2: start
+2026-12-16T11:11:54Z F2-fault-2: exit=not rerun 0.0s
+2026-12-16T11:11:54Z F2-fault-2: detected=True cases=27 props_changed=34 missing=0 by=['F2b', 'F2d']
+2026-12-16T11:11:54Z F2-fault-3: start
+2026-12-16T11:11:54Z F2-fault-3: exit=not rerun 0.0s
+2026-12-16T11:11:54Z F2-fault-3: detected=True cases=39 props_changed=79 missing=0 by=['F2b', 'F2c', 'F2d']
+2026-12-16T11:11:54Z F2-fault-4: start
+2026-12-16T11:11:54Z F2-fault-4: exit=not rerun 0.0s
+2026-12-16T11:11:54Z F2-fault-4: detected=True cases=17 props_changed=3 missing=0 by=['F2e']
+2026-12-16T11:11:54Z detected 11/11
+2026-12-16T11:11:54Z DONE

@@ -1,0 +1,398 @@
+[
+ {
+  "id": "F2-2082-83-individual-employment-50000001",
+  "kind": "expected",
+  "readings": {},
+  "ours": {
+   "tax": "50000001/100"
+  },
+  "expected": {
+   "tax": "5000001/10"
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\"}; {\"F2-first-band-scope\": \"employment-only\"}; {\"F2-first-band-scope\": \"literal-cliff\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-employment-69999999",
+  "kind": "expected",
+  "readings": {},
+  "ours": {
+   "tax": "69999999/100"
+  },
+  "expected": {
+   "tax": "24999999/10"
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\"}; {\"F2-first-band-scope\": \"employment-only\"}; {\"F2-first-band-scope\": \"literal-cliff\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-employment-70000000",
+  "kind": "expected",
+  "readings": {},
+  "ours": {
+   "tax": 700000
+  },
+  "expected": {
+   "tax": 2500000
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\"}; {\"F2-first-band-scope\": \"employment-only\"}; {\"F2-first-band-scope\": \"literal-cliff\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-other-50000001",
+  "kind": "expected",
+  "readings": {
+   "F2-first-band-scope": "all-income"
+  },
+  "ours": {
+   "tax": "50000001/100"
+  },
+  "expected": {
+   "tax": "5000001/10"
+  },
+  "note": "run under readings {\"F2-first-band-scope\": \"all-income\"}"
+ },
+ {
+  "id": "F2-2082-83-individual-other-50000001",
+  "kind": "expected",
+  "readings": {
+   "F2-first-band-scope": "employment-only"
+  },
+  "ours": {
+   "unsettled": {
+    "min": "1/100",
+    "max": "50000001/100"
+   }
+  },
+  "expected": {
+   "unsettled": {
+    "min": "1/10",
+    "max": "5000001/10"
+   }
+  },
+  "note": "run under readings {\"F2-first-band-scope\": \"employment-only\"}"
+ },
+ {
+  "id": "F2-2082-83-individual-other-50000001",
+  "kind": "expected",
+  "readings": {
+   "F2-first-band-scope": "literal-cliff"
+  },
+  "ours": {
+   "tax": "50000001/100"
+  },
+  "expected": {
+   "tax": "5000001/10"
+  },
+  "note": "run under readings {\"F2-first-band-scope\": \"literal-cliff\"}"
+ },
+ {
+  "id": "F2-2082-83-individual-other-69999999",
+  "kind": "expected",
+  "readings": {
+   "F2-first-band-scope": "all-income"
+  },
+  "ours": {
+   "tax": "69999999/100"
+  },
+  "expected": {
+   "tax": "24999999/10"
+  },
+  "note": "run under readings {\"F2-first-band-scope\": \"all-income\"}"
+ },
+ {
+  "id": "F2-2082-83-individual-other-69999999",
+  "kind": "expected",
+  "readings": {
+   "F2-first-band-scope": "employment-only"
+  },
+  "ours": {
+   "unsettled": {
+    "min": "19999999/100",
+    "max": "69999999/100"
+   }
+  },
+  "expected": {
+   "unsettled": {
+    "min": "19999999/10",
+    "max": "24999999/10"
+   }
+  },
+  "note": "run under readings {\"F2-first-band-scope\": \"employment-only\"}"
+ },
+ {
+  "id": "F2-2082-83-individual-other-69999999",
+  "kind": "expected",
+  "readings": {
+   "F2-first-band-scope": "literal-cliff"
+  },
+  "ours": {
+   "tax": "69999999/100"
+  },
+  "expected": {
+   "tax": "24999999/10"
+  },
+  "note": "run under readings {\"F2-first-band-scope\": \"literal-cliff\"}"
+ },
+ {
+  "id": "F2-2082-83-individual-other-70000000",
+  "kind": "expected",
+  "readings": {
+   "F2-first-band-scope": "all-income"
+  },
+  "ours": {
+   "tax": 700000
+  },
+  "expected": {
+   "tax": 2500000
+  },
+  "note": "run under readings {\"F2-first-band-scope\": \"all-income\"}"
+ },
+ {
+  "id": "F2-2082-83-individual-other-70000000",
+  "kind": "expected",
+  "readings": {
+   "F2-first-band-scope": "employment-only"
+  },
+  "ours": {
+   "unsettled": {
+    "min": 200000,
+    "max": 700000
+   }
+  },
+  "expected": {
+   "unsettled": {
+    "min": 2000000,
+    "max": 2500000
+   }
+  },
+  "note": "run under readings {\"F2-first-band-scope\": \"employment-only\"}"
+ },
+ {
+  "id": "F2-2082-83-individual-other-70000000",
+  "kind": "expected",
+  "readings": {
+   "F2-first-band-scope": "literal-cliff"
+  },
+  "ours": {
+   "tax": 700000
+  },
+  "expected": {
+   "tax": 2500000
+  },
+  "note": "run under readings {\"F2-first-band-scope\": \"literal-cliff\"}"
+ },
+ {
+  "id": "F2-2082-83-individual-exempt-50000001",
+  "kind": "expected",
+  "readings": {},
+  "ours": {
+   "tax": "1/100"
+  },
+  "expected": {
+   "tax": "1/10"
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\"}; {\"F2-first-band-scope\": \"employment-only\"}; {\"F2-first-band-scope\": \"literal-cliff\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-exempt-69999999",
+  "kind": "expected",
+  "readings": {},
+  "ours": {
+   "tax": "19999999/100"
+  },
+  "expected": {
+   "tax": "19999999/10"
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\"}; {\"F2-first-band-scope\": \"employment-only\"}; {\"F2-first-band-scope\": \"literal-cliff\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-individual-exempt-70000000",
+  "kind": "expected",
+  "readings": {},
+  "ours": {
+   "tax": 200000
+  },
+  "expected": {
+   "tax": 2000000
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\"}; {\"F2-first-band-scope\": \"employment-only\"}; {\"F2-first-band-scope\": \"literal-cliff\"}): all agree"
+ },
+ {
+  "id": "F2-2082-83-woman-remuneration-50000001",
+  "kind": "expected",
+  "readings": {},
+  "ours": {
+   "tax": "450000009/1000"
+  },
+  "expected": {
+   "tax": "45000009/100"
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\"}; {\"F2-first-band-scope\": \"employment-only\"}; {\"F2-first-band-scope\": \"literal-cliff\"}): all agree; women's rebate eligibility computed by the encoding matches the case flag (True)"
+ },
+ {
+  "id": "F2-2082-83-woman-remuneration-69999999",
+  "kind": "expected",
+  "readings": {},
+  "ours": {
+   "tax": "629999991/1000"
+  },
+  "expected": {
+   "tax": "224999991/100"
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\"}; {\"F2-first-band-scope\": \"employment-only\"}; {\"F2-first-band-scope\": \"literal-cliff\"}): all agree; women's rebate eligibility computed by the encoding matches the case flag (True)"
+ },
+ {
+  "id": "F2-2082-83-woman-remuneration-70000000",
+  "kind": "expected",
+  "readings": {},
+  "ours": {
+   "tax": 630000
+  },
+  "expected": {
+   "tax": 2250000
+  },
+  "note": "unspecified pending readings run under every alternative ({\"F2-first-band-scope\": \"all-income\"}; {\"F2-first-band-scope\": \"employment-only\"}; {\"F2-first-band-scope\": \"literal-cliff\"}): all agree; women's rebate eligibility computed by the encoding matches the case flag (True)"
+ },
+ {
+  "id": "F2-2082-83-woman-mixed-50000001",
+  "kind": "expected",
+  "readings": {
+   "F2-first-band-scope": "all-income"
+  },
+  "ours": {
+   "tax": "50000001/100"
+  },
+  "expected": {
+   "tax": "5000001/10"
+  },
+  "note": "run under readings {\"F2-first-band-scope\": \"all-income\"}; women's rebate eligibility computed by the encoding matches the case flag (False)"
+ },
+ {
+  "id": "F2-2082-83-woman-mixed-50000001",
+  "kind": "expected",
+  "readings": {
+   "F2-first-band-scope": "employment-only"
+  },
+  "ours": {
+   "unsettled": {
+    "min": "40000001/100",
+    "max": "50000001/100"
+   }
+  },
+  "expected": {
+   "unsettled": {
+    "min": "4000001/10",
+    "max": "5000001/10"
+   }
+  },
+  "note": "run under readings {\"F2-first-band-scope\": \"employment-only\"}; women's rebate eligibility computed by the encoding matches the case flag (False)"
+ },
+ {
+  "id": "F2-2082-83-woman-mixed-50000001",
+  "kind": "expected",
+  "readings": {
+   "F2-first-band-scope": "literal-cliff"
+  },
+  "ours": {
+   "tax": "50000001/100"
+  },
+  "expected": {
+   "tax": "5000001/10"
+  },
+  "note": "run under readings {\"F2-first-band-scope\": \"literal-cliff\"}; women's rebate eligibility computed by the encoding matches the case flag (False)"
+ },
+ {
+  "id": "F2-2082-83-woman-mixed-69999999",
+  "kind": "expected",
+  "readings": {
+   "F2-first-band-scope": "all-income"
+  },
+  "ours": {
+   "tax": "69999999/100"
+  },
+  "expected": {
+   "tax": "24999999/10"
+  },
+  "note": "run under readings {\"F2-first-band-scope\": \"all-income\"}; women's rebate eligibility computed by the encoding matches the case flag (False)"
+ },
+ {
+  "id": "F2-2082-83-woman-mixed-69999999",
+  "kind": "expected",
+  "readings": {
+   "F2-first-band-scope": "employment-only"
+  },
+  "ours": {
+   "unsettled": {
+    "min": "59999999/100",
+    "max": "69999999/100"
+   }
+  },
+  "expected": {
+   "unsettled": {
+    "min": "23999999/10",
+    "max": "24999999/10"
+   }
+  },
+  "note": "run under readings {\"F2-first-band-scope\": \"employment-only\"}; women's rebate eligibility computed by the encoding matches the case flag (False)"
+ },
+ {
+  "id": "F2-2082-83-woman-mixed-69999999",
+  "kind": "expected",
+  "readings": {
+   "F2-first-band-scope": "literal-cliff"
+  },
+  "ours": {
+   "tax": "69999999/100"
+  },
+  "expected": {
+   "tax": "24999999/10"
+  },
+  "note": "run under readings {\"F2-first-band-scope\": \"literal-cliff\"}; women's rebate eligibility computed by the encoding matches the case flag (False)"
+ },
+ {
+  "id": "F2-2082-83-woman-mixed-70000000",
+  "kind": "expected",
+  "readings": {
+   "F2-first-band-scope": "all-income"
+  },
+  "ours": {
+   "tax": 700000
+  },
+  "expected": {
+   "tax": 2500000
+  },
+  "note": "run under readings {\"F2-first-band-scope\": \"all-income\"}; women's rebate eligibility computed by the encoding matches the case flag (False)"
+ },
+ {
+  "id": "F2-2082-83-woman-mixed-70000000",
+  "kind": "expected",
+  "readings": {
+   "F2-first-band-scope": "employment-only"
+  },
+  "ours": {
+   "unsettled": {
+    "min": 600000,
+    "max": 700000
+   }
+  },
+  "expected": {
+   "unsettled": {
+    "min": 2400000,
+    "max": 2500000
+   }
+  },
+  "note": "run under readings {\"F2-first-band-scope\": \"employment-only\"}; women's rebate eligibility computed by the encoding matches the case flag (False)"
+ },
+ {
+  "id": "F2-2082-83-woman-mixed-70000000",
+  "kind": "expected",
+  "readings": {
+   "F2-first-band-scope": "literal-cliff"
+  },
+  "ours": {
+   "tax": 700000
+  },
+  "expected": {
+   "tax": 2500000
+  },
+  "note": "run under readings {\"F2-first-band-scope\": \"literal-cliff\"}; women's rebate eligibility computed by the encoding matches the case flag (False)"
+ }
+]

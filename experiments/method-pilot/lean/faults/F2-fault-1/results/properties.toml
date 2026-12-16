@@ -1,0 +1,131 @@
+# Lean 4 arm — property results (protocol §5), FY 2082/83.
+# Result classes: proved | refuted | bounded | timeout | not-attempted.
+# Every theorem named here is checked by `lake build LawsLean` (no sorry);
+# `lake env lean Axioms.lean` prints its axioms (results/axioms.txt): only propext, Quot.sound and
+# Classical.choice occur (59 use all three, 12 propext + Classical.choice, 19 none).
+# Replay any single item with `lake env lean <file>` or by `#eval`-ing the witness expression shown.
+# "Premises" names the theorem showing the property's hypotheses are satisfiable (non-vacuous).
+
+[C1]
+kind = "L"
+result = "proved"
+readings = "C-excl=A, C-residual=R1"
+theorems = ["LawsLean.C.c1_listed", "LawsLean.C.c1_unlisted", "LawsLean.C.c1_all"]
+premises = "c1_all quantifies over the 118 listed items and the class of unlisted subjects (constructor Subject.unlisted, instantiated by C-law-06)"
+method = "decide +kernel over the 118 items; c1_all lifts it to all subjects (6-line manual proof)"
+depends_on_art58_alone = "none of the 118 items (c1_art58_alone = []); every unlisted subject depends on art58 alone (c1_art58_unlisted)"
+replay = "lake env lean LawsLean/C/Props.lean"
+
+[C2]
+kind = "L"
+result = "refuted"
+readings = "C-excl-excl=gap (no reading changes the witness set: it is a property of the lists and the ontology)"
+witness_count = 95
+witness_by_edge_kind = { same = 13, broader = 8, overlaps = 74 }
+witness_by_confidence = { high = 41, medium = 31, low = 23 }
+witness_definition = "every matters.json edge whose two ends are items of two different exclusive schedules (sch5/sch6/sch8); the list is LawsLean.C.c2Witnesses"
+example_witness = "e021 same sch5.16 (federal 'health services') ~ sch6.9 (provincial 'health services')"
+cross_check = "the 95 equal the ontology's own property_impact = C2 edges (computed independently in Python)"
+theorems = ["LawsLean.C.c2_refuted", "LawsLean.C.c2_by_kind", "LawsLean.C.c2_by_conf", "LawsLean.C.c2_premise_nonempty"]
+replay = "lake env lean LawsLean/C/Props.lean ; or #eval LawsLean.C.c2Witnesses.map (fun e => (e.n, e.src.name, e.dst.name))"
+cause = "the law: identical or overlapping words in two exclusive lists (dispute C-excl-excl); 23 rest on low-confidence ontology edges"
+
+[C3]
+kind = "L"
+result = "refuted"
+readings = "C3-breadth pending: narrow 31 witnesses, broad 23 (broad ⊂ narrow); 21 agreed by both readers"
+witnesses_narrow = 31
+witnesses_broad = 23
+witness_definition = "LGOA leaves with no Schedule 8/9 covering item (LawsLean.C.c3Witnesses .narrow / .broad); names via leafNames"
+example_witness = "s11.4.l.2 (registration of associations): no Sch8/9 item, residual federal (art58)"
+theorems = ["LawsLean.C.c3_refuted_narrow", "LawsLean.C.c3_refuted_broad", "LawsLean.C.c3_both", "LawsLean.C.c3_premise", "LawsLean.C.c3_items_in_8_9"]
+replay = "#eval (LawsLean.C.c3Witnesses .narrow).map (LawsLean.C.leafNames[·]!)"
+cause = "the law (the LGOA gives functions outside Schedules 8/9; C2-additional decides validity, not coverage). Coverage itself is curated data from interpretation.md: Lean checks it, it cannot derive it."
+
+[C4]
+kind = "L"
+result = "proved"
+readings = "all readings (art57.6/57.7 are signed)"
+statement = "for each of the 40 concurrent items and every two distinct levels it names, the priority term returns a winner"
+theorems = ["LawsLean.C.c4_proved", "LawsLean.C.c4_premise", "LawsLean.C.c4_excl_excl_gap"]
+also = "on all 95 C2 pairs (two exclusive grants) the conflict term returns 'no rule settles the conflict' (C-excl-excl = gap), not a silent 57(6)/(7) answer"
+replay = "lake env lean LawsLean/C/Props.lean"
+
+[F1a]
+kind = "L"
+result = "proved"
+readings = "F1-round = largest-remainder and holder-keeps (both test conventions); D-act-silent holds by definition of the class"
+scope = "every pool >= 0, provisions s5.2 (60/40), s6.2 (70/15/15), s6A.2 (60/40), s7.2 + Schedule 4 (50/25/25)"
+theorems = ["f1a_lr_s5_2", "f1a_lr_s6_2", "f1a_lr_s6a_2", "f1a_lr_s7_2", "f1a_hk_s5_2", "f1a_hk_s6_2", "f1a_hk_s6a_2", "f1a_hk_s7_2"]
+royalty_unit_splits = "bounded: pools 0..400 x 7 weight vectors (royalty_units_bounded); generic list proof not attempted"
+replay = "lake env lean LawsLean/F1/Props.lean"
+
+[F1b]
+kind = "L"
+result = "proved under largest-remainder; refuted under holder-keeps on three-way splits (rounding convention)"
+readings = "F1-round pending"
+theorems_proved = ["f1b_lr_s5_2", "f1b_lr_s6_2", "f1b_lr_s6a_2", "f1b_lr_s7_2", "f1b_hk_s5_2", "f1b_hk_s6a_2"]
+counterexample_hk_s6_2 = "pool 19 -> federation 15, pool 20 -> federation 14 (f1b_refuted_hk_s6_2)"
+counterexample_hk_s7_2 = "pool 3 -> federation 3, pool 4 -> federation 2 (f1b_refuted_hk_s7_2)"
+replay = "#eval LawsLean.F1.divide .holderKeeps 19 LawsLean.F1.s6_2 ; #eval ... 20 ..."
+cause = "rounding convention (holder-keeps), not the law: refuted by convention, as interpretation.md F1-round instructs"
+nonneg = "proved with the monotonicity theorems (each share >= 0)"
+
+[F1c]
+kind = "L"
+result = "proved under largest-remainder (every share within 1 paisa of exact, every pool); holder-keeps refuted on three-way splits"
+readings = "F1-round pending"
+theorems_proved = ["f1c_ratios", "f1c_lr_s5_2", "f1c_lr_s6_2", "f1c_lr_s6a_2", "f1c_lr_s7_2", "f1c_hk_s5_2", "f1c_hk_s6a_2"]
+counterexample_hk = "s6.2 pool 19: federation 15 vs exact 13.3 (f1c_refuted_hk_s6_2); s7.2 pool 3: federation 3 vs exact 1.5 (f1c_refuted_hk_s7_2)"
+cause = "rounding convention"
+note = "f1c_lr_* also show the D-act-silent class is non-empty for every pool (the largest-remainder allocation is in it)"
+
+[F2a]
+kind = "L"
+result = "proved"
+readings = "adopted (pct-of-rate, slice-wise, rate-only, whole-tax; first-band-scope all-income for the statuses where it matters)"
+scope = "every income >= 0 paisa; individual-employment, individual-other, individual-exempt, woman-remuneration, woman-mixed, couple-employment, couple-exempt"
+theorems = ["f2a_zero", "f2a_nonneg_*"]
+replay = "lake env lean LawsLean/F2/Props.lean"
+
+[F2b]
+kind = "L"
+result = "proved"
+statement = "fixB = 1% x E, fixC = fixB + 10% x (B - E), fixD = fixC + 20% x (C - B), for both schedules"
+theorems = ["f2b_indiv", "f2b_couple", "bands_ordered"]
+
+[F2c]
+kind = "O"
+result = "proved for FY 2082/83 (FY 2083/84 not yet released)"
+scope = "all y1 <= y2, every settled status; also first-band-scope employment-only and literal-cliff for individual-other and woman-mixed; percentage-points surcharge"
+counterexample_alternative = "tiers-exclusive surcharge base (signed out): tax(500000001) < tax(500000000) (f2c_refuted_tiersExclusive) — the law's wording on that reading"
+
+[F2d]
+kind = "O"
+result = "proved under the adopted readings (top rate 39% = 390 milli-paisa per paisa); refuted under three alternatives"
+scope = "every y >= 0, every settled status; percentage-points with top rate 60%"
+counterexamples = [
+  "literal-cliff (pending first-band-scope): individual-other, 50000000 -> 50000001 paisa, tax rises by Rs 5,000.001 (f2d_refuted_literalCliff)",
+  "employment-only with the stated amounts carried (max end of the pending range): same edge, same Rs 5,000 jump (f2d_refuted_employmentOnly); with the produced amount carried there is no cliff (f2d_indivOther_employmentOnly_produced)",
+  "whole-d-band surcharge base (signed out): Rs 60,000 jump at Rs 20 lakh (f2d_refuted_wholeDBand)",
+]
+cause = "the law's wording under those readings; no rounding is involved (exact milli-paisa arithmetic)"
+
+[F2e]
+kind = "L"
+result = "proved"
+statement = "tax(not exempt, y) - tax(exempt, y) = 1% x min(y, E), individual and couple, every y >= 0"
+theorems = ["f2e_indiv", "f2e_couple"]
+note = "a couple with one exempt spouse is a gap (apportionment unspecified): reported as a range, not proved"
+
+[F2f]
+kind = "L"
+result = "proved"
+statement = "for every taxpayer, reading and choice: if the final tax differs from the band tax, the taxpayer is a woman with remuneration income only and not an electing couple"
+theorems = ["f2f_only_eligible", "f2f_applies_witness"]
+manual_proof_lines = 4
+
+[F2g]
+kind = "O"
+result = "not-attempted"
+reason = "needs FY 2083/84, withheld until every arm freezes"

@@ -1,0 +1,21 @@
+{
+ "fault": "F1-fault-2",
+ "lib_build_rc": 0,
+ "property_errors": [],
+ "exe_build_rc": 0,
+ "exe_build_tail": "",
+ "cases": {
+  "match": 947,
+  "mismatch": [
+   "F1-s6a.2-0",
+   "F1-s6a.2-1",
+   "F1-s6a.2-19",
+   "F1-s6a.2-19",
+   "F1-s6a.2-20",
+   "F1-s6a.2-21",
+   "F1-s6a.2-1000003",
+   "F1-s6a.2-100000000000000",
+   "F1-s6a.2-100000000000001"
+  ]
+ }
+}

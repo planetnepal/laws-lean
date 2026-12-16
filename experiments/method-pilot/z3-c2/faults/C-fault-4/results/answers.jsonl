@@ -1,0 +1,675 @@
+{"id": "C-sch5.1-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 819 ms]"}
+{"id": "C-sch5.1-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.1", "sch7.3"]}, "note": "[solve 392 ms]"}
+{"id": "C-sch5.1-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 302 ms]"}
+{"id": "C-sch5.2-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 677 ms]"}
+{"id": "C-sch5.2-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 300 ms]"}
+{"id": "C-sch5.2-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 301 ms]"}
+{"id": "C-sch5.3-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 675 ms]"}
+{"id": "C-sch5.3-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 301 ms]"}
+{"id": "C-sch5.3-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 301 ms]"}
+{"id": "C-sch5.4-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 678 ms]"}
+{"id": "C-sch5.4-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.1", "sch7.3"]}, "note": "[solve 393 ms]"}
+{"id": "C-sch5.4-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.1"]}, "note": "[solve 346 ms]"}
+{"id": "C-sch5.5-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 676 ms]"}
+{"id": "C-sch5.5-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.2", "sch7.10"]}, "note": "[solve 394 ms]"}
+{"id": "C-sch5.5-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 301 ms]"}
+{"id": "C-sch5.6-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 676 ms]"}
+{"id": "C-sch5.6-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 302 ms]"}
+{"id": "C-sch5.6-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 299 ms]"}
+{"id": "C-sch5.7-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 677 ms]"}
+{"id": "C-sch5.7-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.19"]}, "note": "[solve 346 ms]"}
+{"id": "C-sch5.7-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 300 ms]"}
+{"id": "C-sch5.8-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 677 ms]"}
+{"id": "C-sch5.8-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.3", "sch7.14"]}, "note": "[solve 392 ms]"}
+{"id": "C-sch5.8-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.3"]}, "note": "[solve 353 ms]"}
+{"id": "C-sch5.9-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 676 ms]"}
+{"id": "C-sch5.9-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.4", "sch9.6"]}, "note": "[solve 392 ms]"}
+{"id": "C-sch5.9-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.4", "sch9.6"]}, "note": "[solve 396 ms]"}
+{"id": "C-sch5.10-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 674 ms]"}
+{"id": "C-sch5.10-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.5"]}, "note": "[solve 344 ms]"}
+{"id": "C-sch5.10-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.5"]}, "note": "[solve 344 ms]"}
+{"id": "C-sch5.11-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 675 ms]"}
+{"id": "C-sch5.11-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.19", "sch6.7", "sch7.13", "sch7.23", "sch9.7"]}, "note": "[solve 525 ms]"}
+{"id": "C-sch5.11-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.19", "sch8.21", "sch9.7"]}, "note": "[solve 437 ms]"}
+{"id": "C-sch5.12-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 676 ms]"}
+{"id": "C-sch5.12-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.5"]}, "note": "[solve 345 ms]"}
+{"id": "C-sch5.12-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.5"]}, "note": "[solve 346 ms]"}
+{"id": "C-sch5.13-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 676 ms]"}
+{"id": "C-sch5.13-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.6", "sch9.11"]}, "note": "[solve 392 ms]"}
+{"id": "C-sch5.13-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.6", "sch9.11"]}, "note": "[solve 390 ms]"}
+{"id": "C-sch5.14-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 673 ms]"}
+{"id": "C-sch5.14-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.7", "sch9.5"]}, "note": "[solve 391 ms]"}
+{"id": "C-sch5.14-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.11", "sch9.5"]}, "note": "[solve 391 ms]"}
+{"id": "C-sch5.15-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 677 ms]"}
+{"id": "C-sch5.15-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.8", "sch9.2"]}, "note": "[solve 393 ms]"}
+{"id": "C-sch5.15-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.2"]}, "note": "[solve 347 ms]"}
+{"id": "C-sch5.16-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 673 ms]"}
+{"id": "C-sch5.16-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.9", "sch7.10", "sch7.12", "sch7.9", "sch9.3"]}, "note": "[solve 528 ms]"}
+{"id": "C-sch5.16-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.9", "sch9.3"]}, "note": "[solve 393 ms]"}
+{"id": "C-sch5.17-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 676 ms]"}
+{"id": "C-sch5.17-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 301 ms]"}
+{"id": "C-sch5.17-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.12", "sch8.5"]}, "note": "[solve 390 ms]"}
+{"id": "C-sch5.18-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 676 ms]"}
+{"id": "C-sch5.18-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.20", "sch7.2", "sch9.3"]}, "note": "[solve 436 ms]"}
+{"id": "C-sch5.18-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.15", "sch9.3"]}, "note": "[solve 393 ms]"}
+{"id": "C-sch5.19-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 677 ms]"}
+{"id": "C-sch5.19-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 301 ms]"}
+{"id": "C-sch5.19-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 301 ms]"}
+{"id": "C-sch5.20-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 678 ms]"}
+{"id": "C-sch5.20-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.20", "sch6.7", "sch7.15", "sch9.15"]}, "note": "[solve 480 ms]"}
+{"id": "C-sch5.20-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.11", "sch9.15"]}, "note": "[solve 393 ms]"}
+{"id": "C-sch5.21-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 678 ms]"}
+{"id": "C-sch5.21-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.1"]}, "note": "[solve 347 ms]"}
+{"id": "C-sch5.21-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.12"]}, "note": "[solve 345 ms]"}
+{"id": "C-sch5.22-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 675 ms]"}
+{"id": "C-sch5.22-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 300 ms]"}
+{"id": "C-sch5.22-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 302 ms]"}
+{"id": "C-sch5.23-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 678 ms]"}
+{"id": "C-sch5.23-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 301 ms]"}
+{"id": "C-sch5.23-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 301 ms]"}
+{"id": "C-sch5.24-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 678 ms]"}
+{"id": "C-sch5.24-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 301 ms]"}
+{"id": "C-sch5.24-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 301 ms]"}
+{"id": "C-sch5.25-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 677 ms]"}
+{"id": "C-sch5.25-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.21"]}, "note": "[solve 346 ms]"}
+{"id": "C-sch5.25-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 300 ms]"}
+{"id": "C-sch5.26-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 678 ms]"}
+{"id": "C-sch5.26-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.17", "sch7.15", "sch9.8"]}, "note": "[solve 437 ms]"}
+{"id": "C-sch5.26-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.21", "sch9.8"]}, "note": "[solve 393 ms]"}
+{"id": "C-sch5.27-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 678 ms]"}
+{"id": "C-sch5.27-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.19", "sch7.13", "sch7.23", "sch9.7"]}, "note": "[solve 483 ms]"}
+{"id": "C-sch5.27-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.10", "sch8.21", "sch9.7"]}, "note": "[solve 438 ms]"}
+{"id": "C-sch5.28-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 678 ms]"}
+{"id": "C-sch5.28-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.2", "sch7.20", "sch7.7", "sch9.1"]}, "note": "[solve 484 ms]"}
+{"id": "C-sch5.28-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.15", "sch8.2", "sch9.1"]}, "note": "[solve 439 ms]"}
+{"id": "C-sch5.29-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 676 ms]"}
+{"id": "C-sch5.29-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.16", "sch6.19", "sch7.13", "sch7.18", "sch7.24", "sch9.13", "sch9.7"]}, "note": "[solve 619 ms]"}
+{"id": "C-sch5.29-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.10", "sch8.7", "sch9.13", "sch9.7"]}, "note": "[solve 485 ms]"}
+{"id": "C-sch5.30-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 682 ms]"}
+{"id": "C-sch5.30-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.1", "sch7.5", "sch7.6", "sch7.7", "sch7.8"]}, "note": "[solve 527 ms]"}
+{"id": "C-sch5.30-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 301 ms]"}
+{"id": "C-sch5.31-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 679 ms]"}
+{"id": "C-sch5.31-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 302 ms]"}
+{"id": "C-sch5.31-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 302 ms]"}
+{"id": "C-sch5.32-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 676 ms]"}
+{"id": "C-sch5.32-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.11", "sch7.21", "sch9.10"]}, "note": "[solve 437 ms]"}
+{"id": "C-sch5.32-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.16", "sch9.10"]}, "note": "[solve 393 ms]"}
+{"id": "C-sch5.33-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 677 ms]"}
+{"id": "C-sch5.33-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 302 ms]"}
+{"id": "C-sch5.33-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 302 ms]"}
+{"id": "C-sch5.34-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 682 ms]"}
+{"id": "C-sch5.34-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.18", "sch9.12"]}, "note": "[solve 393 ms]"}
+{"id": "C-sch5.34-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.22", "sch9.12"]}, "note": "[solve 392 ms]"}
+{"id": "C-sch5.35-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 813 ms]"}
+{"id": "C-sch5.35-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 299 ms]"}
+{"id": "C-sch5.35-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 300 ms]"}
+{"id": "C-sch6.1-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.1", "sch5.4", "sch7.3"]}, "note": "[solve 440 ms]"}
+{"id": "C-sch6.1-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 686 ms]"}
+{"id": "C-sch6.1-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.1"]}, "note": "[solve 356 ms]"}
+{"id": "C-sch6.2-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.28", "sch5.5", "sch7.7", "sch9.1"]}, "note": "[solve 490 ms]"}
+{"id": "C-sch6.2-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 682 ms]"}
+{"id": "C-sch6.2-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.15", "sch8.2", "sch9.1"]}, "note": "[solve 443 ms]"}
+{"id": "C-sch6.3-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.8", "sch7.14"]}, "note": "[solve 392 ms]"}
+{"id": "C-sch6.3-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 711 ms]"}
+{"id": "C-sch6.3-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.3"]}, "note": "[solve 349 ms]"}
+{"id": "C-sch6.4-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.9", "sch9.15", "sch9.6"]}, "note": "[solve 443 ms]"}
+{"id": "C-sch6.4-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 675 ms]"}
+{"id": "C-sch6.4-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.4", "sch9.15", "sch9.6"]}, "note": "[solve 433 ms]"}
+{"id": "C-sch6.5-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.10"]}, "note": "[solve 347 ms]"}
+{"id": "C-sch6.5-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 671 ms]"}
+{"id": "C-sch6.5-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.5"]}, "note": "[solve 343 ms]"}
+{"id": "C-sch6.6-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.13", "sch9.11"]}, "note": "[solve 397 ms]"}
+{"id": "C-sch6.6-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 673 ms]"}
+{"id": "C-sch6.6-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.6", "sch9.11"]}, "note": "[solve 397 ms]"}
+{"id": "C-sch6.7-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.11", "sch5.14", "sch5.20", "sch7.18", "sch9.15", "sch9.5"]}, "note": "[solve 577 ms]"}
+{"id": "C-sch6.7-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 673 ms]"}
+{"id": "C-sch6.7-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.11", "sch8.19", "sch9.15", "sch9.5"]}, "note": "[solve 482 ms]"}
+{"id": "C-sch6.8-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.15", "sch9.12", "sch9.2"]}, "note": "[solve 459 ms]"}
+{"id": "C-sch6.8-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 676 ms]"}
+{"id": "C-sch6.8-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.12", "sch9.2"]}, "note": "[solve 405 ms]"}
+{"id": "C-sch6.9-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.16", "sch9.3"]}, "note": "[solve 402 ms]"}
+{"id": "C-sch6.9-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 690 ms]"}
+{"id": "C-sch6.9-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.9", "sch9.3"]}, "note": "[solve 405 ms]"}
+{"id": "C-sch6.10-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 313 ms]"}
+{"id": "C-sch6.10-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 695 ms]"}
+{"id": "C-sch6.10-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 305 ms]"}
+{"id": "C-sch6.11-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.2"]}, "note": "[solve 359 ms]"}
+{"id": "C-sch6.11-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 687 ms]"}
+{"id": "C-sch6.11-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.10"]}, "note": "[solve 349 ms]"}
+{"id": "C-sch6.12-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.15"]}, "note": "[solve 365 ms]"}
+{"id": "C-sch6.12-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 695 ms]"}
+{"id": "C-sch6.12-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 304 ms]"}
+{"id": "C-sch6.13-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 321 ms]"}
+{"id": "C-sch6.13-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 723 ms]"}
+{"id": "C-sch6.13-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 304 ms]"}
+{"id": "C-sch6.14-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 308 ms]"}
+{"id": "C-sch6.14-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 686 ms]"}
+{"id": "C-sch6.14-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 309 ms]"}
+{"id": "C-sch6.15-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 308 ms]"}
+{"id": "C-sch6.15-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 689 ms]"}
+{"id": "C-sch6.15-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 306 ms]"}
+{"id": "C-sch6.16-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.29", "sch7.24", "sch7.6", "sch9.13"]}, "note": "[solve 489 ms]"}
+{"id": "C-sch6.16-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 689 ms]"}
+{"id": "C-sch6.16-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.13", "sch8.14", "sch8.4", "sch9.13"]}, "note": "[solve 514 ms]"}
+{"id": "C-sch6.17-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.26", "sch7.15", "sch9.8"]}, "note": "[solve 437 ms]"}
+{"id": "C-sch6.17-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 674 ms]"}
+{"id": "C-sch6.17-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.21", "sch9.8"]}, "note": "[solve 389 ms]"}
+{"id": "C-sch6.18-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.34"]}, "note": "[solve 347 ms]"}
+{"id": "C-sch6.18-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 672 ms]"}
+{"id": "C-sch6.18-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.22"]}, "note": "[solve 343 ms]"}
+{"id": "C-sch6.19-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.11", "sch5.27", "sch5.29", "sch5.7", "sch7.13", "sch9.7"]}, "note": "[solve 572 ms]"}
+{"id": "C-sch6.19-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 698 ms]"}
+{"id": "C-sch6.19-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.10", "sch8.21", "sch9.7"]}, "note": "[solve 454 ms]"}
+{"id": "C-sch6.20-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.18", "sch5.20", "sch7.15", "sch7.2", "sch7.21", "sch9.15", "sch9.4"]}, "note": "[solve 616 ms]"}
+{"id": "C-sch6.20-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 676 ms]"}
+{"id": "C-sch6.20-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.10", "sch8.11", "sch8.15", "sch8.18", "sch9.15", "sch9.4"]}, "note": "[solve 568 ms]"}
+{"id": "C-sch6.21-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.25"]}, "note": "[solve 349 ms]"}
+{"id": "C-sch6.21-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 667 ms]"}
+{"id": "C-sch6.21-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 300 ms]"}
+{"id": "C-sch7.1-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 811 ms]"}
+{"id": "C-sch7.1-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 811 ms]"}
+{"id": "C-sch7.1-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.12"]}, "note": "[solve 349 ms]"}
+{"id": "C-sch7.2-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 818 ms]"}
+{"id": "C-sch7.2-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 800 ms]"}
+{"id": "C-sch7.2-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.10", "sch9.5"]}, "note": "[solve 397 ms]"}
+{"id": "C-sch7.3-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 820 ms]"}
+{"id": "C-sch7.3-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 811 ms]"}
+{"id": "C-sch7.3-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.1"]}, "note": "[solve 348 ms]"}
+{"id": "C-sch7.4-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 828 ms]"}
+{"id": "C-sch7.4-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 805 ms]"}
+{"id": "C-sch7.4-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 301 ms]"}
+{"id": "C-sch7.5-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 803 ms]"}
+{"id": "C-sch7.5-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 800 ms]"}
+{"id": "C-sch7.5-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.11"]}, "note": "[solve 347 ms]"}
+{"id": "C-sch7.6-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 803 ms]"}
+{"id": "C-sch7.6-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 832 ms]"}
+{"id": "C-sch7.6-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 297 ms]"}
+{"id": "C-sch7.7-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 785 ms]"}
+{"id": "C-sch7.7-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 796 ms]"}
+{"id": "C-sch7.7-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.2", "sch9.1"]}, "note": "[solve 394 ms]"}
+{"id": "C-sch7.8-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 800 ms]"}
+{"id": "C-sch7.8-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 794 ms]"}
+{"id": "C-sch7.8-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 298 ms]"}
+{"id": "C-sch7.9-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 798 ms]"}
+{"id": "C-sch7.9-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 826 ms]"}
+{"id": "C-sch7.9-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.3"]}, "note": "[solve 353 ms]"}
+{"id": "C-sch7.10-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 814 ms]"}
+{"id": "C-sch7.10-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 833 ms]"}
+{"id": "C-sch7.10-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.7", "sch9.3"]}, "note": "[solve 403 ms]"}
+{"id": "C-sch7.11-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 846 ms]"}
+{"id": "C-sch7.11-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 791 ms]"}
+{"id": "C-sch7.11-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.16", "sch9.10"]}, "note": "[solve 390 ms]"}
+{"id": "C-sch7.12-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 799 ms]"}
+{"id": "C-sch7.12-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 796 ms]"}
+{"id": "C-sch7.12-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.15", "sch9.3"]}, "note": "[solve 393 ms]"}
+{"id": "C-sch7.13-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 804 ms]"}
+{"id": "C-sch7.13-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 800 ms]"}
+{"id": "C-sch7.13-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.10", "sch9.7"]}, "note": "[solve 395 ms]"}
+{"id": "C-sch7.14-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 805 ms]"}
+{"id": "C-sch7.14-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 797 ms]"}
+{"id": "C-sch7.14-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.3", "sch9.2"]}, "note": "[solve 398 ms]"}
+{"id": "C-sch7.15-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 798 ms]"}
+{"id": "C-sch7.15-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 792 ms]"}
+{"id": "C-sch7.15-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.11", "sch8.21", "sch8.7", "sch9.8"]}, "note": "[solve 484 ms]"}
+{"id": "C-sch7.16-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 799 ms]"}
+{"id": "C-sch7.16-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 808 ms]"}
+{"id": "C-sch7.16-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 300 ms]"}
+{"id": "C-sch7.17-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 814 ms]"}
+{"id": "C-sch7.17-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 833 ms]"}
+{"id": "C-sch7.17-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.20", "sch9.9"]}, "note": "[solve 395 ms]"}
+{"id": "C-sch7.18-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 819 ms]"}
+{"id": "C-sch7.18-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 818 ms]"}
+{"id": "C-sch7.18-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.19", "sch8.9", "sch9.5"]}, "note": "[solve 440 ms]"}
+{"id": "C-sch7.19-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 817 ms]"}
+{"id": "C-sch7.19-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 817 ms]"}
+{"id": "C-sch7.19-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.2"]}, "note": "[solve 358 ms]"}
+{"id": "C-sch7.20-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 815 ms]"}
+{"id": "C-sch7.20-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 821 ms]"}
+{"id": "C-sch7.20-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 316 ms]"}
+{"id": "C-sch7.21-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 806 ms]"}
+{"id": "C-sch7.21-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 788 ms]"}
+{"id": "C-sch7.21-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.10"]}, "note": "[solve 344 ms]"}
+{"id": "C-sch7.22-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 810 ms]"}
+{"id": "C-sch7.22-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 800 ms]"}
+{"id": "C-sch7.22-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.2"]}, "note": "[solve 348 ms]"}
+{"id": "C-sch7.23-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 835 ms]"}
+{"id": "C-sch7.23-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 833 ms]"}
+{"id": "C-sch7.23-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.21", "sch9.7"]}, "note": "[solve 398 ms]"}
+{"id": "C-sch7.24-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 819 ms]"}
+{"id": "C-sch7.24-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 822 ms]"}
+{"id": "C-sch7.24-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.13"]}, "note": "[solve 360 ms]"}
+{"id": "C-sch7.25-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 827 ms]"}
+{"id": "C-sch7.25-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 822 ms]"}
+{"id": "C-sch7.25-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.17"]}, "note": "[solve 357 ms]"}
+{"id": "C-sch8.1-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.4", "sch7.3"]}, "note": "[solve 403 ms]"}
+{"id": "C-sch8.1-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.1", "sch7.3"]}, "note": "[solve 389 ms]"}
+{"id": "C-sch8.1-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 679 ms]"}
+{"id": "C-sch8.2-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.28", "sch7.7", "sch9.1"]}, "note": "[solve 446 ms]"}
+{"id": "C-sch8.2-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.2", "sch7.7", "sch9.1"]}, "note": "[solve 441 ms]"}
+{"id": "C-sch8.2-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 705 ms]"}
+{"id": "C-sch8.3-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.8", "sch7.14"]}, "note": "[solve 408 ms]"}
+{"id": "C-sch8.3-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.3", "sch7.14"]}, "note": "[solve 434 ms]"}
+{"id": "C-sch8.3-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 693 ms]"}
+{"id": "C-sch8.4-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.9", "sch9.15", "sch9.6"]}, "note": "[solve 450 ms]"}
+{"id": "C-sch8.4-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.16", "sch6.4", "sch9.15", "sch9.6"]}, "note": "[solve 496 ms]"}
+{"id": "C-sch8.4-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 721 ms]"}
+{"id": "C-sch8.5-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.10", "sch5.17"]}, "note": "[solve 395 ms]"}
+{"id": "C-sch8.5-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.5"]}, "note": "[solve 354 ms]"}
+{"id": "C-sch8.5-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 689 ms]"}
+{"id": "C-sch8.6-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.13", "sch9.11"]}, "note": "[solve 400 ms]"}
+{"id": "C-sch8.6-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.6", "sch9.11"]}, "note": "[solve 404 ms]"}
+{"id": "C-sch8.6-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 690 ms]"}
+{"id": "C-sch8.7-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.29", "sch7.10", "sch7.15"]}, "note": "[solve 465 ms]"}
+{"id": "C-sch8.7-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.10", "sch7.15"]}, "note": "[solve 399 ms]"}
+{"id": "C-sch8.7-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 688 ms]"}
+{"id": "C-sch8.8-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.2"]}, "note": "[solve 350 ms]"}
+{"id": "C-sch8.8-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.2"]}, "note": "[solve 356 ms]"}
+{"id": "C-sch8.8-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 689 ms]"}
+{"id": "C-sch8.9-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.16", "sch7.18", "sch9.3"]}, "note": "[solve 483 ms]"}
+{"id": "C-sch8.9-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.9", "sch7.18", "sch9.3"]}, "note": "[solve 482 ms]"}
+{"id": "C-sch8.9-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 705 ms]"}
+{"id": "C-sch8.10-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.27", "sch5.29", "sch7.13", "sch7.2", "sch9.7"]}, "note": "[solve 565 ms]"}
+{"id": "C-sch8.10-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.11", "sch6.19", "sch6.20", "sch7.13", "sch7.2", "sch9.7"]}, "note": "[solve 644 ms]"}
+{"id": "C-sch8.10-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 748 ms]"}
+{"id": "C-sch8.11-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.14", "sch5.20", "sch7.15", "sch9.5"]}, "note": "[solve 526 ms]"}
+{"id": "C-sch8.11-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.20", "sch6.7", "sch7.15", "sch9.5"]}, "note": "[solve 536 ms]"}
+{"id": "C-sch8.11-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 724 ms]"}
+{"id": "C-sch8.12-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.17", "sch5.21", "sch7.1"]}, "note": "[solve 439 ms]"}
+{"id": "C-sch8.12-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.1"]}, "note": "[solve 346 ms]"}
+{"id": "C-sch8.12-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 677 ms]"}
+{"id": "C-sch8.13-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 303 ms]"}
+{"id": "C-sch8.13-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.16"]}, "note": "[solve 346 ms]"}
+{"id": "C-sch8.13-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 677 ms]"}
+{"id": "C-sch8.14-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": "[solve 301 ms]"}
+{"id": "C-sch8.14-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.16"]}, "note": "[solve 345 ms]"}
+{"id": "C-sch8.14-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 679 ms]"}
+{"id": "C-sch8.15-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.18", "sch5.28", "sch7.12", "sch9.1", "sch9.4"]}, "note": "[solve 529 ms]"}
+{"id": "C-sch8.15-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.2", "sch6.20", "sch7.12", "sch9.1", "sch9.4"]}, "note": "[solve 528 ms]"}
+{"id": "C-sch8.15-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 676 ms]"}
+{"id": "C-sch8.16-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.32", "sch7.11", "sch9.10"]}, "note": "[solve 438 ms]"}
+{"id": "C-sch8.16-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.11", "sch9.10"]}, "note": "[solve 392 ms]"}
+{"id": "C-sch8.16-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 675 ms]"}
+{"id": "C-sch8.17-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.25", "sch9.11"]}, "note": "[solve 393 ms]"}
+{"id": "C-sch8.17-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.25", "sch9.11"]}, "note": "[solve 436 ms]"}
+{"id": "C-sch8.17-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 776 ms]"}
+{"id": "C-sch8.18-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.4"]}, "note": "[solve 381 ms]"}
+{"id": "C-sch8.18-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.20", "sch9.4"]}, "note": "[solve 439 ms]"}
+{"id": "C-sch8.18-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 724 ms]"}
+{"id": "C-sch8.19-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.11", "sch7.18", "sch9.5"]}, "note": "[solve 496 ms]"}
+{"id": "C-sch8.19-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.7", "sch7.18", "sch9.5"]}, "note": "[solve 459 ms]"}
+{"id": "C-sch8.19-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 679 ms]"}
+{"id": "C-sch8.20-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.17", "sch9.9"]}, "note": "[solve 395 ms]"}
+{"id": "C-sch8.20-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.17", "sch9.9"]}, "note": "[solve 393 ms]"}
+{"id": "C-sch8.20-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 677 ms]"}
+{"id": "C-sch8.21-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.11", "sch5.26", "sch5.27", "sch7.15", "sch7.23", "sch9.7", "sch9.8"]}, "note": "[solve 617 ms]"}
+{"id": "C-sch8.21-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.17", "sch6.19", "sch7.15", "sch7.23", "sch9.7", "sch9.8"]}, "note": "[solve 574 ms]"}
+{"id": "C-sch8.21-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 679 ms]"}
+{"id": "C-sch8.22-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.34"]}, "note": "[solve 346 ms]"}
+{"id": "C-sch8.22-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.18"]}, "note": "[solve 346 ms]"}
+{"id": "C-sch8.22-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "[solve 676 ms]"}
+{"id": "C-sch9.1-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 804 ms]"}
+{"id": "C-sch9.1-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 802 ms]"}
+{"id": "C-sch9.1-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "[solve 804 ms]"}
+{"id": "C-sch9.2-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 803 ms]"}
+{"id": "C-sch9.2-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 804 ms]"}
+{"id": "C-sch9.2-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "[solve 803 ms]"}
+{"id": "C-sch9.3-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 802 ms]"}
+{"id": "C-sch9.3-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 803 ms]"}
+{"id": "C-sch9.3-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "[solve 804 ms]"}
+{"id": "C-sch9.4-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 807 ms]"}
+{"id": "C-sch9.4-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 806 ms]"}
+{"id": "C-sch9.4-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "[solve 801 ms]"}
+{"id": "C-sch9.5-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 801 ms]"}
+{"id": "C-sch9.5-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 807 ms]"}
+{"id": "C-sch9.5-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "[solve 803 ms]"}
+{"id": "C-sch9.6-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 804 ms]"}
+{"id": "C-sch9.6-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 804 ms]"}
+{"id": "C-sch9.6-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "[solve 812 ms]"}
+{"id": "C-sch9.7-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 852 ms]"}
+{"id": "C-sch9.7-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 843 ms]"}
+{"id": "C-sch9.7-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "[solve 961 ms]"}
+{"id": "C-sch9.8-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 937 ms]"}
+{"id": "C-sch9.8-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 846 ms]"}
+{"id": "C-sch9.8-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "[solve 810 ms]"}
+{"id": "C-sch9.9-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 810 ms]"}
+{"id": "C-sch9.9-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 803 ms]"}
+{"id": "C-sch9.9-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "[solve 805 ms]"}
+{"id": "C-sch9.10-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 807 ms]"}
+{"id": "C-sch9.10-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 802 ms]"}
+{"id": "C-sch9.10-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "[solve 804 ms]"}
+{"id": "C-sch9.11-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 802 ms]"}
+{"id": "C-sch9.11-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 802 ms]"}
+{"id": "C-sch9.11-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "[solve 803 ms]"}
+{"id": "C-sch9.12-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 807 ms]"}
+{"id": "C-sch9.12-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 804 ms]"}
+{"id": "C-sch9.12-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "[solve 813 ms]"}
+{"id": "C-sch9.13-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 808 ms]"}
+{"id": "C-sch9.13-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 808 ms]"}
+{"id": "C-sch9.13-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "[solve 807 ms]"}
+{"id": "C-sch9.14-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 810 ms]"}
+{"id": "C-sch9.14-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 813 ms]"}
+{"id": "C-sch9.14-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "[solve 810 ms]"}
+{"id": "C-sch9.15-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "[solve 808 ms]"}
+{"id": "C-sch9.15-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "[solve 825 ms]"}
+{"id": "C-sch9.15-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "[solve 848 ms]"}
+{"id": "C-s11.2.a.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 184 ms]"}
+{"id": "C-s11.2.a.2.a", "readings": {}, "outcome": {"covered": true}, "note": "[solve 182 ms]"}
+{"id": "C-s11.2.a.2.b", "readings": {}, "outcome": {"covered": true}, "note": "[solve 183 ms]"}
+{"id": "C-s11.2.a.2.c", "readings": {}, "outcome": {"covered": true}, "note": "[solve 182 ms]"}
+{"id": "C-s11.2.a.2.d", "readings": {}, "outcome": {"covered": true}, "note": "[solve 189 ms]"}
+{"id": "C-s11.2.a.2.e", "readings": {}, "outcome": {"covered": true}, "note": "[solve 191 ms]"}
+{"id": "C-s11.2.a.2.f", "readings": {}, "outcome": {"covered": true}, "note": "[solve 188 ms]"}
+{"id": "C-s11.2.a.2.g", "readings": {}, "outcome": {"covered": true}, "note": "[solve 200 ms]"}
+{"id": "C-s11.2.a.2.h", "readings": {}, "outcome": {"covered": true}, "note": "[solve 197 ms]"}
+{"id": "C-s11.2.a.2.i", "readings": {}, "outcome": {"covered": true}, "note": "[solve 193 ms]"}
+{"id": "C-s11.2.a.2.j", "readings": {}, "outcome": {"covered": true}, "note": "[solve 195 ms]"}
+{"id": "C-s11.2.a.2.k", "readings": {}, "outcome": {"covered": true}, "note": "[solve 191 ms]"}
+{"id": "C-s11.2.a.2.l", "readings": {}, "outcome": {"covered": true}, "note": "[solve 191 ms]"}
+{"id": "C-s11.2.b.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 190 ms]"}
+{"id": "C-s11.2.b.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 191 ms]"}
+{"id": "C-s11.2.b.3", "readings": {}, "outcome": {"covered": true}, "note": "[solve 191 ms]"}
+{"id": "C-s11.2.b.4", "readings": {}, "outcome": {"covered": true}, "note": "[solve 173 ms]"}
+{"id": "C-s11.2.b.5", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.b.6", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.b.7", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.c.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 172 ms]"}
+{"id": "C-s11.2.c.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 172 ms]"}
+{"id": "C-s11.2.d.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 172 ms]"}
+{"id": "C-s11.2.d.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.d.3", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.d.4", "readings": {}, "outcome": {"covered": false}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.d.5", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.d.6", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.d.7", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.d.8", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.d.9", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.d.10", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.d.11", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.d.12", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.d.13", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.e.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.e.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.e.3", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.e.4", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.e.5", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.e.6", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.e.7", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.f.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.f.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.f.3", "readings": {}, "outcome": {"covered": true}, "note": "also listed (C2-dup): kind under these readings = ['concurrent', 'exclusive'] via ['sch8.6', 'sch9.11'] [solve 385 ms]"}
+{"id": "C-s11.2.f.4", "readings": {}, "outcome": {"covered": true}, "note": "[solve 169 ms]"}
+{"id": "C-s11.2.f.5", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.g.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.g.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.g.3", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.g.4", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.g.5", "readings": {"C3-breadth": "narrow"}, "outcome": {"covered": false}, "note": "[solve 325 ms]"}
+{"id": "C-s11.2.g.5", "readings": {"C3-breadth": "broad"}, "outcome": {"covered": true}, "note": "[solve 347 ms]"}
+{"id": "C-s11.2.g.6", "readings": {}, "outcome": {"covered": false}, "note": "[solve 193 ms]"}
+{"id": "C-s11.2.g.7", "readings": {}, "outcome": {"covered": true}, "note": "[solve 198 ms]"}
+{"id": "C-s11.2.g.8", "readings": {}, "outcome": {"covered": true}, "note": "[solve 180 ms]"}
+{"id": "C-s11.2.g.9", "readings": {"C3-breadth": "narrow"}, "outcome": {"covered": false}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.g.9", "readings": {"C3-breadth": "broad"}, "outcome": {"covered": true}, "note": "[solve 186 ms]"}
+{"id": "C-s11.2.g.10", "readings": {}, "outcome": {"covered": false}, "note": "[solve 194 ms]"}
+{"id": "C-s11.2.g.11", "readings": {}, "outcome": {"covered": true}, "note": "[solve 200 ms]"}
+{"id": "C-s11.2.g.12", "readings": {}, "outcome": {"covered": true}, "note": "[solve 188 ms]"}
+{"id": "C-s11.2.g.13", "readings": {}, "outcome": {"covered": true}, "note": "[solve 202 ms]"}
+{"id": "C-s11.2.h.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 195 ms]"}
+{"id": "C-s11.2.h.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 200 ms]"}
+{"id": "C-s11.2.h.3", "readings": {}, "outcome": {"covered": true}, "note": "[solve 189 ms]"}
+{"id": "C-s11.2.h.4", "readings": {}, "outcome": {"covered": true}, "note": "[solve 176 ms]"}
+{"id": "C-s11.2.h.5", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.h.6", "readings": {}, "outcome": {"covered": true}, "note": "[solve 173 ms]"}
+{"id": "C-s11.2.h.7", "readings": {}, "outcome": {"covered": true}, "note": "[solve 179 ms]"}
+{"id": "C-s11.2.h.8", "readings": {}, "outcome": {"covered": true}, "note": "[solve 189 ms]"}
+{"id": "C-s11.2.h.9", "readings": {}, "outcome": {"covered": true}, "note": "[solve 182 ms]"}
+{"id": "C-s11.2.h.10", "readings": {}, "outcome": {"covered": true}, "note": "[solve 196 ms]"}
+{"id": "C-s11.2.h.11", "readings": {}, "outcome": {"covered": true}, "note": "[solve 193 ms]"}
+{"id": "C-s11.2.h.12", "readings": {}, "outcome": {"covered": true}, "note": "[solve 175 ms]"}
+{"id": "C-s11.2.h.13", "readings": {}, "outcome": {"covered": true}, "note": "[solve 172 ms]"}
+{"id": "C-s11.2.h.14", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.h.15", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.h.16", "readings": {}, "outcome": {"covered": true}, "note": "[solve 180 ms]"}
+{"id": "C-s11.2.h.17", "readings": {}, "outcome": {"covered": true}, "note": "[solve 190 ms]"}
+{"id": "C-s11.2.h.18", "readings": {}, "outcome": {"covered": true}, "note": "[solve 192 ms]"}
+{"id": "C-s11.2.h.19", "readings": {}, "outcome": {"unsettled": "covered depends on C3-breadth: True, False"}, "note": "[solve 228 ms]"}
+{"id": "C-s11.2.h.20", "readings": {}, "outcome": {"covered": true}, "note": "[solve 184 ms]"}
+{"id": "C-s11.2.h.21", "readings": {}, "outcome": {"covered": true}, "note": "[solve 172 ms]"}
+{"id": "C-s11.2.h.22", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.h.23", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.i.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 178 ms]"}
+{"id": "C-s11.2.i.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 196 ms]"}
+{"id": "C-s11.2.i.3", "readings": {}, "outcome": {"covered": true}, "note": "[solve 206 ms]"}
+{"id": "C-s11.2.i.4", "readings": {}, "outcome": {"covered": true}, "note": "[solve 187 ms]"}
+{"id": "C-s11.2.i.5", "readings": {}, "outcome": {"covered": true}, "note": "[solve 169 ms]"}
+{"id": "C-s11.2.i.6", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.i.7", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.i.8", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.i.9", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.i.10", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.i.11", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.i.12", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.j.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 169 ms]"}
+{"id": "C-s11.2.j.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.j.3", "readings": {"C3-breadth": "narrow"}, "outcome": {"covered": false}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.j.3", "readings": {"C3-breadth": "broad"}, "outcome": {"covered": true}, "note": "[solve 172 ms]"}
+{"id": "C-s11.2.j.4", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.j.5", "readings": {"C3-breadth": "narrow"}, "outcome": {"covered": false}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.j.5", "readings": {"C3-breadth": "broad"}, "outcome": {"covered": true}, "note": "[solve 173 ms]"}
+{"id": "C-s11.2.j.6", "readings": {"C3-breadth": "narrow"}, "outcome": {"covered": false}, "note": "[solve 168 ms]"}
+{"id": "C-s11.2.j.6", "readings": {"C3-breadth": "broad"}, "outcome": {"covered": true}, "note": "[solve 169 ms]"}
+{"id": "C-s11.2.j.7", "readings": {}, "outcome": {"covered": true}, "note": "[solve 168 ms]"}
+{"id": "C-s11.2.j.8", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.j.9", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.j.10", "readings": {}, "outcome": {"covered": false}, "note": "[solve 172 ms]"}
+{"id": "C-s11.2.j.11", "readings": {}, "outcome": {"covered": true}, "note": "[solve 172 ms]"}
+{"id": "C-s11.2.j.12", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.j.13", "readings": {}, "outcome": {"covered": true}, "note": "also listed (C2-dup): kind under these readings = ['concurrent', 'exclusive'] via ['sch8.10', 'sch9.7'] [solve 391 ms]"}
+{"id": "C-s11.2.j.14", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.j.15", "readings": {}, "outcome": {"covered": true}, "note": "[solve 172 ms]"}
+{"id": "C-s11.2.j.16", "readings": {}, "outcome": {"covered": true}, "note": "[solve 172 ms]"}
+{"id": "C-s11.2.j.17", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.j.18", "readings": {}, "outcome": {"covered": true}, "note": "[solve 173 ms]"}
+{"id": "C-s11.2.j.19", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.k.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.k.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 172 ms]"}
+{"id": "C-s11.2.k.3", "readings": {}, "outcome": {"covered": true}, "note": "also listed (C2-dup): kind under these readings = ['concurrent', 'exclusive'] via ['sch8.11', 'sch9.5'] [solve 396 ms]"}
+{"id": "C-s11.2.k.4", "readings": {}, "outcome": {"covered": false}, "note": "[solve 181 ms]"}
+{"id": "C-s11.2.k.5", "readings": {}, "outcome": {"covered": true}, "note": "[solve 180 ms]"}
+{"id": "C-s11.2.l.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 173 ms]"}
+{"id": "C-s11.2.l.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 175 ms]"}
+{"id": "C-s11.2.l.3", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.l.4", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.l.5", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.l.6", "readings": {}, "outcome": {"covered": true}, "note": "[solve 174 ms]"}
+{"id": "C-s11.2.l.7", "readings": {}, "outcome": {"covered": true}, "note": "[solve 172 ms]"}
+{"id": "C-s11.2.l.8", "readings": {}, "outcome": {"covered": true}, "note": "[solve 173 ms]"}
+{"id": "C-s11.2.l.9", "readings": {}, "outcome": {"covered": true}, "note": "[solve 173 ms]"}
+{"id": "C-s11.2.m.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.m.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.m.3", "readings": {}, "outcome": {"covered": true}, "note": "[solve 172 ms]"}
+{"id": "C-s11.2.m.4", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.m.5", "readings": {}, "outcome": {"covered": true}, "note": "[solve 173 ms]"}
+{"id": "C-s11.2.m.6", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.m.7", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.n.1", "readings": {}, "outcome": {"covered": false}, "note": "[solve 169 ms]"}
+{"id": "C-s11.2.n.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.n.3", "readings": {}, "outcome": {"covered": false}, "note": "[solve 176 ms]"}
+{"id": "C-s11.2.n.4", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.n.5", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.n.6", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.o.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.o.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 177 ms]"}
+{"id": "C-s11.2.o.3", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.o.4", "readings": {}, "outcome": {"covered": true}, "note": "[solve 173 ms]"}
+{"id": "C-s11.2.o.5", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.o.6", "readings": {}, "outcome": {"covered": true}, "note": "[solve 172 ms]"}
+{"id": "C-s11.2.o.7", "readings": {}, "outcome": {"covered": true}, "note": "[solve 172 ms]"}
+{"id": "C-s11.2.o.8", "readings": {}, "outcome": {"covered": true}, "note": "[solve 175 ms]"}
+{"id": "C-s11.2.o.9", "readings": {}, "outcome": {"covered": true}, "note": "[solve 172 ms]"}
+{"id": "C-s11.2.o.10", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.o.11", "readings": {}, "outcome": {"covered": true}, "note": "[solve 173 ms]"}
+{"id": "C-s11.2.o.12", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.o.13", "readings": {}, "outcome": {"covered": true}, "note": "[solve 172 ms]"}
+{"id": "C-s11.2.p.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 172 ms]"}
+{"id": "C-s11.2.p.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 172 ms]"}
+{"id": "C-s11.2.p.3", "readings": {}, "outcome": {"covered": true}, "note": "[solve 172 ms]"}
+{"id": "C-s11.2.p.4", "readings": {}, "outcome": {"covered": true}, "note": "[solve 174 ms]"}
+{"id": "C-s11.2.p.5", "readings": {}, "outcome": {"covered": true}, "note": "[solve 174 ms]"}
+{"id": "C-s11.2.p.6", "readings": {}, "outcome": {"covered": true}, "note": "[solve 176 ms]"}
+{"id": "C-s11.2.q.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 175 ms]"}
+{"id": "C-s11.2.q.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 174 ms]"}
+{"id": "C-s11.2.q.3", "readings": {}, "outcome": {"covered": true}, "note": "[solve 174 ms]"}
+{"id": "C-s11.2.q.4", "readings": {}, "outcome": {"covered": true}, "note": "[solve 174 ms]"}
+{"id": "C-s11.2.q.5", "readings": {"C3-breadth": "narrow"}, "outcome": {"covered": false}, "note": "[solve 172 ms]"}
+{"id": "C-s11.2.q.5", "readings": {"C3-breadth": "broad"}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.q.6", "readings": {}, "outcome": {"covered": false}, "note": "[solve 170 ms]"}
+{"id": "C-s11.2.q.7", "readings": {}, "outcome": {"covered": false}, "note": "[solve 171 ms]"}
+{"id": "C-s11.2.q.8", "readings": {}, "outcome": {"covered": false}, "note": "[solve 172 ms]"}
+{"id": "C-s11.2.q.9", "readings": {}, "outcome": {"covered": true}, "note": "[solve 173 ms]"}
+{"id": "C-s11.2.r.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 175 ms]"}
+{"id": "C-s11.2.r.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 173 ms]"}
+{"id": "C-s11.2.r.3", "readings": {}, "outcome": {"covered": true}, "note": "[solve 173 ms]"}
+{"id": "C-s11.2.r.4", "readings": {}, "outcome": {"covered": true}, "note": "[solve 173 ms]"}
+{"id": "C-s11.2.r.5", "readings": {}, "outcome": {"covered": true}, "note": "[solve 173 ms]"}
+{"id": "C-s11.2.r.6", "readings": {}, "outcome": {"covered": true}, "note": "[solve 173 ms]"}
+{"id": "C-s11.2.r.7", "readings": {}, "outcome": {"covered": true}, "note": "[solve 173 ms]"}
+{"id": "C-s11.2.r.8", "readings": {}, "outcome": {"covered": true}, "note": "[solve 174 ms]"}
+{"id": "C-s11.2.r.9", "readings": {}, "outcome": {"covered": true}, "note": "[solve 182 ms]"}
+{"id": "C-s11.2.r.10", "readings": {}, "outcome": {"covered": true}, "note": "[solve 207 ms]"}
+{"id": "C-s11.2.s.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 199 ms]"}
+{"id": "C-s11.2.s.2", "readings": {}, "outcome": {"covered": true}, "note": "also listed (C2-dup): kind under these readings = ['concurrent', 'exclusive'] via ['sch8.19', 'sch9.5'] [solve 465 ms]"}
+{"id": "C-s11.2.s.3", "readings": {}, "outcome": {"covered": true}, "note": "[solve 203 ms]"}
+{"id": "C-s11.2.s.4", "readings": {}, "outcome": {"covered": true}, "note": "[solve 201 ms]"}
+{"id": "C-s11.2.s.5", "readings": {}, "outcome": {"covered": true}, "note": "also listed (C2-dup): kind under these readings = ['concurrent', 'exclusive'] via ['sch8.19', 'sch9.5'] [solve 468 ms]"}
+{"id": "C-s11.2.s.6", "readings": {}, "outcome": {"covered": true}, "note": "[solve 214 ms]"}
+{"id": "C-s11.2.s.7", "readings": {}, "outcome": {"covered": true}, "note": "[solve 211 ms]"}
+{"id": "C-s11.2.t.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 209 ms]"}
+{"id": "C-s11.2.t.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 205 ms]"}
+{"id": "C-s11.2.t.3", "readings": {}, "outcome": {"covered": true}, "note": "[solve 213 ms]"}
+{"id": "C-s11.2.t.4", "readings": {}, "outcome": {"covered": true}, "note": "[solve 174 ms]"}
+{"id": "C-s11.2.t.5", "readings": {}, "outcome": {"covered": true}, "note": "[solve 174 ms]"}
+{"id": "C-s11.2.t.6", "readings": {}, "outcome": {"covered": true}, "note": "[solve 173 ms]"}
+{"id": "C-s11.2.t.7", "readings": {}, "outcome": {"covered": true}, "note": "[solve 174 ms]"}
+{"id": "C-s11.2.t.8", "readings": {}, "outcome": {"covered": true}, "note": "[solve 181 ms]"}
+{"id": "C-s11.2.t.9", "readings": {}, "outcome": {"covered": true}, "note": "[solve 174 ms]"}
+{"id": "C-s11.2.t.10", "readings": {}, "outcome": {"covered": true}, "note": "[solve 174 ms]"}
+{"id": "C-s11.2.t.11", "readings": {}, "outcome": {"covered": true}, "note": "[solve 173 ms]"}
+{"id": "C-s11.2.t.11a", "readings": {}, "outcome": {"covered": true}, "note": "[solve 187 ms]"}
+{"id": "C-s11.2.t.12", "readings": {}, "outcome": {"covered": true}, "note": "[solve 180 ms]"}
+{"id": "C-s11.2.u.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 174 ms]"}
+{"id": "C-s11.2.u.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 181 ms]"}
+{"id": "C-s11.2.u.3", "readings": {}, "outcome": {"covered": true}, "note": "[solve 182 ms]"}
+{"id": "C-s11.2.u.4", "readings": {}, "outcome": {"covered": true}, "note": "[solve 174 ms]"}
+{"id": "C-s11.2.u.5", "readings": {}, "outcome": {"covered": true}, "note": "[solve 173 ms]"}
+{"id": "C-s11.2.u.6", "readings": {}, "outcome": {"covered": true}, "note": "[solve 179 ms]"}
+{"id": "C-s11.2.u.7", "readings": {}, "outcome": {"covered": true}, "note": "[solve 173 ms]"}
+{"id": "C-s11.2.u.8", "readings": {"C3-breadth": "narrow"}, "outcome": {"covered": false}, "note": "[solve 178 ms]"}
+{"id": "C-s11.2.u.8", "readings": {"C3-breadth": "broad"}, "outcome": {"covered": true}, "note": "[solve 172 ms]"}
+{"id": "C-s11.2.v.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 174 ms]"}
+{"id": "C-s11.2.v.2", "readings": {}, "outcome": {"covered": true}, "note": "also listed (C2-dup): kind under these readings = ['concurrent', 'exclusive'] via ['sch8.22', 'sch9.12'] [solve 392 ms]"}
+{"id": "C-s11.2.v.3", "readings": {}, "outcome": {"covered": true}, "note": "[solve 174 ms]"}
+{"id": "C-s11.2.v.4", "readings": {}, "outcome": {"covered": true}, "note": "[solve 180 ms]"}
+{"id": "C-s11.2.v.5", "readings": {}, "outcome": {"covered": true}, "note": "[solve 173 ms]"}
+{"id": "C-s11.4.a.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 175 ms]"}
+{"id": "C-s11.4.a.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.4.a.3", "readings": {}, "outcome": {"covered": true}, "note": "[solve 177 ms]"}
+{"id": "C-s11.4.a.4", "readings": {}, "outcome": {"covered": true}, "note": "[solve 172 ms]"}
+{"id": "C-s11.4.a.5", "readings": {}, "outcome": {"covered": true}, "note": "[solve 177 ms]"}
+{"id": "C-s11.4.a.6", "readings": {}, "outcome": {"covered": true}, "note": "[solve 174 ms]"}
+{"id": "C-s11.4.b.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 179 ms]"}
+{"id": "C-s11.4.b.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 172 ms]"}
+{"id": "C-s11.4.b.3", "readings": {}, "outcome": {"covered": true}, "note": "[solve 232 ms]"}
+{"id": "C-s11.4.b.4", "readings": {}, "outcome": {"covered": true}, "note": "[solve 240 ms]"}
+{"id": "C-s11.4.b.5", "readings": {}, "outcome": {"covered": true}, "note": "[solve 274 ms]"}
+{"id": "C-s11.4.b.6", "readings": {}, "outcome": {"covered": true}, "note": "[solve 222 ms]"}
+{"id": "C-s11.4.b.7", "readings": {}, "outcome": {"covered": true}, "note": "[solve 267 ms]"}
+{"id": "C-s11.4.b.8", "readings": {}, "outcome": {"covered": true}, "note": "[solve 212 ms]"}
+{"id": "C-s11.4.b.9", "readings": {}, "outcome": {"covered": true}, "note": "[solve 244 ms]"}
+{"id": "C-s11.4.b.10", "readings": {}, "outcome": {"covered": true}, "note": "[solve 211 ms]"}
+{"id": "C-s11.4.b.11", "readings": {}, "outcome": {"covered": true}, "note": "[solve 183 ms]"}
+{"id": "C-s11.4.b.12", "readings": {}, "outcome": {"covered": true}, "note": "[solve 194 ms]"}
+{"id": "C-s11.4.b.13", "readings": {}, "outcome": {"covered": true}, "note": "[solve 210 ms]"}
+{"id": "C-s11.4.b.14", "readings": {}, "outcome": {"covered": true}, "note": "[solve 212 ms]"}
+{"id": "C-s11.4.b.15", "readings": {}, "outcome": {"covered": true}, "note": "[solve 215 ms]"}
+{"id": "C-s11.4.b.16", "readings": {}, "outcome": {"covered": true}, "note": "[solve 210 ms]"}
+{"id": "C-s11.4.b.17", "readings": {}, "outcome": {"covered": true}, "note": "[solve 207 ms]"}
+{"id": "C-s11.4.c.1", "readings": {}, "outcome": {"covered": true}, "note": "also listed (C2-dup): kind under these readings = ['concurrent', 'exclusive'] via ['sch8.19', 'sch9.5'] [solve 396 ms]"}
+{"id": "C-s11.4.c.2", "readings": {}, "outcome": {"covered": true}, "note": "also listed (C2-dup): kind under these readings = ['concurrent', 'exclusive'] via ['sch8.19', 'sch9.5'] [solve 386 ms]"}
+{"id": "C-s11.4.c.3", "readings": {}, "outcome": {"covered": true}, "note": "also listed (C2-dup): kind under these readings = ['concurrent', 'exclusive'] via ['sch8.11', 'sch9.5'] [solve 387 ms]"}
+{"id": "C-s11.4.d.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 172 ms]"}
+{"id": "C-s11.4.d.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 171 ms]"}
+{"id": "C-s11.4.d.3", "readings": {}, "outcome": {"covered": true}, "note": "[solve 173 ms]"}
+{"id": "C-s11.4.d.4", "readings": {}, "outcome": {"covered": true}, "note": "[solve 193 ms]"}
+{"id": "C-s11.4.d.5", "readings": {}, "outcome": {"covered": true}, "note": "[solve 330 ms]"}
+{"id": "C-s11.4.e.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 324 ms]"}
+{"id": "C-s11.4.e.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 296 ms]"}
+{"id": "C-s11.4.e.3", "readings": {}, "outcome": {"covered": true}, "note": "[solve 397 ms]"}
+{"id": "C-s11.4.e.4", "readings": {}, "outcome": {"covered": true}, "note": "[solve 331 ms]"}
+{"id": "C-s11.4.e.5", "readings": {}, "outcome": {"covered": true}, "note": "[solve 300 ms]"}
+{"id": "C-s11.4.e.6", "readings": {}, "outcome": {"covered": true}, "note": "[solve 328 ms]"}
+{"id": "C-s11.4.e.7", "readings": {}, "outcome": {"covered": true}, "note": "[solve 220 ms]"}
+{"id": "C-s11.4.e.8", "readings": {}, "outcome": {"covered": true}, "note": "[solve 208 ms]"}
+{"id": "C-s11.4.e.9", "readings": {}, "outcome": {"covered": true}, "note": "[solve 204 ms]"}
+{"id": "C-s11.4.e.10", "readings": {}, "outcome": {"covered": true}, "note": "[solve 203 ms]"}
+{"id": "C-s11.4.e.11", "readings": {}, "outcome": {"covered": true}, "note": "[solve 202 ms]"}
+{"id": "C-s11.4.e.12", "readings": {}, "outcome": {"covered": true}, "note": "[solve 205 ms]"}
+{"id": "C-s11.4.e.13", "readings": {}, "outcome": {"covered": true}, "note": "[solve 202 ms]"}
+{"id": "C-s11.4.e.14", "readings": {}, "outcome": {"covered": true}, "note": "[solve 207 ms]"}
+{"id": "C-s11.4.e.15", "readings": {}, "outcome": {"covered": true}, "note": "[solve 198 ms]"}
+{"id": "C-s11.4.e.16", "readings": {}, "outcome": {"covered": true}, "note": "[solve 185 ms]"}
+{"id": "C-s11.4.e.17", "readings": {}, "outcome": {"covered": true}, "note": "[solve 191 ms]"}
+{"id": "C-s11.4.e.18", "readings": {}, "outcome": {"covered": true}, "note": "[solve 197 ms]"}
+{"id": "C-s11.4.e.19", "readings": {}, "outcome": {"covered": true}, "note": "[solve 193 ms]"}
+{"id": "C-s11.4.e.20", "readings": {}, "outcome": {"covered": true}, "note": "[solve 196 ms]"}
+{"id": "C-s11.4.e.21", "readings": {}, "outcome": {"covered": true}, "note": "[solve 197 ms]"}
+{"id": "C-s11.4.e.22", "readings": {}, "outcome": {"covered": true}, "note": "[solve 195 ms]"}
+{"id": "C-s11.4.e.23", "readings": {}, "outcome": {"covered": true}, "note": "also listed (C2-dup): kind under these readings = ['concurrent', 'exclusive'] via ['sch8.10', 'sch9.7'] [solve 438 ms]"}
+{"id": "C-s11.4.e.24", "readings": {}, "outcome": {"covered": true}, "note": "[solve 198 ms]"}
+{"id": "C-s11.4.e.25", "readings": {}, "outcome": {"covered": true}, "note": "[solve 196 ms]"}
+{"id": "C-s11.4.e.26", "readings": {}, "outcome": {"covered": true}, "note": "[solve 218 ms]"}
+{"id": "C-s11.4.f.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 210 ms]"}
+{"id": "C-s11.4.f.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 363 ms]"}
+{"id": "C-s11.4.f.3", "readings": {}, "outcome": {"covered": true}, "note": "[solve 297 ms]"}
+{"id": "C-s11.4.f.4", "readings": {}, "outcome": {"covered": true}, "note": "[solve 221 ms]"}
+{"id": "C-s11.4.f.5", "readings": {}, "outcome": {"covered": true}, "note": "[solve 227 ms]"}
+{"id": "C-s11.4.f.6", "readings": {}, "outcome": {"covered": true}, "note": "[solve 269 ms]"}
+{"id": "C-s11.4.g.1", "readings": {}, "outcome": {"covered": true}, "note": "also listed (C2-dup): kind under these readings = ['concurrent', 'exclusive'] via ['sch8.6', 'sch9.11'] [solve 489 ms]"}
+{"id": "C-s11.4.g.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 179 ms]"}
+{"id": "C-s11.4.g.3", "readings": {}, "outcome": {"covered": true}, "note": "[solve 176 ms]"}
+{"id": "C-s11.4.h", "readings": {}, "outcome": {"covered": true}, "note": "also listed (C2-dup): kind under these readings = ['concurrent', 'exclusive'] via ['sch8.22', 'sch9.12'] [solve 386 ms]"}
+{"id": "C-s11.4.i.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 184 ms]"}
+{"id": "C-s11.4.i.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 209 ms]"}
+{"id": "C-s11.4.j.1", "readings": {}, "outcome": {"covered": true}, "note": "[solve 209 ms]"}
+{"id": "C-s11.4.j.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 219 ms]"}
+{"id": "C-s11.4.k.1", "readings": {}, "outcome": {"covered": false}, "note": "[solve 191 ms]"}
+{"id": "C-s11.4.k.2", "readings": {}, "outcome": {"covered": true}, "note": "[solve 221 ms]"}
+{"id": "C-s11.4.k.3", "readings": {}, "outcome": {"unsettled": "covered depends on C3-breadth: True, False"}, "note": "[solve 309 ms]"}
+{"id": "C-s11.4.l.1", "readings": {}, "outcome": {"covered": false}, "note": "[solve 242 ms]"}
+{"id": "C-s11.4.l.2", "readings": {}, "outcome": {"covered": false}, "note": "[solve 259 ms]"}
+{"id": "C-s11.5.a.1", "readings": {}, "outcome": {"covered": false}, "note": "[solve 339 ms]"}
+{"id": "C-s11.5.a.2", "readings": {}, "outcome": {"covered": false}, "note": "[solve 191 ms]"}
+{"id": "C-s11.5.a.3", "readings": {"C3-breadth": "narrow"}, "outcome": {"covered": false}, "note": "[solve 372 ms]"}
+{"id": "C-s11.5.a.3", "readings": {"C3-breadth": "broad"}, "outcome": {"covered": true}, "note": "[solve 308 ms]"}
+{"id": "C-s11.5.b.1", "readings": {}, "outcome": {"covered": false}, "note": "[solve 183 ms]"}
+{"id": "C-s11.5.b.2", "readings": {}, "outcome": {"covered": false}, "note": "[solve 202 ms]"}
+{"id": "C-s11.5.c.1", "readings": {}, "outcome": {"covered": false}, "note": "[solve 219 ms]"}
+{"id": "C-s11.5.c.2", "readings": {}, "outcome": {"covered": false}, "note": "[solve 201 ms]"}
+{"id": "C-s11.5.d.1", "readings": {}, "outcome": {"covered": false}, "note": "[solve 209 ms]"}
+{"id": "C-s11.5.d.2", "readings": {}, "outcome": {"covered": false}, "note": "[solve 199 ms]"}
+{"id": "C-law-01", "readings": {}, "outcome": {"law": "valid"}, "note": "[solve 198 ms]"}
+{"id": "C-law-02", "readings": {}, "outcome": {"law": "valid"}, "note": "[solve 220 ms]"}
+{"id": "C-law-03", "readings": {}, "outcome": {"law": "valid"}, "note": "[solve 212 ms]"}
+{"id": "C-law-04", "readings": {"C-excl": "A"}, "outcome": {"law": "invalid"}, "note": "[solve 335 ms]"}
+{"id": "C-law-05", "readings": {"C-excl": "A"}, "outcome": {"law": "invalid"}, "note": "[solve 177 ms]"}
+{"id": "C-law-06", "readings": {"C-excl": "A"}, "outcome": {"law": "invalid"}, "note": "[solve 338 ms]"}
+{"id": "C-law-07", "readings": {}, "outcome": {"law": "invalid to the extent of the conflict"}, "note": "[solve 184 ms]"}
+{"id": "C-law-08", "readings": {}, "outcome": {"law": "invalid to the extent of the conflict"}, "note": "[solve 197 ms]"}
+{"id": "C-law-09", "readings": {}, "outcome": {"law": "valid"}, "note": "[solve 180 ms]"}
+{"id": "C-law-10", "readings": {"C-excl-excl": "gap"}, "outcome": {"law": "no rule settles the conflict"}, "note": "[solve 382 ms]"}
+{"id": "C-law-11", "readings": {"C2-dup": "local-scale-exclusive"}, "outcome": {"law": "valid"}, "note": "[solve 325 ms]"}
+{"id": "C-law-11", "readings": {"C2-dup": "by-constitutional-matter"}, "outcome": {"law": "invalid to the extent of the conflict"}, "note": "[solve 326 ms]"}
+{"id": "C-law-11", "readings": {"C2-dup": "concurrent-prevails"}, "outcome": {"law": "invalid to the extent of the conflict"}, "note": "[solve 337 ms]"}
+{"id": "C-law-12", "readings": {"C2-s11.7": "read-down"}, "outcome": {"law": "invalid"}, "note": "[solve 307 ms]"}
+{"id": "C-law-12", "readings": {"C2-s11.7": "delegated-legislation"}, "outcome": {"law": "valid"}, "note": "[solve 345 ms]"}
+{"id": "C-law-12", "readings": {"C2-s11.7": "invalid-pro-tanto"}, "outcome": {"law": "invalid"}, "note": "[solve 334 ms]"}

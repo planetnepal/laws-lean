@@ -1,0 +1,1035 @@
+# Z3 arm: property results (protocol s5). One [[result]] per query.
+# result is one of: proved | refuted with a replayable witness | checked within a stated bound |
+#   timeout or unknown | not attempted. replay: run from the arm folder.
+# [[summary]] counts results per property, under the adopted readings (with the first
+# alternative of each pending dispute; F1-round: D-act-silent and largest-remainder) and over
+# every reading checked.
+
+[[summary]]
+id = "F1a"
+kind = "L"
+adopted = "{\"proved\": 8, \"checked within a stated bound\": 5}"
+all_readings = "{\"proved\": 12, \"checked within a stated bound\": 10}"
+
+[[summary]]
+id = "F1b"
+kind = "L"
+adopted = "{\"proved\": 12, \"refuted with a replayable witness\": 4, \"checked within a stated bound\": 5}"
+all_readings = "{\"proved\": 18, \"refuted with a replayable witness\": 11, \"checked within a stated bound\": 5}"
+
+[[summary]]
+id = "F1c"
+kind = "L"
+adopted = "{\"proved\": 8, \"checked within a stated bound\": 5}"
+all_readings = "{\"proved\": 10, \"refuted with a replayable witness\": 7, \"checked within a stated bound\": 5}"
+
+[[result]]
+id = "F1a"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"largest-remainder\", \"provision\": \"s5.2\", \"ratio\": \"40/60\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=largest-remainder@s5.2"]
+witness = "{}"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1a-s5.2-largest-remainder.smt2"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"largest-remainder\", \"part\": \"non-negative\", \"provision\": \"s5.2\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=largest-remainder@s5.2", "s5.2:floor"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-nonneg-s5.2-largest-remainder.smt2"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"largest-remainder\", \"part\": \"monotone\", \"provision\": \"s5.2\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=largest-remainder@s5.2", "s5.2:floor"]
+witness = ""
+cause = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-mono-s5.2-largest-remainder.smt2"
+
+[[result]]
+id = "F1c"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"largest-remainder\", \"provision\": \"s5.2\", \"ratio\": \"40/60\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.001
+unsat_core = ["F1-round=largest-remainder@s5.2", "s5.2:floor"]
+witness = ""
+cause = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1c-s5.2-largest-remainder.smt2"
+
+[[result]]
+id = "F1a"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"holder-keeps\", \"provision\": \"s5.2\", \"ratio\": \"40/60\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=holder-keeps@s5.2"]
+witness = "{}"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1a-s5.2-holder-keeps.smt2"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"holder-keeps\", \"part\": \"non-negative\", \"provision\": \"s5.2\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=holder-keeps@s5.2", "s5.2:floor"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-nonneg-s5.2-holder-keeps.smt2"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"holder-keeps\", \"part\": \"monotone\", \"provision\": \"s5.2\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=holder-keeps@s5.2", "s5.2:floor"]
+witness = ""
+cause = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-mono-s5.2-holder-keeps.smt2"
+
+[[result]]
+id = "F1c"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"holder-keeps\", \"provision\": \"s5.2\", \"ratio\": \"40/60\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=holder-keeps@s5.2", "s5.2:floor"]
+witness = ""
+cause = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1c-s5.2-holder-keeps.smt2"
+
+[[result]]
+id = "F1a"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"D-act-silent\", \"provision\": \"s5.2\", \"ratio\": \"40/60\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=D@s5.2"]
+witness = "{}"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1a-s5.2-D-act-silent.smt2"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"D-act-silent\", \"part\": \"non-negative\", \"provision\": \"s5.2\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=D@s5.2"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-nonneg-s5.2-D-act-silent.smt2"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"D-act-silent\", \"part\": \"monotone\", \"provision\": \"s5.2\"}"
+premises = "sat"
+result = "refuted with a replayable witness"
+time_s = 0.0
+unsat_core = []
+witness = "{\"pool1\": 1, \"pool2\": 1, \"shares1\": {\"province\": 0, \"local\": 1}, \"shares2\": {\"province\": 1, \"local\": 0}}"
+cause = "rounding convention: the admissible class D only bounds each share; it does not fix a selection, so two admissible allocations can be non-monotone"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-mono-s5.2-D-act-silent.smt2"
+
+[[result]]
+id = "F1c"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"D-act-silent\", \"provision\": \"s5.2\", \"ratio\": \"40/60\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=D@s5.2"]
+witness = ""
+cause = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1c-s5.2-D-act-silent.smt2"
+
+[[result]]
+id = "F1a"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"largest-remainder\", \"provision\": \"s6.2\", \"ratio\": \"70/15/16\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=largest-remainder@s6.2"]
+witness = "{}"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1a-s6.2-largest-remainder.smt2"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"largest-remainder\", \"part\": \"non-negative\", \"provision\": \"s6.2\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=largest-remainder@s6.2", "s6.2:floor"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-nonneg-s6.2-largest-remainder.smt2"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"largest-remainder\", \"part\": \"monotone\", \"provision\": \"s6.2\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.26
+unsat_core = ["F1-round=largest-remainder@s6.2", "s6.2:floor"]
+witness = ""
+cause = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-mono-s6.2-largest-remainder.smt2"
+
+[[result]]
+id = "F1c"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"largest-remainder\", \"provision\": \"s6.2\", \"ratio\": \"70/15/16\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.005
+unsat_core = ["F1-round=largest-remainder@s6.2", "s6.2:floor"]
+witness = ""
+cause = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1c-s6.2-largest-remainder.smt2"
+
+[[result]]
+id = "F1a"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"holder-keeps\", \"provision\": \"s6.2\", \"ratio\": \"70/15/16\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=holder-keeps@s6.2"]
+witness = "{}"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1a-s6.2-holder-keeps.smt2"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"holder-keeps\", \"part\": \"non-negative\", \"provision\": \"s6.2\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=holder-keeps@s6.2", "s6.2:floor"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-nonneg-s6.2-holder-keeps.smt2"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"holder-keeps\", \"part\": \"monotone\", \"provision\": \"s6.2\"}"
+premises = "sat"
+result = "refuted with a replayable witness"
+time_s = 0.003
+unsat_core = []
+witness = "{\"pool1\": 6, \"pool2\": 7, \"shares1\": {\"federation\": 6, \"province\": 0, \"local\": 0}, \"shares2\": {\"federation\": 5, \"province\": 1, \"local\": 1}}"
+cause = "rounding convention (holder-keeps), not the law: the exact shares are monotone"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-mono-s6.2-holder-keeps.smt2 ; python src/replay.py witnesses/F1b-mono-s6.2-holder-keeps.json"
+
+[[result]]
+id = "F1c"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"holder-keeps\", \"provision\": \"s6.2\", \"ratio\": \"70/15/16\"}"
+premises = "sat"
+result = "refuted with a replayable witness"
+time_s = 0.001
+unsat_core = []
+witness = "{\"pool\": 10, \"federation\": 8, \"province\": 1, \"local\": 1}"
+cause = "rounding convention (the remainder goes to the holder), not the law"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1c-s6.2-holder-keeps.smt2"
+
+[[result]]
+id = "F1a"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"D-act-silent\", \"provision\": \"s6.2\", \"ratio\": \"70/15/16\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=D@s6.2"]
+witness = "{}"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1a-s6.2-D-act-silent.smt2"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"D-act-silent\", \"part\": \"non-negative\", \"provision\": \"s6.2\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=D@s6.2"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-nonneg-s6.2-D-act-silent.smt2"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"D-act-silent\", \"part\": \"monotone\", \"provision\": \"s6.2\"}"
+premises = "sat"
+result = "refuted with a replayable witness"
+time_s = 0.0
+unsat_core = []
+witness = "{\"pool1\": 1, \"pool2\": 1, \"shares1\": {\"federation\": 0, \"province\": 1, \"local\": 0}, \"shares2\": {\"federation\": 0, \"province\": 0, \"local\": 1}}"
+cause = "rounding convention: the admissible class D only bounds each share; it does not fix a selection, so two admissible allocations can be non-monotone"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-mono-s6.2-D-act-silent.smt2"
+
+[[result]]
+id = "F1c"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"D-act-silent\", \"provision\": \"s6.2\", \"ratio\": \"70/15/16\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.002
+unsat_core = ["F1-round=D@s6.2"]
+witness = ""
+cause = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1c-s6.2-D-act-silent.smt2"
+
+[[result]]
+id = "F1a"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"largest-remainder\", \"provision\": \"s6a.2\", \"ratio\": \"60/40\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=largest-remainder@s6a.2"]
+witness = "{}"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1a-s6a.2-largest-remainder.smt2"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"largest-remainder\", \"part\": \"non-negative\", \"provision\": \"s6a.2\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=largest-remainder@s6a.2", "s6a.2:floor"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-nonneg-s6a.2-largest-remainder.smt2"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"largest-remainder\", \"part\": \"monotone\", \"provision\": \"s6a.2\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=largest-remainder@s6a.2", "s6a.2:floor"]
+witness = ""
+cause = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-mono-s6a.2-largest-remainder.smt2"
+
+[[result]]
+id = "F1c"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"largest-remainder\", \"provision\": \"s6a.2\", \"ratio\": \"60/40\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=largest-remainder@s6a.2", "s6a.2:floor"]
+witness = ""
+cause = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1c-s6a.2-largest-remainder.smt2"
+
+[[result]]
+id = "F1a"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"holder-keeps\", \"provision\": \"s6a.2\", \"ratio\": \"60/40\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=holder-keeps@s6a.2"]
+witness = "{}"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1a-s6a.2-holder-keeps.smt2"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"holder-keeps\", \"part\": \"non-negative\", \"provision\": \"s6a.2\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=holder-keeps@s6a.2", "s6a.2:floor"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-nonneg-s6a.2-holder-keeps.smt2"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"holder-keeps\", \"part\": \"monotone\", \"provision\": \"s6a.2\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=holder-keeps@s6a.2", "s6a.2:floor"]
+witness = ""
+cause = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-mono-s6a.2-holder-keeps.smt2"
+
+[[result]]
+id = "F1c"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"holder-keeps\", \"provision\": \"s6a.2\", \"ratio\": \"60/40\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=holder-keeps@s6a.2", "s6a.2:floor"]
+witness = ""
+cause = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1c-s6a.2-holder-keeps.smt2"
+
+[[result]]
+id = "F1a"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"D-act-silent\", \"provision\": \"s6a.2\", \"ratio\": \"60/40\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=D@s6a.2"]
+witness = "{}"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1a-s6a.2-D-act-silent.smt2"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"D-act-silent\", \"part\": \"non-negative\", \"provision\": \"s6a.2\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=D@s6a.2"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-nonneg-s6a.2-D-act-silent.smt2"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"D-act-silent\", \"part\": \"monotone\", \"provision\": \"s6a.2\"}"
+premises = "sat"
+result = "refuted with a replayable witness"
+time_s = 0.0
+unsat_core = []
+witness = "{\"pool1\": 1, \"pool2\": 1, \"shares1\": {\"province\": 1, \"local\": 0}, \"shares2\": {\"province\": 0, \"local\": 1}}"
+cause = "rounding convention: the admissible class D only bounds each share; it does not fix a selection, so two admissible allocations can be non-monotone"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-mono-s6a.2-D-act-silent.smt2"
+
+[[result]]
+id = "F1c"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"D-act-silent\", \"provision\": \"s6a.2\", \"ratio\": \"60/40\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=D@s6a.2"]
+witness = ""
+cause = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1c-s6a.2-D-act-silent.smt2"
+
+[[result]]
+id = "F1a"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"largest-remainder\", \"provision\": \"s7.2\", \"ratio\": \"50/25/25\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=largest-remainder@sch4"]
+witness = "{}"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1a-s7.2-largest-remainder.smt2"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"largest-remainder\", \"part\": \"non-negative\", \"provision\": \"s7.2\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=largest-remainder@sch4", "sch4:floor"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-nonneg-s7.2-largest-remainder.smt2"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"largest-remainder\", \"part\": \"monotone\", \"provision\": \"s7.2\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.003
+unsat_core = ["F1-round=largest-remainder@sch4", "sch4:floor"]
+witness = ""
+cause = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-mono-s7.2-largest-remainder.smt2"
+
+[[result]]
+id = "F1c"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"largest-remainder\", \"provision\": \"s7.2\", \"ratio\": \"50/25/25\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.002
+unsat_core = ["F1-round=largest-remainder@sch4", "sch4:floor"]
+witness = ""
+cause = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1c-s7.2-largest-remainder.smt2"
+
+[[result]]
+id = "F1a"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"holder-keeps\", \"provision\": \"s7.2\", \"ratio\": \"50/25/25\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=holder-keeps@sch4"]
+witness = "{}"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1a-s7.2-holder-keeps.smt2"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"holder-keeps\", \"part\": \"non-negative\", \"provision\": \"s7.2\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=holder-keeps@sch4", "sch4:floor"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-nonneg-s7.2-holder-keeps.smt2"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"holder-keeps\", \"part\": \"monotone\", \"provision\": \"s7.2\"}"
+premises = "sat"
+result = "refuted with a replayable witness"
+time_s = 0.0
+unsat_core = []
+witness = "{\"pool1\": 3, \"pool2\": 4, \"shares1\": {\"federation\": 3, \"province\": 0, \"local\": 0}, \"shares2\": {\"federation\": 2, \"province\": 1, \"local\": 1}}"
+cause = "rounding convention (holder-keeps), not the law: the exact shares are monotone"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-mono-s7.2-holder-keeps.smt2 ; python src/replay.py witnesses/F1b-mono-s7.2-holder-keeps.json"
+
+[[result]]
+id = "F1c"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"holder-keeps\", \"provision\": \"s7.2\", \"ratio\": \"50/25/25\"}"
+premises = "sat"
+result = "refuted with a replayable witness"
+time_s = 0.0
+unsat_core = []
+witness = "{\"pool\": 2, \"federation\": 2, \"province\": 0, \"local\": 0}"
+cause = "rounding convention (the remainder goes to the holder), not the law"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1c-s7.2-holder-keeps.smt2"
+
+[[result]]
+id = "F1a"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"D-act-silent\", \"provision\": \"s7.2\", \"ratio\": \"50/25/25\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=D@sch4"]
+witness = "{}"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1a-s7.2-D-act-silent.smt2"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"D-act-silent\", \"part\": \"non-negative\", \"provision\": \"s7.2\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.0
+unsat_core = ["F1-round=D@sch4"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-nonneg-s7.2-D-act-silent.smt2"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"D-act-silent\", \"part\": \"monotone\", \"provision\": \"s7.2\"}"
+premises = "sat"
+result = "refuted with a replayable witness"
+time_s = 0.0
+unsat_core = []
+witness = "{\"pool1\": 1, \"pool2\": 1, \"shares1\": {\"federation\": 0, \"province\": 0, \"local\": 1}, \"shares2\": {\"federation\": 1, \"province\": 0, \"local\": 0}}"
+cause = "rounding convention: the admissible class D only bounds each share; it does not fix a selection, so two admissible allocations can be non-monotone"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-mono-s7.2-D-act-silent.smt2"
+
+[[result]]
+id = "F1c"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-round\": \"D-act-silent\", \"provision\": \"s7.2\", \"ratio\": \"50/25/25\"}"
+premises = "sat"
+result = "proved"
+time_s = 0.001
+unsat_core = ["F1-round=D@sch4"]
+witness = ""
+cause = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1c-s7.2-D-act-silent.smt2"
+
+[[result]]
+id = "F1a"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 1} {'M1': 1}\"}"
+premises = "sat"
+result = "checked within a stated bound"
+time_s = 0.0
+unsat_core = ["F1-round=largest-remainder@sch4", "F1-round=largest-remainder@sch4.explanation1"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1a-roy-P11-M11-largest-remainder.smt2"
+bound = "pool unbounded; weight vector fixed to the case file's"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\", \"part\": \"monotone\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 1} {'M1': 1}\"}"
+premises = "sat"
+result = "checked within a stated bound"
+time_s = 0.003
+unsat_core = ["F1-round=largest-remainder@sch4", "F1-round=largest-remainder@sch4.explanation1", "sch4:floor"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-mono-roy-P11-M11-largest-remainder.smt2"
+bound = "pool unbounded; weight vector fixed"
+cause = ""
+
+[[result]]
+id = "F1c"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 1} {'M1': 1}\"}"
+premises = "sat"
+result = "checked within a stated bound"
+time_s = 0.001
+unsat_core = ["F1-round=largest-remainder@sch4", "F1-round=largest-remainder@sch4.explanation1", "sch4:floor"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1c-roy-P11-M11-largest-remainder.smt2"
+bound = "pool unbounded; weight vector fixed"
+cause = ""
+
+[[result]]
+id = "F1a"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 1} {'M1': 3, 'M2': 1}\"}"
+premises = "sat"
+result = "checked within a stated bound"
+time_s = 0.0
+unsat_core = ["F1-round=largest-remainder@sch4", "F1-round=largest-remainder@sch4.explanation1"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1a-roy-P11-M13-M21-largest-remainder.smt2"
+bound = "pool unbounded; weight vector fixed to the case file's"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\", \"part\": \"monotone\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 1} {'M1': 3, 'M2': 1}\"}"
+premises = "sat"
+result = "checked within a stated bound"
+time_s = 0.02
+unsat_core = ["F1-round=largest-remainder@sch4", "F1-round=largest-remainder@sch4.explanation1", "sch4.explanation1:floor", "sch4:floor"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-mono-roy-P11-M13-M21-largest-remainder.smt2"
+bound = "pool unbounded; weight vector fixed"
+cause = ""
+
+[[result]]
+id = "F1c"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 1} {'M1': 3, 'M2': 1}\"}"
+premises = "sat"
+result = "checked within a stated bound"
+time_s = 0.001
+unsat_core = ["F1-round=largest-remainder@sch4", "F1-round=largest-remainder@sch4.explanation1", "sch4.explanation1:floor", "sch4:floor"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1c-roy-P11-M13-M21-largest-remainder.smt2"
+bound = "pool unbounded; weight vector fixed"
+cause = ""
+
+[[result]]
+id = "F1a"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 1} {'M1': 1, 'M2': 1, 'M3': 1}\"}"
+premises = "sat"
+result = "checked within a stated bound"
+time_s = 0.0
+unsat_core = ["F1-round=largest-remainder@sch4", "F1-round=largest-remainder@sch4.explanation1"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1a-roy-P11-M11-M21-M31-largest-remainder.smt2"
+bound = "pool unbounded; weight vector fixed to the case file's"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\", \"part\": \"monotone\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 1} {'M1': 1, 'M2': 1, 'M3': 1}\"}"
+premises = "sat"
+result = "checked within a stated bound"
+time_s = 0.017
+unsat_core = ["F1-round=largest-remainder@sch4", "F1-round=largest-remainder@sch4.explanation1", "sch4.explanation1:floor", "sch4:floor"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-mono-roy-P11-M11-M21-M31-largest-remainder.smt2"
+bound = "pool unbounded; weight vector fixed"
+cause = ""
+
+[[result]]
+id = "F1c"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 1} {'M1': 1, 'M2': 1, 'M3': 1}\"}"
+premises = "sat"
+result = "checked within a stated bound"
+time_s = 0.001
+unsat_core = ["F1-round=largest-remainder@sch4", "F1-round=largest-remainder@sch4.explanation1", "sch4.explanation1:floor", "sch4:floor"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1c-roy-P11-M11-M21-M31-largest-remainder.smt2"
+bound = "pool unbounded; weight vector fixed"
+cause = ""
+
+[[result]]
+id = "F1a"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 1} {'M1': 5, 'M2': 3, 'M3': 2}\"}"
+premises = "sat"
+result = "checked within a stated bound"
+time_s = 0.0
+unsat_core = ["F1-round=largest-remainder@sch4", "F1-round=largest-remainder@sch4.explanation1"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1a-roy-P11-M15-M23-M32-largest-remainder.smt2"
+bound = "pool unbounded; weight vector fixed to the case file's"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\", \"part\": \"monotone\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 1} {'M1': 5, 'M2': 3, 'M3': 2}\"}"
+premises = "sat"
+result = "checked within a stated bound"
+time_s = 0.125
+unsat_core = ["F1-round=largest-remainder@sch4", "F1-round=largest-remainder@sch4.explanation1", "sch4.explanation1:floor", "sch4:floor"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-mono-roy-P11-M15-M23-M32-largest-remainder.smt2"
+bound = "pool unbounded; weight vector fixed"
+cause = ""
+
+[[result]]
+id = "F1c"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 1} {'M1': 5, 'M2': 3, 'M3': 2}\"}"
+premises = "sat"
+result = "checked within a stated bound"
+time_s = 0.002
+unsat_core = ["F1-round=largest-remainder@sch4", "F1-round=largest-remainder@sch4.explanation1", "sch4.explanation1:floor", "sch4:floor"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1c-roy-P11-M15-M23-M32-largest-remainder.smt2"
+bound = "pool unbounded; weight vector fixed"
+cause = ""
+
+[[result]]
+id = "F1a"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 2, 'P2': 1} {'M1': 1, 'M2': 1}\"}"
+premises = "sat"
+result = "checked within a stated bound"
+time_s = 0.0
+unsat_core = ["F1-round=largest-remainder@sch4", "F1-round=largest-remainder@sch4.explanation1"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1a-roy-P12-P21-M11-M21-largest-remainder.smt2"
+bound = "pool unbounded; weight vector fixed to the case file's"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\", \"part\": \"monotone\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 2, 'P2': 1} {'M1': 1, 'M2': 1}\"}"
+premises = "sat"
+result = "checked within a stated bound"
+time_s = 0.029
+unsat_core = ["F1-round=largest-remainder@sch4", "F1-round=largest-remainder@sch4.explanation1", "sch4.explanation1:floor", "sch4:floor"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-mono-roy-P12-P21-M11-M21-largest-remainder.smt2"
+bound = "pool unbounded; weight vector fixed"
+cause = ""
+
+[[result]]
+id = "F1c"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 2, 'P2': 1} {'M1': 1, 'M2': 1}\"}"
+premises = "sat"
+result = "checked within a stated bound"
+time_s = 0.001
+unsat_core = ["F1-round=largest-remainder@sch4", "F1-round=largest-remainder@sch4.explanation1", "sch4.explanation1:floor", "sch4:floor"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1c-roy-P12-P21-M11-M21-largest-remainder.smt2"
+bound = "pool unbounded; weight vector fixed"
+cause = ""
+
+[[result]]
+id = "F1a"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 1} {'M1': 1}\"}"
+premises = "sat"
+result = "checked within a stated bound"
+time_s = 0.0
+unsat_core = ["F1-round=holder-keeps@sch4", "F1-round=holder-keeps@sch4.explanation1"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1a-roy-P11-M11-holder-keeps.smt2"
+bound = "pool unbounded; weight vector fixed to the case file's"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\", \"part\": \"monotone\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 1} {'M1': 1}\"}"
+premises = "sat"
+result = "refuted with a replayable witness"
+time_s = 0.001
+unsat_core = []
+witness = "{\"pool1\": 11, \"pool2\": 12, \"shares1\": {\"federation\": 7, \"P1\": 2, \"M1\": 2}, \"shares2\": {\"federation\": 6, \"P1\": 3, \"M1\": 3}}"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-mono-roy-P11-M11-holder-keeps.smt2"
+bound = "pool unbounded; weight vector fixed"
+cause = "rounding convention, not the law"
+
+[[result]]
+id = "F1c"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 1} {'M1': 1}\"}"
+premises = "sat"
+result = "refuted with a replayable witness"
+time_s = 0.0
+unsat_core = []
+witness = "{\"pool\": 2, \"federation\": 2, \"P1\": 0, \"M1\": 0}"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1c-roy-P11-M11-holder-keeps.smt2"
+bound = "pool unbounded; weight vector fixed"
+cause = "rounding convention (rounding twice, at each division), not the law"
+
+[[result]]
+id = "F1a"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 1} {'M1': 3, 'M2': 1}\"}"
+premises = "sat"
+result = "checked within a stated bound"
+time_s = 0.0
+unsat_core = ["F1-round=holder-keeps@sch4", "F1-round=holder-keeps@sch4.explanation1"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1a-roy-P11-M13-M21-holder-keeps.smt2"
+bound = "pool unbounded; weight vector fixed to the case file's"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\", \"part\": \"monotone\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 1} {'M1': 3, 'M2': 1}\"}"
+premises = "sat"
+result = "refuted with a replayable witness"
+time_s = 0.007
+unsat_core = []
+witness = "{\"pool1\": 15, \"pool2\": 16, \"shares1\": {\"federation\": 10, \"P1\": 3, \"M1\": 2, \"M2\": 0}, \"shares2\": {\"federation\": 8, \"P1\": 4, \"M1\": 3, \"M2\": 1}}"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-mono-roy-P11-M13-M21-holder-keeps.smt2"
+bound = "pool unbounded; weight vector fixed"
+cause = "rounding convention, not the law"
+
+[[result]]
+id = "F1c"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 1} {'M1': 3, 'M2': 1}\"}"
+premises = "sat"
+result = "refuted with a replayable witness"
+time_s = 0.001
+unsat_core = []
+witness = "{\"pool\": 18, \"federation\": 10, \"P1\": 4, \"M1\": 3, \"M2\": 1}"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1c-roy-P11-M13-M21-holder-keeps.smt2"
+bound = "pool unbounded; weight vector fixed"
+cause = "rounding convention (rounding twice, at each division), not the law"
+
+[[result]]
+id = "F1a"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 1} {'M1': 1, 'M2': 1, 'M3': 1}\"}"
+premises = "sat"
+result = "checked within a stated bound"
+time_s = 0.0
+unsat_core = ["F1-round=holder-keeps@sch4", "F1-round=holder-keeps@sch4.explanation1"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1a-roy-P11-M11-M21-M31-holder-keeps.smt2"
+bound = "pool unbounded; weight vector fixed to the case file's"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\", \"part\": \"monotone\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 1} {'M1': 1, 'M2': 1, 'M3': 1}\"}"
+premises = "sat"
+result = "refuted with a replayable witness"
+time_s = 0.001
+unsat_core = []
+witness = "{\"pool1\": 11, \"pool2\": 12, \"shares1\": {\"federation\": 9, \"P1\": 2, \"M1\": 0, \"M2\": 0, \"M3\": 0}, \"shares2\": {\"federation\": 6, \"P1\": 3, \"M1\": 1, \"M2\": 1, \"M3\": 1}}"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-mono-roy-P11-M11-M21-M31-holder-keeps.smt2"
+bound = "pool unbounded; weight vector fixed"
+cause = "rounding convention, not the law"
+
+[[result]]
+id = "F1c"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 1} {'M1': 1, 'M2': 1, 'M3': 1}\"}"
+premises = "sat"
+result = "refuted with a replayable witness"
+time_s = 0.0
+unsat_core = []
+witness = "{\"pool\": 3, \"federation\": 3, \"P1\": 0, \"M1\": 0, \"M2\": 0, \"M3\": 0}"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1c-roy-P11-M11-M21-M31-holder-keeps.smt2"
+bound = "pool unbounded; weight vector fixed"
+cause = "rounding convention (rounding twice, at each division), not the law"
+
+[[result]]
+id = "F1a"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 1} {'M1': 5, 'M2': 3, 'M3': 2}\"}"
+premises = "sat"
+result = "checked within a stated bound"
+time_s = 0.0
+unsat_core = ["F1-round=holder-keeps@sch4", "F1-round=holder-keeps@sch4.explanation1"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1a-roy-P11-M15-M23-M32-holder-keeps.smt2"
+bound = "pool unbounded; weight vector fixed to the case file's"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\", \"part\": \"monotone\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 1} {'M1': 5, 'M2': 3, 'M3': 2}\"}"
+premises = "sat"
+result = "refuted with a replayable witness"
+time_s = 0.017
+unsat_core = []
+witness = "{\"pool1\": 7, \"pool2\": 8, \"shares1\": {\"federation\": 6, \"P1\": 1, \"M1\": 0, \"M2\": 0, \"M3\": 0}, \"shares2\": {\"federation\": 5, \"P1\": 2, \"M1\": 1, \"M2\": 0, \"M3\": 0}}"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-mono-roy-P11-M15-M23-M32-holder-keeps.smt2"
+bound = "pool unbounded; weight vector fixed"
+cause = "rounding convention, not the law"
+
+[[result]]
+id = "F1c"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 1} {'M1': 5, 'M2': 3, 'M3': 2}\"}"
+premises = "sat"
+result = "refuted with a replayable witness"
+time_s = 0.001
+unsat_core = []
+witness = "{\"pool\": 27, \"federation\": 16, \"P1\": 6, \"M1\": 3, \"M2\": 1, \"M3\": 1}"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1c-roy-P11-M15-M23-M32-holder-keeps.smt2"
+bound = "pool unbounded; weight vector fixed"
+cause = "rounding convention (rounding twice, at each division), not the law"
+
+[[result]]
+id = "F1a"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 2, 'P2': 1} {'M1': 1, 'M2': 1}\"}"
+premises = "sat"
+result = "checked within a stated bound"
+time_s = 0.0
+unsat_core = ["F1-round=holder-keeps@sch4", "F1-round=holder-keeps@sch4.explanation1"]
+witness = ""
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1a-roy-P12-P21-M11-M21-holder-keeps.smt2"
+bound = "pool unbounded; weight vector fixed to the case file's"
+
+[[result]]
+id = "F1b"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\", \"part\": \"monotone\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 2, 'P2': 1} {'M1': 1, 'M2': 1}\"}"
+premises = "sat"
+result = "refuted with a replayable witness"
+time_s = 0.004
+unsat_core = []
+witness = "{\"pool1\": 11, \"pool2\": 12, \"shares1\": {\"federation\": 8, \"P1\": 1, \"P2\": 0, \"M1\": 1, \"M2\": 1}, \"shares2\": {\"federation\": 7, \"P1\": 2, \"P2\": 1, \"M1\": 1, \"M2\": 1}}"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1b-mono-roy-P12-P21-M11-M21-holder-keeps.smt2"
+bound = "pool unbounded; weight vector fixed"
+cause = "rounding convention, not the law"
+
+[[result]]
+id = "F1c"
+kind = "L"
+slice = "F1"
+readings = "{\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\", \"provision\": \"s7.2+sch4.explanation1\", \"weights\": \"{'P1': 2, 'P2': 1} {'M1': 1, 'M2': 1}\"}"
+premises = "sat"
+result = "refuted with a replayable witness"
+time_s = 0.001
+unsat_core = []
+witness = "{\"pool\": 6, \"federation\": 6, \"P1\": 0, \"P2\": 0, \"M1\": 0, \"M2\": 0}"
+replay = "/opt/homebrew/bin/z3 -T:60 witnesses/F1c-roy-P12-P21-M11-M21-holder-keeps.smt2"
+bound = "pool unbounded; weight vector fixed"
+cause = "rounding convention (rounding twice, at each division), not the law"
+

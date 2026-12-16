@@ -1,0 +1,956 @@
+CM	C-sch5.1-federation	-	sch5.1	federation
+CM	C-sch5.1-province	-	sch5.1	province
+CM	C-sch5.1-local	-	sch5.1	local
+CM	C-sch5.2-federation	-	sch5.2	federation
+CM	C-sch5.2-province	-	sch5.2	province
+CM	C-sch5.2-local	-	sch5.2	local
+CM	C-sch5.3-federation	-	sch5.3	federation
+CM	C-sch5.3-province	-	sch5.3	province
+CM	C-sch5.3-local	-	sch5.3	local
+CM	C-sch5.4-federation	-	sch5.4	federation
+CM	C-sch5.4-province	-	sch5.4	province
+CM	C-sch5.4-local	-	sch5.4	local
+CM	C-sch5.5-federation	-	sch5.5	federation
+CM	C-sch5.5-province	-	sch5.5	province
+CM	C-sch5.5-local	-	sch5.5	local
+CM	C-sch5.6-federation	-	sch5.6	federation
+CM	C-sch5.6-province	-	sch5.6	province
+CM	C-sch5.6-local	-	sch5.6	local
+CM	C-sch5.7-federation	-	sch5.7	federation
+CM	C-sch5.7-province	-	sch5.7	province
+CM	C-sch5.7-local	-	sch5.7	local
+CM	C-sch5.8-federation	-	sch5.8	federation
+CM	C-sch5.8-province	-	sch5.8	province
+CM	C-sch5.8-local	-	sch5.8	local
+CM	C-sch5.9-federation	-	sch5.9	federation
+CM	C-sch5.9-province	-	sch5.9	province
+CM	C-sch5.9-local	-	sch5.9	local
+CM	C-sch5.10-federation	-	sch5.10	federation
+CM	C-sch5.10-province	-	sch5.10	province
+CM	C-sch5.10-local	-	sch5.10	local
+CM	C-sch5.11-federation	-	sch5.11	federation
+CM	C-sch5.11-province	-	sch5.11	province
+CM	C-sch5.11-local	-	sch5.11	local
+CM	C-sch5.12-federation	-	sch5.12	federation
+CM	C-sch5.12-province	-	sch5.12	province
+CM	C-sch5.12-local	-	sch5.12	local
+CM	C-sch5.13-federation	-	sch5.13	federation
+CM	C-sch5.13-province	-	sch5.13	province
+CM	C-sch5.13-local	-	sch5.13	local
+CM	C-sch5.14-federation	-	sch5.14	federation
+CM	C-sch5.14-province	-	sch5.14	province
+CM	C-sch5.14-local	-	sch5.14	local
+CM	C-sch5.15-federation	-	sch5.15	federation
+CM	C-sch5.15-province	-	sch5.15	province
+CM	C-sch5.15-local	-	sch5.15	local
+CM	C-sch5.16-federation	-	sch5.16	federation
+CM	C-sch5.16-province	-	sch5.16	province
+CM	C-sch5.16-local	-	sch5.16	local
+CM	C-sch5.17-federation	-	sch5.17	federation
+CM	C-sch5.17-province	-	sch5.17	province
+CM	C-sch5.17-local	-	sch5.17	local
+CM	C-sch5.18-federation	-	sch5.18	federation
+CM	C-sch5.18-province	-	sch5.18	province
+CM	C-sch5.18-local	-	sch5.18	local
+CM	C-sch5.19-federation	-	sch5.19	federation
+CM	C-sch5.19-province	-	sch5.19	province
+CM	C-sch5.19-local	-	sch5.19	local
+CM	C-sch5.20-federation	-	sch5.20	federation
+CM	C-sch5.20-province	-	sch5.20	province
+CM	C-sch5.20-local	-	sch5.20	local
+CM	C-sch5.21-federation	-	sch5.21	federation
+CM	C-sch5.21-province	-	sch5.21	province
+CM	C-sch5.21-local	-	sch5.21	local
+CM	C-sch5.22-federation	-	sch5.22	federation
+CM	C-sch5.22-province	-	sch5.22	province
+CM	C-sch5.22-local	-	sch5.22	local
+CM	C-sch5.23-federation	-	sch5.23	federation
+CM	C-sch5.23-province	-	sch5.23	province
+CM	C-sch5.23-local	-	sch5.23	local
+CM	C-sch5.24-federation	-	sch5.24	federation
+CM	C-sch5.24-province	-	sch5.24	province
+CM	C-sch5.24-local	-	sch5.24	local
+CM	C-sch5.25-federation	-	sch5.25	federation
+CM	C-sch5.25-province	-	sch5.25	province
+CM	C-sch5.25-local	-	sch5.25	local
+CM	C-sch5.26-federation	-	sch5.26	federation
+CM	C-sch5.26-province	-	sch5.26	province
+CM	C-sch5.26-local	-	sch5.26	local
+CM	C-sch5.27-federation	-	sch5.27	federation
+CM	C-sch5.27-province	-	sch5.27	province
+CM	C-sch5.27-local	-	sch5.27	local
+CM	C-sch5.28-federation	-	sch5.28	federation
+CM	C-sch5.28-province	-	sch5.28	province
+CM	C-sch5.28-local	-	sch5.28	local
+CM	C-sch5.29-federation	-	sch5.29	federation
+CM	C-sch5.29-province	-	sch5.29	province
+CM	C-sch5.29-local	-	sch5.29	local
+CM	C-sch5.30-federation	-	sch5.30	federation
+CM	C-sch5.30-province	-	sch5.30	province
+CM	C-sch5.30-local	-	sch5.30	local
+CM	C-sch5.31-federation	-	sch5.31	federation
+CM	C-sch5.31-province	-	sch5.31	province
+CM	C-sch5.31-local	-	sch5.31	local
+CM	C-sch5.32-federation	-	sch5.32	federation
+CM	C-sch5.32-province	-	sch5.32	province
+CM	C-sch5.32-local	-	sch5.32	local
+CM	C-sch5.33-federation	-	sch5.33	federation
+CM	C-sch5.33-province	-	sch5.33	province
+CM	C-sch5.33-local	-	sch5.33	local
+CM	C-sch5.34-federation	-	sch5.34	federation
+CM	C-sch5.34-province	-	sch5.34	province
+CM	C-sch5.34-local	-	sch5.34	local
+CM	C-sch5.35-federation	-	sch5.35	federation
+CM	C-sch5.35-province	-	sch5.35	province
+CM	C-sch5.35-local	-	sch5.35	local
+CM	C-sch6.1-federation	-	sch6.1	federation
+CM	C-sch6.1-province	-	sch6.1	province
+CM	C-sch6.1-local	-	sch6.1	local
+CM	C-sch6.2-federation	-	sch6.2	federation
+CM	C-sch6.2-province	-	sch6.2	province
+CM	C-sch6.2-local	-	sch6.2	local
+CM	C-sch6.3-federation	-	sch6.3	federation
+CM	C-sch6.3-province	-	sch6.3	province
+CM	C-sch6.3-local	-	sch6.3	local
+CM	C-sch6.4-federation	-	sch6.4	federation
+CM	C-sch6.4-province	-	sch6.4	province
+CM	C-sch6.4-local	-	sch6.4	local
+CM	C-sch6.5-federation	-	sch6.5	federation
+CM	C-sch6.5-province	-	sch6.5	province
+CM	C-sch6.5-local	-	sch6.5	local
+CM	C-sch6.6-federation	-	sch6.6	federation
+CM	C-sch6.6-province	-	sch6.6	province
+CM	C-sch6.6-local	-	sch6.6	local
+CM	C-sch6.7-federation	-	sch6.7	federation
+CM	C-sch6.7-province	-	sch6.7	province
+CM	C-sch6.7-local	-	sch6.7	local
+CM	C-sch6.8-federation	-	sch6.8	federation
+CM	C-sch6.8-province	-	sch6.8	province
+CM	C-sch6.8-local	-	sch6.8	local
+CM	C-sch6.9-federation	-	sch6.9	federation
+CM	C-sch6.9-province	-	sch6.9	province
+CM	C-sch6.9-local	-	sch6.9	local
+CM	C-sch6.10-federation	-	sch6.10	federation
+CM	C-sch6.10-province	-	sch6.10	province
+CM	C-sch6.10-local	-	sch6.10	local
+CM	C-sch6.11-federation	-	sch6.11	federation
+CM	C-sch6.11-province	-	sch6.11	province
+CM	C-sch6.11-local	-	sch6.11	local
+CM	C-sch6.12-federation	-	sch6.12	federation
+CM	C-sch6.12-province	-	sch6.12	province
+CM	C-sch6.12-local	-	sch6.12	local
+CM	C-sch6.13-federation	-	sch6.13	federation
+CM	C-sch6.13-province	-	sch6.13	province
+CM	C-sch6.13-local	-	sch6.13	local
+CM	C-sch6.14-federation	-	sch6.14	federation
+CM	C-sch6.14-province	-	sch6.14	province
+CM	C-sch6.14-local	-	sch6.14	local
+CM	C-sch6.15-federation	-	sch6.15	federation
+CM	C-sch6.15-province	-	sch6.15	province
+CM	C-sch6.15-local	-	sch6.15	local
+CM	C-sch6.16-federation	-	sch6.16	federation
+CM	C-sch6.16-province	-	sch6.16	province
+CM	C-sch6.16-local	-	sch6.16	local
+CM	C-sch6.17-federation	-	sch6.17	federation
+CM	C-sch6.17-province	-	sch6.17	province
+CM	C-sch6.17-local	-	sch6.17	local
+CM	C-sch6.18-federation	-	sch6.18	federation
+CM	C-sch6.18-province	-	sch6.18	province
+CM	C-sch6.18-local	-	sch6.18	local
+CM	C-sch6.19-federation	-	sch6.19	federation
+CM	C-sch6.19-province	-	sch6.19	province
+CM	C-sch6.19-local	-	sch6.19	local
+CM	C-sch6.20-federation	-	sch6.20	federation
+CM	C-sch6.20-province	-	sch6.20	province
+CM	C-sch6.20-local	-	sch6.20	local
+CM	C-sch6.21-federation	-	sch6.21	federation
+CM	C-sch6.21-province	-	sch6.21	province
+CM	C-sch6.21-local	-	sch6.21	local
+CM	C-sch7.1-federation	-	sch7.1	federation
+CM	C-sch7.1-province	-	sch7.1	province
+CM	C-sch7.1-local	-	sch7.1	local
+CM	C-sch7.2-federation	-	sch7.2	federation
+CM	C-sch7.2-province	-	sch7.2	province
+CM	C-sch7.2-local	-	sch7.2	local
+CM	C-sch7.3-federation	-	sch7.3	federation
+CM	C-sch7.3-province	-	sch7.3	province
+CM	C-sch7.3-local	-	sch7.3	local
+CM	C-sch7.4-federation	-	sch7.4	federation
+CM	C-sch7.4-province	-	sch7.4	province
+CM	C-sch7.4-local	-	sch7.4	local
+CM	C-sch7.5-federation	-	sch7.5	federation
+CM	C-sch7.5-province	-	sch7.5	province
+CM	C-sch7.5-local	-	sch7.5	local
+CM	C-sch7.6-federation	-	sch7.6	federation
+CM	C-sch7.6-province	-	sch7.6	province
+CM	C-sch7.6-local	-	sch7.6	local
+CM	C-sch7.7-federation	-	sch7.7	federation
+CM	C-sch7.7-province	-	sch7.7	province
+CM	C-sch7.7-local	-	sch7.7	local
+CM	C-sch7.8-federation	-	sch7.8	federation
+CM	C-sch7.8-province	-	sch7.8	province
+CM	C-sch7.8-local	-	sch7.8	local
+CM	C-sch7.9-federation	-	sch7.9	federation
+CM	C-sch7.9-province	-	sch7.9	province
+CM	C-sch7.9-local	-	sch7.9	local
+CM	C-sch7.10-federation	-	sch7.10	federation
+CM	C-sch7.10-province	-	sch7.10	province
+CM	C-sch7.10-local	-	sch7.10	local
+CM	C-sch7.11-federation	-	sch7.11	federation
+CM	C-sch7.11-province	-	sch7.11	province
+CM	C-sch7.11-local	-	sch7.11	local
+CM	C-sch7.12-federation	-	sch7.12	federation
+CM	C-sch7.12-province	-	sch7.12	province
+CM	C-sch7.12-local	-	sch7.12	local
+CM	C-sch7.13-federation	-	sch7.13	federation
+CM	C-sch7.13-province	-	sch7.13	province
+CM	C-sch7.13-local	-	sch7.13	local
+CM	C-sch7.14-federation	-	sch7.14	federation
+CM	C-sch7.14-province	-	sch7.14	province
+CM	C-sch7.14-local	-	sch7.14	local
+CM	C-sch7.15-federation	-	sch7.15	federation
+CM	C-sch7.15-province	-	sch7.15	province
+CM	C-sch7.15-local	-	sch7.15	local
+CM	C-sch7.16-federation	-	sch7.16	federation
+CM	C-sch7.16-province	-	sch7.16	province
+CM	C-sch7.16-local	-	sch7.16	local
+CM	C-sch7.17-federation	-	sch7.17	federation
+CM	C-sch7.17-province	-	sch7.17	province
+CM	C-sch7.17-local	-	sch7.17	local
+CM	C-sch7.18-federation	-	sch7.18	federation
+CM	C-sch7.18-province	-	sch7.18	province
+CM	C-sch7.18-local	-	sch7.18	local
+CM	C-sch7.19-federation	-	sch7.19	federation
+CM	C-sch7.19-province	-	sch7.19	province
+CM	C-sch7.19-local	-	sch7.19	local
+CM	C-sch7.20-federation	-	sch7.20	federation
+CM	C-sch7.20-province	-	sch7.20	province
+CM	C-sch7.20-local	-	sch7.20	local
+CM	C-sch7.21-federation	-	sch7.21	federation
+CM	C-sch7.21-province	-	sch7.21	province
+CM	C-sch7.21-local	-	sch7.21	local
+CM	C-sch7.22-federation	-	sch7.22	federation
+CM	C-sch7.22-province	-	sch7.22	province
+CM	C-sch7.22-local	-	sch7.22	local
+CM	C-sch7.23-federation	-	sch7.23	federation
+CM	C-sch7.23-province	-	sch7.23	province
+CM	C-sch7.23-local	-	sch7.23	local
+CM	C-sch7.24-federation	-	sch7.24	federation
+CM	C-sch7.24-province	-	sch7.24	province
+CM	C-sch7.24-local	-	sch7.24	local
+CM	C-sch7.25-federation	-	sch7.25	federation
+CM	C-sch7.25-province	-	sch7.25	province
+CM	C-sch7.25-local	-	sch7.25	local
+CM	C-sch8.1-federation	-	sch8.1	federation
+CM	C-sch8.1-province	-	sch8.1	province
+CM	C-sch8.1-local	-	sch8.1	local
+CM	C-sch8.2-federation	-	sch8.2	federation
+CM	C-sch8.2-province	-	sch8.2	province
+CM	C-sch8.2-local	-	sch8.2	local
+CM	C-sch8.3-federation	-	sch8.3	federation
+CM	C-sch8.3-province	-	sch8.3	province
+CM	C-sch8.3-local	-	sch8.3	local
+CM	C-sch8.4-federation	-	sch8.4	federation
+CM	C-sch8.4-province	-	sch8.4	province
+CM	C-sch8.4-local	-	sch8.4	local
+CM	C-sch8.5-federation	-	sch8.5	federation
+CM	C-sch8.5-province	-	sch8.5	province
+CM	C-sch8.5-local	-	sch8.5	local
+CM	C-sch8.6-federation	-	sch8.6	federation
+CM	C-sch8.6-province	-	sch8.6	province
+CM	C-sch8.6-local	-	sch8.6	local
+CM	C-sch8.7-federation	-	sch8.7	federation
+CM	C-sch8.7-province	-	sch8.7	province
+CM	C-sch8.7-local	-	sch8.7	local
+CM	C-sch8.8-federation	-	sch8.8	federation
+CM	C-sch8.8-province	-	sch8.8	province
+CM	C-sch8.8-local	-	sch8.8	local
+CM	C-sch8.9-federation	-	sch8.9	federation
+CM	C-sch8.9-province	-	sch8.9	province
+CM	C-sch8.9-local	-	sch8.9	local
+CM	C-sch8.10-federation	-	sch8.10	federation
+CM	C-sch8.10-province	-	sch8.10	province
+CM	C-sch8.10-local	-	sch8.10	local
+CM	C-sch8.11-federation	-	sch8.11	federation
+CM	C-sch8.11-province	-	sch8.11	province
+CM	C-sch8.11-local	-	sch8.11	local
+CM	C-sch8.12-federation	-	sch8.12	federation
+CM	C-sch8.12-province	-	sch8.12	province
+CM	C-sch8.12-local	-	sch8.12	local
+CM	C-sch8.13-federation	-	sch8.13	federation
+CM	C-sch8.13-province	-	sch8.13	province
+CM	C-sch8.13-local	-	sch8.13	local
+CM	C-sch8.14-federation	-	sch8.14	federation
+CM	C-sch8.14-province	-	sch8.14	province
+CM	C-sch8.14-local	-	sch8.14	local
+CM	C-sch8.15-federation	-	sch8.15	federation
+CM	C-sch8.15-province	-	sch8.15	province
+CM	C-sch8.15-local	-	sch8.15	local
+CM	C-sch8.16-federation	-	sch8.16	federation
+CM	C-sch8.16-province	-	sch8.16	province
+CM	C-sch8.16-local	-	sch8.16	local
+CM	C-sch8.17-federation	-	sch8.17	federation
+CM	C-sch8.17-province	-	sch8.17	province
+CM	C-sch8.17-local	-	sch8.17	local
+CM	C-sch8.18-federation	-	sch8.18	federation
+CM	C-sch8.18-province	-	sch8.18	province
+CM	C-sch8.18-local	-	sch8.18	local
+CM	C-sch8.19-federation	-	sch8.19	federation
+CM	C-sch8.19-province	-	sch8.19	province
+CM	C-sch8.19-local	-	sch8.19	local
+CM	C-sch8.20-federation	-	sch8.20	federation
+CM	C-sch8.20-province	-	sch8.20	province
+CM	C-sch8.20-local	-	sch8.20	local
+CM	C-sch8.21-federation	-	sch8.21	federation
+CM	C-sch8.21-province	-	sch8.21	province
+CM	C-sch8.21-local	-	sch8.21	local
+CM	C-sch8.22-federation	-	sch8.22	federation
+CM	C-sch8.22-province	-	sch8.22	province
+CM	C-sch8.22-local	-	sch8.22	local
+CM	C-sch9.1-federation	-	sch9.1	federation
+CM	C-sch9.1-province	-	sch9.1	province
+CM	C-sch9.1-local	-	sch9.1	local
+CM	C-sch9.2-federation	-	sch9.2	federation
+CM	C-sch9.2-province	-	sch9.2	province
+CM	C-sch9.2-local	-	sch9.2	local
+CM	C-sch9.3-federation	-	sch9.3	federation
+CM	C-sch9.3-province	-	sch9.3	province
+CM	C-sch9.3-local	-	sch9.3	local
+CM	C-sch9.4-federation	-	sch9.4	federation
+CM	C-sch9.4-province	-	sch9.4	province
+CM	C-sch9.4-local	-	sch9.4	local
+CM	C-sch9.5-federation	-	sch9.5	federation
+CM	C-sch9.5-province	-	sch9.5	province
+CM	C-sch9.5-local	-	sch9.5	local
+CM	C-sch9.6-federation	-	sch9.6	federation
+CM	C-sch9.6-province	-	sch9.6	province
+CM	C-sch9.6-local	-	sch9.6	local
+CM	C-sch9.7-federation	-	sch9.7	federation
+CM	C-sch9.7-province	-	sch9.7	province
+CM	C-sch9.7-local	-	sch9.7	local
+CM	C-sch9.8-federation	-	sch9.8	federation
+CM	C-sch9.8-province	-	sch9.8	province
+CM	C-sch9.8-local	-	sch9.8	local
+CM	C-sch9.9-federation	-	sch9.9	federation
+CM	C-sch9.9-province	-	sch9.9	province
+CM	C-sch9.9-local	-	sch9.9	local
+CM	C-sch9.10-federation	-	sch9.10	federation
+CM	C-sch9.10-province	-	sch9.10	province
+CM	C-sch9.10-local	-	sch9.10	local
+CM	C-sch9.11-federation	-	sch9.11	federation
+CM	C-sch9.11-province	-	sch9.11	province
+CM	C-sch9.11-local	-	sch9.11	local
+CM	C-sch9.12-federation	-	sch9.12	federation
+CM	C-sch9.12-province	-	sch9.12	province
+CM	C-sch9.12-local	-	sch9.12	local
+CM	C-sch9.13-federation	-	sch9.13	federation
+CM	C-sch9.13-province	-	sch9.13	province
+CM	C-sch9.13-local	-	sch9.13	local
+CM	C-sch9.14-federation	-	sch9.14	federation
+CM	C-sch9.14-province	-	sch9.14	province
+CM	C-sch9.14-local	-	sch9.14	local
+CM	C-sch9.15-federation	-	sch9.15	federation
+CM	C-sch9.15-province	-	sch9.15	province
+CM	C-sch9.15-local	-	sch9.15	local
+CF	C-s11.2.a.1	-	s11.2.a.1
+CF	C-s11.2.a.2.a	-	s11.2.a.2.a
+CF	C-s11.2.a.2.b	-	s11.2.a.2.b
+CF	C-s11.2.a.2.c	-	s11.2.a.2.c
+CF	C-s11.2.a.2.d	-	s11.2.a.2.d
+CF	C-s11.2.a.2.e	-	s11.2.a.2.e
+CF	C-s11.2.a.2.f	-	s11.2.a.2.f
+CF	C-s11.2.a.2.g	-	s11.2.a.2.g
+CF	C-s11.2.a.2.h	-	s11.2.a.2.h
+CF	C-s11.2.a.2.i	-	s11.2.a.2.i
+CF	C-s11.2.a.2.j	-	s11.2.a.2.j
+CF	C-s11.2.a.2.k	-	s11.2.a.2.k
+CF	C-s11.2.a.2.l	-	s11.2.a.2.l
+CF	C-s11.2.b.1	-	s11.2.b.1
+CF	C-s11.2.b.2	-	s11.2.b.2
+CF	C-s11.2.b.3	-	s11.2.b.3
+CF	C-s11.2.b.4	-	s11.2.b.4
+CF	C-s11.2.b.5	-	s11.2.b.5
+CF	C-s11.2.b.6	-	s11.2.b.6
+CF	C-s11.2.b.7	-	s11.2.b.7
+CF	C-s11.2.c.1	-	s11.2.c.1
+CF	C-s11.2.c.2	-	s11.2.c.2
+CF	C-s11.2.d.1	-	s11.2.d.1
+CF	C-s11.2.d.2	-	s11.2.d.2
+CF	C-s11.2.d.3	-	s11.2.d.3
+CF	C-s11.2.d.4	-	s11.2.d.4
+CF	C-s11.2.d.5	-	s11.2.d.5
+CF	C-s11.2.d.6	-	s11.2.d.6
+CF	C-s11.2.d.7	-	s11.2.d.7
+CF	C-s11.2.d.8	-	s11.2.d.8
+CF	C-s11.2.d.9	-	s11.2.d.9
+CF	C-s11.2.d.10	-	s11.2.d.10
+CF	C-s11.2.d.11	-	s11.2.d.11
+CF	C-s11.2.d.12	-	s11.2.d.12
+CF	C-s11.2.d.13	-	s11.2.d.13
+CF	C-s11.2.e.1	-	s11.2.e.1
+CF	C-s11.2.e.2	-	s11.2.e.2
+CF	C-s11.2.e.3	-	s11.2.e.3
+CF	C-s11.2.e.4	-	s11.2.e.4
+CF	C-s11.2.e.5	-	s11.2.e.5
+CF	C-s11.2.e.6	-	s11.2.e.6
+CF	C-s11.2.e.7	-	s11.2.e.7
+CF	C-s11.2.f.1	-	s11.2.f.1
+CF	C-s11.2.f.2	-	s11.2.f.2
+CF	C-s11.2.f.3	-	s11.2.f.3
+CF	C-s11.2.f.4	-	s11.2.f.4
+CF	C-s11.2.f.5	-	s11.2.f.5
+CF	C-s11.2.g.1	-	s11.2.g.1
+CF	C-s11.2.g.2	-	s11.2.g.2
+CF	C-s11.2.g.3	-	s11.2.g.3
+CF	C-s11.2.g.4	-	s11.2.g.4
+CF	C-s11.2.g.5	C3-breadth=narrow	s11.2.g.5
+CF	C-s11.2.g.5	C3-breadth=broad	s11.2.g.5
+CF	C-s11.2.g.6	-	s11.2.g.6
+CF	C-s11.2.g.7	-	s11.2.g.7
+CF	C-s11.2.g.8	-	s11.2.g.8
+CF	C-s11.2.g.9	C3-breadth=narrow	s11.2.g.9
+CF	C-s11.2.g.9	C3-breadth=broad	s11.2.g.9
+CF	C-s11.2.g.10	-	s11.2.g.10
+CF	C-s11.2.g.11	-	s11.2.g.11
+CF	C-s11.2.g.12	-	s11.2.g.12
+CF	C-s11.2.g.13	-	s11.2.g.13
+CF	C-s11.2.h.1	-	s11.2.h.1
+CF	C-s11.2.h.2	-	s11.2.h.2
+CF	C-s11.2.h.3	-	s11.2.h.3
+CF	C-s11.2.h.4	-	s11.2.h.4
+CF	C-s11.2.h.5	-	s11.2.h.5
+CF	C-s11.2.h.6	-	s11.2.h.6
+CF	C-s11.2.h.7	-	s11.2.h.7
+CF	C-s11.2.h.8	-	s11.2.h.8
+CF	C-s11.2.h.9	-	s11.2.h.9
+CF	C-s11.2.h.10	-	s11.2.h.10
+CF	C-s11.2.h.11	-	s11.2.h.11
+CF	C-s11.2.h.12	-	s11.2.h.12
+CF	C-s11.2.h.13	-	s11.2.h.13
+CF	C-s11.2.h.14	-	s11.2.h.14
+CF	C-s11.2.h.15	-	s11.2.h.15
+CF	C-s11.2.h.16	-	s11.2.h.16
+CF	C-s11.2.h.17	-	s11.2.h.17
+CF	C-s11.2.h.18	-	s11.2.h.18
+CF	C-s11.2.h.19	-	s11.2.h.19
+CF	C-s11.2.h.20	-	s11.2.h.20
+CF	C-s11.2.h.21	-	s11.2.h.21
+CF	C-s11.2.h.22	-	s11.2.h.22
+CF	C-s11.2.h.23	-	s11.2.h.23
+CF	C-s11.2.i.1	-	s11.2.i.1
+CF	C-s11.2.i.2	-	s11.2.i.2
+CF	C-s11.2.i.3	-	s11.2.i.3
+CF	C-s11.2.i.4	-	s11.2.i.4
+CF	C-s11.2.i.5	-	s11.2.i.5
+CF	C-s11.2.i.6	-	s11.2.i.6
+CF	C-s11.2.i.7	-	s11.2.i.7
+CF	C-s11.2.i.8	-	s11.2.i.8
+CF	C-s11.2.i.9	-	s11.2.i.9
+CF	C-s11.2.i.10	-	s11.2.i.10
+CF	C-s11.2.i.11	-	s11.2.i.11
+CF	C-s11.2.i.12	-	s11.2.i.12
+CF	C-s11.2.j.1	-	s11.2.j.1
+CF	C-s11.2.j.2	-	s11.2.j.2
+CF	C-s11.2.j.3	C3-breadth=narrow	s11.2.j.3
+CF	C-s11.2.j.3	C3-breadth=broad	s11.2.j.3
+CF	C-s11.2.j.4	-	s11.2.j.4
+CF	C-s11.2.j.5	C3-breadth=narrow	s11.2.j.5
+CF	C-s11.2.j.5	C3-breadth=broad	s11.2.j.5
+CF	C-s11.2.j.6	C3-breadth=narrow	s11.2.j.6
+CF	C-s11.2.j.6	C3-breadth=broad	s11.2.j.6
+CF	C-s11.2.j.7	-	s11.2.j.7
+CF	C-s11.2.j.8	-	s11.2.j.8
+CF	C-s11.2.j.9	-	s11.2.j.9
+CF	C-s11.2.j.10	-	s11.2.j.10
+CF	C-s11.2.j.11	-	s11.2.j.11
+CF	C-s11.2.j.12	-	s11.2.j.12
+CF	C-s11.2.j.13	-	s11.2.j.13
+CF	C-s11.2.j.14	-	s11.2.j.14
+CF	C-s11.2.j.15	-	s11.2.j.15
+CF	C-s11.2.j.16	-	s11.2.j.16
+CF	C-s11.2.j.17	-	s11.2.j.17
+CF	C-s11.2.j.18	-	s11.2.j.18
+CF	C-s11.2.j.19	-	s11.2.j.19
+CF	C-s11.2.k.1	-	s11.2.k.1
+CF	C-s11.2.k.2	-	s11.2.k.2
+CF	C-s11.2.k.3	-	s11.2.k.3
+CF	C-s11.2.k.4	-	s11.2.k.4
+CF	C-s11.2.k.5	-	s11.2.k.5
+CF	C-s11.2.l.1	-	s11.2.l.1
+CF	C-s11.2.l.2	-	s11.2.l.2
+CF	C-s11.2.l.3	-	s11.2.l.3
+CF	C-s11.2.l.4	-	s11.2.l.4
+CF	C-s11.2.l.5	-	s11.2.l.5
+CF	C-s11.2.l.6	-	s11.2.l.6
+CF	C-s11.2.l.7	-	s11.2.l.7
+CF	C-s11.2.l.8	-	s11.2.l.8
+CF	C-s11.2.l.9	-	s11.2.l.9
+CF	C-s11.2.m.1	-	s11.2.m.1
+CF	C-s11.2.m.2	-	s11.2.m.2
+CF	C-s11.2.m.3	-	s11.2.m.3
+CF	C-s11.2.m.4	-	s11.2.m.4
+CF	C-s11.2.m.5	-	s11.2.m.5
+CF	C-s11.2.m.6	-	s11.2.m.6
+CF	C-s11.2.m.7	-	s11.2.m.7
+CF	C-s11.2.n.1	-	s11.2.n.1
+CF	C-s11.2.n.2	-	s11.2.n.2
+CF	C-s11.2.n.3	-	s11.2.n.3
+CF	C-s11.2.n.4	-	s11.2.n.4
+CF	C-s11.2.n.5	-	s11.2.n.5
+CF	C-s11.2.n.6	-	s11.2.n.6
+CF	C-s11.2.o.1	-	s11.2.o.1
+CF	C-s11.2.o.2	-	s11.2.o.2
+CF	C-s11.2.o.3	-	s11.2.o.3
+CF	C-s11.2.o.4	-	s11.2.o.4
+CF	C-s11.2.o.5	-	s11.2.o.5
+CF	C-s11.2.o.6	-	s11.2.o.6
+CF	C-s11.2.o.7	-	s11.2.o.7
+CF	C-s11.2.o.8	-	s11.2.o.8
+CF	C-s11.2.o.9	-	s11.2.o.9
+CF	C-s11.2.o.10	-	s11.2.o.10
+CF	C-s11.2.o.11	-	s11.2.o.11
+CF	C-s11.2.o.12	-	s11.2.o.12
+CF	C-s11.2.o.13	-	s11.2.o.13
+CF	C-s11.2.p.1	-	s11.2.p.1
+CF	C-s11.2.p.2	-	s11.2.p.2
+CF	C-s11.2.p.3	-	s11.2.p.3
+CF	C-s11.2.p.4	-	s11.2.p.4
+CF	C-s11.2.p.5	-	s11.2.p.5
+CF	C-s11.2.p.6	-	s11.2.p.6
+CF	C-s11.2.q.1	-	s11.2.q.1
+CF	C-s11.2.q.2	-	s11.2.q.2
+CF	C-s11.2.q.3	-	s11.2.q.3
+CF	C-s11.2.q.4	-	s11.2.q.4
+CF	C-s11.2.q.5	C3-breadth=narrow	s11.2.q.5
+CF	C-s11.2.q.5	C3-breadth=broad	s11.2.q.5
+CF	C-s11.2.q.6	-	s11.2.q.6
+CF	C-s11.2.q.7	-	s11.2.q.7
+CF	C-s11.2.q.8	-	s11.2.q.8
+CF	C-s11.2.q.9	-	s11.2.q.9
+CF	C-s11.2.r.1	-	s11.2.r.1
+CF	C-s11.2.r.2	-	s11.2.r.2
+CF	C-s11.2.r.3	-	s11.2.r.3
+CF	C-s11.2.r.4	-	s11.2.r.4
+CF	C-s11.2.r.5	-	s11.2.r.5
+CF	C-s11.2.r.6	-	s11.2.r.6
+CF	C-s11.2.r.7	-	s11.2.r.7
+CF	C-s11.2.r.8	-	s11.2.r.8
+CF	C-s11.2.r.9	-	s11.2.r.9
+CF	C-s11.2.r.10	-	s11.2.r.10
+CF	C-s11.2.s.1	-	s11.2.s.1
+CF	C-s11.2.s.2	-	s11.2.s.2
+CF	C-s11.2.s.3	-	s11.2.s.3
+CF	C-s11.2.s.4	-	s11.2.s.4
+CF	C-s11.2.s.5	-	s11.2.s.5
+CF	C-s11.2.s.6	-	s11.2.s.6
+CF	C-s11.2.s.7	-	s11.2.s.7
+CF	C-s11.2.t.1	-	s11.2.t.1
+CF	C-s11.2.t.2	-	s11.2.t.2
+CF	C-s11.2.t.3	-	s11.2.t.3
+CF	C-s11.2.t.4	-	s11.2.t.4
+CF	C-s11.2.t.5	-	s11.2.t.5
+CF	C-s11.2.t.6	-	s11.2.t.6
+CF	C-s11.2.t.7	-	s11.2.t.7
+CF	C-s11.2.t.8	-	s11.2.t.8
+CF	C-s11.2.t.9	-	s11.2.t.9
+CF	C-s11.2.t.10	-	s11.2.t.10
+CF	C-s11.2.t.11	-	s11.2.t.11
+CF	C-s11.2.t.11a	-	s11.2.t.11a
+CF	C-s11.2.t.12	-	s11.2.t.12
+CF	C-s11.2.u.1	-	s11.2.u.1
+CF	C-s11.2.u.2	-	s11.2.u.2
+CF	C-s11.2.u.3	-	s11.2.u.3
+CF	C-s11.2.u.4	-	s11.2.u.4
+CF	C-s11.2.u.5	-	s11.2.u.5
+CF	C-s11.2.u.6	-	s11.2.u.6
+CF	C-s11.2.u.7	-	s11.2.u.7
+CF	C-s11.2.u.8	C3-breadth=narrow	s11.2.u.8
+CF	C-s11.2.u.8	C3-breadth=broad	s11.2.u.8
+CF	C-s11.2.v.1	-	s11.2.v.1
+CF	C-s11.2.v.2	-	s11.2.v.2
+CF	C-s11.2.v.3	-	s11.2.v.3
+CF	C-s11.2.v.4	-	s11.2.v.4
+CF	C-s11.2.v.5	-	s11.2.v.5
+CF	C-s11.4.a.1	-	s11.4.a.1
+CF	C-s11.4.a.2	-	s11.4.a.2
+CF	C-s11.4.a.3	-	s11.4.a.3
+CF	C-s11.4.a.4	-	s11.4.a.4
+CF	C-s11.4.a.5	-	s11.4.a.5
+CF	C-s11.4.a.6	-	s11.4.a.6
+CF	C-s11.4.b.1	-	s11.4.b.1
+CF	C-s11.4.b.2	-	s11.4.b.2
+CF	C-s11.4.b.3	-	s11.4.b.3
+CF	C-s11.4.b.4	-	s11.4.b.4
+CF	C-s11.4.b.5	-	s11.4.b.5
+CF	C-s11.4.b.6	-	s11.4.b.6
+CF	C-s11.4.b.7	-	s11.4.b.7
+CF	C-s11.4.b.8	-	s11.4.b.8
+CF	C-s11.4.b.9	-	s11.4.b.9
+CF	C-s11.4.b.10	-	s11.4.b.10
+CF	C-s11.4.b.11	-	s11.4.b.11
+CF	C-s11.4.b.12	-	s11.4.b.12
+CF	C-s11.4.b.13	-	s11.4.b.13
+CF	C-s11.4.b.14	-	s11.4.b.14
+CF	C-s11.4.b.15	-	s11.4.b.15
+CF	C-s11.4.b.16	-	s11.4.b.16
+CF	C-s11.4.b.17	-	s11.4.b.17
+CF	C-s11.4.c.1	-	s11.4.c.1
+CF	C-s11.4.c.2	-	s11.4.c.2
+CF	C-s11.4.c.3	-	s11.4.c.3
+CF	C-s11.4.d.1	-	s11.4.d.1
+CF	C-s11.4.d.2	-	s11.4.d.2
+CF	C-s11.4.d.3	-	s11.4.d.3
+CF	C-s11.4.d.4	-	s11.4.d.4
+CF	C-s11.4.d.5	-	s11.4.d.5
+CF	C-s11.4.e.1	-	s11.4.e.1
+CF	C-s11.4.e.2	-	s11.4.e.2
+CF	C-s11.4.e.3	-	s11.4.e.3
+CF	C-s11.4.e.4	-	s11.4.e.4
+CF	C-s11.4.e.5	-	s11.4.e.5
+CF	C-s11.4.e.6	-	s11.4.e.6
+CF	C-s11.4.e.7	-	s11.4.e.7
+CF	C-s11.4.e.8	-	s11.4.e.8
+CF	C-s11.4.e.9	-	s11.4.e.9
+CF	C-s11.4.e.10	-	s11.4.e.10
+CF	C-s11.4.e.11	-	s11.4.e.11
+CF	C-s11.4.e.12	-	s11.4.e.12
+CF	C-s11.4.e.13	-	s11.4.e.13
+CF	C-s11.4.e.14	-	s11.4.e.14
+CF	C-s11.4.e.15	-	s11.4.e.15
+CF	C-s11.4.e.16	-	s11.4.e.16
+CF	C-s11.4.e.17	-	s11.4.e.17
+CF	C-s11.4.e.18	-	s11.4.e.18
+CF	C-s11.4.e.19	-	s11.4.e.19
+CF	C-s11.4.e.20	-	s11.4.e.20
+CF	C-s11.4.e.21	-	s11.4.e.21
+CF	C-s11.4.e.22	-	s11.4.e.22
+CF	C-s11.4.e.23	-	s11.4.e.23
+CF	C-s11.4.e.24	-	s11.4.e.24
+CF	C-s11.4.e.25	-	s11.4.e.25
+CF	C-s11.4.e.26	-	s11.4.e.26
+CF	C-s11.4.f.1	-	s11.4.f.1
+CF	C-s11.4.f.2	-	s11.4.f.2
+CF	C-s11.4.f.3	-	s11.4.f.3
+CF	C-s11.4.f.4	-	s11.4.f.4
+CF	C-s11.4.f.5	-	s11.4.f.5
+CF	C-s11.4.f.6	-	s11.4.f.6
+CF	C-s11.4.g.1	-	s11.4.g.1
+CF	C-s11.4.g.2	-	s11.4.g.2
+CF	C-s11.4.g.3	-	s11.4.g.3
+CF	C-s11.4.h	-	s11.4.h
+CF	C-s11.4.i.1	-	s11.4.i.1
+CF	C-s11.4.i.2	-	s11.4.i.2
+CF	C-s11.4.j.1	-	s11.4.j.1
+CF	C-s11.4.j.2	-	s11.4.j.2
+CF	C-s11.4.k.1	-	s11.4.k.1
+CF	C-s11.4.k.2	-	s11.4.k.2
+CF	C-s11.4.k.3	-	s11.4.k.3
+CF	C-s11.4.l.1	-	s11.4.l.1
+CF	C-s11.4.l.2	-	s11.4.l.2
+CF	C-s11.5.a.1	-	s11.5.a.1
+CF	C-s11.5.a.2	-	s11.5.a.2
+CF	C-s11.5.a.3	C3-breadth=narrow	s11.5.a.3
+CF	C-s11.5.a.3	C3-breadth=broad	s11.5.a.3
+CF	C-s11.5.b.1	-	s11.5.b.1
+CF	C-s11.5.b.2	-	s11.5.b.2
+CF	C-s11.5.c.1	-	s11.5.c.1
+CF	C-s11.5.c.2	-	s11.5.c.2
+CF	C-s11.5.d.1	-	s11.5.d.1
+CF	C-s11.5.d.2	-	s11.5.d.2
+CL	C-law-01	-	federation	sch5.22	0	none
+CL	C-law-02	-	province	sch6.15	0	none
+CL	C-law-03	-	local	sch8.14	0	none
+CL	C-law-04	C-excl=A	province	sch5.22	0	none
+CL	C-law-05	C-excl=A	local	sch6.15	0	province|-|1
+CL	C-law-06	C-excl=A	province	-	0	none
+CL	C-law-07	-	province	sch7.16	0	federation|-|1
+CL	C-law-08	-	local	sch9.15	0	province|-|1
+CL	C-law-09	-	local	sch9.15	0	province|-|0
+CL	C-law-10	C-excl-excl=gap	province	sch6.9	0	federation|sch5.16|1
+CL	C-law-11	C2-dup=local-scale-exclusive	local	sch8.19,sch9.5	0	province|-|1
+CL	C-law-11	C2-dup=by-constitutional-matter	local	sch8.19,sch9.5	0	province|-|1
+CL	C-law-11	C2-dup=concurrent-prevails	local	sch8.19,sch9.5	0	province|-|1
+CL	C-law-12	C2-s11.7=read-down	local	-	1	none
+CL	C-law-12	C2-s11.7=delegated-legislation	local	-	1	none
+CL	C-law-12	C2-s11.7=invalid-pro-tanto	local	-	1	none
+F1	F1-s5.2-0	-	s5.2	0	-	-	-	-
+F1	F1-s5.2-1	-	s5.2	1	-	-	-	-
+F1	F1-s5.2-19	F1-round=largest-remainder	s5.2	19	-	-	-	-
+F1	F1-s5.2-19	F1-round=holder-keeps	s5.2	19	-	-	-	-
+F1	F1-s5.2-20	-	s5.2	20	-	-	-	-
+F1	F1-s5.2-21	-	s5.2	21	-	-	-	-
+F1	F1-s5.2-1000003	-	s5.2	1000003	-	-	-	-
+F1	F1-s5.2-100000000000000	-	s5.2	100000000000000	-	-	-	-
+F1	F1-s5.2-100000000000001	-	s5.2	100000000000001	-	-	-	-
+F1	F1-s6.2-0	-	s6.2	0	-	-	-	-
+F1	F1-s6.2-1	-	s6.2	1	-	-	-	-
+F1	F1-s6.2-19	F1-round=largest-remainder	s6.2	19	-	-	-	-
+F1	F1-s6.2-19	F1-round=holder-keeps	s6.2	19	-	-	-	-
+F1	F1-s6.2-20	-	s6.2	20	-	-	-	-
+F1	F1-s6.2-21	-	s6.2	21	-	-	-	-
+F1	F1-s6.2-1000003	F1-round=largest-remainder	s6.2	1000003	-	-	-	-
+F1	F1-s6.2-1000003	F1-round=holder-keeps	s6.2	1000003	-	-	-	-
+F1	F1-s6.2-100000000000000	-	s6.2	100000000000000	-	-	-	-
+F1	F1-s6.2-100000000000001	-	s6.2	100000000000001	-	-	-	-
+F1	F1-s6a.2-0	-	s6a.2	0	-	-	-	-
+F1	F1-s6a.2-1	-	s6a.2	1	-	-	-	-
+F1	F1-s6a.2-19	F1-round=largest-remainder	s6a.2	19	-	-	-	-
+F1	F1-s6a.2-19	F1-round=holder-keeps	s6a.2	19	-	-	-	-
+F1	F1-s6a.2-20	-	s6a.2	20	-	-	-	-
+F1	F1-s6a.2-21	-	s6a.2	21	-	-	-	-
+F1	F1-s6a.2-1000003	-	s6a.2	1000003	-	-	-	-
+F1	F1-s6a.2-100000000000000	-	s6a.2	100000000000000	-	-	-	-
+F1	F1-s6a.2-100000000000001	-	s6a.2	100000000000001	-	-	-	-
+F1	F1-s7.2-0	-	s7.2	0	-	-	-	-
+F1	F1-s7.2-1	-	s7.2	1	-	-	-	-
+F1	F1-s7.2-19	F1-round=largest-remainder	s7.2	19	-	-	-	-
+F1	F1-s7.2-19	F1-round=holder-keeps	s7.2	19	-	-	-	-
+F1	F1-s7.2-20	-	s7.2	20	-	-	-	-
+F1	F1-s7.2-21	-	s7.2	21	-	-	-	-
+F1	F1-s7.2-1000003	F1-round=largest-remainder	s7.2	1000003	-	-	-	-
+F1	F1-s7.2-1000003	F1-round=holder-keeps	s7.2	1000003	-	-	-	-
+F1	F1-s7.2-100000000000000	-	s7.2	100000000000000	-	-	-	-
+F1	F1-s7.2-100000000000001	-	s7.2	100000000000001	-	-	-	-
+F1	F1-royalty-one-local	-	s7.2	10000000000	P1:1	M1:1	-	-
+F1	F1-royalty-two-locals-3-1	-	s7.2	10000000000	P1:1	M1:3,M2:1	-	-
+F1	F1-royalty-three-locals-equal	F1-round=largest-remainder	s7.2	10000000000	P1:1	M1:1,M2:1,M3:1	-	-
+F1	F1-royalty-three-locals-equal	F1-round=holder-keeps	s7.2	10000000000	P1:1	M1:1,M2:1,M3:1	-	-
+F1	F1-royalty-three-locals-5-3-2	-	s7.2	10000000000	P1:1	M1:5,M2:3,M3:2	-	-
+F1	F1-royalty-two-provinces-2-1	F1-round=largest-remainder	s7.2	10000000000	P1:2,P2:1	M1:1,M2:1	-	-
+F1	F1-royalty-two-provinces-2-1	F1-round=holder-keeps	s7.2	10000000000	P1:2,P2:1	M1:1,M2:1	-	-
+F1	F1-royalty-with-dcc-3-1-1	F1-dcc=not-recipient	s7.2	10000000000	P1:1	M1:3,M2:1	1	-
+F1	F1-royalty-with-dcc-3-1-1	F1-dcc=co-recipient	s7.2	10000000000	P1:1	M1:3,M2:1	1	-
+F1	F1-royalty-small-pool-three-locals	F1-round=largest-remainder	s7.2	21	P1:1	M1:1,M2:1,M3:1	-	-
+F1	F1-royalty-small-pool-three-locals	F1-round=holder-keeps	s7.2	21	P1:1	M1:1,M2:1,M3:1	-	-
+F1	F1-royalty-no-affected-local	-	s7.2	10000000000	P1:1	-	-	-
+F1	F1-vehicle-tax-tanga	-	s5.1.a.proviso1	100000	-	-	-	municipality
+F2	F2-2082-83-individual-employment-0	-	individual	0	0	0	none	0
+F2	F2-2082-83-individual-employment-1	-	individual	1	1	0	none	0
+F2	F2-2082-83-individual-employment-49999999	-	individual	49999999	49999999	0	none	0
+F2	F2-2082-83-individual-employment-50000000	-	individual	50000000	50000000	0	none	0
+F2	F2-2082-83-individual-employment-50000001	-	individual	50000001	50000001	0	none	0
+F2	F2-2082-83-individual-employment-69999999	-	individual	69999999	69999999	0	none	0
+F2	F2-2082-83-individual-employment-70000000	-	individual	70000000	70000000	0	none	0
+F2	F2-2082-83-individual-employment-70000001	-	individual	70000001	70000001	0	none	0
+F2	F2-2082-83-individual-employment-99999999	-	individual	99999999	99999999	0	none	0
+F2	F2-2082-83-individual-employment-100000000	-	individual	100000000	100000000	0	none	0
+F2	F2-2082-83-individual-employment-100000001	-	individual	100000001	100000001	0	none	0
+F2	F2-2082-83-individual-employment-199999999	-	individual	199999999	199999999	0	none	0
+F2	F2-2082-83-individual-employment-200000000	-	individual	200000000	200000000	0	none	0
+F2	F2-2082-83-individual-employment-200000001	F2-surcharge=pct-of-rate	individual	200000001	200000001	0	none	0
+F2	F2-2082-83-individual-employment-499999999	F2-surcharge=pct-of-rate	individual	499999999	499999999	0	none	0
+F2	F2-2082-83-individual-employment-500000000	F2-surcharge=pct-of-rate	individual	500000000	500000000	0	none	0
+F2	F2-2082-83-individual-employment-500000001	F2-surcharge=pct-of-rate	individual	500000001	500000001	0	none	0
+F2	F2-2082-83-individual-employment-100000000000	F2-surcharge=pct-of-rate	individual	100000000000	100000000000	0	none	0
+F2	F2-2082-83-individual-other-0	-	individual	0	0	0	none	0
+F2	F2-2082-83-individual-other-1	F2-first-band-scope=all-income	individual	1	0	1	none	0
+F2	F2-2082-83-individual-other-1	F2-first-band-scope=employment-only	individual	1	0	1	none	0
+F2	F2-2082-83-individual-other-1	F2-first-band-scope=literal-cliff	individual	1	0	1	none	0
+F2	F2-2082-83-individual-other-49999999	F2-first-band-scope=all-income	individual	49999999	0	49999999	none	0
+F2	F2-2082-83-individual-other-49999999	F2-first-band-scope=employment-only	individual	49999999	0	49999999	none	0
+F2	F2-2082-83-individual-other-49999999	F2-first-band-scope=literal-cliff	individual	49999999	0	49999999	none	0
+F2	F2-2082-83-individual-other-50000000	F2-first-band-scope=all-income	individual	50000000	0	50000000	none	0
+F2	F2-2082-83-individual-other-50000000	F2-first-band-scope=employment-only	individual	50000000	0	50000000	none	0
+F2	F2-2082-83-individual-other-50000000	F2-first-band-scope=literal-cliff	individual	50000000	0	50000000	none	0
+F2	F2-2082-83-individual-other-50000001	F2-first-band-scope=all-income	individual	50000001	0	50000001	none	0
+F2	F2-2082-83-individual-other-50000001	F2-first-band-scope=employment-only	individual	50000001	0	50000001	none	0
+F2	F2-2082-83-individual-other-50000001	F2-first-band-scope=literal-cliff	individual	50000001	0	50000001	none	0
+F2	F2-2082-83-individual-other-69999999	F2-first-band-scope=all-income	individual	69999999	0	69999999	none	0
+F2	F2-2082-83-individual-other-69999999	F2-first-band-scope=employment-only	individual	69999999	0	69999999	none	0
+F2	F2-2082-83-individual-other-69999999	F2-first-band-scope=literal-cliff	individual	69999999	0	69999999	none	0
+F2	F2-2082-83-individual-other-70000000	F2-first-band-scope=all-income	individual	70000000	0	70000000	none	0
+F2	F2-2082-83-individual-other-70000000	F2-first-band-scope=employment-only	individual	70000000	0	70000000	none	0
+F2	F2-2082-83-individual-other-70000000	F2-first-band-scope=literal-cliff	individual	70000000	0	70000000	none	0
+F2	F2-2082-83-individual-other-70000001	F2-first-band-scope=all-income	individual	70000001	0	70000001	none	0
+F2	F2-2082-83-individual-other-70000001	F2-first-band-scope=employment-only	individual	70000001	0	70000001	none	0
+F2	F2-2082-83-individual-other-70000001	F2-first-band-scope=literal-cliff	individual	70000001	0	70000001	none	0
+F2	F2-2082-83-individual-other-80000000	F2-first-band-scope=all-income	individual	80000000	0	80000000	none	0
+F2	F2-2082-83-individual-other-80000000	F2-first-band-scope=employment-only	individual	80000000	0	80000000	none	0
+F2	F2-2082-83-individual-other-80000000	F2-first-band-scope=literal-cliff	individual	80000000	0	80000000	none	0
+F2	F2-2082-83-individual-other-90000000	F2-first-band-scope=all-income	individual	90000000	0	90000000	none	0
+F2	F2-2082-83-individual-other-90000000	F2-first-band-scope=employment-only	individual	90000000	0	90000000	none	0
+F2	F2-2082-83-individual-other-90000000	F2-first-band-scope=literal-cliff	individual	90000000	0	90000000	none	0
+F2	F2-2082-83-individual-other-99999999	F2-first-band-scope=all-income	individual	99999999	0	99999999	none	0
+F2	F2-2082-83-individual-other-99999999	F2-first-band-scope=employment-only	individual	99999999	0	99999999	none	0
+F2	F2-2082-83-individual-other-99999999	F2-first-band-scope=literal-cliff	individual	99999999	0	99999999	none	0
+F2	F2-2082-83-individual-other-100000000	F2-first-band-scope=all-income	individual	100000000	0	100000000	none	0
+F2	F2-2082-83-individual-other-100000000	F2-first-band-scope=employment-only	individual	100000000	0	100000000	none	0
+F2	F2-2082-83-individual-other-100000000	F2-first-band-scope=literal-cliff	individual	100000000	0	100000000	none	0
+F2	F2-2082-83-individual-other-100000001	F2-first-band-scope=all-income	individual	100000001	0	100000001	none	0
+F2	F2-2082-83-individual-other-100000001	F2-first-band-scope=employment-only	individual	100000001	0	100000001	none	0
+F2	F2-2082-83-individual-other-100000001	F2-first-band-scope=literal-cliff	individual	100000001	0	100000001	none	0
+F2	F2-2082-83-individual-other-120000000	F2-first-band-scope=all-income	individual	120000000	0	120000000	none	0
+F2	F2-2082-83-individual-other-120000000	F2-first-band-scope=employment-only	individual	120000000	0	120000000	none	0
+F2	F2-2082-83-individual-other-120000000	F2-first-band-scope=literal-cliff	individual	120000000	0	120000000	none	0
+F2	F2-2082-83-individual-other-199999999	F2-first-band-scope=all-income	individual	199999999	0	199999999	none	0
+F2	F2-2082-83-individual-other-199999999	F2-first-band-scope=employment-only	individual	199999999	0	199999999	none	0
+F2	F2-2082-83-individual-other-199999999	F2-first-band-scope=literal-cliff	individual	199999999	0	199999999	none	0
+F2	F2-2082-83-individual-other-200000000	F2-first-band-scope=all-income	individual	200000000	0	200000000	none	0
+F2	F2-2082-83-individual-other-200000000	F2-first-band-scope=employment-only	individual	200000000	0	200000000	none	0
+F2	F2-2082-83-individual-other-200000000	F2-first-band-scope=literal-cliff	individual	200000000	0	200000000	none	0
+F2	F2-2082-83-individual-other-200000001	F2-first-band-scope=all-income;F2-surcharge=pct-of-rate	individual	200000001	0	200000001	none	0
+F2	F2-2082-83-individual-other-200000001	F2-first-band-scope=employment-only;F2-surcharge=pct-of-rate	individual	200000001	0	200000001	none	0
+F2	F2-2082-83-individual-other-200000001	F2-first-band-scope=literal-cliff;F2-surcharge=pct-of-rate	individual	200000001	0	200000001	none	0
+F2	F2-2082-83-individual-other-499999999	F2-first-band-scope=all-income;F2-surcharge=pct-of-rate	individual	499999999	0	499999999	none	0
+F2	F2-2082-83-individual-other-499999999	F2-first-band-scope=employment-only;F2-surcharge=pct-of-rate	individual	499999999	0	499999999	none	0
+F2	F2-2082-83-individual-other-499999999	F2-first-band-scope=literal-cliff;F2-surcharge=pct-of-rate	individual	499999999	0	499999999	none	0
+F2	F2-2082-83-individual-other-500000000	F2-first-band-scope=all-income;F2-surcharge=pct-of-rate	individual	500000000	0	500000000	none	0
+F2	F2-2082-83-individual-other-500000000	F2-first-band-scope=employment-only;F2-surcharge=pct-of-rate	individual	500000000	0	500000000	none	0
+F2	F2-2082-83-individual-other-500000000	F2-first-band-scope=literal-cliff;F2-surcharge=pct-of-rate	individual	500000000	0	500000000	none	0
+F2	F2-2082-83-individual-other-500000001	F2-first-band-scope=all-income;F2-surcharge=pct-of-rate	individual	500000001	0	500000001	none	0
+F2	F2-2082-83-individual-other-500000001	F2-first-band-scope=employment-only;F2-surcharge=pct-of-rate	individual	500000001	0	500000001	none	0
+F2	F2-2082-83-individual-other-500000001	F2-first-band-scope=literal-cliff;F2-surcharge=pct-of-rate	individual	500000001	0	500000001	none	0
+F2	F2-2082-83-individual-other-100000000000	F2-first-band-scope=all-income;F2-surcharge=pct-of-rate	individual	100000000000	0	100000000000	none	0
+F2	F2-2082-83-individual-other-100000000000	F2-first-band-scope=employment-only;F2-surcharge=pct-of-rate	individual	100000000000	0	100000000000	none	0
+F2	F2-2082-83-individual-other-100000000000	F2-first-band-scope=literal-cliff;F2-surcharge=pct-of-rate	individual	100000000000	0	100000000000	none	0
+F2	F2-2082-83-individual-exempt-0	-	individual	0	0	0	all	0
+F2	F2-2082-83-individual-exempt-1	-	individual	1	1	0	all	0
+F2	F2-2082-83-individual-exempt-49999999	-	individual	49999999	49999999	0	all	0
+F2	F2-2082-83-individual-exempt-50000000	-	individual	50000000	50000000	0	all	0
+F2	F2-2082-83-individual-exempt-50000001	-	individual	50000001	50000001	0	all	0
+F2	F2-2082-83-individual-exempt-69999999	-	individual	69999999	69999999	0	all	0
+F2	F2-2082-83-individual-exempt-70000000	-	individual	70000000	70000000	0	all	0
+F2	F2-2082-83-individual-exempt-70000001	-	individual	70000001	70000001	0	all	0
+F2	F2-2082-83-individual-exempt-99999999	-	individual	99999999	99999999	0	all	0
+F2	F2-2082-83-individual-exempt-100000000	-	individual	100000000	100000000	0	all	0
+F2	F2-2082-83-individual-exempt-100000001	-	individual	100000001	100000001	0	all	0
+F2	F2-2082-83-individual-exempt-199999999	-	individual	199999999	199999999	0	all	0
+F2	F2-2082-83-individual-exempt-200000000	-	individual	200000000	200000000	0	all	0
+F2	F2-2082-83-individual-exempt-200000001	F2-surcharge=pct-of-rate	individual	200000001	200000001	0	all	0
+F2	F2-2082-83-individual-exempt-499999999	F2-surcharge=pct-of-rate	individual	499999999	499999999	0	all	0
+F2	F2-2082-83-individual-exempt-500000000	F2-surcharge=pct-of-rate	individual	500000000	500000000	0	all	0
+F2	F2-2082-83-individual-exempt-500000001	F2-surcharge=pct-of-rate	individual	500000001	500000001	0	all	0
+F2	F2-2082-83-individual-exempt-100000000000	F2-surcharge=pct-of-rate	individual	100000000000	100000000000	0	all	0
+F2	F2-2082-83-woman-remuneration-0	-	individual	0	0	0	none	1
+F2	F2-2082-83-woman-remuneration-1	-	individual	1	1	0	none	1
+F2	F2-2082-83-woman-remuneration-49999999	-	individual	49999999	49999999	0	none	1
+F2	F2-2082-83-woman-remuneration-50000000	-	individual	50000000	50000000	0	none	1
+F2	F2-2082-83-woman-remuneration-50000001	-	individual	50000001	50000001	0	none	1
+F2	F2-2082-83-woman-remuneration-69999999	-	individual	69999999	69999999	0	none	1
+F2	F2-2082-83-woman-remuneration-70000000	-	individual	70000000	70000000	0	none	1
+F2	F2-2082-83-woman-remuneration-70000001	-	individual	70000001	70000001	0	none	1
+F2	F2-2082-83-woman-remuneration-99999999	-	individual	99999999	99999999	0	none	1
+F2	F2-2082-83-woman-remuneration-100000000	-	individual	100000000	100000000	0	none	1
+F2	F2-2082-83-woman-remuneration-100000001	-	individual	100000001	100000001	0	none	1
+F2	F2-2082-83-woman-remuneration-199999999	-	individual	199999999	199999999	0	none	1
+F2	F2-2082-83-woman-remuneration-200000000	-	individual	200000000	200000000	0	none	1
+F2	F2-2082-83-woman-remuneration-200000001	F2-surcharge=pct-of-rate	individual	200000001	200000001	0	none	1
+F2	F2-2082-83-woman-remuneration-499999999	F2-surcharge=pct-of-rate	individual	499999999	499999999	0	none	1
+F2	F2-2082-83-woman-remuneration-500000000	F2-surcharge=pct-of-rate	individual	500000000	500000000	0	none	1
+F2	F2-2082-83-woman-remuneration-500000001	F2-surcharge=pct-of-rate	individual	500000001	500000001	0	none	1
+F2	F2-2082-83-woman-remuneration-100000000000	F2-surcharge=pct-of-rate	individual	100000000000	100000000000	0	none	1
+F2	F2-2082-83-woman-mixed-0	-	individual	0	0	0	none	0
+F2	F2-2082-83-woman-mixed-1	F2-first-band-scope=all-income	individual	1	0	1	none	0
+F2	F2-2082-83-woman-mixed-1	F2-first-band-scope=employment-only	individual	1	0	1	none	0
+F2	F2-2082-83-woman-mixed-1	F2-first-band-scope=literal-cliff	individual	1	0	1	none	0
+F2	F2-2082-83-woman-mixed-49999999	F2-first-band-scope=all-income	individual	49999999	39999999	10000000	none	0
+F2	F2-2082-83-woman-mixed-49999999	F2-first-band-scope=employment-only	individual	49999999	39999999	10000000	none	0
+F2	F2-2082-83-woman-mixed-49999999	F2-first-band-scope=literal-cliff	individual	49999999	39999999	10000000	none	0
+F2	F2-2082-83-woman-mixed-50000000	F2-first-band-scope=all-income	individual	50000000	40000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-50000000	F2-first-band-scope=employment-only	individual	50000000	40000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-50000000	F2-first-band-scope=literal-cliff	individual	50000000	40000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-50000001	F2-first-band-scope=all-income	individual	50000001	40000001	10000000	none	0
+F2	F2-2082-83-woman-mixed-50000001	F2-first-band-scope=employment-only	individual	50000001	40000001	10000000	none	0
+F2	F2-2082-83-woman-mixed-50000001	F2-first-band-scope=literal-cliff	individual	50000001	40000001	10000000	none	0
+F2	F2-2082-83-woman-mixed-69999999	F2-first-band-scope=all-income	individual	69999999	59999999	10000000	none	0
+F2	F2-2082-83-woman-mixed-69999999	F2-first-band-scope=employment-only	individual	69999999	59999999	10000000	none	0
+F2	F2-2082-83-woman-mixed-69999999	F2-first-band-scope=literal-cliff	individual	69999999	59999999	10000000	none	0
+F2	F2-2082-83-woman-mixed-70000000	F2-first-band-scope=all-income	individual	70000000	60000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-70000000	F2-first-band-scope=employment-only	individual	70000000	60000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-70000000	F2-first-band-scope=literal-cliff	individual	70000000	60000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-70000001	F2-first-band-scope=all-income	individual	70000001	60000001	10000000	none	0
+F2	F2-2082-83-woman-mixed-70000001	F2-first-band-scope=employment-only	individual	70000001	60000001	10000000	none	0
+F2	F2-2082-83-woman-mixed-70000001	F2-first-band-scope=literal-cliff	individual	70000001	60000001	10000000	none	0
+F2	F2-2082-83-woman-mixed-80000000	F2-first-band-scope=all-income	individual	80000000	70000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-80000000	F2-first-band-scope=employment-only	individual	80000000	70000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-80000000	F2-first-band-scope=literal-cliff	individual	80000000	70000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-90000000	F2-first-band-scope=all-income	individual	90000000	80000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-90000000	F2-first-band-scope=employment-only	individual	90000000	80000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-90000000	F2-first-band-scope=literal-cliff	individual	90000000	80000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-99999999	F2-first-band-scope=all-income	individual	99999999	89999999	10000000	none	0
+F2	F2-2082-83-woman-mixed-99999999	F2-first-band-scope=employment-only	individual	99999999	89999999	10000000	none	0
+F2	F2-2082-83-woman-mixed-99999999	F2-first-band-scope=literal-cliff	individual	99999999	89999999	10000000	none	0
+F2	F2-2082-83-woman-mixed-100000000	F2-first-band-scope=all-income	individual	100000000	90000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-100000000	F2-first-band-scope=employment-only	individual	100000000	90000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-100000000	F2-first-band-scope=literal-cliff	individual	100000000	90000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-100000001	F2-first-band-scope=all-income	individual	100000001	90000001	10000000	none	0
+F2	F2-2082-83-woman-mixed-100000001	F2-first-band-scope=employment-only	individual	100000001	90000001	10000000	none	0
+F2	F2-2082-83-woman-mixed-100000001	F2-first-band-scope=literal-cliff	individual	100000001	90000001	10000000	none	0
+F2	F2-2082-83-woman-mixed-120000000	F2-first-band-scope=all-income	individual	120000000	110000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-120000000	F2-first-band-scope=employment-only	individual	120000000	110000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-120000000	F2-first-band-scope=literal-cliff	individual	120000000	110000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-199999999	F2-first-band-scope=all-income	individual	199999999	189999999	10000000	none	0
+F2	F2-2082-83-woman-mixed-199999999	F2-first-band-scope=employment-only	individual	199999999	189999999	10000000	none	0
+F2	F2-2082-83-woman-mixed-199999999	F2-first-band-scope=literal-cliff	individual	199999999	189999999	10000000	none	0
+F2	F2-2082-83-woman-mixed-200000000	F2-first-band-scope=all-income	individual	200000000	190000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-200000000	F2-first-band-scope=employment-only	individual	200000000	190000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-200000000	F2-first-band-scope=literal-cliff	individual	200000000	190000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-200000001	F2-first-band-scope=all-income;F2-surcharge=pct-of-rate	individual	200000001	190000001	10000000	none	0
+F2	F2-2082-83-woman-mixed-200000001	F2-first-band-scope=employment-only;F2-surcharge=pct-of-rate	individual	200000001	190000001	10000000	none	0
+F2	F2-2082-83-woman-mixed-200000001	F2-first-band-scope=literal-cliff;F2-surcharge=pct-of-rate	individual	200000001	190000001	10000000	none	0
+F2	F2-2082-83-woman-mixed-499999999	F2-first-band-scope=all-income;F2-surcharge=pct-of-rate	individual	499999999	489999999	10000000	none	0
+F2	F2-2082-83-woman-mixed-499999999	F2-first-band-scope=employment-only;F2-surcharge=pct-of-rate	individual	499999999	489999999	10000000	none	0
+F2	F2-2082-83-woman-mixed-499999999	F2-first-band-scope=literal-cliff;F2-surcharge=pct-of-rate	individual	499999999	489999999	10000000	none	0
+F2	F2-2082-83-woman-mixed-500000000	F2-first-band-scope=all-income;F2-surcharge=pct-of-rate	individual	500000000	490000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-500000000	F2-first-band-scope=employment-only;F2-surcharge=pct-of-rate	individual	500000000	490000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-500000000	F2-first-band-scope=literal-cliff;F2-surcharge=pct-of-rate	individual	500000000	490000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-500000001	F2-first-band-scope=all-income;F2-surcharge=pct-of-rate	individual	500000001	490000001	10000000	none	0
+F2	F2-2082-83-woman-mixed-500000001	F2-first-band-scope=employment-only;F2-surcharge=pct-of-rate	individual	500000001	490000001	10000000	none	0
+F2	F2-2082-83-woman-mixed-500000001	F2-first-band-scope=literal-cliff;F2-surcharge=pct-of-rate	individual	500000001	490000001	10000000	none	0
+F2	F2-2082-83-woman-mixed-100000000000	F2-first-band-scope=all-income;F2-surcharge=pct-of-rate	individual	100000000000	99990000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-100000000000	F2-first-band-scope=employment-only;F2-surcharge=pct-of-rate	individual	100000000000	99990000000	10000000	none	0
+F2	F2-2082-83-woman-mixed-100000000000	F2-first-band-scope=literal-cliff;F2-surcharge=pct-of-rate	individual	100000000000	99990000000	10000000	none	0
+F2	F2-2082-83-couple-employment-0	-	couple	0	0	0	none	0
+F2	F2-2082-83-couple-employment-1	-	couple	1	1	0	none	0
+F2	F2-2082-83-couple-employment-59999999	-	couple	59999999	59999999	0	none	0
+F2	F2-2082-83-couple-employment-60000000	-	couple	60000000	60000000	0	none	0
+F2	F2-2082-83-couple-employment-60000001	-	couple	60000001	60000001	0	none	0
+F2	F2-2082-83-couple-employment-79999999	-	couple	79999999	79999999	0	none	0
+F2	F2-2082-83-couple-employment-80000000	-	couple	80000000	80000000	0	none	0
+F2	F2-2082-83-couple-employment-80000001	-	couple	80000001	80000001	0	none	0
+F2	F2-2082-83-couple-employment-109999999	-	couple	109999999	109999999	0	none	0
+F2	F2-2082-83-couple-employment-110000000	-	couple	110000000	110000000	0	none	0
+F2	F2-2082-83-couple-employment-110000001	-	couple	110000001	110000001	0	none	0
+F2	F2-2082-83-couple-employment-199999999	-	couple	199999999	199999999	0	none	0
+F2	F2-2082-83-couple-employment-200000000	-	couple	200000000	200000000	0	none	0
+F2	F2-2082-83-couple-employment-200000001	F2-surcharge=pct-of-rate	couple	200000001	200000001	0	none	0
+F2	F2-2082-83-couple-employment-499999999	F2-surcharge=pct-of-rate	couple	499999999	499999999	0	none	0
+F2	F2-2082-83-couple-employment-500000000	F2-surcharge=pct-of-rate	couple	500000000	500000000	0	none	0
+F2	F2-2082-83-couple-employment-500000001	F2-surcharge=pct-of-rate	couple	500000001	500000001	0	none	0
+F2	F2-2082-83-couple-employment-100000000000	F2-surcharge=pct-of-rate	couple	100000000000	100000000000	0	none	0
+F2	F2-2082-83-couple-exempt-0	-	couple	0	0	0	all	0
+F2	F2-2082-83-couple-exempt-1	-	couple	1	1	0	all	0
+F2	F2-2082-83-couple-exempt-59999999	-	couple	59999999	59999999	0	all	0
+F2	F2-2082-83-couple-exempt-60000000	-	couple	60000000	60000000	0	all	0
+F2	F2-2082-83-couple-exempt-60000001	-	couple	60000001	60000001	0	all	0
+F2	F2-2082-83-couple-exempt-79999999	-	couple	79999999	79999999	0	all	0
+F2	F2-2082-83-couple-exempt-80000000	-	couple	80000000	80000000	0	all	0
+F2	F2-2082-83-couple-exempt-80000001	-	couple	80000001	80000001	0	all	0
+F2	F2-2082-83-couple-exempt-109999999	-	couple	109999999	109999999	0	all	0
+F2	F2-2082-83-couple-exempt-110000000	-	couple	110000000	110000000	0	all	0
+F2	F2-2082-83-couple-exempt-110000001	-	couple	110000001	110000001	0	all	0
+F2	F2-2082-83-couple-exempt-199999999	-	couple	199999999	199999999	0	all	0
+F2	F2-2082-83-couple-exempt-200000000	-	couple	200000000	200000000	0	all	0
+F2	F2-2082-83-couple-exempt-200000001	F2-surcharge=pct-of-rate	couple	200000001	200000001	0	all	0
+F2	F2-2082-83-couple-exempt-499999999	F2-surcharge=pct-of-rate	couple	499999999	499999999	0	all	0
+F2	F2-2082-83-couple-exempt-500000000	F2-surcharge=pct-of-rate	couple	500000000	500000000	0	all	0
+F2	F2-2082-83-couple-exempt-500000001	F2-surcharge=pct-of-rate	couple	500000001	500000001	0	all	0
+F2	F2-2082-83-couple-exempt-100000000000	F2-surcharge=pct-of-rate	couple	100000000000	100000000000	0	all	0
+F2	F2-2082-83-couple-one-exempt-0	-	couple	0	0	0	one spouse	0
+F2	F2-2082-83-couple-one-exempt-1	-	couple	1	1	0	one spouse	0
+F2	F2-2082-83-couple-one-exempt-59999999	-	couple	59999999	59999999	0	one spouse	0
+F2	F2-2082-83-couple-one-exempt-60000000	-	couple	60000000	60000000	0	one spouse	0
+F2	F2-2082-83-couple-one-exempt-60000001	-	couple	60000001	60000001	0	one spouse	0
+F2	F2-2082-83-couple-one-exempt-79999999	-	couple	79999999	79999999	0	one spouse	0
+F2	F2-2082-83-couple-one-exempt-80000000	-	couple	80000000	80000000	0	one spouse	0
+F2	F2-2082-83-couple-one-exempt-80000001	-	couple	80000001	80000001	0	one spouse	0
+F2	F2-2082-83-couple-one-exempt-109999999	-	couple	109999999	109999999	0	one spouse	0
+F2	F2-2082-83-couple-one-exempt-110000000	-	couple	110000000	110000000	0	one spouse	0
+F2	F2-2082-83-couple-one-exempt-110000001	-	couple	110000001	110000001	0	one spouse	0
+F2	F2-2082-83-couple-one-exempt-199999999	-	couple	199999999	199999999	0	one spouse	0
+F2	F2-2082-83-couple-one-exempt-200000000	-	couple	200000000	200000000	0	one spouse	0
+F2	F2-2082-83-couple-one-exempt-200000001	F2-surcharge=pct-of-rate	couple	200000001	200000001	0	one spouse	0
+F2	F2-2082-83-couple-one-exempt-499999999	F2-surcharge=pct-of-rate	couple	499999999	499999999	0	one spouse	0
+F2	F2-2082-83-couple-one-exempt-500000000	F2-surcharge=pct-of-rate	couple	500000000	500000000	0	one spouse	0
+F2	F2-2082-83-couple-one-exempt-500000001	F2-surcharge=pct-of-rate	couple	500000001	500000001	0	one spouse	0
+F2	F2-2082-83-couple-one-exempt-100000000000	F2-surcharge=pct-of-rate	couple	100000000000	100000000000	0	one spouse	0

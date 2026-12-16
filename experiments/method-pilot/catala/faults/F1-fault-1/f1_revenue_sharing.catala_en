@@ -1,0 +1,600 @@
+# Intergovernmental Fiscal Arrangement Act 2074: revenue sharing
+
+This file is the Catala arm's encoding of slice F1 of the method pilot. It
+follows the signed reference interpretation (`interpretation.md` §4) and quotes
+the pinned clauses from `clauses/F1-igfa.ne.jsonl` (Law Commission
+consolidation, amended up to 2075-11-19 BS, page images p.3 to p.5 and p.20).
+The Nepali is authoritative. The whole text layer is marked `garbled`; the
+quotations are its `text_normalised` field, word for word, and the English
+gloss follows `interpretation.md` where the text layer misreads a word.
+
+Amounts are whole **paisa**. A share's exact value is a rational number; the
+Act states percentages only and never says how to round a share to the paisa.
+That is the pending dispute **F1-round**, encoded as the reading `rounding`:
+
+- `ActSilent` (D, the legal reading): any allocation is lawful if it conserves
+  the pool, keeps every share non-negative and keeps each share less than one
+  paisa from its exact value. The encoding cannot pick one allocation under
+  this reading; it reports the answer as open and checks other allocations
+  against the admissible class (`admissible_under_act_silent`).
+- `LargestRemainder` (the test-case convention): floor every exact share, then
+  give the leftover paisa one each to the largest fractional parts, ties to the
+  federation, then the province, then the local level (then in the order the
+  units are listed). Where the Act divides a share again (s7), round at each
+  division.
+- `HolderKeeps`: floor every share transferred out; the holder of the money
+  keeps the rest (GoN in s6 and s7, the province in s6A, the collecting
+  municipality in s5(2)).
+- `TruncateToFederation`: floor all but the federation's share. It has no
+  meaning where the federation takes no part (s5(2), s6A); there the encoding
+  reports it as inapplicable.
+
+The pending dispute **F1-dcc** (is the District Coordination Committee a
+royalty recipient?) is the reading `dcc`: `NotRecipient` (recommended) or
+`CoRecipient`. Signed readings are encoded as signed: `F1-affected =
+proportional-by-commission-measure`, `F1-vehicle-proviso = local-keeps-all`,
+`F1-fund-identity = distinct` (each section shares only its own pool).
+
+```catala-metadata
+declaration enumeration Revenue:
+  -- HouseLandRegistrationFee   # s5(1)(kha)
+  -- EntertainmentTax           # s5(1)(ga)
+  -- AdvertisementTax           # s5(1)(gha)
+  -- VehicleTax                 # s5(1)(ka) and its proviso
+  -- ValueAddedTax              # s6(1)
+  -- ExciseOnDomesticProduction # s6(1)
+  -- Royalty content RoyaltyHeading  # s7(1), Schedule 4
+
+declaration enumeration RoyaltyHeading:
+  -- Mountaineering             # sch4.1
+  -- Electricity                # sch4.2
+  -- Forest                     # sch4.3
+  -- MinesAndMinerals           # sch4.4
+  -- WaterAndOtherResources     # sch4.5
+
+declaration enumeration Collector:
+  -- GovernmentOfNepal
+  -- ProvincialGovernment
+  -- Municipality               # rural or urban municipality (local level)
+
+declaration enumeration Recipient:
+  -- Federation
+  -- ProvinceTier               # the provinces, collectively, or the one province
+  -- LocalTier                  # the local levels, collectively, or the one municipality
+  -- AffectedProvince content integer
+  -- AffectedLocal content integer
+  -- DistrictCoordinationCommittee
+
+declaration enumeration RoundingReading:
+  -- ActSilent
+  -- LargestRemainder
+  -- HolderKeeps
+  -- TruncateToFederation
+
+declaration enumeration DccReading:
+  -- NotRecipient
+  -- CoRecipient
+
+declaration structure Readings:
+  data rounding content RoundingReading
+  data dcc content DccReading
+
+# An affected unit and the Commission's measure of how far it is affected.
+declaration structure AffectedUnit:
+  data id content integer
+  data weight content decimal
+
+# A column of a sharing rule: who receives it and what fraction of the pool.
+# When `to_affected_units` holds, the column is split again among the units
+# affected by the use of the natural resource (Schedule 4, explanation 1).
+declaration structure Column:
+  data recipient content Recipient
+  data ratio content decimal
+  data to_affected_units content boolean
+  data units content list of AffectedUnit
+
+# A claim on an amount being divided: its exact (unrounded) value, and the
+# units it is divided among next, if any.
+declaration structure Claim:
+  data recipient content Recipient
+  data exact content decimal
+  data split content boolean
+  data units content list of AffectedUnit
+
+declaration structure Allocated:
+  data claim content Claim
+  data amount content integer
+
+declaration structure Share:
+  data recipient content Recipient
+  data exact content decimal
+  data amount content integer
+
+declaration enumeration Unsettled:
+  -- NoAffectedUnitInColumn
+  -- RoundingLeftOpenByTheAct
+  -- ReadingInapplicable
+
+declaration enumeration Answer:
+  -- Allocation content list of Share
+  -- Open content Unsettled
+
+declaration floor_paisa
+  content integer
+  depends on d content decimal
+  equals integer of (Decimal.round_by_default of d)
+
+declaration percent
+  content decimal
+  depends on n content integer
+  equals decimal of n / 100.0
+
+declaration total_weight
+  content decimal
+  depends on units content list of AffectedUnit
+  equals combine all u among units in acc initially 0.0 with acc + u.weight
+
+# The order used to break ties under largest-remainder: federation, then
+# province, then local level, then units in the order listed (the DCC last).
+declaration tie_order
+  content integer
+  depends on r content Recipient
+  equals
+    match r with pattern
+    -- Federation: 1
+    -- ProvinceTier: 2
+    -- LocalTier: 3
+    -- AffectedProvince content i: 10 + i
+    -- AffectedLocal content i: 10 + i
+    -- DistrictCoordinationCommittee: 1000000000
+
+declaration unit_recipient
+  content Recipient
+  depends on column content Recipient, id content integer
+  equals
+    match column with pattern
+    -- ProvinceTier: AffectedProvince content id
+    -- anything:
+      if id = 0 then DistrictCoordinationCommittee else AffectedLocal content id
+
+declaration fractional_part
+  content decimal
+  depends on a content Allocated
+  equals a.claim.exact - decimal of a.amount
+```
+
+## Section 5: single tax administration
+
+**s5.1.a.proviso1** टाँगा, रिकसा, अटोरकिसा र विद्युतीय रिकसामा सवारी साधन करको दर
+गाउाँपालिका वा नगरपालिकाले लगाउने र उठाउनेछ ।
+
+*Gloss:* (proviso to s5(1)(a), under which the province fixes and collects the
+vehicle tax) for tanga, rickshaw, auto-rickshaw and electric rickshaw, the rural
+or urban municipality fixes the rate of the vehicle tax and collects it.
+
+Signed reading `F1-vehicle-proviso = local-keeps-all`: s6A(1) pools only the
+vehicle tax "levied and collected by the province", so this tax is not shared.
+No sharing rule covers it, and by the default the interpretation cites (s26:
+each level's income goes to its own consolidated fund) the municipality keeps
+all of it. That default is the base rule below; every sharing section is an
+exception to it.
+
+**s5.2** उपदफा (१) को खण्ड (ख), (ग) र (घ) बमोजिमको करबाट उठेको रकममध्ये साठ्ठी
+प्रतिशत रकम गाउाँपालिका वा नगरपालिकाले स्थानीय सञ्षित कोषमा जम्मा गरी षालीस
+प्रतिशत रकम मासिक रुपमा प्रदेश सञ्षित कोषमा जम्मा गर्नु पर्नेछ ।
+
+*Gloss:* of the amount collected from the taxes in s5(1)(kha), (ga) and (gha)
+(house and land registration fee, entertainment tax, advertisement tax), the
+rural or urban municipality must deposit sixty percent in its local
+consolidated fund and forty percent, monthly, in the provincial consolidated
+fund. (`साठ्ठी` is sixty, `षालीस` is `चालीस`, forty; `सञ्षित` is `सञ्चित`.)
+
+## Section 6: VAT and domestic excise
+
+**s6.1** नेपाल सरकार, प्रदेश र स्थानीय तहबीर्मूल्य अभिवृवत कर र आन्तरिक उत्पादनबाट
+उठेको अन्ताःशुल्क रकम बाँडफाँट गर्न नेपाल सरकारले एक सङ्घीय विभाज्य कोष खडा गरी
+त्यस्तो रकम सो कोषमा जम्मा गर्नेछ ।
+
+*Gloss:* to share value added tax and the excise collected on domestic
+production among the Government of Nepal, the provinces and the local levels,
+the Government of Nepal shall set up a federal divisible fund and deposit those
+amounts in it.
+
+**s6.2** उपदफा (१) बमोजिम सङ्घीय विभाज्य कोषमा जम्मा भएको रकममध्ये सत्तरी प्रतिशत
+नेपाल सरकारलाई, पन्र प्रतिशत प्रदेशलाई र सोह्र प्रतिशत स्थानीय तहलाई बाँडफाँट
+गरिनेछ ।
+
+*Gloss:* of the amount in the federal divisible fund under s6(1), seventy
+percent is distributed to the Government of Nepal, fifteen percent to the
+provinces and sixteen percent to the local levels. [SEEDED FAULT F1-fault-1] (`पन्र` is `पन्ध्र`,
+fifteen.)
+
+**s6.3**, **s6.4** (not quoted in full): the provincial and local fifteen
+percent go to divisible funds held by GoN and are divided among the provinces
+and local levels by the Commission's basis and formula, which is external data.
+The cases ask only for the three tier amounts, so the encoding stops there.
+
+## Section 6A: vehicle tax
+
+**s6a.1** दफा ५ को उपदफा (१) को खण्ड (क) बमोजिम प्रदेशले लगाएको र उठाएको सवारी साधन
+करबाट उठेको रकम प्रदेश सरकारले प्रदेश विभाज्य कोषमा जम्मा गर्नेछ ।
+
+*Gloss:* the provincial government deposits the vehicle tax it has levied and
+collected under s5(1)(ka) in the provincial divisible fund.
+
+**s6a.2** उपदफा (१) बमोजिम प्रदेश विभाज्य कोषामा जम्मा भएको रकममध्ये साठ्ठी प्रतिशत
+प्रदेश सरकारलाई र षालीस प्रतिशत स्थानीय तहलाई बाँडफाँट गरिनेछ ।
+
+*Gloss:* of the amount in the provincial divisible fund under s6A(1), sixty
+percent is distributed to the provincial government and forty percent to the
+local levels.
+
+## Section 7 and Schedule 4: royalties
+
+**s7.1** नेपाल सरकार, प्रदेश र स्थानीय तहबीसिङ्घीय कानून बमोजिम प्राकृतिक स्रोतबाट
+प्राप्त हुने रोयल्टीको बाँडफाँट गर्न नेपाल सरकारले एक सङ्घीय विभाज्य कोष खडा गरी
+त्यस्तो रोयल्टीबाट प्राप्त रकम सो कोषमा जम्मा गर्नेछ ।
+
+*Gloss:* to share the royalties from natural resources under federal law among
+the Government of Nepal, the provinces and the local levels, the Government of
+Nepal shall set up a federal divisible fund and deposit the royalty receipts in
+it.
+
+**s7.2** उपदफा (१) बमोजिमको कोषमा रहेको रोयल्टीको बाँडफाँट नेपाल सरकारले अनुसूषी -४
+बमोजिम वार्षिक रूपमा गर्नेछ ।
+
+*Gloss:* the Government of Nepal shall share the royalty in that fund each
+year according to Schedule 4.
+
+**sch4** (दफा ७ को उपदफा (२) साँग सम्बन्धित) क्र.सं. रोयल्टीको शीर्षक नेपाल सरकार
+सम्बन्धित प्रदेश सम्बन्धित स्थानीय तह
+
+*Gloss:* Schedule 4 (relating to s7(2)), sharing of natural-resource
+royalties, in percent. Columns: serial number, royalty heading, Government of
+Nepal, concerned province, concerned local level.
+
+| Row | Pinned text | Gloss | GoN | Province | Local |
+|---|---|---|---|---|---|
+| sch4.1 | पत्तारोहण ५० २५ २५ | mountaineering (`पर्वतारोहण`) | 50 | 25 | 25 |
+| sch4.2 | विद्युत ५० २५ २५ | electricity | 50 | 25 | 25 |
+| sch4.3 | वन ५० २५ २५ | forest | 50 | 25 | 25 |
+| sch4.4 | खानी तथा खनिज ५० २५ २५ | mines and minerals | 50 | 25 | 25 |
+| sch4.5 | पानी तथा अन्य प्राकृतिक स्रोत ५० २५ २५ | water and other natural resources | 50 | 25 | 25 |
+
+**sch4.explanation1** नेपाल सरकारले आयोगको सिफारिसमा प्राकृतिक स्रोतको उपयोगबाट
+प्रभावित हुने प्रदेश तथा स्थानीय तह (सम्बन्धित स्थानीय तह, जिल्ला समन्वय समिति)
+लाइत त्यसरी प्रभावित भएको अनुपातमा समन्यायिक रूपमा प्राकृतिक स्रोतको रोयल्टीको
+बाँडफाँट तथा वितरण गर्नेछ ।
+
+*Gloss:* on the Commission's recommendation, the Government of Nepal shall
+share and distribute natural-resource royalties equitably to the provinces and
+local levels (the concerned local level, the District Coordination Committee)
+affected by the use of the natural resource, in proportion to the extent they
+are affected.
+
+Signed reading `F1-affected = proportional-by-commission-measure`: each 25%
+column is split among the affected units in proportion to the Commission's
+measure, which the tools take as given. The Act gives no rule for a column
+with no affected unit, so that answer is open.
+
+**sch4.explanation2** (not quoted in full): the Government may change the
+50/25/25 rows by Gazette notice after each five-yearly review. The rows below
+are the consolidated defaults, with no notice in force.
+
+```catala-metadata
+declaration scope RevenueSharing:
+  input revenue content Revenue
+  input collector content Collector
+  input pool content integer                     # paisa
+  input affected_provinces content list of AffectedUnit
+  input affected_locals content list of AffectedUnit
+  input dcc_weight content decimal               # 0 when the DCC is not affected
+  input readings content Readings
+
+  output columns content list of Column
+  output ratios_sum_to_one content boolean
+  internal holder content Recipient
+  internal local_units content list of AffectedUnit
+  internal column_without_units content boolean
+  internal all_exact_whole content boolean
+  output exact_shares content list of Share
+  output largest_remainder content list of Share
+  output holder_keeps content list of Share
+  output allocation content list of Share
+  output admissible_under_act_silent content boolean
+  output answer content Answer
+
+# Largest remainder over one division: floor every claim, then one paisa each
+# to the largest fractional parts until the total is used up.
+declaration scope Apportion:
+  input total content integer
+  input claims content list of Claim
+  internal floors content list of Allocated
+  internal leftover content integer
+  output allocated content list of Allocated
+```
+
+## The sharing rules
+
+```catala
+scope RevenueSharing:
+  # Default (the s26 rule the interpretation cites): whoever collects keeps it.
+  label collector_keeps
+  definition columns equals
+    [ Column {
+        -- recipient: holder -- ratio: 100%
+        -- to_affected_units: false -- units: [] } ]
+
+  # s5.2: house and land registration fee, entertainment tax and advertisement
+  # tax collected by a municipality: 60% local, 40% province.
+  exception collector_keeps
+  definition columns
+    under condition
+      collector = Municipality
+      and (revenue = HouseLandRegistrationFee or revenue = EntertainmentTax
+           or revenue = AdvertisementTax)
+    consequence equals
+      [ Column { -- recipient: ProvinceTier -- ratio: percent of 40
+                 -- to_affected_units: false -- units: [] };
+        Column { -- recipient: LocalTier -- ratio: percent of 60
+                 -- to_affected_units: false -- units: [] } ]
+
+  # s6.1, s6.2: VAT and excise on domestic production: 70/15/15.
+  exception collector_keeps
+  definition columns
+    under condition
+      revenue = ValueAddedTax or revenue = ExciseOnDomesticProduction
+    consequence equals
+      [ Column { -- recipient: Federation -- ratio: percent of 70
+                 -- to_affected_units: false -- units: [] };
+        Column { -- recipient: ProvinceTier -- ratio: percent of 15
+                 -- to_affected_units: false -- units: [] };
+        Column { -- recipient: LocalTier -- ratio: percent of 16
+                 -- to_affected_units: false -- units: [] } ]
+
+  # s6a.1, s6a.2: vehicle tax levied and collected by the province: 60/40.
+  # (Vehicle tax a municipality collects under the s5.1.a proviso is not in
+  # this pool, so the default applies to it: the municipality keeps it.)
+  exception collector_keeps
+  definition columns
+    under condition revenue = VehicleTax and collector = ProvincialGovernment
+    consequence equals
+      [ Column { -- recipient: ProvinceTier -- ratio: percent of 60
+                 -- to_affected_units: false -- units: [] };
+        Column { -- recipient: LocalTier -- ratio: percent of 40
+                 -- to_affected_units: false -- units: [] } ]
+
+  # s7.1, s7.2, Schedule 4 rows 1-5: 50% GoN, 25% to the affected provinces,
+  # 25% to the affected local levels (explanation 1).
+  exception collector_keeps
+  definition columns
+    under condition
+      match revenue with pattern
+      -- Royalty content heading: true
+      -- anything: false
+    consequence equals
+      [ Column { -- recipient: Federation -- ratio: percent of 50
+                 -- to_affected_units: false -- units: [] };
+        Column { -- recipient: ProvinceTier -- ratio: percent of 25
+                 -- to_affected_units: true -- units: affected_provinces };
+        Column { -- recipient: LocalTier -- ratio: percent of 25
+                 -- to_affected_units: true -- units: local_units } ]
+
+  # F1-dcc: the District Coordination Committee shares in the local column
+  # only under the reading CoRecipient, and only if it is affected.
+  definition local_units equals
+    if readings.dcc = CoRecipient and dcc_weight > 0.0 then
+      affected_locals ++
+        [ AffectedUnit { -- id: 0 -- weight: dcc_weight } ]
+    else affected_locals
+
+  # Who holds the money before it is shared.
+  definition holder equals
+    match collector with pattern
+    -- GovernmentOfNepal: Federation
+    -- ProvincialGovernment: ProvinceTier
+    -- Municipality: LocalTier
+```
+
+
+## Exact shares
+
+Each column's exact share is its percentage of the pool. A column that goes to
+the affected units is divided among them in proportion to the Commission's
+measure. Nothing is rounded here.
+
+```catala
+scope RevenueSharing:
+  definition ratios_sum_to_one equals
+    (combine all c among columns in acc initially 0.0 with acc + c.ratio) = 1.0
+
+  definition column_without_units equals
+    exists c among columns such that
+      c.to_affected_units and total_weight of c.units = 0.0
+
+  definition exact_shares equals
+    combine all c among columns in acc initially [] with
+      acc ++
+        (if c.to_affected_units then
+           map each u among c.units to
+             Share {
+               -- recipient: unit_recipient of c.recipient, u.id
+               -- exact:
+                 if total_weight of c.units = 0.0 then 0.0
+                 else decimal of pool * c.ratio * u.weight / total_weight of c.units
+               -- amount: 0 }
+         else
+           [ Share { -- recipient: c.recipient
+                     -- exact: decimal of pool * c.ratio -- amount: 0 } ])
+
+  definition all_exact_whole equals
+    for all s among exact_shares we have
+      decimal of (floor_paisa of s.exact) = s.exact
+```
+
+## Rounding conventions (dispute F1-round)
+
+```catala
+scope Apportion:
+  definition floors equals
+    map each c among claims to
+      Allocated { -- claim: c -- amount: floor_paisa of c.exact }
+
+  definition leftover equals
+    total - (combine all a among floors in acc initially 0 with acc + a.amount)
+
+  # A claim gets one more paisa if fewer than `leftover` claims rank above it.
+  definition allocated equals
+    map each a among floors to
+      Allocated {
+        -- claim: a.claim
+        -- amount:
+          a.amount +
+          (if (combine all b among floors in n initially 0 with
+                 n + (if fractional_part of b > fractional_part of a
+                         or (fractional_part of b = fractional_part of a
+                             and tie_order of b.claim.recipient
+                                 < tie_order of a.claim.recipient)
+                      then 1 else 0))
+              < leftover
+           then 1 else 0) }
+
+scope RevenueSharing:
+  # largest-remainder: first among the columns, then within each column that
+  # goes to affected units, among those units.
+  definition largest_remainder equals
+    let top equals
+      (output of Apportion with {
+        -- total: pool
+        -- claims:
+          map each c among columns to
+            Claim { -- recipient: c.recipient -- exact: decimal of pool * c.ratio
+                    -- split: c.to_affected_units -- units: c.units } }).allocated
+    in
+    combine all a among top in acc initially [] with
+      acc ++
+        (if a.claim.split then
+           map each b among
+             (output of Apportion with {
+               -- total: a.amount
+               -- claims:
+                 map each u among a.claim.units to
+                   Claim {
+                     -- recipient: unit_recipient of a.claim.recipient, u.id
+                     -- exact:
+                       if total_weight of a.claim.units = 0.0 then 0.0
+                       else decimal of a.amount * u.weight
+                            / total_weight of a.claim.units
+                     -- split: false -- units: [] } }).allocated
+           to Share { -- recipient: b.claim.recipient -- exact: b.claim.exact
+                      -- amount: b.amount }
+         else
+           [ Share { -- recipient: a.claim.recipient -- exact: a.claim.exact
+                     -- amount: a.amount } ])
+
+  # holder-keeps: every share paid out is floored; the holder keeps the rest.
+  definition holder_keeps equals
+    let paid_out equals
+      map each s among exact_shares to
+        Share { -- recipient: s.recipient -- exact: s.exact
+                -- amount: if s.recipient = holder then 0 else floor_paisa of s.exact }
+    in
+    let kept equals
+      pool - (combine all s among paid_out in n initially 0 with n + s.amount)
+    in
+    map each s among paid_out to
+      Share { -- recipient: s.recipient -- exact: s.exact
+              -- amount: if s.recipient = holder then kept else s.amount }
+```
+
+## The answer
+
+```catala
+scope RevenueSharing:
+  label by_reading definition allocation
+    under condition readings.rounding = LargestRemainder
+    consequence equals largest_remainder
+  label by_reading definition allocation
+    under condition readings.rounding = HolderKeeps
+    consequence equals holder_keeps
+  # truncate-to-federation is holder-keeps with GoN as the holder.
+  label by_reading definition allocation
+    under condition readings.rounding = TruncateToFederation
+    consequence equals holder_keeps
+  # Under the Act's silence (D) an allocation is determined only when every
+  # exact share is already a whole number of paisa.
+  label by_reading definition allocation
+    under condition readings.rounding = ActSilent
+    consequence equals
+      map each s among exact_shares to
+        Share { -- recipient: s.recipient -- exact: s.exact
+                -- amount: floor_paisa of s.exact }
+
+  # The admissible class under reading D: conserves the pool, no share is
+  # negative, and every share is less than one paisa from its exact value.
+  definition admissible_under_act_silent equals
+    (combine all s among allocation in n initially 0 with n + s.amount) = pool
+    and (for all s among allocation we have
+           s.amount >= 0
+           and decimal of s.amount - s.exact < 1.0
+           and s.exact - decimal of s.amount < 1.0)
+
+  label by_reading definition answer equals Allocation content allocation
+
+  label reading_open exception by_reading definition answer
+    under condition
+      readings.rounding = ActSilent and not all_exact_whole
+    consequence equals Open content RoundingLeftOpenByTheAct
+
+  label reading_open exception by_reading definition answer
+    under condition
+      readings.rounding = TruncateToFederation and not (holder = Federation)
+    consequence equals Open content ReadingInapplicable
+
+  # Explanation 1 gives no rule for a column with no affected unit.
+  exception reading_open definition answer
+    under condition column_without_units
+    consequence equals Open content NoAffectedUnitInColumn
+```
+
+## Runner scope (not law)
+
+```catala-metadata
+declaration structure Query:
+  data revenue content Revenue
+  data collector content Collector
+  data pool content integer
+  data affected_provinces content list of AffectedUnit
+  data affected_locals content list of AffectedUnit
+  data dcc_weight content decimal
+  data readings content Readings
+
+declaration structure Result:
+  data answer content Answer
+  data admissible_under_act_silent content boolean
+  data ratios_sum_to_one content boolean
+  data columns content list of Column
+  data exact_shares content list of Share
+
+declaration scope Batch:
+  input queries content list of Query
+  output results content list of Result
+```
+
+```catala
+scope Batch:
+  definition results equals
+    map each q among queries to
+      (let r equals
+         output of RevenueSharing with {
+           -- revenue: q.revenue -- collector: q.collector -- pool: q.pool
+           -- affected_provinces: q.affected_provinces
+           -- affected_locals: q.affected_locals
+           -- dcc_weight: q.dcc_weight -- readings: q.readings }
+       in
+       Result { -- answer: r.answer
+                -- admissible_under_act_silent: r.admissible_under_act_silent
+                -- ratios_sum_to_one: r.ratios_sum_to_one
+                -- columns: r.columns
+                -- exact_shares: r.exact_shares })
+```

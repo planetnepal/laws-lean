@@ -1,0 +1,9 @@
+2026-12-16T16:29:29Z log file: <repo>/experiments/method-pilot/z3/amend-fy2083-84/runs/cases.log
+2026-12-16T16:29:29Z F2 fy2083-84: start
+2026-12-16T16:29:30Z F2 fy2083-84: done
+2026-12-16T16:29:30Z fy2083-84: answers=194 mismatches=0 unsettled=38 unsupported=0
+2026-12-16T16:29:30Z F2 fy2082-83: start
+2026-12-16T16:29:31Z F2 fy2082-83: done
+2026-12-16T16:29:31Z fy2082-83: answers=230 mismatches=0 unsettled=51 unsupported=0
+2026-12-16T16:29:31Z time=1.7s
+2026-12-16T16:29:31Z DONE

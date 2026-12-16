@@ -1,0 +1,2028 @@
+✔ [5/8] Built LawsLean.F2.Model (464ms)
+✖ [7/8] Building LawsLean.F2.Props (18s)
+trace: .> LEAN_PATH=<repo>/experiments/method-pilot/lean/amend-fy2083-84/.lake/build/lib/lean <home>/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean <repo>/experiments/method-pilot/lean/amend-fy2083-84/LawsLean/F2/Props.lean -o <repo>/experiments/method-pilot/lean/amend-fy2083-84/.lake/build/lib/lean/LawsLean/F2/Props.olean -i <repo>/experiments/method-pilot/lean/amend-fy2083-84/.lake/build/lib/lean/LawsLean/F2/Props.ilean -c <repo>/experiments/method-pilot/lean/amend-fy2083-84/.lake/build/ir/LawsLean/F2/Props.c --setup <repo>/experiments/method-pilot/lean/amend-fy2083-84/.lake/build/ir/LawsLean/F2/Props.setup.json --json
+error: LawsLean/F2/Props.lean:35:106: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≤ -1
+  a ≥ 0
+  a - b ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).rA * y
+error: LawsLean/F2/Props.lean:35:106: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*d + e ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).fixB
+ e := (Sched.forYear FY.fy2082_83 false).rB * (y - (Sched.forYear FY.fy2082_83 false).E)
+error: LawsLean/F2/Props.lean:35:106: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*e + f ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := (Sched.forYear FY.fy2082_83 false).fixC
+ f := (Sched.forYear FY.fy2082_83 false).rC * (y - (Sched.forYear FY.fy2082_83 false).B)
+error: LawsLean/F2/Props.lean:35:106: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*f + g ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := (Sched.forYear FY.fy2082_83 false).D
+ f := (Sched.forYear FY.fy2082_83 false).fixD
+ g := (Sched.forYear FY.fy2082_83 false).rD * (y - (Sched.forYear FY.fy2082_83 false).C)
+error: LawsLean/F2/Props.lean:35:106: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*f + g + i ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := (Sched.forYear FY.fy2082_83 false).D
+ f := (Sched.forYear FY.fy2082_83 false).fixD
+ g := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ i := (Sched.forYear FY.fy2082_83 false).e1Pct * (y - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:35:106: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*g + i + j ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := (Sched.forYear FY.fy2082_83 false).D
+ f := (Sched.forYear FY.fy2082_83 false).G
+ g := (Sched.forYear FY.fy2082_83 false).fixD
+ i := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ j := (Sched.forYear FY.fy2082_83 false).e1Pct * (y - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:35:106: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*g + i + j + k ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≥ 1
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := (Sched.forYear FY.fy2082_83 false).D
+ f := (Sched.forYear FY.fy2082_83 false).G
+ g := (Sched.forYear FY.fy2082_83 false).fixD
+ i := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ j := (Sched.forYear FY.fy2082_83 false).e1Pct *
+  ((Sched.forYear FY.fy2082_83 false).G - (Sched.forYear FY.fy2082_83 false).D)
+ k := (Sched.forYear FY.fy2082_83 false).e2Pct * (y - (Sched.forYear FY.fy2082_83 false).G)
+error: LawsLean/F2/Props.lean:36:96: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≤ -1
+  a ≥ 0
+  a - b ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).rA * y
+error: LawsLean/F2/Props.lean:36:96: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*d + e ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).fixB
+ e := (Sched.forYear FY.fy2082_83 false).rB * (y - (Sched.forYear FY.fy2082_83 false).E)
+error: LawsLean/F2/Props.lean:36:96: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*e + f ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := (Sched.forYear FY.fy2082_83 false).fixC
+ f := (Sched.forYear FY.fy2082_83 false).rC * (y - (Sched.forYear FY.fy2082_83 false).B)
+error: LawsLean/F2/Props.lean:36:96: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*f + g ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := (Sched.forYear FY.fy2082_83 false).D
+ f := (Sched.forYear FY.fy2082_83 false).fixD
+ g := (Sched.forYear FY.fy2082_83 false).rD * (y - (Sched.forYear FY.fy2082_83 false).C)
+error: LawsLean/F2/Props.lean:36:96: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*f + g + i ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := (Sched.forYear FY.fy2082_83 false).D
+ f := (Sched.forYear FY.fy2082_83 false).fixD
+ g := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ i := (Sched.forYear FY.fy2082_83 false).e1Pct * (y - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:36:96: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*g + i + j ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := (Sched.forYear FY.fy2082_83 false).D
+ f := (Sched.forYear FY.fy2082_83 false).G
+ g := (Sched.forYear FY.fy2082_83 false).fixD
+ i := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ j := (Sched.forYear FY.fy2082_83 false).e1Pct * (y - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:36:96: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*g + i + j + k ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≥ 1
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := (Sched.forYear FY.fy2082_83 false).D
+ f := (Sched.forYear FY.fy2082_83 false).G
+ g := (Sched.forYear FY.fy2082_83 false).fixD
+ i := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ j := (Sched.forYear FY.fy2082_83 false).e1Pct *
+  ((Sched.forYear FY.fy2082_83 false).G - (Sched.forYear FY.fy2082_83 false).D)
+ k := (Sched.forYear FY.fy2082_83 false).e2Pct * (y - (Sched.forYear FY.fy2082_83 false).G)
+error: LawsLean/F2/Props.lean:37:98: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*d - 1000*e + f ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).fixB
+ e := (Sched.forYear FY.fy2082_83 false).aPart
+ f := (Sched.forYear FY.fy2082_83 false).rB * (y - (Sched.forYear FY.fy2082_83 false).E)
+error: LawsLean/F2/Props.lean:37:98: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*e - 1000*f + g ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := (Sched.forYear FY.fy2082_83 false).fixC
+ f := (Sched.forYear FY.fy2082_83 false).aPart
+ g := (Sched.forYear FY.fy2082_83 false).rC * (y - (Sched.forYear FY.fy2082_83 false).B)
+error: LawsLean/F2/Props.lean:37:98: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*f - 1000*g + i ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := (Sched.forYear FY.fy2082_83 false).D
+ f := (Sched.forYear FY.fy2082_83 false).fixD
+ g := (Sched.forYear FY.fy2082_83 false).aPart
+ i := (Sched.forYear FY.fy2082_83 false).rD * (y - (Sched.forYear FY.fy2082_83 false).C)
+error: LawsLean/F2/Props.lean:37:98: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*f - 1000*g + i + j ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := (Sched.forYear FY.fy2082_83 false).D
+ f := (Sched.forYear FY.fy2082_83 false).fixD
+ g := (Sched.forYear FY.fy2082_83 false).aPart
+ i := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ j := (Sched.forYear FY.fy2082_83 false).e1Pct * (y - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:37:98: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*g - 1000*i + j + k ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := (Sched.forYear FY.fy2082_83 false).D
+ f := (Sched.forYear FY.fy2082_83 false).G
+ g := (Sched.forYear FY.fy2082_83 false).fixD
+ i := (Sched.forYear FY.fy2082_83 false).aPart
+ j := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ k := (Sched.forYear FY.fy2082_83 false).e1Pct * (y - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:37:98: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*g - 1000*i + j + k + l ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≥ 1
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := (Sched.forYear FY.fy2082_83 false).D
+ f := (Sched.forYear FY.fy2082_83 false).G
+ g := (Sched.forYear FY.fy2082_83 false).fixD
+ i := (Sched.forYear FY.fy2082_83 false).aPart
+ j := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ k := (Sched.forYear FY.fy2082_83 false).e1Pct *
+  ((Sched.forYear FY.fy2082_83 false).G - (Sched.forYear FY.fy2082_83 false).D)
+ l := (Sched.forYear FY.fy2082_83 false).e2Pct * (y - (Sched.forYear FY.fy2082_83 false).G)
+error: LawsLean/F2/Props.lean:38:101: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≤ -1
+  -9 ≤ 10*c - 9*d ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).rA * y * 9 / 10
+ d := (Sched.forYear FY.fy2082_83 false).rA * y
+error: LawsLean/F2/Props.lean:38:101: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≤ -1
+  -9 ≤ 10*d - 9000*e - 9*f ≤ 0
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := ((Sched.forYear FY.fy2082_83 false).aPart * 1000 +
+        ((Sched.forYear FY.fy2082_83 false).fixB - (Sched.forYear FY.fy2082_83 false).aPart) * 1000 +
+      (Sched.forYear FY.fy2082_83 false).rB * (y - (Sched.forYear FY.fy2082_83 false).E)) *
+    9 /
+  10
+ e := (Sched.forYear FY.fy2082_83 false).fixB
+ f := (Sched.forYear FY.fy2082_83 false).rB * (y - (Sched.forYear FY.fy2082_83 false).E)
+error: LawsLean/F2/Props.lean:38:101: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≤ -1
+  -9 ≤ 10*e - 9000*f - 9*g ≤ 0
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := ((Sched.forYear FY.fy2082_83 false).aPart * 1000 +
+        ((Sched.forYear FY.fy2082_83 false).fixC - (Sched.forYear FY.fy2082_83 false).aPart) * 1000 +
+      (Sched.forYear FY.fy2082_83 false).rC * (y - (Sched.forYear FY.fy2082_83 false).B)) *
+    9 /
+  10
+ f := (Sched.forYear FY.fy2082_83 false).fixC
+ g := (Sched.forYear FY.fy2082_83 false).rC * (y - (Sched.forYear FY.fy2082_83 false).B)
+error: LawsLean/F2/Props.lean:38:101: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≤ -1
+  -9 ≤ 10*f - 9000*g - 9*i ≤ 0
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := (Sched.forYear FY.fy2082_83 false).D
+ f := ((Sched.forYear FY.fy2082_83 false).aPart * 1000 +
+        ((Sched.forYear FY.fy2082_83 false).fixD - (Sched.forYear FY.fy2082_83 false).aPart) * 1000 +
+      (Sched.forYear FY.fy2082_83 false).rD * (y - (Sched.forYear FY.fy2082_83 false).C)) *
+    9 /
+  10
+ g := (Sched.forYear FY.fy2082_83 false).fixD
+ i := (Sched.forYear FY.fy2082_83 false).rD * (y - (Sched.forYear FY.fy2082_83 false).C)
+error: LawsLean/F2/Props.lean:38:101: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≤ -1
+  -9 ≤ 10*f - 9000*g - 9*i - 9*j ≤ 0
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := (Sched.forYear FY.fy2082_83 false).D
+ f := ((Sched.forYear FY.fy2082_83 false).aPart * 1000 +
+          ((Sched.forYear FY.fy2082_83 false).fixD - (Sched.forYear FY.fy2082_83 false).aPart) * 1000 +
+        (Sched.forYear FY.fy2082_83 false).rD *
+          ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C) +
+      (Sched.forYear FY.fy2082_83 false).e1Pct * (y - (Sched.forYear FY.fy2082_83 false).D)) *
+    9 /
+  10
+ g := (Sched.forYear FY.fy2082_83 false).fixD
+ i := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ j := (Sched.forYear FY.fy2082_83 false).e1Pct * (y - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:38:101: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g ≤ -1
+  -9 ≤ 10*g - 9000*i - 9*j - 9*k ≤ 0
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := (Sched.forYear FY.fy2082_83 false).D
+ f := (Sched.forYear FY.fy2082_83 false).G
+ g := ((Sched.forYear FY.fy2082_83 false).aPart * 1000 +
+          ((Sched.forYear FY.fy2082_83 false).fixD - (Sched.forYear FY.fy2082_83 false).aPart) * 1000 +
+        (Sched.forYear FY.fy2082_83 false).rD *
+          ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C) +
+      (Sched.forYear FY.fy2082_83 false).e1Pct * (y - (Sched.forYear FY.fy2082_83 false).D)) *
+    9 /
+  10
+ i := (Sched.forYear FY.fy2082_83 false).fixD
+ j := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ k := (Sched.forYear FY.fy2082_83 false).e1Pct * (y - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:38:101: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g ≤ -1
+  -9 ≤ 10*g - 9000*i - 9*j - 9*k - 9*l ≤ 0
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≥ 1
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := (Sched.forYear FY.fy2082_83 false).D
+ f := (Sched.forYear FY.fy2082_83 false).G
+ g := ((Sched.forYear FY.fy2082_83 false).aPart * 1000 +
+            ((Sched.forYear FY.fy2082_83 false).fixD - (Sched.forYear FY.fy2082_83 false).aPart) * 1000 +
+          (Sched.forYear FY.fy2082_83 false).rD *
+            ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C) +
+        (Sched.forYear FY.fy2082_83 false).e1Pct *
+          ((Sched.forYear FY.fy2082_83 false).G - (Sched.forYear FY.fy2082_83 false).D) +
+      (Sched.forYear FY.fy2082_83 false).e2Pct * (y - (Sched.forYear FY.fy2082_83 false).G)) *
+    9 /
+  10
+ i := (Sched.forYear FY.fy2082_83 false).fixD
+ j := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ k := (Sched.forYear FY.fy2082_83 false).e1Pct *
+  ((Sched.forYear FY.fy2082_83 false).G - (Sched.forYear FY.fy2082_83 false).D)
+ l := (Sched.forYear FY.fy2082_83 false).e2Pct * (y - (Sched.forYear FY.fy2082_83 false).G)
+error: LawsLean/F2/Props.lean:39:96: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≤ -1
+  a ≥ 0
+  a - b ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).rA * y
+error: LawsLean/F2/Props.lean:39:96: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*d + e ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).fixB
+ e := (Sched.forYear FY.fy2082_83 false).rB * (y - (Sched.forYear FY.fy2082_83 false).E)
+error: LawsLean/F2/Props.lean:39:96: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*e + f ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := (Sched.forYear FY.fy2082_83 false).fixC
+ f := (Sched.forYear FY.fy2082_83 false).rC * (y - (Sched.forYear FY.fy2082_83 false).B)
+error: LawsLean/F2/Props.lean:39:96: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*f + g ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := (Sched.forYear FY.fy2082_83 false).D
+ f := (Sched.forYear FY.fy2082_83 false).fixD
+ g := (Sched.forYear FY.fy2082_83 false).rD * (y - (Sched.forYear FY.fy2082_83 false).C)
+error: LawsLean/F2/Props.lean:39:96: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*f + g + i ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := (Sched.forYear FY.fy2082_83 false).D
+ f := (Sched.forYear FY.fy2082_83 false).fixD
+ g := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ i := (Sched.forYear FY.fy2082_83 false).e1Pct * (y - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:39:96: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*g + i + j ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := (Sched.forYear FY.fy2082_83 false).D
+ f := (Sched.forYear FY.fy2082_83 false).G
+ g := (Sched.forYear FY.fy2082_83 false).fixD
+ i := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ j := (Sched.forYear FY.fy2082_83 false).e1Pct * (y - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:39:96: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*g + i + j + k ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≥ 1
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 false).E
+ c := (Sched.forYear FY.fy2082_83 false).B
+ d := (Sched.forYear FY.fy2082_83 false).C
+ e := (Sched.forYear FY.fy2082_83 false).D
+ f := (Sched.forYear FY.fy2082_83 false).G
+ g := (Sched.forYear FY.fy2082_83 false).fixD
+ i := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ j := (Sched.forYear FY.fy2082_83 false).e1Pct *
+  ((Sched.forYear FY.fy2082_83 false).G - (Sched.forYear FY.fy2082_83 false).D)
+ k := (Sched.forYear FY.fy2082_83 false).e2Pct * (y - (Sched.forYear FY.fy2082_83 false).G)
+error: LawsLean/F2/Props.lean:40:108: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≤ -1
+  a ≥ 0
+  a - b ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 true).E
+ c := (Sched.forYear FY.fy2082_83 true).rA * y
+error: LawsLean/F2/Props.lean:40:108: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*d + e ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 true).E
+ c := (Sched.forYear FY.fy2082_83 true).B
+ d := (Sched.forYear FY.fy2082_83 true).fixB
+ e := (Sched.forYear FY.fy2082_83 true).rB * (y - (Sched.forYear FY.fy2082_83 true).E)
+error: LawsLean/F2/Props.lean:40:108: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*e + f ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 true).E
+ c := (Sched.forYear FY.fy2082_83 true).B
+ d := (Sched.forYear FY.fy2082_83 true).C
+ e := (Sched.forYear FY.fy2082_83 true).fixC
+ f := (Sched.forYear FY.fy2082_83 true).rC * (y - (Sched.forYear FY.fy2082_83 true).B)
+error: LawsLean/F2/Props.lean:40:108: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*f + g ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 true).E
+ c := (Sched.forYear FY.fy2082_83 true).B
+ d := (Sched.forYear FY.fy2082_83 true).C
+ e := (Sched.forYear FY.fy2082_83 true).D
+ f := (Sched.forYear FY.fy2082_83 true).fixD
+ g := (Sched.forYear FY.fy2082_83 true).rD * (y - (Sched.forYear FY.fy2082_83 true).C)
+error: LawsLean/F2/Props.lean:40:108: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*f + g + i ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 true).E
+ c := (Sched.forYear FY.fy2082_83 true).B
+ d := (Sched.forYear FY.fy2082_83 true).C
+ e := (Sched.forYear FY.fy2082_83 true).D
+ f := (Sched.forYear FY.fy2082_83 true).fixD
+ g := (Sched.forYear FY.fy2082_83 true).rD * ((Sched.forYear FY.fy2082_83 true).D - (Sched.forYear FY.fy2082_83 true).C)
+ i := (Sched.forYear FY.fy2082_83 true).e1Pct * (y - (Sched.forYear FY.fy2082_83 true).D)
+error: LawsLean/F2/Props.lean:40:108: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*g + i + j ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 true).E
+ c := (Sched.forYear FY.fy2082_83 true).B
+ d := (Sched.forYear FY.fy2082_83 true).C
+ e := (Sched.forYear FY.fy2082_83 true).D
+ f := (Sched.forYear FY.fy2082_83 true).G
+ g := (Sched.forYear FY.fy2082_83 true).fixD
+ i := (Sched.forYear FY.fy2082_83 true).rD * ((Sched.forYear FY.fy2082_83 true).D - (Sched.forYear FY.fy2082_83 true).C)
+ j := (Sched.forYear FY.fy2082_83 true).e1Pct * (y - (Sched.forYear FY.fy2082_83 true).D)
+error: LawsLean/F2/Props.lean:40:108: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*g + i + j + k ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≥ 1
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 true).E
+ c := (Sched.forYear FY.fy2082_83 true).B
+ d := (Sched.forYear FY.fy2082_83 true).C
+ e := (Sched.forYear FY.fy2082_83 true).D
+ f := (Sched.forYear FY.fy2082_83 true).G
+ g := (Sched.forYear FY.fy2082_83 true).fixD
+ i := (Sched.forYear FY.fy2082_83 true).rD * ((Sched.forYear FY.fy2082_83 true).D - (Sched.forYear FY.fy2082_83 true).C)
+ j := (Sched.forYear FY.fy2082_83 true).e1Pct *
+  ((Sched.forYear FY.fy2082_83 true).G - (Sched.forYear FY.fy2082_83 true).D)
+ k := (Sched.forYear FY.fy2082_83 true).e2Pct * (y - (Sched.forYear FY.fy2082_83 true).G)
+error: LawsLean/F2/Props.lean:41:100: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*d - 1000*e + f ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 true).E
+ c := (Sched.forYear FY.fy2082_83 true).B
+ d := (Sched.forYear FY.fy2082_83 true).fixB
+ e := (Sched.forYear FY.fy2082_83 true).aPart
+ f := (Sched.forYear FY.fy2082_83 true).rB * (y - (Sched.forYear FY.fy2082_83 true).E)
+error: LawsLean/F2/Props.lean:41:100: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*e - 1000*f + g ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 true).E
+ c := (Sched.forYear FY.fy2082_83 true).B
+ d := (Sched.forYear FY.fy2082_83 true).C
+ e := (Sched.forYear FY.fy2082_83 true).fixC
+ f := (Sched.forYear FY.fy2082_83 true).aPart
+ g := (Sched.forYear FY.fy2082_83 true).rC * (y - (Sched.forYear FY.fy2082_83 true).B)
+error: LawsLean/F2/Props.lean:41:100: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*f - 1000*g + i ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 true).E
+ c := (Sched.forYear FY.fy2082_83 true).B
+ d := (Sched.forYear FY.fy2082_83 true).C
+ e := (Sched.forYear FY.fy2082_83 true).D
+ f := (Sched.forYear FY.fy2082_83 true).fixD
+ g := (Sched.forYear FY.fy2082_83 true).aPart
+ i := (Sched.forYear FY.fy2082_83 true).rD * (y - (Sched.forYear FY.fy2082_83 true).C)
+error: LawsLean/F2/Props.lean:41:100: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*f - 1000*g + i + j ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 true).E
+ c := (Sched.forYear FY.fy2082_83 true).B
+ d := (Sched.forYear FY.fy2082_83 true).C
+ e := (Sched.forYear FY.fy2082_83 true).D
+ f := (Sched.forYear FY.fy2082_83 true).fixD
+ g := (Sched.forYear FY.fy2082_83 true).aPart
+ i := (Sched.forYear FY.fy2082_83 true).rD * ((Sched.forYear FY.fy2082_83 true).D - (Sched.forYear FY.fy2082_83 true).C)
+ j := (Sched.forYear FY.fy2082_83 true).e1Pct * (y - (Sched.forYear FY.fy2082_83 true).D)
+error: LawsLean/F2/Props.lean:41:100: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*g - 1000*i + j + k ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≤ 0
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 true).E
+ c := (Sched.forYear FY.fy2082_83 true).B
+ d := (Sched.forYear FY.fy2082_83 true).C
+ e := (Sched.forYear FY.fy2082_83 true).D
+ f := (Sched.forYear FY.fy2082_83 true).G
+ g := (Sched.forYear FY.fy2082_83 true).fixD
+ i := (Sched.forYear FY.fy2082_83 true).aPart
+ j := (Sched.forYear FY.fy2082_83 true).rD * ((Sched.forYear FY.fy2082_83 true).D - (Sched.forYear FY.fy2082_83 true).C)
+ k := (Sched.forYear FY.fy2082_83 true).e1Pct * (y - (Sched.forYear FY.fy2082_83 true).D)
+error: LawsLean/F2/Props.lean:41:100: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*g - 1000*i + j + k + l ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≥ 1
+where
+ a := y
+ b := (Sched.forYear FY.fy2082_83 true).E
+ c := (Sched.forYear FY.fy2082_83 true).B
+ d := (Sched.forYear FY.fy2082_83 true).C
+ e := (Sched.forYear FY.fy2082_83 true).D
+ f := (Sched.forYear FY.fy2082_83 true).G
+ g := (Sched.forYear FY.fy2082_83 true).fixD
+ i := (Sched.forYear FY.fy2082_83 true).aPart
+ j := (Sched.forYear FY.fy2082_83 true).rD * ((Sched.forYear FY.fy2082_83 true).D - (Sched.forYear FY.fy2082_83 true).C)
+ k := (Sched.forYear FY.fy2082_83 true).e1Pct *
+  ((Sched.forYear FY.fy2082_83 true).G - (Sched.forYear FY.fy2082_83 true).D)
+ l := (Sched.forYear FY.fy2082_83 true).e2Pct * (y - (Sched.forYear FY.fy2082_83 true).G)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d - e ≥ 1
+  b - c ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).rA * y1
+ e := (Sched.forYear FY.fy2082_83 false).rA * y2
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e - 1000*f - g ≥ 1
+  b - c ≥ 1
+  b - d ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).rA * y1
+ f := (Sched.forYear FY.fy2082_83 false).fixB
+ g := (Sched.forYear FY.fy2082_83 false).rB * (y2 - (Sched.forYear FY.fy2082_83 false).E)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f - 1000*g - i ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).rA * y1
+ g := (Sched.forYear FY.fy2082_83 false).fixC
+ i := (Sched.forYear FY.fy2082_83 false).rC * (y2 - (Sched.forYear FY.fy2082_83 false).B)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g - 1000*i - j ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).rA * y1
+ i := (Sched.forYear FY.fy2082_83 false).fixD
+ j := (Sched.forYear FY.fy2082_83 false).rD * (y2 - (Sched.forYear FY.fy2082_83 false).C)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g - 1000*i - j - k ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).rA * y1
+ i := (Sched.forYear FY.fy2082_83 false).fixD
+ j := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ k := (Sched.forYear FY.fy2082_83 false).e1Pct * (y2 - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i - 1000*j - k - l ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  b - g ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).G
+ i := (Sched.forYear FY.fy2082_83 false).rA * y1
+ j := (Sched.forYear FY.fy2082_83 false).fixD
+ k := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ l := (Sched.forYear FY.fy2082_83 false).e1Pct * (y2 - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i - 1000*j - k - l - m ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  b - g ≥ 1
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).G
+ i := (Sched.forYear FY.fy2082_83 false).rA * y1
+ j := (Sched.forYear FY.fy2082_83 false).fixD
+ k := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ l := (Sched.forYear FY.fy2082_83 false).e1Pct *
+  ((Sched.forYear FY.fy2082_83 false).G - (Sched.forYear FY.fy2082_83 false).D)
+ m := (Sched.forYear FY.fy2082_83 false).e2Pct * (y2 - (Sched.forYear FY.fy2082_83 false).G)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e - f ≥ 1
+  b - c ≥ 1
+  b - d ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).rB * (y1 - (Sched.forYear FY.fy2082_83 false).E)
+ f := (Sched.forYear FY.fy2082_83 false).rB * (y2 - (Sched.forYear FY.fy2082_83 false).E)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*f + g - 1000*i - j ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).fixB
+ g := (Sched.forYear FY.fy2082_83 false).rB * (y1 - (Sched.forYear FY.fy2082_83 false).E)
+ i := (Sched.forYear FY.fy2082_83 false).fixC
+ j := (Sched.forYear FY.fy2082_83 false).rC * (y2 - (Sched.forYear FY.fy2082_83 false).B)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*g + i - 1000*j - k ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).fixB
+ i := (Sched.forYear FY.fy2082_83 false).rB * (y1 - (Sched.forYear FY.fy2082_83 false).E)
+ j := (Sched.forYear FY.fy2082_83 false).fixD
+ k := (Sched.forYear FY.fy2082_83 false).rD * (y2 - (Sched.forYear FY.fy2082_83 false).C)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*g + i - 1000*j - k - l ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).fixB
+ i := (Sched.forYear FY.fy2082_83 false).rB * (y1 - (Sched.forYear FY.fy2082_83 false).E)
+ j := (Sched.forYear FY.fy2082_83 false).fixD
+ k := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ l := (Sched.forYear FY.fy2082_83 false).e1Pct * (y2 - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*i + j - 1000*k - l - m ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  b - g ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).G
+ i := (Sched.forYear FY.fy2082_83 false).fixB
+ j := (Sched.forYear FY.fy2082_83 false).rB * (y1 - (Sched.forYear FY.fy2082_83 false).E)
+ k := (Sched.forYear FY.fy2082_83 false).fixD
+ l := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ m := (Sched.forYear FY.fy2082_83 false).e1Pct * (y2 - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*i + j - 1000*k - l - m - n ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  b - g ≥ 1
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).G
+ i := (Sched.forYear FY.fy2082_83 false).fixB
+ j := (Sched.forYear FY.fy2082_83 false).rB * (y1 - (Sched.forYear FY.fy2082_83 false).E)
+ k := (Sched.forYear FY.fy2082_83 false).fixD
+ l := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ m := (Sched.forYear FY.fy2082_83 false).e1Pct *
+  ((Sched.forYear FY.fy2082_83 false).G - (Sched.forYear FY.fy2082_83 false).D)
+ n := (Sched.forYear FY.fy2082_83 false).e2Pct * (y2 - (Sched.forYear FY.fy2082_83 false).G)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f - g ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).rC * (y1 - (Sched.forYear FY.fy2082_83 false).B)
+ g := (Sched.forYear FY.fy2082_83 false).rC * (y2 - (Sched.forYear FY.fy2082_83 false).B)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*g + i - 1000*j - k ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).fixC
+ i := (Sched.forYear FY.fy2082_83 false).rC * (y1 - (Sched.forYear FY.fy2082_83 false).B)
+ j := (Sched.forYear FY.fy2082_83 false).fixD
+ k := (Sched.forYear FY.fy2082_83 false).rD * (y2 - (Sched.forYear FY.fy2082_83 false).C)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*g + i - 1000*j - k - l ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).fixC
+ i := (Sched.forYear FY.fy2082_83 false).rC * (y1 - (Sched.forYear FY.fy2082_83 false).B)
+ j := (Sched.forYear FY.fy2082_83 false).fixD
+ k := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ l := (Sched.forYear FY.fy2082_83 false).e1Pct * (y2 - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*i + j - 1000*k - l - m ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  b - g ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).G
+ i := (Sched.forYear FY.fy2082_83 false).fixC
+ j := (Sched.forYear FY.fy2082_83 false).rC * (y1 - (Sched.forYear FY.fy2082_83 false).B)
+ k := (Sched.forYear FY.fy2082_83 false).fixD
+ l := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ m := (Sched.forYear FY.fy2082_83 false).e1Pct * (y2 - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*i + j - 1000*k - l - m - n ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  b - g ≥ 1
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).G
+ i := (Sched.forYear FY.fy2082_83 false).fixC
+ j := (Sched.forYear FY.fy2082_83 false).rC * (y1 - (Sched.forYear FY.fy2082_83 false).B)
+ k := (Sched.forYear FY.fy2082_83 false).fixD
+ l := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ m := (Sched.forYear FY.fy2082_83 false).e1Pct *
+  ((Sched.forYear FY.fy2082_83 false).G - (Sched.forYear FY.fy2082_83 false).D)
+ n := (Sched.forYear FY.fy2082_83 false).e2Pct * (y2 - (Sched.forYear FY.fy2082_83 false).G)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g - i ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).rD * (y1 - (Sched.forYear FY.fy2082_83 false).C)
+ i := (Sched.forYear FY.fy2082_83 false).rD * (y2 - (Sched.forYear FY.fy2082_83 false).C)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g - i - j ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).rD * (y1 - (Sched.forYear FY.fy2082_83 false).C)
+ i := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ j := (Sched.forYear FY.fy2082_83 false).e1Pct * (y2 - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i - j - k ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  b - g ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).G
+ i := (Sched.forYear FY.fy2082_83 false).rD * (y1 - (Sched.forYear FY.fy2082_83 false).C)
+ j := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ k := (Sched.forYear FY.fy2082_83 false).e1Pct * (y2 - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i - j - k - l ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  b - g ≥ 1
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).G
+ i := (Sched.forYear FY.fy2082_83 false).rD * (y1 - (Sched.forYear FY.fy2082_83 false).C)
+ j := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ k := (Sched.forYear FY.fy2082_83 false).e1Pct *
+  ((Sched.forYear FY.fy2082_83 false).G - (Sched.forYear FY.fy2082_83 false).D)
+ l := (Sched.forYear FY.fy2082_83 false).e2Pct * (y2 - (Sched.forYear FY.fy2082_83 false).G)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g - i ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≥ 1
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).e1Pct * (y1 - (Sched.forYear FY.fy2082_83 false).D)
+ i := (Sched.forYear FY.fy2082_83 false).e1Pct * (y2 - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i - j ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  b - g ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≥ 1
+  a - g ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).G
+ i := (Sched.forYear FY.fy2082_83 false).e1Pct * (y1 - (Sched.forYear FY.fy2082_83 false).D)
+ j := (Sched.forYear FY.fy2082_83 false).e1Pct * (y2 - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i - j - k ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  b - g ≥ 1
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≥ 1
+  a - g ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).G
+ i := (Sched.forYear FY.fy2082_83 false).e1Pct * (y1 - (Sched.forYear FY.fy2082_83 false).D)
+ j := (Sched.forYear FY.fy2082_83 false).e1Pct *
+  ((Sched.forYear FY.fy2082_83 false).G - (Sched.forYear FY.fy2082_83 false).D)
+ k := (Sched.forYear FY.fy2082_83 false).e2Pct * (y2 - (Sched.forYear FY.fy2082_83 false).G)
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i - j ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  b - g ≥ 1
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≥ 1
+  a - g ≥ 1
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).G
+ i := (Sched.forYear FY.fy2082_83 false).e2Pct * (y1 - (Sched.forYear FY.fy2082_83 false).G)
+ j := (Sched.forYear FY.fy2082_83 false).e2Pct * (y2 - (Sched.forYear FY.fy2082_83 false).G)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d - e ≥ 1
+  b - c ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).rA * y1
+ e := (Sched.forYear FY.fy2082_83 false).rA * y2
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e - 1000*f - g ≥ 1
+  b - c ≥ 1
+  b - d ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).rA * y1
+ f := (Sched.forYear FY.fy2082_83 false).fixB
+ g := (Sched.forYear FY.fy2082_83 false).rB * (y2 - (Sched.forYear FY.fy2082_83 false).E)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f - 1000*g - i ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).rA * y1
+ g := (Sched.forYear FY.fy2082_83 false).fixC
+ i := (Sched.forYear FY.fy2082_83 false).rC * (y2 - (Sched.forYear FY.fy2082_83 false).B)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g - 1000*i - j ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).rA * y1
+ i := (Sched.forYear FY.fy2082_83 false).fixD
+ j := (Sched.forYear FY.fy2082_83 false).rD * (y2 - (Sched.forYear FY.fy2082_83 false).C)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g - 1000*i - j - k ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).rA * y1
+ i := (Sched.forYear FY.fy2082_83 false).fixD
+ j := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ k := (Sched.forYear FY.fy2082_83 false).e1Pct * (y2 - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i - 1000*j - k - l ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  b - g ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).G
+ i := (Sched.forYear FY.fy2082_83 false).rA * y1
+ j := (Sched.forYear FY.fy2082_83 false).fixD
+ k := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ l := (Sched.forYear FY.fy2082_83 false).e1Pct * (y2 - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i - 1000*j - k - l - m ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  b - g ≥ 1
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).G
+ i := (Sched.forYear FY.fy2082_83 false).rA * y1
+ j := (Sched.forYear FY.fy2082_83 false).fixD
+ k := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ l := (Sched.forYear FY.fy2082_83 false).e1Pct *
+  ((Sched.forYear FY.fy2082_83 false).G - (Sched.forYear FY.fy2082_83 false).D)
+ m := (Sched.forYear FY.fy2082_83 false).e2Pct * (y2 - (Sched.forYear FY.fy2082_83 false).G)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e - f ≥ 1
+  b - c ≥ 1
+  b - d ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).rB * (y1 - (Sched.forYear FY.fy2082_83 false).E)
+ f := (Sched.forYear FY.fy2082_83 false).rB * (y2 - (Sched.forYear FY.fy2082_83 false).E)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*f + g - 1000*i - j ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).fixB
+ g := (Sched.forYear FY.fy2082_83 false).rB * (y1 - (Sched.forYear FY.fy2082_83 false).E)
+ i := (Sched.forYear FY.fy2082_83 false).fixC
+ j := (Sched.forYear FY.fy2082_83 false).rC * (y2 - (Sched.forYear FY.fy2082_83 false).B)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*g + i - 1000*j - k ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).fixB
+ i := (Sched.forYear FY.fy2082_83 false).rB * (y1 - (Sched.forYear FY.fy2082_83 false).E)
+ j := (Sched.forYear FY.fy2082_83 false).fixD
+ k := (Sched.forYear FY.fy2082_83 false).rD * (y2 - (Sched.forYear FY.fy2082_83 false).C)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*g + i - 1000*j - k - l ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).fixB
+ i := (Sched.forYear FY.fy2082_83 false).rB * (y1 - (Sched.forYear FY.fy2082_83 false).E)
+ j := (Sched.forYear FY.fy2082_83 false).fixD
+ k := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ l := (Sched.forYear FY.fy2082_83 false).e1Pct * (y2 - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*i + j - 1000*k - l - m ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  b - g ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).G
+ i := (Sched.forYear FY.fy2082_83 false).fixB
+ j := (Sched.forYear FY.fy2082_83 false).rB * (y1 - (Sched.forYear FY.fy2082_83 false).E)
+ k := (Sched.forYear FY.fy2082_83 false).fixD
+ l := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ m := (Sched.forYear FY.fy2082_83 false).e1Pct * (y2 - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*i + j - 1000*k - l - m - n ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  b - g ≥ 1
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).G
+ i := (Sched.forYear FY.fy2082_83 false).fixB
+ j := (Sched.forYear FY.fy2082_83 false).rB * (y1 - (Sched.forYear FY.fy2082_83 false).E)
+ k := (Sched.forYear FY.fy2082_83 false).fixD
+ l := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ m := (Sched.forYear FY.fy2082_83 false).e1Pct *
+  ((Sched.forYear FY.fy2082_83 false).G - (Sched.forYear FY.fy2082_83 false).D)
+ n := (Sched.forYear FY.fy2082_83 false).e2Pct * (y2 - (Sched.forYear FY.fy2082_83 false).G)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f - g ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).rC * (y1 - (Sched.forYear FY.fy2082_83 false).B)
+ g := (Sched.forYear FY.fy2082_83 false).rC * (y2 - (Sched.forYear FY.fy2082_83 false).B)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*g + i - 1000*j - k ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).fixC
+ i := (Sched.forYear FY.fy2082_83 false).rC * (y1 - (Sched.forYear FY.fy2082_83 false).B)
+ j := (Sched.forYear FY.fy2082_83 false).fixD
+ k := (Sched.forYear FY.fy2082_83 false).rD * (y2 - (Sched.forYear FY.fy2082_83 false).C)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*g + i - 1000*j - k - l ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).fixC
+ i := (Sched.forYear FY.fy2082_83 false).rC * (y1 - (Sched.forYear FY.fy2082_83 false).B)
+ j := (Sched.forYear FY.fy2082_83 false).fixD
+ k := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ l := (Sched.forYear FY.fy2082_83 false).e1Pct * (y2 - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*i + j - 1000*k - l - m ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  b - g ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).G
+ i := (Sched.forYear FY.fy2082_83 false).fixC
+ j := (Sched.forYear FY.fy2082_83 false).rC * (y1 - (Sched.forYear FY.fy2082_83 false).B)
+ k := (Sched.forYear FY.fy2082_83 false).fixD
+ l := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ m := (Sched.forYear FY.fy2082_83 false).e1Pct * (y2 - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*i + j - 1000*k - l - m - n ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  b - g ≥ 1
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).G
+ i := (Sched.forYear FY.fy2082_83 false).fixC
+ j := (Sched.forYear FY.fy2082_83 false).rC * (y1 - (Sched.forYear FY.fy2082_83 false).B)
+ k := (Sched.forYear FY.fy2082_83 false).fixD
+ l := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ m := (Sched.forYear FY.fy2082_83 false).e1Pct *
+  ((Sched.forYear FY.fy2082_83 false).G - (Sched.forYear FY.fy2082_83 false).D)
+ n := (Sched.forYear FY.fy2082_83 false).e2Pct * (y2 - (Sched.forYear FY.fy2082_83 false).G)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g - i ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).rD * (y1 - (Sched.forYear FY.fy2082_83 false).C)
+ i := (Sched.forYear FY.fy2082_83 false).rD * (y2 - (Sched.forYear FY.fy2082_83 false).C)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g - i - j ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).rD * (y1 - (Sched.forYear FY.fy2082_83 false).C)
+ i := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ j := (Sched.forYear FY.fy2082_83 false).e1Pct * (y2 - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i - j - k ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  b - g ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).G
+ i := (Sched.forYear FY.fy2082_83 false).rD * (y1 - (Sched.forYear FY.fy2082_83 false).C)
+ j := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ k := (Sched.forYear FY.fy2082_83 false).e1Pct * (y2 - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i - j - k - l ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  b - g ≥ 1
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).G
+ i := (Sched.forYear FY.fy2082_83 false).rD * (y1 - (Sched.forYear FY.fy2082_83 false).C)
+ j := (Sched.forYear FY.fy2082_83 false).rD *
+  ((Sched.forYear FY.fy2082_83 false).D - (Sched.forYear FY.fy2082_83 false).C)
+ k := (Sched.forYear FY.fy2082_83 false).e1Pct *
+  ((Sched.forYear FY.fy2082_83 false).G - (Sched.forYear FY.fy2082_83 false).D)
+ l := (Sched.forYear FY.fy2082_83 false).e2Pct * (y2 - (Sched.forYear FY.fy2082_83 false).G)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g - i ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≥ 1
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).e1Pct * (y1 - (Sched.forYear FY.fy2082_83 false).D)
+ i := (Sched.forYear FY.fy2082_83 false).e1Pct * (y2 - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i - j ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  b - g ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≥ 1
+  a - g ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).G
+ i := (Sched.forYear FY.fy2082_83 false).e1Pct * (y1 - (Sched.forYear FY.fy2082_83 false).D)
+ j := (Sched.forYear FY.fy2082_83 false).e1Pct * (y2 - (Sched.forYear FY.fy2082_83 false).D)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i - j - k ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  b - g ≥ 1
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≥ 1
+  a - g ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).G
+ i := (Sched.forYear FY.fy2082_83 false).e1Pct * (y1 - (Sched.forYear FY.fy2082_83 false).D)
+ j := (Sched.forYear FY.fy2082_83 false).e1Pct *
+  ((Sched.forYear FY.fy2082_83 false).G - (Sched.forYear FY.fy2082_83 false).D)
+ k := (Sched.forYear FY.fy2082_83 false).e2Pct * (y2 - (Sched.forYear FY.fy2082_83 false).G)
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i - j ≥ 1
+  b - c ≥ 1
+  b - d ≥ 1
+  b - e ≥ 1
+  b - f ≥ 1
+  b - g ≥ 1
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≥ 1
+  a - d ≥ 1
+  a - e ≥ 1
+  a - f ≥ 1
+  a - g ≥ 1
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).C
+ f := (Sched.forYear FY.fy2082_83 false).D
+ g := (Sched.forYear FY.fy2082_83 false).G
+ i := (Sched.forYear FY.fy2082_83 false).e2Pct * (y1 - (Sched.forYear FY.fy2082_83 false).G)
+ j := (Sched.forYear FY.fy2082_83 false).e2Pct * (y2 - (Sched.forYear FY.fy2082_83 false).G)
+error: LawsLean/F2/Props.lean:66:102: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1000*e - 1000*f + g ≤ -1
+  b - c ≥ 1
+  b - d ≤ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - c ≤ 0
+where
+ a := y1
+ b := y2
+ c := (Sched.forYear FY.fy2082_83 false).E
+ d := (Sched.forYear FY.fy2082_83 false).B
+ e := (Sched.forYear FY.fy2082_83 false).fixB
+ f := (Sched.forYear FY.fy2082_83 false).aPart
+ g := (Sched.forYear FY.fy2082_83 false).rB * (y2 - (Sched.forYear FY.fy2082_83 false).E)
+error: LawsLean/F2/Props.lean:66:102: maximum number of errors (100; from option `maxErrors`) reached, exiting
+Some required targets logged failures:
+- LawsLean.F2.Props
+error: build failed

@@ -1,0 +1,24 @@
+2026-12-16T15:23:35Z start; exe=./.lake/build/bin/lawslean
+2026-12-16T15:23:35Z C-law translation C-law-01: other_law='none' -> none; lgoa_function=0
+2026-12-16T15:23:35Z C-law translation C-law-02: other_law='none' -> none; lgoa_function=0
+2026-12-16T15:23:35Z C-law translation C-law-03: other_law='none' -> none; lgoa_function=0
+2026-12-16T15:23:35Z C-law translation C-law-04: other_law='none' -> none; lgoa_function=0
+2026-12-16T15:23:35Z C-law translation C-law-05: other_law='a provincial Act that conflicts with it' -> province|-|1; lgoa_function=0
+2026-12-16T15:23:35Z C-law translation C-law-06: other_law='none' -> none; lgoa_function=0
+2026-12-16T15:23:35Z C-law translation C-law-07: other_law='a federal Act that conflicts with it' -> federation|-|1; lgoa_function=0
+2026-12-16T15:23:35Z C-law translation C-law-08: other_law='a provincial Act that conflicts with it, and no federal Act' -> province|-|1; lgoa_function=0
+2026-12-16T15:23:35Z C-law translation C-law-09: other_law='a provincial Act that does not conflict with it' -> province|-|0; lgoa_function=0
+2026-12-16T15:23:35Z C-law translation C-law-10: other_law='a federal Act under sch5.16 that conflicts with it' -> federation|sch5.16|1; lgoa_function=0
+2026-12-16T15:23:35Z C-law translation C-law-11: other_law='a provincial Act capping water tariffs at Rs 30' -> province|-|1; lgoa_function=0
+2026-12-16T15:23:35Z C-law translation C-law-11: other_law='a provincial Act capping water tariffs at Rs 30' -> province|-|1; lgoa_function=0
+2026-12-16T15:23:35Z C-law translation C-law-11: other_law='a provincial Act capping water tariffs at Rs 30' -> province|-|1; lgoa_function=0
+2026-12-16T15:23:35Z C-law translation C-law-12: other_law='no delegating law, and no conflicting law' -> none; lgoa_function=1
+2026-12-16T15:23:35Z C-law translation C-law-12: other_law='no delegating law, and no conflicting law' -> none; lgoa_function=1
+2026-12-16T15:23:35Z C-law translation C-law-12: other_law='no delegating law, and no conflicting law' -> none; lgoa_function=1
+2026-12-16T15:23:35Z wrote 956 input lines to ./results/cases_input.tsv
+2026-12-16T15:23:35Z step run-exe start
+2026-12-16T15:23:35Z step run-exe end rc=0 duration=0.249s
+2026-12-16T15:23:35Z entries=956 match=956 mismatch=0 unsettled=52 unsupported=0
+2026-12-16T15:23:35Z step random start
+2026-12-16T15:23:36Z step random end rc=0 rows=80000 duration=0.334s
+2026-12-16T15:23:36Z DONE

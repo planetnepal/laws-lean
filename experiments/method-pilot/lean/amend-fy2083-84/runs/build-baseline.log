@@ -1,0 +1,8 @@
+✔ [3/16] Built LawsLean.Default (313ms)
+✔ [5/16] Built LawsLean.C.Base (323ms)
+✔ [7/16] Built LawsLean.F1.Model (289ms)
+✔ [9/16] Built LawsLean.C.Data (386ms)
+✔ [11/16] Built LawsLean.C.Model (524ms)
+✔ [13/16] Built LawsLean.C.Props (10s)
+✔ [15/16] Built LawsLean.F1.Props (62s)
+Build completed successfully (16 jobs).

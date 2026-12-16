@@ -1,0 +1,11 @@
+--- src/c_model.py
++++ faults/C-fault-1/src/c_model.py
+@@ -126,7 +126,7 @@
+         self.r = {**DEFAULT_READINGS, **(readings or {})}
+         self.ont = ontology or load_ontology()
+         self.drop = set(drop_rules or ())
+-        self.edits = edits or {}
++        self.edits = edits or {"schedule_of": {"sch5.22": "sch6"}}  # FAULT: sch5.22 now in Schedule 6
+         nodes = self.ont["nodes"]
+         self.items = [n["id"] for n in nodes] + ["UNLISTED"]
+         self.node = {n["id"]: n for n in nodes}

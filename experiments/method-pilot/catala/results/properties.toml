@@ -1,0 +1,186 @@
+# Properties of protocol §5 for slices F1 and F2 (FY 2082/83), Catala arm.
+#
+# Catala is not a prover. Every result is from running the encodings
+# (catala 1.3.2 interpreter, exact rationals) over a stated finite domain, so
+# a property that holds is reported as "checked within a stated bound", never
+# as proved. A failure is "refuted with a replayable witness".
+#
+# Replay everything: from the arm folder,
+#   zsh -lc 'python3 tools/check_properties.py'          (about 4.5 minutes)
+#   zsh -lc 'python3 tools/check_properties.py --only F1'
+#   zsh -lc 'python3 tools/check_properties.py --only F2'
+# Full witness list: results/properties-detail.json. A single witness replays
+# with the `catala interpret ... --input=results/witnesses/<file>.json` command
+# given below, run in the arm folder.
+#
+# F2g is not attempted: it needs FY 2083/84 (withheld until freeze).
+
+[domain.F1]
+pools = "every pool 0..2000 paisa, 2000 random pools in 0..10^15 (seed 20261216), and the case pools 19, 21, 1000003, 10^10, 10^14, 10^14+1: 4009 distinct pools"
+configurations = [
+  "s5.2 x 3 heads (house/land registration fee, entertainment tax, advertisement tax), collected by a municipality",
+  "s6.2 x 2 heads (VAT, excise on domestic production)",
+  "s6a.2 vehicle tax collected by a province",
+  "s5.1.a proviso vehicle tax collected by a municipality",
+  "s7.2 royalty: one unit per column; three equal locals; provinces 2:1 with locals 5:3:2; locals 3:1 plus DCC weight 1",
+]
+readings = "F1-round in {largest-remainder, holder-keeps} (D-act-silent is the admissibility test inside F1a-F1c); F1-dcc in {not-recipient, co-recipient} where a DCC is affected"
+points = 96120
+
+[domain.F2]
+incomes = "every band edge of both schedules (0, 5, 6, 7, 8, 10, 11, 20 and 50 lakh) from -200 to +200 paisa, the 10,000 random incomes, Rs 10^9 and Rs 10^10; each income y is checked together with y + 1 paisa"
+statuses = ["individual-employment", "individual-other", "individual-exempt", "woman-remuneration", "woman-mixed", "couple-employment", "couple-exempt", "couple-one-exempt"]
+readings = "all 18 combinations of F2-first-band-scope (3) x F2-surcharge (2) x F2-surcharge-base (3); the adopted combination over the full domain (13,411 pair points per status), the other 17 over the edges plus the first 1,000 random incomes (4,411 pair points per status)"
+open_answers = "an unsettled answer is a range; a property is checked on both its low and its high end"
+
+# ------------------------------------------------------------------ F1
+
+[[property]]
+id = "F1a"
+kind = "L"
+statement = "Shares sum exactly to the pool, rounding included"
+result = "checked within a stated bound"
+holds_under = ["F1-round=largest-remainder", "F1-round=holder-keeps", "F1-dcc=not-recipient", "F1-dcc=co-recipient"]
+bound = "domain.F1, 96120 allocations"
+premises = "satisfiable: 4009 pools per configuration, including pools that no ratio divides exactly (e.g. 1, 19, 21, 1000003)"
+replay = "zsh -lc 'python3 tools/check_properties.py --only F1'"
+
+[[property]]
+id = "F1b"
+kind = "L"
+statement = "Each share >= 0 and monotone in the pool"
+result = "checked within a stated bound"
+holds_under = ["F1-round=largest-remainder", "F1-dcc=not-recipient", "F1-dcc=co-recipient"]
+bound = "domain.F1; monotonicity checked between consecutive pools of the sorted domain (every step of 1 paisa from 0 to 2000)"
+premises = "satisfiable: consecutive pool pairs exist in every configuration"
+replay = "zsh -lc 'python3 tools/check_properties.py --only F1'"
+
+[[property]]
+id = "F1b"
+kind = "L"
+statement = "Each share >= 0 and monotone in the pool"
+result = "refuted with a replayable witness"
+fails_under = ["F1-round=holder-keeps"]
+witness = "s6.2 VAT, holder-keeps: pool 6 gives GoN 6 paisa (exact 4.2), pool 7 gives GoN 5 (exact 4.9); also s7.2 one unit per column, pool 3 -> 4: GoN 3 -> 2"
+replay = "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1b-2.json' then the same with F1b-3.json"
+cause = "rounding convention (holder-keeps), not the law; interpretation.md asks that it be marked 'refuted by convention'. Non-negativity holds under every reading."
+
+[[property]]
+id = "F1c"
+kind = "L"
+statement = "Ratios equal 70/15/15, 60/40 and 50/25/25 exactly, apart from the rounding remainder"
+result = "checked within a stated bound"
+holds_under = ["F1-round=largest-remainder", "F1-dcc=not-recipient", "F1-dcc=co-recipient"]
+bound = "domain.F1. Two checks per allocation: the encoded column ratios equal the statutory ones (s5.2 40/60, s6.2 70/15/15, s6a.2 60/40, sch4 rows 50/25/25, proviso 100 local) and sum to 1; and every share is less than 1 paisa from its exact value. With F1a this is membership of reading D's admissible class, so largest-remainder stays inside D on the whole domain."
+premises = "satisfiable: pools with fractional exact shares occur in every configuration"
+replay = "zsh -lc 'python3 tools/check_properties.py --only F1'"
+
+[[property]]
+id = "F1c"
+kind = "L"
+statement = "Ratios equal 70/15/15, 60/40 and 50/25/25 exactly, apart from the rounding remainder"
+result = "refuted with a replayable witness"
+fails_under = ["F1-round=holder-keeps"]
+witness = "s6.2 VAT, pool 4: GoN keeps 4 paisa against an exact 2.8 (provinces and locals 0 each against 0.6); s7.2, pool 2: GoN 2 against an exact 1"
+replay = "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1c-1.json'"
+cause = "rounding convention (holder-keeps); the statutory ratios themselves are exact in every configuration"
+
+# ------------------------------------------------------------------ F2
+
+[[property]]
+id = "F2a"
+kind = "L"
+statement = "tax(0) = 0, and tax >= 0"
+result = "checked within a stated bound"
+holds_under = ["all 18 reading combinations", "all 8 statuses"]
+bound = "domain.F2 (707,184 pair points)"
+premises = "satisfiable: income 0 and positive incomes are in the domain for every status"
+replay = "zsh -lc 'python3 tools/check_properties.py --only F2'"
+
+[[property]]
+id = "F2b"
+kind = "L"
+statement = "Each stated fixed amount equals the sum of the lower bands at their rates"
+result = "checked within a stated bound"
+holds_under = ["schedule individual (sch1.1.1)", "schedule couple (sch1.1.2)"]
+bound = "the property concerns only the numbers each clause states; they were read from the scope outputs for both schedules and compared exactly: band edges meet ((a) upper = (b) lower, ...), Rs 5,000 / 6,000 = 1% of the first band, Rs 25,000 / 26,000 = (b) amount + 10% of band (b), Rs 85,000 / 86,000 = (c) amount + 20% of band (c). Clause (e) states no fixed amount."
+premises = "satisfiable: both schedules evaluated"
+replay = "zsh -lc 'python3 tools/check_properties.py --only F2'"
+
+[[property]]
+id = "F2c"
+kind = "O"
+statement = "tax is non-decreasing in income, for every status (FY 2082/83 only)"
+result = "checked within a stated bound"
+holds_under = ["F2-surcharge-base=slice-wise (signed)", "F2-surcharge-base=whole-d-band", "every F2-first-band-scope and F2-surcharge reading"]
+bound = "domain.F2: y -> y+1 at every domain point and between consecutive points of the sorted domain"
+premises = "satisfiable: every status has increasing income pairs"
+replay = "zsh -lc 'python3 tools/check_properties.py --only F2'"
+
+[[property]]
+id = "F2c"
+kind = "O"
+statement = "tax is non-decreasing in income"
+result = "refuted with a replayable witness"
+fails_under = ["F2-surcharge-base=tiers-exclusive (an alternative the signed reading rejects)"]
+witness = "individual-employment, pct-of-rate: tax at Rs 50 lakh = 14,65,000.00; at Rs 50 lakh + 1 paisa = 12,85,000.0039, a drop of Rs 1,80,000; every status fails at the same edge"
+replay = "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-22.json' then F2c-23.json"
+cause = "the law as read by that alternative (tiers conditioned on total income); not the adopted reading"
+
+[[property]]
+id = "F2d"
+kind = "O"
+statement = "No cliff: one more paisa never raises tax by more than the top marginal rate x 1 paisa"
+result = "checked within a stated bound"
+holds_under = ["adopted readings: F2-first-band-scope=all-income, F2-surcharge=pct-of-rate, F2-surcharge-base=slice-wise", "also all-income with percentage-points (top rate 60%), and all-income with tiers-exclusive (its failure is a drop, under F2c)"]
+bound = "domain.F2; top rate 39/100 (pct-of-rate) or 3/5 (percentage-points); for unsettled answers both ends"
+premises = "satisfiable: every status has y, y+1 pairs at every edge"
+replay = "zsh -lc 'python3 tools/check_properties.py --only F2'"
+
+[[property]]
+id = "F2d"
+kind = "O"
+statement = "No cliff"
+result = "refuted with a replayable witness"
+fails_under = ["F2-surcharge-base=whole-d-band (an alternative the signed reading rejects)"]
+witness = "individual-employment: tax at Rs 20 lakh = 3,85,000; one paisa more = 4,45,000.0036, a jump of Rs 60,000 (couple: Rs 54,000)"
+replay = "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-118.json' then F2d-119.json"
+cause = "the law as read by that alternative"
+
+[[property]]
+id = "F2d"
+kind = "O"
+statement = "No cliff"
+result = "refuted with a replayable witness"
+fails_under = ["F2-first-band-scope=literal-cliff (pending)", "F2-first-band-scope=employment-only (pending), upper end of the open range"]
+witness = "literal-cliff, individual-other (all other income): tax at Rs 5 lakh = 0, one paisa more = Rs 5,000.001 (jump Rs 5,000); same for woman-mixed. employment-only, individual-other: tax at Rs 5 lakh = 0, one paisa more = unsettled [0.1 paisa, Rs 5,000.001]; woman-mixed: Rs 4,000 -> unsettled [Rs 4,000.001, Rs 5,000.001]"
+replay = "literal-cliff: zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-198.json' then F2d-199.json; employment-only: F2d-150.json then F2d-151.json"
+cause = "the law under those pending readings: the fixed Rs 5,000 that bands (b)-(d) state is carried even where clause (a) charged less. Only statuses with non-employment income in the first band are affected. For counsel (laws-lean-dh0.7.9.1)."
+
+[[property]]
+id = "F2e"
+kind = "L"
+statement = "The first-band proviso lowers tax by exactly the 1% band amount for exempt taxpayers"
+result = "checked within a stated bound"
+holds_under = ["all 18 reading combinations", "individual (exempt vs not, all-employment income)", "couple (both spouses exempt vs neither)"]
+bound = "domain.F2: tax(not exempt) - tax(exempt) = 1/100 x min(y, 5 lakh) (individual) or min(y, 6 lakh) (couple), exactly, at 231,192 points"
+premises = "satisfiable: 231,156 of those points have an exempt taxpayer with positive income"
+not_covered = "a couple with one exempt spouse: the text leaves the split open, so the encoding answers 'unsettled' between the two (see F2-1pct)"
+replay = "zsh -lc 'python3 tools/check_properties.py --only F2'"
+
+[[property]]
+id = "F2f"
+kind = "L"
+statement = "The women's rebate applies only to resident women whose income is solely remuneration"
+result = "checked within a stated bound"
+holds_under = ["adopted readings"]
+bound = "a woman compared with an otherwise identical man at 471 incomes (every edge neighbourhood thinned to 1 in 20, plus 300 random incomes) x schedule {individual, couple} x income mix {all remuneration, Rs 1 lakh other + rest remuneration, all other} x first-band exempt {no, yes}: 5,652 comparisons. Her tax is exactly 9/10 of his when she is an individual with only remuneration, and equal to his otherwise."
+premises = "satisfiable: 940 eligible women and 4,700 ineligible women with positive income"
+residence = "non-residents are outside the scope by an assertion (sch1.1.1 covers residents; §1(8) is out of the slice), so residence is not varied"
+replay = "zsh -lc 'python3 tools/check_properties.py --only F2'"
+
+[[property]]
+id = "F2g"
+kind = "O"
+result = "not attempted, with the reason"
+reason = "needs the FY 2083/84 text, withheld until every arm freezes FY 2082/83"

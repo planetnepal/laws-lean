@@ -1,0 +1,28 @@
+✔ [3/23] Built LawsLean.Default (495ms)
+✔ [5/23] Built LawsLean.C.Base (520ms)
+✔ [7/23] Built LawsLean.F1.Model (1.0s)
+✔ [9/23] Built LawsLean.F2.Model (1.1s)
+✔ [11/23] Built LawsLean.C.Data (1.1s)
+✔ [13/23] Built LawsLean.C.Model (2.5s)
+✔ [15/23] Built LawsLean.F2.Props (15s)
+✖ [17/23] Building LawsLean.C.Props (16s)
+trace: .> LEAN_PATH=<repo>/experiments/method-pilot/lean/faults/C-fault-4/.lake/build/lib/lean <home>/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean <repo>/experiments/method-pilot/lean/faults/C-fault-4/LawsLean/C/Props.lean -o <repo>/experiments/method-pilot/lean/faults/C-fault-4/.lake/build/lib/lean/LawsLean/C/Props.olean -i <repo>/experiments/method-pilot/lean/faults/C-fault-4/.lake/build/lib/lean/LawsLean/C/Props.ilean -c <repo>/experiments/method-pilot/lean/faults/C-fault-4/.lake/build/ir/LawsLean/C/Props.c --setup <repo>/experiments/method-pilot/lean/faults/C-fault-4/.lake/build/ir/LawsLean/C/Props.setup.json --json
+error: LawsLean/C/Props.lean:43:40: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (c2Count = 95) = true → decide (c2Count = 95) = true
+error: LawsLean/C/Props.lean:46:2: Tactic `decide` proved that the proposition
+  List.map (fun k => (List.filter (fun x => x.kind == k) c2Witnesses).length)
+      [EdgeKind.same, EdgeKind.broader, EdgeKind.overlaps] =
+    [13, 8, 74]
+is false
+error: LawsLean/C/Props.lean:49:2: Tactic `decide` proved that the proposition
+  List.map (fun k => (List.filter (fun x => x.conf == k) c2Witnesses).length) [Conf.high, Conf.medium, Conf.low] =
+    [41, 31, 23]
+is false
+✔ [19/23] Built LawsLean.F1.Props (76s)
+Some required targets logged failures:
+- LawsLean.C.Props
+error: build failed

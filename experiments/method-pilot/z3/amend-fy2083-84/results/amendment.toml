@@ -1,0 +1,59 @@
+# Z3 arm: amendment test, FY 2083/84 (AMENDMENT.md step 6)
+
+start = "2026-12-16T16:27:07Z"     # first AMENDMENT entry in EFFORT.md (reading the brief began ~16:26:35Z)
+end = "2026-12-16T16:37:47Z"
+hours = 0.18
+
+# Counted with diff -ru over the seven files copied from the frozen src/ (common, f2_model, f2_cases,
+# run_cases, run_random, run_properties, replay). Code only: every added/removed .py line that is not
+# blank and not a '#' comment (docstrings count as code). No quoted law in these files apart from short
+# Nepali words in comments; nothing generated. Slices C and F1 were not copied (they do not change).
+files_changed = 7
+lines_added = 293
+lines_removed = 69
+counting = "diff -ru between the frozen sources with their C/F1 parts removed (scope only) and the amended copy; non-blank, non-comment lines"
+
+[raw]
+# The same diff with comments and blank lines: 331 added, 72 removed.
+lines_added_all = 331
+lines_removed_all = 72
+# Removing the C and F1 parts of the shared runners (run_cases, run_properties, replay) before amending,
+# because only F2 is copied: 263 code lines removed, 2 added. Not part of the amendment cost.
+scope_removal_code_removed = 263
+scope_removal_code_added = 2
+# frozen -> amended directly (scope removal + amendment): 293 added, 330 removed (code), 331/362 raw.
+
+[breakdown]   # code lines added/removed per file in the amendment
+"f2_model.py" = "51/11: the law. FY 2083/84 table (one for both statuses), open-ended (d), (e) as points on the excess, per-year clause IDs and rebate clause, year argument"
+"common.py" = "7/0: path of the FY 2083/84 packet; TrackedSolver keeps rules and facts for the totality check"
+"f2_cases.py" = "4/4: year argument"
+"run_cases.py" = "38/29: both years, two answer files, one mismatches.md"
+"run_random.py" = "6/5: FY 2083/84 table and status list"
+"replay.py" = "18/2: year read from the witness folder; F2g point replay over gap choices"
+"run_properties.py" = "169/18: about 37 for year-aware F2a-f (witnesses/<fy>/, per-year reading combinations, top rate 29/100); about 88 new for F2g; about 70 new for the supplementary per-input totality and determinism check (F2-total)"
+law_vs_plumbing = "Only f2_model.py (51/11) encodes the amended law; the rest is threading the fiscal year through every entry point (about 110) and new properties (F2g, F2-total; about 158)."
+
+[lean]
+proofs_broken = "n/a (Z3 arm)"
+proofs_repaired = "n/a"
+manual_proofs_new = "n/a"
+# Z3 analogue: 0 of the FY 2082/83 property results changed class after the change (F2a 96, F2b 2, F2c 72/24, F2d 60/36,
+# F2e 6, F2f 4, F2-wf 2 all as frozen); no query needed manual help. One new automation failure: exists-forall totality
+# returned 'unknown' for couple-one-exempt in FY 2083/84 (nonlinear theta x income under the quantifier); a constructive,
+# quantifier-free check decides it.
+
+[unexpected]
+items = [
+  "Deleting the couple schedule sch1.1.2 deleted nothing in the encoding: 'couple' stays a status, because the women's rebate (individual only) and the proviso's one-spouse apportionment gap still depend on it, so the change is two statuses pointing at one table, and the clause trace for couples moves from sch1.1.2.* to sch1.1.1.*.",
+  "Clause (d) lost its upper edge and (e) became an addition on top of (d) rather than a band of its own. The FY 2082/83 encoding treated the clauses as a partition (one clause per income, checked by F2-wf); FY 2083/84 needed a new intermediate variable (tax under (d)) and a redefinition of the (d) guard so that 'one clause per income' still means something.",
+  "The FY 2082/83 surcharge disputes (F2-surcharge, F2-surcharge-base) are year-specific; the reading switches and the property reading combinations had to become year-aware (ignored for FY 2083/84), otherwise every FY 2083/84 property would run 4x over readings that do not exist.",
+  "Most of the line count is not the law: the new rates, edges and fixed amounts are 20 lines of table data; the fiscal year had to be threaded through cases, random incomes, properties and replay.",
+  "F2g needed a choice the text does not make: whether the couple apportionment gap (and the employment-only carry gap) is the same in both years. Shared: nobody pays more in FY 2083/84. Chosen independently per year: a couple with one exempt spouse can pay Rs 6,000 more at Rs 6 lakh.",
+]
+
+[results]
+fy2083_84_cases = "194 answers: 194 match, 0 mismatch, 38 unsettled (all as expected), 0 unsupported"
+fy2082_83_rerun = "230 answers: 230 match; identical to the frozen answers"
+random = "80,000 rows (10,000 incomes x 8 statuses), FY 2083/84, adopted readings + all-income"
+properties = "549 results; every one decided; F2 properties max 0.04 s; totality max 21.8 s (an unknown exists-forall before the constructive fallback); all under 60 s"
+totality_check = "added (F2-total, supplementary, both years): 136 proved; reported separately from F2a-g"

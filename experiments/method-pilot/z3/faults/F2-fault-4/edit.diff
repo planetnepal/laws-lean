@@ -1,0 +1,11 @@
+--- src/f2_model.py
++++ faults/F2-fault-4/src/f2_model.py
+@@ -155,6 +155,8 @@
+     # categories are disjunctive. For a couple with one qualifying spouse the apportionment is a
+     # gap (dispute F2-1pct): exempt share theta in [0,1] is left free.
+     prov = f"{c}.a.proviso1"
++    if c == f"{FY}:sch1.1.1":
++        exempt_kind = "none"  # FAULT: the individual proviso is deleted
+     if exempt_kind == "none":
+         ts.rule(prov, tp.exempt == 0)
+     elif exempt_kind == "all":

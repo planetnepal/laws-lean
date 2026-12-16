@@ -1,0 +1,15 @@
+{
+ "fault": "C-fault-2",
+ "lib_build_rc": 1,
+ "property_errors": [
+  "error: LawsLean/C/Props.lean:23:57: Tactic `decide` proved that the proposition",
+  "error: LawsLean/C/Props.lean:26:4: Tactic `decide` proved that the proposition",
+  "error: LawsLean/C/Props.lean:33:71: Tactic `decide` proved that the proposition"
+ ],
+ "exe_build_rc": 0,
+ "exe_build_tail": "",
+ "cases": {
+  "match": 956,
+  "mismatch": []
+ }
+}

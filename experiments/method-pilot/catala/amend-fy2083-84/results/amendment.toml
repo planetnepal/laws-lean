@@ -1,0 +1,63 @@
+# Amendment cost, FY 2083/84, Catala arm (slice F2; F1 unchanged and not copied).
+
+start = "2026-12-16T16:26:41Z"     # first AMENDMENT entry in ../../EFFORT.md
+end = "2026-12-16T16:51:18Z"       # results written, at FROZEN
+hours = 0.41
+machine_time_hours = 0.21          # mostly the full property run (12.3 min); cases 0.3 s per year, random incomes 23 s per year
+
+# Line counts: tools/count_diff.py runs `diff -u` between each frozen source
+# (../f2_income_tax_fy2082_83.catala_en, ../clerk.toml, ../tools/*.py) and its
+# amended copy. The F2 source was renamed to f2_income_tax.catala_en (it now
+# holds both years), so that pair is diffed explicitly; `diff -ru` on the two
+# folders would show it as one file deleted and one added. Every +/- line is
+# classified by where it sits in its own file: in Catala, lines inside
+# ```catala / ```catala-metadata blocks are code (lines starting '#' are code
+# comments); quoted Nepali law, English gloss and prose outside the blocks are
+# not code. In Python every non-blank line is code; '#' and docstring lines
+# are comments. Blank lines and fence lines are not counted. Results, witness
+# files, logs and the Catala stdlib in _build/ are not counted.
+lines_added = 390                  # code, Catala + Python glue, excluding comments
+lines_removed = 230
+files_changed = 8                  # the Catala source and 7 glue files changed; clerk.toml unchanged
+comment_lines_added = 52
+comment_lines_removed = 22
+literate_text_added = 104          # quoted law, gloss and prose (not code)
+literate_text_removed = 8
+
+[lines.catala]                     # f2_income_tax_fy2082_83.catala_en -> f2_income_tax.catala_en
+code_added = 159
+code_removed = 13
+of_which_fy2083_84_scope = 87      # the new year's schedule: declarations, numbers, table, clause (e)
+of_which_restructuring = 72        # FirstBand scope declaration, IncomeTax entry scope and year dispatch, FY 2082/83 sub-scope wiring, FiscalYear enum, Batch field
+fy2082_83_law_lines_changed = 0    # no FY 2082/83 number, condition or reading changed. The 13 removed code lines: 8 declarations moved to FirstBand / IncomeTax, 3 scope headers (the first-band, proviso and rebate blocks now belong to other scopes), the Couple enum line (comment rewritten) and the Batch call
+quoted_law_lines_added = 24        # FY 2083/84 sch1.1.1, .1.a, .1.a.proviso1, .1.b-.1.e, .1.2 (deletion marker), .1.11
+
+[lines.python_glue]
+code_added = 231
+code_removed = 217
+of_which_f1_removed = 115          # check_properties.py lost its F1 part (F1 is not in this copy); not amendment work
+amendment_code_added = 231
+amendment_code_removed = 102       # removed lines other than the F1 part
+new_measurement_tool_not_counted = "tools/count_diff.py, 91 code lines"
+
+[lean]
+proofs_broken = "n/a (Catala arm: no proofs)"
+proofs_repaired = "n/a"
+manual_proofs_new = "n/a"
+
+[results]
+fy2083_84_cases = { expected_entries = 194, match = 194, mismatch = 0, unsettled = 38, unsupported = 0 }
+fy2082_83_rerun = { expected_entries = 230, match = 230, mismatch = 0, unsettled = 51, unsupported = 0, not_adopted_entries = 60, not_adopted_match = 60, identical_to_frozen = true }
+random_incomes = "80,000 rows (10,000 incomes x 8 statuses), FY 2083/84; tools/formula_crosscheck.py against fy2083-84:formula: 0 differences. FY 2082/83 table regenerated: byte-identical to the frozen one."
+
+[surprises]
+# What had to change that a lawyer would not expect from the text of the amendment.
+items = [
+  "Deleting §1(2) did not mean deleting code. In the frozen encoding §1(2)'s numbers were exceptions to §1(1)'s inside one scope; the deletion applies from FY 2083/84 only, so the old exceptions must stay for FY 2082/83 and the new year needed its own schedule scope.",
+  "Clause (d) losing its upper edge forced a structural split. Catala requires every scope variable to have a value in every situation (an undefined one is a runtime error even when nothing reads it), and the FY 2082/83 variables with no FY 2083/84 counterpart (the (d) upper edge, the 50 lakh split, the second surcharge tier) could not stay in a shared scope without invented values. Hence one scope per year.",
+  "The proviso to clause (a) and the women's rebate are unchanged in wording, but both had to move: the proviso into a shared scope FirstBand, because the first-band edge it works on is a per-year number; the rebate into a new entry scope IncomeTax that dispatches on the fiscal year.",
+  "Clause (e) changed shape, not just numbers: in FY 2082/83 it replaces clause (d) above an edge (tiers on top of a bounded band); in FY 2083/84 clause (d) runs on without limit and (e) is an additive tax on the excess. The table computation is therefore written differently for each year.",
+  "The surcharge reading switches (F2-surcharge, F2-surcharge-base) stay in the shared Readings input but are dead for FY 2083/84: the new text settles them, and the property glue had to stop iterating over them for that year.",
+  "Property glue is year-specific where the law is: F2b's check that (d)'s upper edge meets (e)'s lower edge does not exist in FY 2083/84 and became 'e starts inside d, and its rate is d's plus the points'; the top marginal rate for F2d is 29% instead of 39%.",
+  "Under the pending readings (employment-only, literal-cliff) the first-band cliff doubles, from Rs 5,000 at 5 lakh to Rs 10,000 at 10 lakh, because the edge and the carried amount both doubled. No code change causes this; it follows from the new numbers.",
+]

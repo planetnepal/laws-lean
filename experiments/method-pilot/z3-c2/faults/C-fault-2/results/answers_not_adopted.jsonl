@@ -1,0 +1,8 @@
+{"id": "C-law-04", "readings": {"C-excl": "B"}, "outcome": {"law": "valid"}, "note": "[solve 335 ms]"}
+{"id": "C-law-04", "readings": {"C-excl": "B-general-paramountcy"}, "outcome": {"law": "valid"}, "note": "[solve 331 ms]"}
+{"id": "C-law-05", "readings": {"C-excl": "B"}, "outcome": {"law": "invalid to the extent of the conflict"}, "note": "[solve 206 ms]"}
+{"id": "C-law-05", "readings": {"C-excl": "B-general-paramountcy"}, "outcome": {"law": "invalid to the extent of the conflict"}, "note": "[solve 203 ms]"}
+{"id": "C-law-06", "readings": {"C-excl": "B"}, "outcome": {"law": "valid"}, "note": "[solve 340 ms]"}
+{"id": "C-law-06", "readings": {"C-excl": "B-general-paramountcy"}, "outcome": {"law": "valid"}, "note": "[solve 303 ms]"}
+{"id": "C-law-10", "readings": {"C-excl-excl": "scale-partition"}, "outcome": {"unsettled": "outcome depends on a reading left open: invalid to the extent of the conflict | valid"}, "note": "[solve 363 ms]"}
+{"id": "C-law-10", "readings": {"C-excl-excl": "general-paramountcy"}, "outcome": {"law": "invalid to the extent of the conflict"}, "note": "[solve 361 ms]"}

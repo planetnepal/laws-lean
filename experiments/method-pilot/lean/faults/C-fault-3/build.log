@@ -1,0 +1,40 @@
+✔ [3/23] Built LawsLean.Default (497ms)
+✔ [5/23] Built LawsLean.C.Base (523ms)
+✔ [7/23] Built LawsLean.F1.Model (1.0s)
+✔ [9/23] Built LawsLean.F2.Model (1.1s)
+✔ [11/23] Built LawsLean.C.Data (1.1s)
+⚠ [13/23] Built LawsLean.C.Model (2.4s)
+warning: LawsLean/C/Model.lean:89:18: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: LawsLean/C/Model.lean:89:27: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: LawsLean/C/Model.lean:89:29: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: LawsLean/C/Model.lean:165:6: Variable name `sharedConc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _sharedConc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [15/23] Built LawsLean.F2.Props (15s)
+✖ [17/23] Building LawsLean.C.Props (16s)
+trace: .> LEAN_PATH=<repo>/experiments/method-pilot/lean/faults/C-fault-3/.lake/build/lib/lean <home>/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean <repo>/experiments/method-pilot/lean/faults/C-fault-3/LawsLean/C/Props.lean -o <repo>/experiments/method-pilot/lean/faults/C-fault-3/.lake/build/lib/lean/LawsLean/C/Props.olean -i <repo>/experiments/method-pilot/lean/faults/C-fault-3/.lake/build/lib/lean/LawsLean/C/Props.ilean -c <repo>/experiments/method-pilot/lean/faults/C-fault-3/.lake/build/ir/LawsLean/C/Props.c --setup <repo>/experiments/method-pilot/lean/faults/C-fault-3/.lake/build/ir/LawsLean/C/Props.setup.json --json
+error: LawsLean/C/Props.lean:73:41: Tactic `decide` proved that the proposition
+  c4Holds = true
+is false
+✔ [19/23] Built LawsLean.F1.Props (74s)
+Some required targets logged failures:
+- LawsLean.C.Props
+error: build failed

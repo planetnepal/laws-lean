@@ -1,0 +1,30 @@
+2026-12-16T15:31:03Z log: <repo>/experiments/method-pilot/catala/runs/20261216T153103Z-faults.log
+2026-12-16T15:31:03Z start F1-fault-1: python3 tools/run_f1_cases.py
+2026-12-16T15:31:07Z end F1-fault-1: run_f1_cases rc=0 3s
+2026-12-16T15:31:07Z start F1-fault-1: python3 tools/check_properties.py
+2026-12-16T15:32:10Z end F1-fault-1: check_properties rc=0 63s
+2026-12-16T15:32:10Z start F1-fault-2: python3 tools/run_f1_cases.py
+2026-12-16T15:32:12Z end F1-fault-2: run_f1_cases rc=0 2s
+2026-12-16T15:32:12Z start F1-fault-2: python3 tools/check_properties.py
+2026-12-16T15:33:10Z end F1-fault-2: check_properties rc=0 58s
+2026-12-16T15:33:10Z start F1-fault-3: python3 tools/run_f1_cases.py
+2026-12-16T15:33:12Z end F1-fault-3: run_f1_cases rc=0 2s
+2026-12-16T15:33:12Z start F1-fault-3: python3 tools/check_properties.py
+2026-12-16T15:34:11Z end F1-fault-3: check_properties rc=0 59s
+2026-12-16T15:34:11Z start F2-fault-1: python3 tools/run_f2_cases.py
+2026-12-16T15:34:31Z end F2-fault-1: run_f2_cases rc=0 20s
+2026-12-16T15:34:31Z start F2-fault-1: python3 tools/check_properties.py
+2026-12-16T15:36:43Z end F2-fault-1: check_properties rc=0 132s
+2026-12-16T15:36:43Z start F2-fault-2: python3 tools/run_f2_cases.py
+2026-12-16T15:36:46Z end F2-fault-2: run_f2_cases rc=0 3s
+2026-12-16T15:36:46Z start F2-fault-2: python3 tools/check_properties.py
+2026-12-16T15:40:17Z end F2-fault-2: check_properties rc=0 211s
+2026-12-16T15:40:17Z start F2-fault-3: python3 tools/run_f2_cases.py
+2026-12-16T15:40:19Z end F2-fault-3: run_f2_cases rc=0 2s
+2026-12-16T15:40:19Z start F2-fault-3: python3 tools/check_properties.py
+2026-12-16T15:43:48Z end F2-fault-3: check_properties rc=0 209s
+2026-12-16T15:43:48Z start F2-fault-4: python3 tools/run_f2_cases.py
+2026-12-16T15:43:51Z end F2-fault-4: run_f2_cases rc=0 3s
+2026-12-16T15:43:51Z start F2-fault-4: python3 tools/check_properties.py
+2026-12-16T15:47:21Z end F2-fault-4: check_properties rc=0 209s
+2026-12-16T15:47:21Z DONE

@@ -1,0 +1,77 @@
+2026-12-16T15:32:12Z log: <repo>/experiments/method-pilot/catala/runs/20261216T153212Z-properties.log
+2026-12-16T15:32:12Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-2
+2026-12-16T15:32:13Z end catala Batch rc=0 1.21s
+2026-12-16T15:32:13Z F1 s5.2 local fees and taxes | largest-remainder | not-recipient done
+2026-12-16T15:32:13Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-2
+2026-12-16T15:32:15Z end catala Batch rc=0 1.26s
+2026-12-16T15:32:15Z F1 s5.2 local fees and taxes | holder-keeps | not-recipient done
+2026-12-16T15:32:15Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-2
+2026-12-16T15:32:16Z end catala Batch rc=0 1.27s
+2026-12-16T15:32:16Z F1 s5.2 local fees and taxes | largest-remainder | not-recipient done
+2026-12-16T15:32:16Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-2
+2026-12-16T15:32:17Z end catala Batch rc=0 1.25s
+2026-12-16T15:32:17Z F1 s5.2 local fees and taxes | holder-keeps | not-recipient done
+2026-12-16T15:32:17Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-2
+2026-12-16T15:32:18Z end catala Batch rc=0 1.25s
+2026-12-16T15:32:19Z F1 s5.2 local fees and taxes | largest-remainder | not-recipient done
+2026-12-16T15:32:19Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-2
+2026-12-16T15:32:20Z end catala Batch rc=0 1.24s
+2026-12-16T15:32:20Z F1 s5.2 local fees and taxes | holder-keeps | not-recipient done
+2026-12-16T15:32:20Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-2
+2026-12-16T15:32:22Z end catala Batch rc=0 1.97s
+2026-12-16T15:32:22Z F1 s6.2 VAT | largest-remainder | not-recipient done
+2026-12-16T15:32:22Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-2
+2026-12-16T15:32:24Z end catala Batch rc=0 1.91s
+2026-12-16T15:32:24Z F1 s6.2 VAT | holder-keeps | not-recipient done
+2026-12-16T15:32:24Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-2
+2026-12-16T15:32:26Z end catala Batch rc=0 2.00s
+2026-12-16T15:32:26Z F1 s6.2 domestic excise | largest-remainder | not-recipient done
+2026-12-16T15:32:26Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-2
+2026-12-16T15:32:28Z end catala Batch rc=0 1.96s
+2026-12-16T15:32:28Z F1 s6.2 domestic excise | holder-keeps | not-recipient done
+2026-12-16T15:32:28Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-2
+2026-12-16T15:32:29Z end catala Batch rc=0 0.74s
+2026-12-16T15:32:29Z F1 s6a.2 vehicle tax | largest-remainder | not-recipient done
+2026-12-16T15:32:29Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-2
+2026-12-16T15:32:30Z end catala Batch rc=0 0.74s
+2026-12-16T15:32:30Z F1 s6a.2 vehicle tax | holder-keeps | not-recipient done
+2026-12-16T15:32:30Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-2
+2026-12-16T15:32:30Z end catala Batch rc=0 0.72s
+2026-12-16T15:32:30Z F1 s5.1.a proviso vehicle tax | largest-remainder | not-recipient done
+2026-12-16T15:32:30Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-2
+2026-12-16T15:32:31Z end catala Batch rc=0 0.70s
+2026-12-16T15:32:31Z F1 s5.1.a proviso vehicle tax | holder-keeps | not-recipient done
+2026-12-16T15:32:31Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-2
+2026-12-16T15:32:34Z end catala Batch rc=0 2.54s
+2026-12-16T15:32:34Z F1 s7.2 royalty, one unit per column | largest-remainder | not-recipient done
+2026-12-16T15:32:34Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-2
+2026-12-16T15:32:36Z end catala Batch rc=0 2.53s
+2026-12-16T15:32:36Z F1 s7.2 royalty, one unit per column | holder-keeps | not-recipient done
+2026-12-16T15:32:36Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-2
+2026-12-16T15:32:40Z end catala Batch rc=0 4.12s
+2026-12-16T15:32:41Z F1 s7.2 royalty, three equal locals | largest-remainder | not-recipient done
+2026-12-16T15:32:41Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-2
+2026-12-16T15:32:45Z end catala Batch rc=0 4.02s
+2026-12-16T15:32:45Z F1 s7.2 royalty, three equal locals | holder-keeps | not-recipient done
+2026-12-16T15:32:45Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-2
+2026-12-16T15:32:50Z end catala Batch rc=0 4.82s
+2026-12-16T15:32:50Z F1 s7.2 royalty, provinces 2:1, locals 5:3:2 | largest-remainder | not-recipient done
+2026-12-16T15:32:50Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-2
+2026-12-16T15:32:54Z end catala Batch rc=0 4.76s
+2026-12-16T15:32:55Z F1 s7.2 royalty, provinces 2:1, locals 5:3:2 | holder-keeps | not-recipient done
+2026-12-16T15:32:55Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-2
+2026-12-16T15:32:58Z end catala Batch rc=0 3.25s
+2026-12-16T15:32:58Z F1 s7.2 royalty, locals 3:1 plus DCC 1 | largest-remainder | not-recipient done
+2026-12-16T15:32:58Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-2
+2026-12-16T15:33:01Z end catala Batch rc=0 3.22s
+2026-12-16T15:33:01Z F1 s7.2 royalty, locals 3:1 plus DCC 1 | holder-keeps | not-recipient done
+2026-12-16T15:33:01Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-2
+2026-12-16T15:33:05Z end catala Batch rc=0 4.10s
+2026-12-16T15:33:06Z F1 s7.2 royalty, locals 3:1 plus DCC 1 | largest-remainder | co-recipient done
+2026-12-16T15:33:06Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-2
+2026-12-16T15:33:10Z end catala Batch rc=0 4.08s
+2026-12-16T15:33:10Z F1 s7.2 royalty, locals 3:1 plus DCC 1 | holder-keeps | co-recipient done
+2026-12-16T15:33:10Z F1a: checked 96120, failing under none
+2026-12-16T15:33:10Z F1b: checked 96120, failing under ['holder-keeps']
+2026-12-16T15:33:10Z F1c: checked 96120, failing under ['holder-keeps', 'largest-remainder']
+2026-12-16T15:33:10Z DONE

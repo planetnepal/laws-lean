@@ -1,0 +1,14 @@
+--- src/c_model.py
++++ faults/C-fault-3/src/c_model.py
+@@ -45,10 +45,7 @@
+ }
+ # art57.6: on sch7/sch9 matters federal law prevails over provincial and local law.
+ # art57.7: on sch9 matters provincial law prevails over local law.
+-PRIORITY_RULES = [
+-    ("art57.6", ["sch7", "sch9"], "federation", ["province", "local"]),
+-    ("art57.7", ["sch9"], "province", ["local"]),
+-]
++PRIORITY_RULES = []  # FAULT: art57.6 and art57.7 deleted
+ RESIDUAL_RULES = ["art58", "sch5.35"]   # C-residual = R1: one default stated twice
+ 
+ # C3: reader decisions on uncovered LGOA functions (interpretation.md section 3, the

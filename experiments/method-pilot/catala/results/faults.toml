@@ -1,0 +1,83 @@
+# Seeded faults, phase 2, Catala arm (slices F1 and F2 only; the four C
+# faults are outside Catala's slices and were not run).
+#
+# Each fault copy is faults/<id>/: the frozen encoding with the edited clause
+# re-encoded (quoted text and code both changed, marked SEEDED FAULT). Cases
+# and properties were rerun on each copy with the same tools:
+#   zsh -lc 'python3 tools/run_f1_cases.py --src faults/<id>'      (F1)
+#   zsh -lc 'python3 tools/run_f2_cases.py --src faults/<id>'      (F2)
+#   zsh -lc 'python3 tools/check_properties.py --src faults/<id> --only F1|F2'
+# or all of them: zsh -lc 'python3 tools/run_faults.py' (about 16 minutes).
+# Per-copy outputs: faults/<id>/results/ (answers, mismatches,
+# properties-detail.json, witnesses/). Witness commands below are run inside
+# faults/<id>/.
+#
+# Summary: 7 of 7 detected (F1: 3 of 3, F2: 4 of 4), each by at least one
+# property as well as by the cases.
+
+[[fault]]
+id = "F1-fault-1"
+edit = "s6.2: fifteen -> sixteen percent to the local level"
+detected = true
+by_properties = ["F1a", "F1c"]
+by_cases = "5 expected entries mismatch (first: F1-s6.2-19)"
+witness = "F1a, largest-remainder, s6.2 VAT, pool 100 paisa: shares 70 + 15 + 16 = 101. F1c: the encoded s6.2 ratios are 7/10, 3/20, 4/25 and do not sum to 1."
+replay = "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1a-2.json' (in faults/F1-fault-1/)"
+note = "Under holder-keeps the holder absorbs the excess, so F1a still holds there; F1c catches it under both conventions."
+
+[[fault]]
+id = "F1-fault-2"
+edit = "delete section 6A"
+detected = true
+by_properties = ["F1c"]
+by_cases = "7 expected entries mismatch: every s6a.2 case with a positive pool (first: F1-s6a.2-19)"
+witness = "F1c: province-collected vehicle tax now falls to the default rule (the collector keeps it), so its encoded ratio is [1] against the statutory 60/40."
+replay = "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1c-7.json' (in faults/F1-fault-2/)"
+note = "F1a and F1b still hold: the province keeping everything conserves the pool and is monotone. Only the ratio check and the cases see the deletion."
+
+[[fault]]
+id = "F1-fault-3"
+edit = "round every share down; the leftover paisa go to nobody (rounding convention)"
+detected = true
+by_properties = ["F1a"]
+by_cases = "32 expected entries mismatch (first: F1-s5.2-1)"
+witness = "F1a, largest-remainder, s5.2, pool 1 paisa: shares 0 + 0 = 0."
+replay = "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1a-1.json' (in faults/F1-fault-3/)"
+
+[[fault]]
+id = "F2-fault-1"
+edit = "sch1.1.1.a: up to five lakh -> up to fifty lakh"
+detected = true
+by_properties = ["F2b"]
+by_tool = "Catala stops with a runtime conflict error: clause (a) and clauses (b) to (e) both claim the same income (above 5 lakh, up to 50 lakh) with no priority between them. It is raised for every individual status at the first income past 5 lakh."
+by_cases = "142 expected entries end in the conflict error (first: F2-2082-83-individual-employment-50000001); couple cases are unaffected"
+witness = "F2b: the (a) band upper edge (50 lakh) no longer meets the (b) band lower edge (5 lakh). Conflict: individual-employment at 50,000,001 paisa."
+replay = "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-1.json' (in faults/F2-fault-1/; prints the conflict with both source locations)"
+
+[[fault]]
+id = "F2-fault-2"
+edit = "sch1.1.1.b: ten percent -> one percent"
+detected = true
+by_properties = ["F2b", "F2d"]
+by_cases = "27 expected entries mismatch (first: F2-2082-83-individual-employment-50000001)"
+witness = "F2b: Rs 25,000 stated in (c) is not Rs 5,000 + 1% of 2 lakh (= Rs 7,000). F2d under the adopted readings: individual-employment at 7 lakh pays Rs 7,000; one paisa more pays Rs 25,000.002, a jump of Rs 18,000."
+replay = "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-98.json' then F2d-99.json (in faults/F2-fault-2/)"
+
+[[fault]]
+id = "F2-fault-3"
+edit = "sch1.1.1.c: Rs 25,000 -> Rs 35,000 on the first seven lakh"
+detected = true
+by_properties = ["F2b", "F2c", "F2d"]
+by_cases = "39 expected entries mismatch (first: F2-2082-83-individual-employment-70000001)"
+witness = "F2b: Rs 35,000 is not Rs 5,000 + 10% of 2 lakh. F2d: at 7 lakh tax jumps by Rs 10,000 for one paisa. F2c: at 10 lakh tax drops from Rs 95,000 to Rs 85,000.003."
+replay = "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-219.json' then F2d-220.json; F2c-3.json then F2c-4.json (in faults/F2-fault-3/)"
+
+[[fault]]
+id = "F2-fault-4"
+edit = "delete the proviso to sch1.1.1.a (exempt individuals pay the 1%)"
+detected = true
+by_properties = ["F2e"]
+by_cases = "17 expected entries mismatch: every individual-exempt case with positive income (first: F2-2082-83-individual-exempt-1)"
+witness = "F2e: individual at 1 paisa pays 1/100 paisa whether exempt or not; the proviso should lower it by 1/100."
+replay = "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2e-225.json' (in faults/F2-fault-4/)"
+note = "The couple proviso (sch1.1.2.a.proviso1) was left in place, so couple-exempt cases still pass."

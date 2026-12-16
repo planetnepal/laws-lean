@@ -1,0 +1,1878 @@
+{
+ "adopted (first-band-scope=all-income)": {
+  "readings": {},
+  "stats": {
+   "atoms": 5378346,
+   "ground_s": 7.556,
+   "solve_s": 4.347,
+   "max_atoms_one_grounding": 899859
+  },
+  "by_status": {
+   "individual-employment": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -510000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -18000,
+       "10": -75000,
+       "20": -225000,
+       "50": -510000,
+       "60": -610000
+      }
+     }
+    }
+   },
+   "individual-other": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -510000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -18000,
+       "10": -75000,
+       "20": -225000,
+       "50": -510000,
+       "60": -610000
+      }
+     }
+    }
+   },
+   "individual-exempt": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(yes,computed)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -515000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -20000,
+       "10": -80000,
+       "20": -230000,
+       "50": -515000,
+       "60": -615000
+      }
+     }
+    }
+   },
+   "woman-remuneration": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -459000,
+       "slope_rs_per_lakh": -9000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -16200,
+       "10": -67500,
+       "20": -202500,
+       "50": -459000,
+       "60": -549000
+      }
+     }
+    }
+   },
+   "woman-mixed": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -510000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -18000,
+       "10": -75000,
+       "20": -225000,
+       "50": -510000,
+       "60": -610000
+      }
+     }
+    }
+   },
+   "couple-employment": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -481000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -9000,
+       "10": -56000,
+       "20": -196000,
+       "50": -481000,
+       "60": -581000
+      }
+     }
+    }
+   },
+   "couple-exempt": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(yes,computed)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -485000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -10000,
+       "10": -60000,
+       "20": -200000,
+       "50": -485000,
+       "60": -585000
+      }
+     }
+    }
+   },
+   "couple-one-exempt": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -481000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -9000,
+       "10": -56000,
+       "20": -196000,
+       "50": -481000,
+       "60": -581000
+      }
+     },
+     "v(yes,computed)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -485000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -10000,
+       "10": -60000,
+       "20": -200000,
+       "50": -485000,
+       "60": -585000
+      }
+     }
+    }
+   }
+  }
+ },
+ "first-band-scope=employment-only": {
+  "readings": {
+   "F2-first-band-scope": "employment-only"
+  },
+  "stats": {
+   "atoms": 6818580,
+   "ground_s": 8.848,
+   "solve_s": 5.481,
+   "max_atoms_one_grounding": 1139898
+  },
+  "by_status": {
+   "individual-employment": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,computed)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -510000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -18000,
+       "10": -75000,
+       "20": -225000,
+       "50": -510000,
+       "60": -610000
+      }
+     },
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -510000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -18000,
+       "10": -75000,
+       "20": -225000,
+       "50": -510000,
+       "60": -610000
+      }
+     }
+    }
+   },
+   "individual-other": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,computed)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -515000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -20000,
+       "10": -80000,
+       "20": -230000,
+       "50": -515000,
+       "60": -615000
+      }
+     },
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -510000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -25000,
+       "10": -85000,
+       "20": -225000,
+       "50": -510000,
+       "60": -610000
+      }
+     }
+    }
+   },
+   "individual-exempt": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(yes,computed)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -515000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -20000,
+       "10": -80000,
+       "20": -230000,
+       "50": -515000,
+       "60": -615000
+      }
+     }
+    }
+   },
+   "woman-remuneration": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,computed)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -459000,
+       "slope_rs_per_lakh": -9000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -16200,
+       "10": -67500,
+       "20": -202500,
+       "50": -459000,
+       "60": -549000
+      }
+     },
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -459000,
+       "slope_rs_per_lakh": -9000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -16200,
+       "10": -67500,
+       "20": -202500,
+       "50": -459000,
+       "60": -549000
+      }
+     }
+    }
+   },
+   "woman-mixed": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,computed)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -510000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -18000,
+       "10": -75000,
+       "20": -225000,
+       "50": -510000,
+       "60": -610000
+      }
+     },
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -510000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -19000,
+       "10": -76000,
+       "20": -225000,
+       "50": -510000,
+       "60": -610000
+      }
+     }
+    }
+   },
+   "couple-employment": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,computed)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -481000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -9000,
+       "10": -56000,
+       "20": -196000,
+       "50": -481000,
+       "60": -581000
+      }
+     },
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -481000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -9000,
+       "10": -56000,
+       "20": -196000,
+       "50": -481000,
+       "60": -581000
+      }
+     }
+    }
+   },
+   "couple-exempt": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(yes,computed)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -485000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -10000,
+       "10": -60000,
+       "20": -200000,
+       "50": -485000,
+       "60": -585000
+      }
+     }
+    }
+   },
+   "couple-one-exempt": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,computed)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -481000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -9000,
+       "10": -56000,
+       "20": -196000,
+       "50": -481000,
+       "60": -581000
+      }
+     },
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -481000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -9000,
+       "10": -56000,
+       "20": -196000,
+       "50": -481000,
+       "60": -581000
+      }
+     },
+     "v(yes,computed)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -485000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -10000,
+       "10": -60000,
+       "20": -200000,
+       "50": -485000,
+       "60": -585000
+      }
+     }
+    }
+   }
+  }
+ },
+ "first-band-scope=literal-cliff": {
+  "readings": {
+   "F2-first-band-scope": "literal-cliff"
+  },
+  "stats": {
+   "atoms": 5378346,
+   "ground_s": 7.051,
+   "solve_s": 4.336,
+   "max_atoms_one_grounding": 899859
+  },
+  "by_status": {
+   "individual-employment": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -510000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -18000,
+       "10": -75000,
+       "20": -225000,
+       "50": -510000,
+       "60": -610000
+      }
+     }
+    }
+   },
+   "individual-other": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -510000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -25000,
+       "10": -85000,
+       "20": -225000,
+       "50": -510000,
+       "60": -610000
+      }
+     }
+    }
+   },
+   "individual-exempt": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(yes,computed)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -515000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -20000,
+       "10": -80000,
+       "20": -230000,
+       "50": -515000,
+       "60": -615000
+      }
+     }
+    }
+   },
+   "woman-remuneration": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -459000,
+       "slope_rs_per_lakh": -9000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -16200,
+       "10": -67500,
+       "20": -202500,
+       "50": -459000,
+       "60": -549000
+      }
+     }
+    }
+   },
+   "woman-mixed": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -510000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -25000,
+       "10": -85000,
+       "20": -225000,
+       "50": -510000,
+       "60": -610000
+      }
+     }
+    }
+   },
+   "couple-employment": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -481000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -9000,
+       "10": -56000,
+       "20": -196000,
+       "50": -481000,
+       "60": -581000
+      }
+     }
+    }
+   },
+   "couple-exempt": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(yes,computed)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -485000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -10000,
+       "10": -60000,
+       "20": -200000,
+       "50": -485000,
+       "60": -585000
+      }
+     }
+    }
+   },
+   "couple-one-exempt": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -481000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -9000,
+       "10": -56000,
+       "20": -196000,
+       "50": -481000,
+       "60": -581000
+      }
+     },
+     "v(yes,computed)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -485000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -10000,
+       "10": -60000,
+       "20": -200000,
+       "50": -485000,
+       "60": -585000
+      }
+     }
+    }
+   }
+  }
+ },
+ "womens-rebate=exclude-1pct": {
+  "readings": {
+   "F2-womens-rebate": "exclude-1pct"
+  },
+  "stats": {
+   "atoms": 5378346,
+   "ground_s": 7.092,
+   "solve_s": 4.296,
+   "max_atoms_one_grounding": 899859
+  },
+  "by_status": {
+   "individual-employment": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -510000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -18000,
+       "10": -75000,
+       "20": -225000,
+       "50": -510000,
+       "60": -610000
+      }
+     }
+    }
+   },
+   "individual-other": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -510000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -18000,
+       "10": -75000,
+       "20": -225000,
+       "50": -510000,
+       "60": -610000
+      }
+     }
+    }
+   },
+   "individual-exempt": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(yes,computed)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -515000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -20000,
+       "10": -80000,
+       "20": -230000,
+       "50": -515000,
+       "60": -615000
+      }
+     }
+    }
+   },
+   "woman-remuneration": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -458500,
+       "slope_rs_per_lakh": -9000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -16000,
+       "10": -67000,
+       "20": -202000,
+       "50": -458500,
+       "60": -548500
+      }
+     }
+    }
+   },
+   "woman-mixed": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -510000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -18000,
+       "10": -75000,
+       "20": -225000,
+       "50": -510000,
+       "60": -610000
+      }
+     }
+    }
+   },
+   "couple-employment": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -481000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -9000,
+       "10": -56000,
+       "20": -196000,
+       "50": -481000,
+       "60": -581000
+      }
+     }
+    }
+   },
+   "couple-exempt": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(yes,computed)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -485000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -10000,
+       "10": -60000,
+       "20": -200000,
+       "50": -485000,
+       "60": -585000
+      }
+     }
+    }
+   },
+   "couple-one-exempt": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -481000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -9000,
+       "10": -56000,
+       "20": -196000,
+       "50": -481000,
+       "60": -581000
+      }
+     },
+     "v(yes,computed)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -485000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -10000,
+       "10": -60000,
+       "20": -200000,
+       "50": -485000,
+       "60": -585000
+      }
+     }
+    }
+   }
+  }
+ },
+ "observation: FY 2082/83 surcharge=percentage-points": {
+  "readings": {
+   "F2-surcharge": "percentage-points"
+  },
+  "stats": {
+   "atoms": 5378346,
+   "ground_s": 7.153,
+   "solve_s": 4.274,
+   "max_atoms_one_grounding": 899859
+  },
+  "by_status": {
+   "individual-employment": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -930000,
+       "slope_rs_per_lakh": -31000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -18000,
+       "10": -75000,
+       "20": -225000,
+       "50": -930000,
+       "60": -1240000
+      }
+     }
+    }
+   },
+   "individual-other": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -930000,
+       "slope_rs_per_lakh": -31000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -18000,
+       "10": -75000,
+       "20": -225000,
+       "50": -930000,
+       "60": -1240000
+      }
+     }
+    }
+   },
+   "individual-exempt": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(yes,computed)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -935000,
+       "slope_rs_per_lakh": -31000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -20000,
+       "10": -80000,
+       "20": -230000,
+       "50": -935000,
+       "60": -1245000
+      }
+     }
+    }
+   },
+   "woman-remuneration": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -837000,
+       "slope_rs_per_lakh": -27900
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -16200,
+       "10": -67500,
+       "20": -202500,
+       "50": -837000,
+       "60": -1116000
+      }
+     }
+    }
+   },
+   "woman-mixed": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -930000,
+       "slope_rs_per_lakh": -31000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -18000,
+       "10": -75000,
+       "20": -225000,
+       "50": -930000,
+       "60": -1240000
+      }
+     }
+    }
+   },
+   "couple-employment": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -901000,
+       "slope_rs_per_lakh": -31000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -9000,
+       "10": -56000,
+       "20": -196000,
+       "50": -901000,
+       "60": -1211000
+      }
+     }
+    }
+   },
+   "couple-exempt": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(yes,computed)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -905000,
+       "slope_rs_per_lakh": -31000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -10000,
+       "10": -60000,
+       "20": -200000,
+       "50": -905000,
+       "60": -1215000
+      }
+     }
+    }
+   },
+   "couple-one-exempt": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -901000,
+       "slope_rs_per_lakh": -31000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -9000,
+       "10": -56000,
+       "20": -196000,
+       "50": -901000,
+       "60": -1211000
+      }
+     },
+     "v(yes,computed)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -905000,
+       "slope_rs_per_lakh": -31000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -10000,
+       "10": -60000,
+       "20": -200000,
+       "50": -905000,
+       "60": -1215000
+      }
+     }
+    }
+   }
+  }
+ },
+ "observation: 1pct=only-within-band-a": {
+  "readings": {
+   "F2-1pct": "only-within-band-a"
+  },
+  "stats": {
+   "atoms": 5378346,
+   "ground_s": 7.664,
+   "solve_s": 4.412,
+   "max_atoms_one_grounding": 899859
+  },
+  "by_status": {
+   "individual-employment": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -510000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -18000,
+       "10": -75000,
+       "20": -225000,
+       "50": -510000,
+       "60": -610000
+      }
+     }
+    }
+   },
+   "individual-other": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -510000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -18000,
+       "10": -75000,
+       "20": -225000,
+       "50": -510000,
+       "60": -610000
+      }
+     }
+    }
+   },
+   "individual-exempt": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(yes,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -510000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -25000,
+       "10": -85000,
+       "20": -225000,
+       "50": -510000,
+       "60": -610000
+      }
+     }
+    }
+   },
+   "woman-remuneration": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -459000,
+       "slope_rs_per_lakh": -9000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -16200,
+       "10": -67500,
+       "20": -202500,
+       "50": -459000,
+       "60": -549000
+      }
+     }
+    }
+   },
+   "woman-mixed": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 500000] zero",
+       "(Rs 500000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -510000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -18000,
+       "10": -75000,
+       "20": -225000,
+       "50": -510000,
+       "60": -610000
+      }
+     }
+    }
+   },
+   "couple-employment": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -481000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -9000,
+       "10": -56000,
+       "20": -196000,
+       "50": -481000,
+       "60": -581000
+      }
+     }
+    }
+   },
+   "couple-exempt": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(yes,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -481000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -16000,
+       "10": -66000,
+       "20": -196000,
+       "50": -481000,
+       "60": -581000
+      }
+     }
+    }
+   },
+   "couple-one-exempt": {
+    "premise": true,
+    "last_edge": [
+     [
+      50
+     ]
+    ],
+    "variants": {
+     "v(no,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -481000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -9000,
+       "10": -56000,
+       "20": -196000,
+       "50": -481000,
+       "60": -581000
+      }
+     },
+     "v(yes,stated)": {
+      "ranges": [
+       "[Rs 0, Rs 600000] zero",
+       "(Rs 600000, Rs 1000100000] negative"
+      ],
+      "positive_points": 0,
+      "sign_changes_inside_block": [],
+      "tail_from_last_edge": {
+       "diff_rs_at_edge": -481000,
+       "slope_rs_per_lakh": -10000
+      },
+      "tail_fail": 0,
+      "worked_rs": {
+       "0": 0,
+       "5": 0,
+       "7": -16000,
+       "10": -66000,
+       "20": -196000,
+       "50": -481000,
+       "60": -581000
+      }
+     }
+    }
+   }
+  }
+ }
+}

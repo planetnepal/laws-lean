@@ -1,0 +1,646 @@
+[
+ {
+  "id": "F1-s5.2-1",
+  "readings": {},
+  "ours": {
+   "shares": {
+    "province": 0,
+    "local": 0
+   }
+  },
+  "expected": {
+   "shares": {
+    "province": 0,
+    "local": 1
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads \"AdvertisementTax\", \"EntertainmentTax\", \"HouseLandRegistrationFee\": all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s5.2-19",
+  "readings": {
+   "F1-round": "largest-remainder"
+  },
+  "ours": {
+   "shares": {
+    "province": 7,
+    "local": 11
+   }
+  },
+  "expected": {
+   "shares": {
+    "province": 8,
+    "local": 11
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads \"AdvertisementTax\", \"EntertainmentTax\", \"HouseLandRegistrationFee\": all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s5.2-19",
+  "readings": {
+   "F1-round": "holder-keeps"
+  },
+  "ours": {
+   "shares": {
+    "province": 7,
+    "local": 11
+   }
+  },
+  "expected": {
+   "shares": {
+    "province": 7,
+    "local": 12
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"} and revenue heads \"AdvertisementTax\", \"EntertainmentTax\", \"HouseLandRegistrationFee\": all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s5.2-21",
+  "readings": {},
+  "ours": {
+   "shares": {
+    "province": 8,
+    "local": 12
+   }
+  },
+  "expected": {
+   "shares": {
+    "province": 8,
+    "local": 13
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads \"AdvertisementTax\", \"EntertainmentTax\", \"HouseLandRegistrationFee\": all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s5.2-1000003",
+  "readings": {},
+  "ours": {
+   "shares": {
+    "province": 400001,
+    "local": 600001
+   }
+  },
+  "expected": {
+   "shares": {
+    "province": 400001,
+    "local": 600002
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads \"AdvertisementTax\", \"EntertainmentTax\", \"HouseLandRegistrationFee\": all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s5.2-100000000000001",
+  "readings": {},
+  "ours": {
+   "shares": {
+    "province": 40000000000000,
+    "local": 60000000000000
+   }
+  },
+  "expected": {
+   "shares": {
+    "province": 40000000000000,
+    "local": 60000000000001
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads \"AdvertisementTax\", \"EntertainmentTax\", \"HouseLandRegistrationFee\": all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s6.2-1",
+  "readings": {},
+  "ours": {
+   "shares": {
+    "federation": 0,
+    "province": 0,
+    "local": 0
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 1,
+    "province": 0,
+    "local": 0
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads \"ExciseOnDomesticProduction\", \"ValueAddedTax\": all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s6.2-19",
+  "readings": {
+   "F1-round": "largest-remainder"
+  },
+  "ours": {
+   "shares": {
+    "federation": 13,
+    "province": 2,
+    "local": 2
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 13,
+    "province": 3,
+    "local": 3
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads \"ExciseOnDomesticProduction\", \"ValueAddedTax\": all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s6.2-19",
+  "readings": {
+   "F1-round": "holder-keeps"
+  },
+  "ours": {
+   "shares": {
+    "federation": 13,
+    "province": 2,
+    "local": 2
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 15,
+    "province": 2,
+    "local": 2
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"} and revenue heads \"ExciseOnDomesticProduction\", \"ValueAddedTax\": all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s6.2-21",
+  "readings": {},
+  "ours": {
+   "shares": {
+    "federation": 14,
+    "province": 3,
+    "local": 3
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 15,
+    "province": 3,
+    "local": 3
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads \"ExciseOnDomesticProduction\", \"ValueAddedTax\": all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s6.2-1000003",
+  "readings": {
+   "F1-round": "largest-remainder"
+  },
+  "ours": {
+   "shares": {
+    "federation": 700002,
+    "province": 150000,
+    "local": 150000
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 700002,
+    "province": 150001,
+    "local": 150000
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads \"ExciseOnDomesticProduction\", \"ValueAddedTax\": all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s6.2-1000003",
+  "readings": {
+   "F1-round": "holder-keeps"
+  },
+  "ours": {
+   "shares": {
+    "federation": 700002,
+    "province": 150000,
+    "local": 150000
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 700003,
+    "province": 150000,
+    "local": 150000
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"} and revenue heads \"ExciseOnDomesticProduction\", \"ValueAddedTax\": all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s6.2-100000000000001",
+  "readings": {},
+  "ours": {
+   "shares": {
+    "federation": 70000000000000,
+    "province": 15000000000000,
+    "local": 15000000000000
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 70000000000001,
+    "province": 15000000000000,
+    "local": 15000000000000
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads \"ExciseOnDomesticProduction\", \"ValueAddedTax\": all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s6a.2-1",
+  "readings": {},
+  "ours": {
+   "shares": {
+    "province": 0,
+    "local": 0
+   }
+  },
+  "expected": {
+   "shares": {
+    "province": 1,
+    "local": 0
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads \"VehicleTax\": all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s6a.2-19",
+  "readings": {
+   "F1-round": "largest-remainder"
+  },
+  "ours": {
+   "shares": {
+    "province": 11,
+    "local": 7
+   }
+  },
+  "expected": {
+   "shares": {
+    "province": 11,
+    "local": 8
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads \"VehicleTax\": all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s6a.2-19",
+  "readings": {
+   "F1-round": "holder-keeps"
+  },
+  "ours": {
+   "shares": {
+    "province": 11,
+    "local": 7
+   }
+  },
+  "expected": {
+   "shares": {
+    "province": 12,
+    "local": 7
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"} and revenue heads \"VehicleTax\": all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s6a.2-21",
+  "readings": {},
+  "ours": {
+   "shares": {
+    "province": 12,
+    "local": 8
+   }
+  },
+  "expected": {
+   "shares": {
+    "province": 13,
+    "local": 8
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads \"VehicleTax\": all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s6a.2-1000003",
+  "readings": {},
+  "ours": {
+   "shares": {
+    "province": 600001,
+    "local": 400001
+   }
+  },
+  "expected": {
+   "shares": {
+    "province": 600002,
+    "local": 400001
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads \"VehicleTax\": all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s6a.2-100000000000001",
+  "readings": {},
+  "ours": {
+   "shares": {
+    "province": 60000000000000,
+    "local": 40000000000000
+   }
+  },
+  "expected": {
+   "shares": {
+    "province": 60000000000001,
+    "local": 40000000000000
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads \"VehicleTax\": all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s7.2-1",
+  "readings": {},
+  "ours": {
+   "shares": {
+    "federation": 0,
+    "province": 0,
+    "local": 0
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 1,
+    "province": 0,
+    "local": 0
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads {\"Royalty\": \"Electricity\"}, {\"Royalty\": \"Forest\"}, {\"Royalty\": \"MinesAndMinerals\"}, {\"Royalty\": \"Mountaineering\"}, {\"Royalty\": \"WaterAndOtherResources\"}: all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s7.2-19",
+  "readings": {
+   "F1-round": "largest-remainder"
+  },
+  "ours": {
+   "shares": {
+    "federation": 9,
+    "province": 4,
+    "local": 4
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 9,
+    "province": 5,
+    "local": 5
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads {\"Royalty\": \"Electricity\"}, {\"Royalty\": \"Forest\"}, {\"Royalty\": \"MinesAndMinerals\"}, {\"Royalty\": \"Mountaineering\"}, {\"Royalty\": \"WaterAndOtherResources\"}: all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s7.2-19",
+  "readings": {
+   "F1-round": "holder-keeps"
+  },
+  "ours": {
+   "shares": {
+    "federation": 9,
+    "province": 4,
+    "local": 4
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 11,
+    "province": 4,
+    "local": 4
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"} and revenue heads {\"Royalty\": \"Electricity\"}, {\"Royalty\": \"Forest\"}, {\"Royalty\": \"MinesAndMinerals\"}, {\"Royalty\": \"Mountaineering\"}, {\"Royalty\": \"WaterAndOtherResources\"}: all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s7.2-21",
+  "readings": {},
+  "ours": {
+   "shares": {
+    "federation": 10,
+    "province": 5,
+    "local": 5
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 11,
+    "province": 5,
+    "local": 5
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads {\"Royalty\": \"Electricity\"}, {\"Royalty\": \"Forest\"}, {\"Royalty\": \"MinesAndMinerals\"}, {\"Royalty\": \"Mountaineering\"}, {\"Royalty\": \"WaterAndOtherResources\"}: all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s7.2-1000003",
+  "readings": {
+   "F1-round": "largest-remainder"
+  },
+  "ours": {
+   "shares": {
+    "federation": 500001,
+    "province": 250000,
+    "local": 250000
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 500001,
+    "province": 250001,
+    "local": 250001
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads {\"Royalty\": \"Electricity\"}, {\"Royalty\": \"Forest\"}, {\"Royalty\": \"MinesAndMinerals\"}, {\"Royalty\": \"Mountaineering\"}, {\"Royalty\": \"WaterAndOtherResources\"}: all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s7.2-1000003",
+  "readings": {
+   "F1-round": "holder-keeps"
+  },
+  "ours": {
+   "shares": {
+    "federation": 500001,
+    "province": 250000,
+    "local": 250000
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 500003,
+    "province": 250000,
+    "local": 250000
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"} and revenue heads {\"Royalty\": \"Electricity\"}, {\"Royalty\": \"Forest\"}, {\"Royalty\": \"MinesAndMinerals\"}, {\"Royalty\": \"Mountaineering\"}, {\"Royalty\": \"WaterAndOtherResources\"}: all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s7.2-100000000000001",
+  "readings": {},
+  "ours": {
+   "shares": {
+    "federation": 50000000000000,
+    "province": 25000000000000,
+    "local": 25000000000000
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 50000000000001,
+    "province": 25000000000000,
+    "local": 25000000000000
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads {\"Royalty\": \"Electricity\"}, {\"Royalty\": \"Forest\"}, {\"Royalty\": \"MinesAndMinerals\"}, {\"Royalty\": \"Mountaineering\"}, {\"Royalty\": \"WaterAndOtherResources\"}: all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-royalty-three-locals-equal",
+  "readings": {
+   "F1-round": "largest-remainder"
+  },
+  "ours": {
+   "shares": {
+    "federation": 5000000000,
+    "P1": 2500000000,
+    "M1": 833333333,
+    "M2": 833333333,
+    "M3": 833333333
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 5000000000,
+    "P1": 2500000000,
+    "M1": 833333334,
+    "M2": 833333333,
+    "M3": 833333333
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads {\"Royalty\": \"Electricity\"}, {\"Royalty\": \"Forest\"}, {\"Royalty\": \"MinesAndMinerals\"}, {\"Royalty\": \"Mountaineering\"}, {\"Royalty\": \"WaterAndOtherResources\"}: all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-royalty-three-locals-equal",
+  "readings": {
+   "F1-round": "holder-keeps"
+  },
+  "ours": {
+   "shares": {
+    "federation": 5000000000,
+    "P1": 2500000000,
+    "M1": 833333333,
+    "M2": 833333333,
+    "M3": 833333333
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 5000000001,
+    "P1": 2500000000,
+    "M1": 833333333,
+    "M2": 833333333,
+    "M3": 833333333
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"} and revenue heads {\"Royalty\": \"Electricity\"}, {\"Royalty\": \"Forest\"}, {\"Royalty\": \"MinesAndMinerals\"}, {\"Royalty\": \"Mountaineering\"}, {\"Royalty\": \"WaterAndOtherResources\"}: all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-royalty-two-provinces-2-1",
+  "readings": {
+   "F1-round": "largest-remainder"
+  },
+  "ours": {
+   "shares": {
+    "federation": 5000000000,
+    "P1": 1666666666,
+    "P2": 833333333,
+    "M1": 1250000000,
+    "M2": 1250000000
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 5000000000,
+    "P1": 1666666667,
+    "P2": 833333333,
+    "M1": 1250000000,
+    "M2": 1250000000
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads {\"Royalty\": \"Electricity\"}, {\"Royalty\": \"Forest\"}, {\"Royalty\": \"MinesAndMinerals\"}, {\"Royalty\": \"Mountaineering\"}, {\"Royalty\": \"WaterAndOtherResources\"}: all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-royalty-two-provinces-2-1",
+  "readings": {
+   "F1-round": "holder-keeps"
+  },
+  "ours": {
+   "shares": {
+    "federation": 5000000000,
+    "P1": 1666666666,
+    "P2": 833333333,
+    "M1": 1250000000,
+    "M2": 1250000000
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 5000000001,
+    "P1": 1666666666,
+    "P2": 833333333,
+    "M1": 1250000000,
+    "M2": 1250000000
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"} and revenue heads {\"Royalty\": \"Electricity\"}, {\"Royalty\": \"Forest\"}, {\"Royalty\": \"MinesAndMinerals\"}, {\"Royalty\": \"Mountaineering\"}, {\"Royalty\": \"WaterAndOtherResources\"}: all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-royalty-small-pool-three-locals",
+  "readings": {
+   "F1-round": "largest-remainder"
+  },
+  "ours": {
+   "shares": {
+    "federation": 10,
+    "P1": 5,
+    "M1": 1,
+    "M2": 1,
+    "M3": 1
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 11,
+    "P1": 5,
+    "M1": 2,
+    "M2": 2,
+    "M3": 1
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads {\"Royalty\": \"Electricity\"}, {\"Royalty\": \"Forest\"}, {\"Royalty\": \"MinesAndMinerals\"}, {\"Royalty\": \"Mountaineering\"}, {\"Royalty\": \"WaterAndOtherResources\"}: all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-royalty-small-pool-three-locals",
+  "readings": {
+   "F1-round": "holder-keeps"
+  },
+  "ours": {
+   "shares": {
+    "federation": 10,
+    "P1": 5,
+    "M1": 1,
+    "M2": 1,
+    "M3": 1
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 13,
+    "P1": 5,
+    "M1": 1,
+    "M2": 1,
+    "M3": 1
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"} and revenue heads {\"Royalty\": \"Electricity\"}, {\"Royalty\": \"Forest\"}, {\"Royalty\": \"MinesAndMinerals\"}, {\"Royalty\": \"Mountaineering\"}, {\"Royalty\": \"WaterAndOtherResources\"}: all agree; OUTSIDE the admissible class of reading D-act-silent"
+ }
+]

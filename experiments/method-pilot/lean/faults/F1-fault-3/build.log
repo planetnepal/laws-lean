@@ -1,0 +1,34 @@
+✔ [3/23] Built LawsLean.Default (326ms)
+✔ [5/23] Built LawsLean.C.Base (346ms)
+✔ [7/23] Built LawsLean.F1.Model (535ms)
+✔ [9/23] Built LawsLean.C.Data (711ms)
+✔ [11/23] Built LawsLean.F2.Model (1.0s)
+✔ [13/23] Built LawsLean.C.Model (1.7s)
+✔ [15/23] Built LawsLean.F2.Props (14s)
+✔ [17/23] Built LawsLean.C.Props (15s)
+✖ [19/23] Building LawsLean.F1.Props (33s)
+trace: .> LEAN_PATH=<repo>/experiments/method-pilot/lean/faults/F1-fault-3/.lake/build/lib/lean <home>/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean <repo>/experiments/method-pilot/lean/faults/F1-fault-3/LawsLean/F1/Props.lean -o <repo>/experiments/method-pilot/lean/faults/F1-fault-3/.lake/build/lib/lean/LawsLean/F1/Props.olean -i <repo>/experiments/method-pilot/lean/faults/F1-fault-3/.lake/build/lib/lean/LawsLean/F1/Props.ilean -c <repo>/experiments/method-pilot/lean/faults/F1-fault-3/.lake/build/ir/LawsLean/F1/Props.c --setup <repo>/experiments/method-pilot/lean/faults/F1-fault-3/.lake/build/ir/LawsLean/F1/Props.setup.json --json
+error: LawsLean/F1/Props.lean:31:70: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a - b ≥ 1
+where
+ a := p
+ b := (floorAll p [70, 15, 15] 100).sum
+error: LawsLean/F1/Props.lean:43:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ b ≤ 2
+  a ≥ 0
+where
+ a := p
+ b := ↑(floorAll p [70, 15, 15] 100).length
+error: LawsLean/F1/Props.lean:68:57: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b - c ≥ 1
+  a ≥ 0
+where
+ a := p
+ b := (floorAll p [70, 15, 15] 100)[0]?.getD 0
+ c := (floorAll (p + 1) [70, 15, 15] 100)[0]?.getD 0
+Some required targets logged failures:
+- LawsLean.F1.Props
+error: build failed

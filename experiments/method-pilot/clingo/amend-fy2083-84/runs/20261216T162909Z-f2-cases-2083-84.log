@@ -1,0 +1,9 @@
+2026-12-16T16:29:09Z  log: <repo>/experiments/method-pilot/clingo/amend-fy2083-84/runs/20261216T162909Z-f2-cases-2083-84.log
+2026-12-16T16:29:09Z  F2 cases ground readings=default n=92 atoms=23554 ground=0.026s solve=0.003s
+2026-12-16T16:29:10Z  F2 cases ground readings={'F2-first-band-scope': 'all-income'} n=34 atoms=9290 ground=0.011s solve=0.001s
+2026-12-16T16:29:10Z  F2 cases ground readings={'F2-first-band-scope': 'employment-only'} n=34 atoms=14628 ground=0.017s solve=0.002s
+2026-12-16T16:29:10Z  F2 cases ground readings={'F2-first-band-scope': 'literal-cliff'} n=34 atoms=9290 ground=0.016s solve=0.001s
+2026-12-16T16:29:10Z  F2 cases ground readings={'F2-first-band-scope': 'all-income'} n=126 atoms=36064 ground=0.04s solve=0.005s
+2026-12-16T16:29:10Z  F2 cases ground readings={'F2-first-band-scope': 'employment-only'} n=126 atoms=51136 ground=0.057s solve=0.007s
+2026-12-16T16:29:11Z  F2 cases ground readings={'F2-first-band-scope': 'literal-cliff'} n=126 atoms=36064 ground=0.038s solve=0.005s
+2026-12-16T16:29:11Z  F2 answers: 194

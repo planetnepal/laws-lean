@@ -1,0 +1,92 @@
+# Seeded faults (phase 2), clingo arm. Each fault re-encoded in faults/<id>/ (copies of enc/ and facts/).
+# detected = any property result changed against the frozen baseline, or any expected case no longer matched.
+# Replay: .venv/bin/python experiments/method-pilot/clingo/faults/run_faults.py
+
+[C-fault-1]
+slice = "C"
+detected = true
+detected_by_property = []
+property_witness = []
+cases_mismatching = 4
+case_witness = ["C-sch5.22-federation {}: expected {'power_from_this_item': True, 'kind': 'exclusive', 'yields_to': []}, got {'power_from_this_item': False, 'overlapping_items_that_give_power': []}", "C-sch5.22-province {}: expected {'power_from_this_item': False, 'overlapping_items_that_give_power': []}, got {'power_from_this_item': True, 'kind': 'exclusive', 'yields_to': []}", "C-law-01 {}: expected {'law': 'valid'}, got {'law': 'invalid'}"]
+
+[C-fault-2]
+slice = "C"
+detected = true
+detected_by_property = ["C1"]
+property_witness = ["no competent level for ['association_registration', 'unnamed_subject']", "art58-alone set changed to []"]
+cases_mismatching = 2
+case_witness = ["C-sch5.35-federation {}: expected {'power_from_this_item': True, 'kind': 'exclusive', 'yields_to': []}, got {'power_from_this_item': False, 'overlapping_items_that_give_power': []}", "C-law-12 {'C2-s11.7': 'delegated-legislation'}: expected {'law': 'valid'}, got {'law': 'invalid'}"]
+
+[C-fault-3]
+slice = "C"
+detected = true
+detected_by_property = ["C4"]
+property_witness = ["70 holder pairs with no priority rule, e.g. [('sch7.1', 'federation', 'province'), ('sch7.10', 'federation', 'province')]"]
+cases_mismatching = 59
+case_witness = ["C-sch7.1-province {}: expected {'power_from_this_item': True, 'kind': 'concurrent', 'yields_to': ['federation']}, got {'power_from_this_item': True, 'kind': 'concurrent', 'yields_to': []}", "C-sch7.2-province {}: expected {'power_from_this_item': True, 'kind': 'concurrent', 'yields_to': ['federation']}, got {'power_from_this_item': True, 'kind': 'concurrent', 'yields_to': []}", "C-sch7.3-province {}: expected {'power_from_this_item': True, 'kind': 'concurrent', 'yields_to': ['federation']}, got {'power_from_this_item': True, 'kind': 'concurrent', 'yields_to': []}"]
+
+[C-fault-4]
+slice = "C"
+detected = true
+detected_by_property = ["C2"]
+property_witness = ["new witnesses [('sch5.25', 'sch6.21')]; gone []"]
+cases_mismatching = 2
+case_witness = ["C-sch5.25-province {}: expected {'power_from_this_item': False, 'overlapping_items_that_give_power': []}, got {'power_from_this_item': False, 'overlapping_items_that_give_power': ['sch6.21']}", "C-sch6.21-federation {}: expected {'power_from_this_item': False, 'overlapping_items_that_give_power': []}, got {'power_from_this_item': False, 'overlapping_items_that_give_power': ['sch5.25']}"]
+
+[F1-fault-1]
+slice = "F1"
+detected = true
+detected_by_property = ["F1A", "F1C"]
+property_witness = ["f1a_fail: 922 (baseline 0), e.g. [('s6.2@100', 101, 100), ('s6.2@101', 102, 101)]", "f1a_fail_limbs: 922 (baseline 0), e.g. [('s6.2@100',), ('s6.2@101',)]", "f1c_ratio_fail: 8 (baseline 0), e.g. [('s6_2', 101), ('s6_2', 101)]"]
+cases_mismatching = 5
+case_witness = ["F1-s6.2-19 {'F1-round': 'holder-keeps'}: expected {'shares': {'federation': 15, 'province': 2, 'local': 2}}, got {'shares': {'federation': 14, 'province': 2, 'local': 3}}", "F1-s6.2-1000003 {'F1-round': 'largest-remainder'}: expected {'shares': {'federation': 700002, 'province': 150001, 'local': 150000}}, got {'shares': {'federation': 700002, 'province': 150000, 'local': 160001}}", "F1-s6.2-1000003 {'F1-round': 'holder-keeps'}: expected {'shares': {'federation': 700003, 'province': 150000, 'local': 150000}}, got {'shares': {'federation': 700003, 'province': 150000, 'local': 160000}}"]
+
+[F1-fault-2]
+slice = "F1"
+detected = true
+detected_by_property = ["F1A", "premise"]
+property_witness = ["f1a_fail_limbs: 1021 (baseline 0), e.g. [('s6a.2@1',), ('s6a.2@2',)]", "vacuous: families with no allocation: ['s6a.2']"]
+cases_mismatching = 9
+case_witness = ["F1-s6a.2-0 {}: expected {'shares': {'province': 0, 'local': 0}}, got {'unsupported': 'provision not in force in this encoding'}", "F1-s6a.2-1 {}: expected {'shares': {'province': 1, 'local': 0}}, got {'unsupported': 'provision not in force in this encoding'}", "F1-s6a.2-19 {'F1-round': 'largest-remainder'}: expected {'shares': {'province': 11, 'local': 8}}, got {'unsupported': 'provision not in force in this encoding'}"]
+
+[F1-fault-3]
+slice = "F1"
+detected = true
+detected_by_property = ["F1A", "F1C"]
+property_witness = ["f1a_fail: 6241 (baseline 0), e.g. [('s5.2@1', 0, 1), ('s5.2@2', 1, 2)]", "f1a_fail_limbs: 6241 (baseline 0), e.g. [('s5.2@1',), ('s5.2@2',)]", "f1c_fail: 363 (baseline 0), e.g. [('s7.2-units-3-1@6', 'M1', 0, 75, 400), ('s7.2-units-3-1@7', 'M1', 0, 75, 400)]"]
+cases_mismatching = 32
+case_witness = ["F1-s5.2-1 {}: expected {'shares': {'province': 0, 'local': 1}}, got {'shares': {'province': 0, 'local': 0}}", "F1-s5.2-19 {'F1-round': 'largest-remainder'}: expected {'shares': {'province': 8, 'local': 11}}, got {'shares': {'province': 7, 'local': 11}}", "F1-s5.2-19 {'F1-round': 'holder-keeps'}: expected {'shares': {'province': 7, 'local': 12}}, got {'shares': {'province': 7, 'local': 11}}"]
+
+[F2-fault-1]
+slice = "F2"
+detected = true
+detected_by_property = ["F2B", "F2C", "F2D", "F2E", "well-defined"]
+property_witness = ["f2b_fail: 1 (baseline 0), e.g. [['individual', 'b', '5000', '50000']]", "f2c_fail: 879 (baseline 0), e.g. [['individual_employment', 'v(no,stated)', '10', 'into_block', '-75000'], ['individual_employment', 'v(no,stated)', '10', 'out_of_block', '-104000']]", "f2d_fail: 884 (baseline 0), e.g. [['individual_employment', 'v(no,stated)', '10', 'into_block', '75000'], ['individual_employment', 'v(no,stated)', '10', 'out_of_block', '104000']]", "f2e_fail: 20304 (baseline 0), e.g. [['individual_exempt', 'individual_employment', '10', 'at', '-70000', '10000'], ['individual_exempt', 'individual_employment', '10', 'at', '5000', '10000']]"]
+cases_mismatching = 176
+case_witness = ["F2-2082-83-individual-employment-0 {}: expected {'tax': 0}, got {'ambiguous': 'two clauses give different values at this income'}", "F2-2082-83-individual-employment-1 {}: expected {'tax': '1/100'}, got {'ambiguous': 'two clauses give different values at this income'}", "F2-2082-83-individual-employment-49999999 {}: expected {'tax': '49999999/100'}, got {'ambiguous': 'two clauses give different values at this income'}"]
+
+[F2-fault-2]
+slice = "F2"
+detected = true
+detected_by_property = ["F2B", "F2D"]
+property_witness = ["f2b_fail: 1 (baseline 0), e.g. [['individual', 'c', '25000', '7000']]", "f2d_fail: 5 (baseline 0), e.g. [['individual_employment', 'v(no,stated)', '7', 'into_block', '18000'], ['individual_exempt', 'v(yes,computed)', '7', 'into_block', '18000']]"]
+cases_mismatching = 27
+case_witness = ["F2-2082-83-individual-employment-50000001 {}: expected {'tax': '5000001/10'}, got {'tax': '50000001/100'}", "F2-2082-83-individual-employment-69999999 {}: expected {'tax': '24999999/10'}, got {'tax': '69999999/100'}", "F2-2082-83-individual-employment-70000000 {}: expected {'tax': 2500000}, got {'tax': 700000}"]
+
+[F2-fault-3]
+slice = "F2"
+detected = true
+detected_by_property = ["F2B", "F2C", "F2D"]
+property_witness = ["f2b_fail: 2 (baseline 0), e.g. [['individual', 'c', '35000', '25000'], ['individual', 'd', '85000', '95000']]", "f2c_fail: 5 (baseline 0), e.g. [['individual_employment', 'v(no,stated)', '10', 'into_block', '-10000'], ['individual_exempt', 'v(yes,computed)', '10', 'into_block', '-10000']]", "f2d_fail: 5 (baseline 0), e.g. [['individual_employment', 'v(no,stated)', '7', 'into_block', '10000'], ['individual_exempt', 'v(yes,computed)', '7', 'into_block', '10000']]"]
+cases_mismatching = 39
+case_witness = ["F2-2082-83-individual-employment-70000001 {}: expected {'tax': '12500001/5'}, got {'tax': '17500001/5'}", "F2-2082-83-individual-employment-99999999 {}: expected {'tax': '42499999/5'}, got {'tax': '47499999/5'}", "F2-2082-83-individual-employment-100000000 {}: expected {'tax': 8500000}, got {'tax': 9500000}"]
+
+[F2-fault-4]
+slice = "F2"
+detected = true
+detected_by_property = ["F2E"]
+property_witness = ["f2e_fail: 20006 (baseline 0), e.g. [['individual_exempt', 'individual_employment', '0', 'slope', '0', '1000'], ['individual_exempt', 'individual_employment', '1', 'at', '0', '1000']]"]
+cases_mismatching = 17
+case_witness = ["F2-2082-83-individual-exempt-1 {}: expected {'tax': 0}, got {'tax': '1/100'}", "F2-2082-83-individual-exempt-49999999 {}: expected {'tax': 0}, got {'tax': '49999999/100'}", "F2-2082-83-individual-exempt-50000000 {}: expected {'tax': 0}, got {'tax': 500000}"]
+

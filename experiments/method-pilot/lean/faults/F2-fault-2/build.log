@@ -1,0 +1,40 @@
+✔ [3/23] Built LawsLean.Default (256ms)
+✔ [5/23] Built LawsLean.C.Base (265ms)
+✔ [7/23] Built LawsLean.F1.Model (315ms)
+✔ [9/23] Built LawsLean.C.Data (413ms)
+✔ [11/23] Built LawsLean.F2.Model (421ms)
+✔ [13/23] Built LawsLean.C.Model (680ms)
+✔ [15/23] Built LawsLean.C.Props (10s)
+✖ [17/23] Building LawsLean.F2.Props (12s)
+trace: .> LEAN_PATH=<repo>/experiments/method-pilot/lean/faults/F2-fault-2/.lake/build/lib/lean <home>/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean <repo>/experiments/method-pilot/lean/faults/F2-fault-2/LawsLean/F2/Props.lean -o <repo>/experiments/method-pilot/lean/faults/F2-fault-2/.lake/build/lib/lean/LawsLean/F2/Props.olean -i <repo>/experiments/method-pilot/lean/faults/F2-fault-2/.lake/build/lib/lean/LawsLean/F2/Props.ilean -c <repo>/experiments/method-pilot/lean/faults/F2-fault-2/.lake/build/ir/LawsLean/F2/Props.c --setup <repo>/experiments/method-pilot/lean/faults/F2-fault-2/.lake/build/ir/LawsLean/F2/Props.setup.json --json
+error: LawsLean/F2/Props.lean:52:55: Tactic `decide` proved that the proposition
+  indiv.fixedConsistent = true
+is false
+error: LawsLean/F2/Props.lean:91:122: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+error: LawsLean/F2/Props.lean:92:107: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+error: LawsLean/F2/Props.lean:93:110: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+error: LawsLean/F2/Props.lean:94:119: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+error: LawsLean/F2/Props.lean:95:107: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+error: LawsLean/F2/Props.lean:99:134: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+error: LawsLean/F2/Props.lean:108:24: Tactic `decide` proved that the proposition
+  Status.indivOther.tax { scope := Scope.literalCliff } 50000001 -
+      Status.indivOther.tax { scope := Scope.literalCliff } 50000000 =
+    500000100
+is false
+error: LawsLean/F2/Props.lean:117:24: Tactic `decide` proved that the proposition
+  Status.indivOther.tax { scope := Scope.employmentOnly } 50000001 -
+      Status.indivOther.tax { scope := Scope.employmentOnly } 50000000 =
+    500000100
+is false
+error: LawsLean/F2/Props.lean:122:2: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+✔ [19/23] Built LawsLean.F1.Props (71s)
+Some required targets logged failures:
+- LawsLean.F2.Props
+error: build failed

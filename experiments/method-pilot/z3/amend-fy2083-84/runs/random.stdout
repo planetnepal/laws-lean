@@ -1,0 +1,13 @@
+2026-12-16T16:29:43Z log file: <repo>/experiments/method-pilot/z3/amend-fy2083-84/runs/random.log
+2026-12-16T16:29:43Z fy2083-84: 10000 incomes x 8 statuses, readings {'F2-first-band-scope': 'all-income', 'F2-surcharge': 'pct-of-rate', 'F2-surcharge-base': 'slice-wise', 'F2-womens-rebate': 'whole-tax', 'F2-1pct': 'rate-only'}
+2026-12-16T16:29:45Z individual-employment: done in 2.5s
+2026-12-16T16:29:48Z individual-other: done in 2.6s
+2026-12-16T16:29:50Z individual-exempt: done in 2.5s
+2026-12-16T16:29:53Z woman-remuneration: done in 2.7s
+2026-12-16T16:29:56Z woman-mixed: done in 2.8s
+2026-12-16T16:29:58Z couple-employment: done in 2.6s
+2026-12-16T16:30:02Z couple-exempt: done in 4.0s
+2026-12-16T16:30:22Z   couple-one-exempt: 5283/10000
+2026-12-16T16:30:40Z couple-one-exempt: done in 37.4s
+2026-12-16T16:30:40Z wrote 80000 rows to <repo>/experiments/method-pilot/z3/amend-fy2083-84/results/random.tsv
+2026-12-16T16:30:40Z DONE

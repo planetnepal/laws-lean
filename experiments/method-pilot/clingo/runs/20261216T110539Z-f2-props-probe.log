@@ -1,0 +1,8 @@
+2026-12-16T11:05:39Z  log: <repo>/experiments/method-pilot/clingo/runs/20261216T110539Z-f2-props-probe.log
+2026-12-16T11:05:39Z  F2 props readings=default statuses=['individual-other'] atoms=4848 ground=0.009s solve=0.004s
+2026-12-16T11:05:39Z  F2 props readings=default statuses=['woman-remuneration'] atoms=4851 ground=0.008s solve=0.004s
+2026-12-16T11:05:39Z  F2 props readings=default statuses=['woman-mixed'] atoms=4849 ground=0.008s solve=0.004s
+2026-12-16T11:05:39Z  F2 props readings=default statuses=['couple-one-exempt'] atoms=6492 ground=0.01s solve=0.005s
+2026-12-16T11:05:39Z  F2 props readings=default statuses=['individual-employment', 'individual-exempt'] atoms=7105 ground=0.01s solve=0.005s
+2026-12-16T11:05:39Z  F2 props readings=default statuses=['couple-employment', 'couple-exempt'] atoms=7107 ground=0.009s solve=0.005s
+2026-12-16T11:05:39Z  F2f premise models=1 counterexample models=0 atoms=234/234

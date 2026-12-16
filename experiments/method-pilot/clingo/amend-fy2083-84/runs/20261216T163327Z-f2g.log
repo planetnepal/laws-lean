@@ -1,0 +1,55 @@
+2026-12-16T16:33:27Z  log: <repo>/experiments/method-pilot/clingo/amend-fy2083-84/runs/20261216T163327Z-f2g.log
+2026-12-16T16:33:28Z  F2g readings=default status=individual-employment atoms=639783 ground=0.915s solve=0.511s
+2026-12-16T16:33:30Z  F2g readings=default status=individual-other atoms=639783 ground=0.838s solve=0.512s
+2026-12-16T16:33:32Z  F2g readings=default status=individual-exempt atoms=639783 ground=0.853s solve=0.517s
+2026-12-16T16:33:33Z  F2g readings=default status=woman-remuneration atoms=639789 ground=0.954s solve=0.512s
+2026-12-16T16:33:35Z  F2g readings=default status=woman-mixed atoms=639785 ground=0.846s solve=0.518s
+2026-12-16T16:33:36Z  F2g readings=default status=couple-employment atoms=639782 ground=0.87s solve=0.515s
+2026-12-16T16:33:38Z  F2g readings=default status=couple-exempt atoms=639782 ground=0.906s solve=0.522s
+2026-12-16T16:33:40Z  F2g readings=default status=couple-one-exempt atoms=899859 ground=1.374s solve=0.74s
+2026-12-16T16:33:41Z  adopted (first-band-scope=all-income): positive points/blocks=0, stats={'atoms': 5378346, 'ground_s': 7.556, 'solve_s': 4.347, 'max_atoms_one_grounding': 899859}
+2026-12-16T16:33:43Z  F2g readings={'F2-first-band-scope': 'employment-only'} status=individual-employment atoms=879822 ground=1.113s solve=0.705s
+2026-12-16T16:33:45Z  F2g readings={'F2-first-band-scope': 'employment-only'} status=individual-other atoms=879822 ground=1.138s solve=0.72s
+2026-12-16T16:33:47Z  F2g readings={'F2-first-band-scope': 'employment-only'} status=individual-exempt atoms=639783 ground=0.828s solve=0.506s
+2026-12-16T16:33:49Z  F2g readings={'F2-first-band-scope': 'employment-only'} status=woman-remuneration atoms=879828 ground=1.125s solve=0.703s
+2026-12-16T16:33:51Z  F2g readings={'F2-first-band-scope': 'employment-only'} status=woman-mixed atoms=879824 ground=1.153s solve=0.705s
+2026-12-16T16:33:53Z  F2g readings={'F2-first-band-scope': 'employment-only'} status=couple-employment atoms=879821 ground=1.158s solve=0.707s
+2026-12-16T16:33:55Z  F2g readings={'F2-first-band-scope': 'employment-only'} status=couple-exempt atoms=639782 ground=0.859s solve=0.507s
+2026-12-16T16:33:58Z  F2g readings={'F2-first-band-scope': 'employment-only'} status=couple-one-exempt atoms=1139898 ground=1.474s solve=0.928s
+2026-12-16T16:33:58Z  first-band-scope=employment-only: positive points/blocks=0, stats={'atoms': 6818580, 'ground_s': 8.848, 'solve_s': 5.481, 'max_atoms_one_grounding': 1139898}
+2026-12-16T16:34:00Z  F2g readings={'F2-first-band-scope': 'literal-cliff'} status=individual-employment atoms=639783 ground=0.818s solve=0.515s
+2026-12-16T16:34:01Z  F2g readings={'F2-first-band-scope': 'literal-cliff'} status=individual-other atoms=639783 ground=0.833s solve=0.522s
+2026-12-16T16:34:03Z  F2g readings={'F2-first-band-scope': 'literal-cliff'} status=individual-exempt atoms=639783 ground=0.835s solve=0.506s
+2026-12-16T16:34:04Z  F2g readings={'F2-first-band-scope': 'literal-cliff'} status=woman-remuneration atoms=639789 ground=0.838s solve=0.508s
+2026-12-16T16:34:06Z  F2g readings={'F2-first-band-scope': 'literal-cliff'} status=woman-mixed atoms=639785 ground=0.861s solve=0.521s
+2026-12-16T16:34:07Z  F2g readings={'F2-first-band-scope': 'literal-cliff'} status=couple-employment atoms=639782 ground=0.852s solve=0.512s
+2026-12-16T16:34:09Z  F2g readings={'F2-first-band-scope': 'literal-cliff'} status=couple-exempt atoms=639782 ground=0.852s solve=0.517s
+2026-12-16T16:34:11Z  F2g readings={'F2-first-band-scope': 'literal-cliff'} status=couple-one-exempt atoms=899859 ground=1.162s solve=0.735s
+2026-12-16T16:34:12Z  first-band-scope=literal-cliff: positive points/blocks=0, stats={'atoms': 5378346, 'ground_s': 7.051, 'solve_s': 4.336, 'max_atoms_one_grounding': 899859}
+2026-12-16T16:34:13Z  F2g readings={'F2-womens-rebate': 'exclude-1pct'} status=individual-employment atoms=639783 ground=0.861s solve=0.505s
+2026-12-16T16:34:15Z  F2g readings={'F2-womens-rebate': 'exclude-1pct'} status=individual-other atoms=639783 ground=0.849s solve=0.515s
+2026-12-16T16:34:16Z  F2g readings={'F2-womens-rebate': 'exclude-1pct'} status=individual-exempt atoms=639783 ground=0.845s solve=0.508s
+2026-12-16T16:34:18Z  F2g readings={'F2-womens-rebate': 'exclude-1pct'} status=woman-remuneration atoms=639789 ground=0.835s solve=0.506s
+2026-12-16T16:34:19Z  F2g readings={'F2-womens-rebate': 'exclude-1pct'} status=woman-mixed atoms=639785 ground=0.81s solve=0.502s
+2026-12-16T16:34:21Z  F2g readings={'F2-womens-rebate': 'exclude-1pct'} status=couple-employment atoms=639782 ground=0.831s solve=0.51s
+2026-12-16T16:34:22Z  F2g readings={'F2-womens-rebate': 'exclude-1pct'} status=couple-exempt atoms=639782 ground=0.874s solve=0.52s
+2026-12-16T16:34:24Z  F2g readings={'F2-womens-rebate': 'exclude-1pct'} status=couple-one-exempt atoms=899859 ground=1.187s solve=0.73s
+2026-12-16T16:34:25Z  womens-rebate=exclude-1pct: positive points/blocks=0, stats={'atoms': 5378346, 'ground_s': 7.092, 'solve_s': 4.296, 'max_atoms_one_grounding': 899859}
+2026-12-16T16:34:26Z  F2g readings={'F2-surcharge': 'percentage-points'} status=individual-employment atoms=639783 ground=0.865s solve=0.509s
+2026-12-16T16:34:28Z  F2g readings={'F2-surcharge': 'percentage-points'} status=individual-other atoms=639783 ground=0.872s solve=0.501s
+2026-12-16T16:34:29Z  F2g readings={'F2-surcharge': 'percentage-points'} status=individual-exempt atoms=639783 ground=0.824s solve=0.506s
+2026-12-16T16:34:31Z  F2g readings={'F2-surcharge': 'percentage-points'} status=woman-remuneration atoms=639789 ground=0.827s solve=0.498s
+2026-12-16T16:34:32Z  F2g readings={'F2-surcharge': 'percentage-points'} status=woman-mixed atoms=639785 ground=0.827s solve=0.503s
+2026-12-16T16:34:34Z  F2g readings={'F2-surcharge': 'percentage-points'} status=couple-employment atoms=639782 ground=0.835s solve=0.5s
+2026-12-16T16:34:36Z  F2g readings={'F2-surcharge': 'percentage-points'} status=couple-exempt atoms=639782 ground=0.865s solve=0.514s
+2026-12-16T16:34:38Z  F2g readings={'F2-surcharge': 'percentage-points'} status=couple-one-exempt atoms=899859 ground=1.238s solve=0.743s
+2026-12-16T16:34:38Z  observation: FY 2082/83 surcharge=percentage-points: positive points/blocks=0, stats={'atoms': 5378346, 'ground_s': 7.153, 'solve_s': 4.274, 'max_atoms_one_grounding': 899859}
+2026-12-16T16:34:40Z  F2g readings={'F2-1pct': 'only-within-band-a'} status=individual-employment atoms=639783 ground=0.861s solve=0.524s
+2026-12-16T16:34:41Z  F2g readings={'F2-1pct': 'only-within-band-a'} status=individual-other atoms=639783 ground=0.856s solve=0.527s
+2026-12-16T16:34:43Z  F2g readings={'F2-1pct': 'only-within-band-a'} status=individual-exempt atoms=639783 ground=0.888s solve=0.515s
+2026-12-16T16:34:44Z  F2g readings={'F2-1pct': 'only-within-band-a'} status=woman-remuneration atoms=639789 ground=0.875s solve=0.518s
+2026-12-16T16:34:46Z  F2g readings={'F2-1pct': 'only-within-band-a'} status=woman-mixed atoms=639785 ground=0.888s solve=0.529s
+2026-12-16T16:34:48Z  F2g readings={'F2-1pct': 'only-within-band-a'} status=couple-employment atoms=639782 ground=0.884s solve=0.523s
+2026-12-16T16:34:50Z  F2g readings={'F2-1pct': 'only-within-band-a'} status=couple-exempt atoms=639782 ground=1.259s solve=0.524s
+2026-12-16T16:34:52Z  F2g readings={'F2-1pct': 'only-within-band-a'} status=couple-one-exempt atoms=899859 ground=1.153s solve=0.752s
+2026-12-16T16:34:52Z  observation: 1pct=only-within-band-a: positive points/blocks=0, stats={'atoms': 5378346, 'ground_s': 7.664, 'solve_s': 4.412, 'max_atoms_one_grounding': 899859}

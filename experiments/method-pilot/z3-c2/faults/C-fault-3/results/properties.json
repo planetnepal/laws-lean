@@ -1,0 +1,988 @@
+{
+ "premises": {
+  "all readings free": "sat",
+  "C-excl=A": "sat",
+  "C-excl=B": "sat",
+  "C-excl=B-general-paramountcy": "sat",
+  "C-residual=R1": "sat",
+  "C-residual=R2": "sat",
+  "C-residual=R3": "sat",
+  "C-excl-excl=gap": "sat",
+  "C-excl-excl=scale-partition": "sat",
+  "C-excl-excl=general-paramountcy": "sat",
+  "C-excl-conc=concurrent-operates": "sat",
+  "C-excl-conc=exclusive-prevails": "sat",
+  "C-excl-conc=split-by-aspect": "sat",
+  "C2-dup=local-scale-exclusive": "sat",
+  "C2-dup=by-constitutional-matter": "sat",
+  "C2-dup=concurrent-prevails": "sat",
+  "C2-additional=valid-within-federal-competence": "sat",
+  "C2-additional=invalid": "sat",
+  "C2-additional=valid-in-full": "sat",
+  "C2-additional=covered-by-schedules": "sat",
+  "C2-s11.4-subject-to=paramountcy": "sat",
+  "C2-s11.4-subject-to=enabling-law-required": "sat",
+  "C2-sch8-qualifier=tracks-overlap": "sat",
+  "C2-sch8-qualifier=ineffective": "sat",
+  "C2-sch8-qualifier=harmonisation": "sat",
+  "C2-s11.7=read-down": "sat",
+  "C2-s11.7=delegated-legislation": "sat",
+  "C2-s11.7=invalid-pro-tanto": "sat",
+  "C3-breadth=narrow": "sat",
+  "C3-breadth=broad": "sat"
+ },
+ "C1": {
+  "closed_world_items": {
+   "query": "exists schedule item i: not grant(l,i) for every level l",
+   "result": "unsat",
+   "secs": 0.238,
+   "core": [
+    "art57.1",
+    "art57.2",
+    "art57.3",
+    "art57.4",
+    "art57.5"
+   ]
+  },
+  "open_world": {
+   "R1": {
+    "premises": "sat",
+    "result": "unsat",
+    "secs": 0.002,
+    "core": [
+     "art57.1",
+     "art57.2",
+     "art57.3",
+     "art57.4",
+     "art57.5",
+     "art58",
+     "def:power"
+    ]
+   },
+   "R2": {
+    "premises": "sat",
+    "result": "unsat",
+    "secs": 0.002,
+    "core": [
+     "art57.1",
+     "art57.2",
+     "art57.3",
+     "art57.4",
+     "art57.5",
+     "art58",
+     "def:power"
+    ]
+   },
+   "R3": {
+    "premises": "sat",
+    "result": "unsat",
+    "secs": 0.002,
+    "core": [
+     "art57.1",
+     "art57.2",
+     "art57.3",
+     "art57.4",
+     "art57.5",
+     "art58",
+     "def:power"
+    ]
+   }
+  },
+  "without_art58_and_sch5.35": {
+   "open_world": {
+    "premises": "sat",
+    "result": "sat",
+    "secs": 0.017,
+    "witness": {
+     "matter": "m (a matter)",
+     "in_items": []
+    }
+   },
+   "some_node_loses_all_power": "unsat"
+  }
+ },
+ "C2": {
+  "result": "refuted",
+  "n_witness_pairs": 67,
+  "n_direct_same": 6,
+  "secs": 5.44,
+  "schedule_pairs": {
+   "sch5/sch6": 22,
+   "sch5/sch8": 23,
+   "sch6/sch8": 22
+  }
+ },
+ "C3": {
+  "narrow": {
+   "result": "refuted",
+   "n_uncovered": 29,
+   "uncovered": [
+    "s11.2.d.4",
+    "s11.2.g.5",
+    "s11.2.g.6",
+    "s11.2.g.9",
+    "s11.2.g.10",
+    "s11.2.j.3",
+    "s11.2.j.5",
+    "s11.2.j.6",
+    "s11.2.j.10",
+    "s11.2.k.4",
+    "s11.2.n.1",
+    "s11.2.n.3",
+    "s11.2.q.5",
+    "s11.2.q.6",
+    "s11.2.q.7",
+    "s11.2.q.8",
+    "s11.2.u.8",
+    "s11.4.k.1",
+    "s11.4.l.1",
+    "s11.4.l.2",
+    "s11.5.a.1",
+    "s11.5.a.2",
+    "s11.5.a.3",
+    "s11.5.b.1",
+    "s11.5.b.2",
+    "s11.5.c.1",
+    "s11.5.c.2",
+    "s11.5.d.1",
+    "s11.5.d.2"
+   ],
+   "secs": 2.415
+  },
+  "broad": {
+   "result": "refuted",
+   "n_uncovered": 23,
+   "uncovered": [
+    "s11.2.d.4",
+    "s11.2.g.6",
+    "s11.2.g.10",
+    "s11.2.h.19",
+    "s11.2.j.10",
+    "s11.2.k.4",
+    "s11.2.n.1",
+    "s11.2.n.3",
+    "s11.2.q.6",
+    "s11.2.q.7",
+    "s11.2.q.8",
+    "s11.4.k.1",
+    "s11.4.k.3",
+    "s11.4.l.1",
+    "s11.4.l.2",
+    "s11.5.a.1",
+    "s11.5.a.2",
+    "s11.5.b.1",
+    "s11.5.b.2",
+    "s11.5.c.1",
+    "s11.5.c.2",
+    "s11.5.d.1",
+    "s11.5.d.2"
+   ],
+   "secs": 2.127
+  },
+  "both": [
+   "s11.2.d.4",
+   "s11.2.g.6",
+   "s11.2.g.10",
+   "s11.2.j.10",
+   "s11.2.k.4",
+   "s11.2.n.1",
+   "s11.2.n.3",
+   "s11.2.q.6",
+   "s11.2.q.7",
+   "s11.2.q.8",
+   "s11.4.k.1",
+   "s11.4.l.1",
+   "s11.4.l.2",
+   "s11.5.a.1",
+   "s11.5.a.2",
+   "s11.5.b.1",
+   "s11.5.b.2",
+   "s11.5.c.1",
+   "s11.5.c.2",
+   "s11.5.d.1",
+   "s11.5.d.2"
+  ],
+  "only_narrow": [
+   "s11.2.g.5",
+   "s11.2.g.9",
+   "s11.2.j.3",
+   "s11.2.j.5",
+   "s11.2.j.6",
+   "s11.2.q.5",
+   "s11.2.u.8",
+   "s11.5.a.3"
+  ],
+  "only_broad": [
+   "s11.2.h.19",
+   "s11.4.k.3"
+  ],
+  "monotonicity_observation": {
+   "query": "functions covered under narrow but not under broad",
+   "witnesses": [
+    "s11.2.h.19",
+    "s11.4.k.3"
+   ]
+  }
+ },
+ "C4": {
+  "concurrent_lists": {
+   "query": "exists concurrent item i (sch7/sch9) and levels l1 != l2 both granted on i with neither prevailing",
+   "result": "sat",
+   "secs": 0.207,
+   "witnesses": [
+    [
+     "sch7.1",
+     "federation",
+     "province"
+    ],
+    [
+     "sch7.2",
+     "province",
+     "federation"
+    ],
+    [
+     "sch7.2",
+     "federation",
+     "province"
+    ],
+    [
+     "sch7.3",
+     "federation",
+     "province"
+    ],
+    [
+     "sch7.4",
+     "federation",
+     "province"
+    ],
+    [
+     "sch7.5",
+     "federation",
+     "province"
+    ],
+    [
+     "sch7.6",
+     "federation",
+     "province"
+    ],
+    [
+     "sch7.7",
+     "federation",
+     "province"
+    ],
+    [
+     "sch7.8",
+     "federation",
+     "province"
+    ],
+    [
+     "sch7.9",
+     "federation",
+     "province"
+    ],
+    [
+     "sch7.10",
+     "federation",
+     "province"
+    ],
+    [
+     "sch7.11",
+     "federation",
+     "province"
+    ],
+    [
+     "sch7.12",
+     "federation",
+     "province"
+    ],
+    [
+     "sch7.13",
+     "federation",
+     "province"
+    ],
+    [
+     "sch7.14",
+     "federation",
+     "province"
+    ],
+    [
+     "sch7.15",
+     "federation",
+     "province"
+    ],
+    [
+     "sch7.16",
+     "federation",
+     "province"
+    ],
+    [
+     "sch7.17",
+     "federation",
+     "province"
+    ],
+    [
+     "sch7.18",
+     "federation",
+     "province"
+    ],
+    [
+     "sch7.19",
+     "federation",
+     "province"
+    ],
+    [
+     "sch7.20",
+     "federation",
+     "province"
+    ],
+    [
+     "sch7.21",
+     "federation",
+     "province"
+    ],
+    [
+     "sch7.22",
+     "federation",
+     "province"
+    ],
+    [
+     "sch7.23",
+     "federation",
+     "province"
+    ],
+    [
+     "sch7.24",
+     "federation",
+     "province"
+    ],
+    [
+     "sch7.25",
+     "federation",
+     "province"
+    ],
+    [
+     "sch9.1",
+     "local",
+     "province"
+    ],
+    [
+     "sch9.1",
+     "federation",
+     "province"
+    ],
+    [
+     "sch9.2",
+     "federation",
+     "province"
+    ],
+    [
+     "sch9.3",
+     "federation",
+     "province"
+    ],
+    [
+     "sch9.4",
+     "federation",
+     "province"
+    ],
+    [
+     "sch9.5",
+     "federation",
+     "province"
+    ],
+    [
+     "sch9.6",
+     "federation",
+     "province"
+    ],
+    [
+     "sch9.7",
+     "federation",
+     "province"
+    ],
+    [
+     "sch9.8",
+     "federation",
+     "province"
+    ],
+    [
+     "sch9.9",
+     "federation",
+     "province"
+    ],
+    [
+     "sch9.10",
+     "federation",
+     "province"
+    ],
+    [
+     "sch9.11",
+     "federation",
+     "province"
+    ],
+    [
+     "sch9.12",
+     "federation",
+     "province"
+    ],
+    [
+     "sch9.13",
+     "federation",
+     "province"
+    ],
+    [
+     "sch9.14",
+     "federation",
+     "province"
+    ],
+    [
+     "sch9.15",
+     "federation",
+     "province"
+    ],
+    [
+     "sch9.15",
+     "local",
+     "province"
+    ],
+    [
+     "sch9.15",
+     "province",
+     "local"
+    ],
+    [
+     "sch9.2",
+     "province",
+     "federation"
+    ],
+    [
+     "sch9.2",
+     "province",
+     "local"
+    ],
+    [
+     "sch9.15",
+     "province",
+     "federation"
+    ],
+    [
+     "sch9.2",
+     "local",
+     "federation"
+    ],
+    [
+     "sch9.1",
+     "province",
+     "federation"
+    ],
+    [
+     "sch9.1",
+     "province",
+     "local"
+    ],
+    [
+     "sch9.3",
+     "province",
+     "federation"
+    ],
+    [
+     "sch9.4",
+     "province",
+     "federation"
+    ],
+    [
+     "sch9.5",
+     "province",
+     "federation"
+    ],
+    [
+     "sch9.6",
+     "province",
+     "federation"
+    ],
+    [
+     "sch9.7",
+     "province",
+     "federation"
+    ],
+    [
+     "sch9.8",
+     "province",
+     "federation"
+    ],
+    [
+     "sch9.9",
+     "province",
+     "federation"
+    ],
+    [
+     "sch9.10",
+     "province",
+     "federation"
+    ],
+    [
+     "sch9.11",
+     "province",
+     "federation"
+    ],
+    [
+     "sch9.12",
+     "province",
+     "federation"
+    ],
+    [
+     "sch9.13",
+     "province",
+     "federation"
+    ],
+    [
+     "sch9.14",
+     "province",
+     "federation"
+    ],
+    [
+     "sch9.3",
+     "province",
+     "local"
+    ],
+    [
+     "sch9.4",
+     "province",
+     "local"
+    ],
+    [
+     "sch9.5",
+     "province",
+     "local"
+    ],
+    [
+     "sch9.6",
+     "province",
+     "local"
+    ],
+    [
+     "sch9.7",
+     "province",
+     "local"
+    ],
+    [
+     "sch9.8",
+     "province",
+     "local"
+    ],
+    [
+     "sch9.9",
+     "province",
+     "local"
+    ],
+    [
+     "sch9.10",
+     "province",
+     "local"
+    ],
+    [
+     "sch9.11",
+     "province",
+     "local"
+    ],
+    [
+     "sch9.12",
+     "province",
+     "local"
+    ],
+    [
+     "sch9.13",
+     "province",
+     "local"
+    ],
+    [
+     "sch9.14",
+     "province",
+     "local"
+    ],
+    [
+     "sch7.3",
+     "province",
+     "federation"
+    ],
+    [
+     "sch7.4",
+     "province",
+     "federation"
+    ],
+    [
+     "sch7.5",
+     "province",
+     "federation"
+    ],
+    [
+     "sch7.6",
+     "province",
+     "federation"
+    ],
+    [
+     "sch7.7",
+     "province",
+     "federation"
+    ],
+    [
+     "sch7.8",
+     "province",
+     "federation"
+    ],
+    [
+     "sch7.9",
+     "province",
+     "federation"
+    ],
+    [
+     "sch7.10",
+     "province",
+     "federation"
+    ],
+    [
+     "sch7.11",
+     "province",
+     "federation"
+    ],
+    [
+     "sch7.12",
+     "province",
+     "federation"
+    ],
+    [
+     "sch7.13",
+     "province",
+     "federation"
+    ],
+    [
+     "sch7.14",
+     "province",
+     "federation"
+    ],
+    [
+     "sch7.15",
+     "province",
+     "federation"
+    ],
+    [
+     "sch7.16",
+     "province",
+     "federation"
+    ],
+    [
+     "sch7.17",
+     "province",
+     "federation"
+    ],
+    [
+     "sch7.18",
+     "province",
+     "federation"
+    ],
+    [
+     "sch7.19",
+     "province",
+     "federation"
+    ],
+    [
+     "sch7.20",
+     "province",
+     "federation"
+    ],
+    [
+     "sch7.21",
+     "province",
+     "federation"
+    ],
+    [
+     "sch7.22",
+     "province",
+     "federation"
+    ],
+    [
+     "sch7.23",
+     "province",
+     "federation"
+    ],
+    [
+     "sch7.24",
+     "province",
+     "federation"
+    ],
+    [
+     "sch7.25",
+     "province",
+     "federation"
+    ],
+    [
+     "sch7.1",
+     "province",
+     "federation"
+    ],
+    [
+     "sch9.1",
+     "federation",
+     "local"
+    ],
+    [
+     "sch9.1",
+     "local",
+     "federation"
+    ],
+    [
+     "sch9.2",
+     "local",
+     "province"
+    ],
+    [
+     "sch9.2",
+     "federation",
+     "local"
+    ],
+    [
+     "sch9.3",
+     "local",
+     "province"
+    ],
+    [
+     "sch9.4",
+     "local",
+     "province"
+    ],
+    [
+     "sch9.3",
+     "federation",
+     "local"
+    ],
+    [
+     "sch9.3",
+     "local",
+     "federation"
+    ],
+    [
+     "sch9.4",
+     "federation",
+     "local"
+    ],
+    [
+     "sch9.15",
+     "federation",
+     "local"
+    ],
+    [
+     "sch9.15",
+     "local",
+     "federation"
+    ],
+    [
+     "sch9.4",
+     "local",
+     "federation"
+    ],
+    [
+     "sch9.5",
+     "local",
+     "province"
+    ],
+    [
+     "sch9.6",
+     "local",
+     "province"
+    ],
+    [
+     "sch9.5",
+     "federation",
+     "local"
+    ],
+    [
+     "sch9.6",
+     "federation",
+     "local"
+    ],
+    [
+     "sch9.7",
+     "local",
+     "province"
+    ],
+    [
+     "sch9.7",
+     "federation",
+     "local"
+    ],
+    [
+     "sch9.8",
+     "local",
+     "province"
+    ],
+    [
+     "sch9.8",
+     "federation",
+     "local"
+    ],
+    [
+     "sch9.5",
+     "local",
+     "federation"
+    ],
+    [
+     "sch9.9",
+     "local",
+     "province"
+    ],
+    [
+     "sch9.10",
+     "local",
+     "province"
+    ],
+    [
+     "sch9.6",
+     "local",
+     "federation"
+    ],
+    [
+     "sch9.9",
+     "federation",
+     "local"
+    ],
+    [
+     "sch9.11",
+     "local",
+     "province"
+    ],
+    [
+     "sch9.7",
+     "local",
+     "federation"
+    ],
+    [
+     "sch9.12",
+     "local",
+     "province"
+    ],
+    [
+     "sch9.13",
+     "local",
+     "province"
+    ],
+    [
+     "sch9.9",
+     "local",
+     "federation"
+    ],
+    [
+     "sch9.10",
+     "federation",
+     "local"
+    ],
+    [
+     "sch9.11",
+     "federation",
+     "local"
+    ],
+    [
+     "sch9.10",
+     "local",
+     "federation"
+    ],
+    [
+     "sch9.14",
+     "local",
+     "province"
+    ],
+    [
+     "sch9.11",
+     "local",
+     "federation"
+    ],
+    [
+     "sch9.12",
+     "local",
+     "federation"
+    ],
+    [
+     "sch9.12",
+     "federation",
+     "local"
+    ],
+    [
+     "sch9.13",
+     "local",
+     "federation"
+    ],
+    [
+     "sch9.13",
+     "federation",
+     "local"
+    ],
+    [
+     "sch9.14",
+     "local",
+     "federation"
+    ],
+    [
+     "sch9.14",
+     "federation",
+     "local"
+    ],
+    [
+     "sch9.8",
+     "local",
+     "federation"
+    ]
+   ],
+   "premises": "sat"
+  },
+  "shared_through_ontology": {
+   "gap": {
+    "premises": "sat",
+    "result": "refuted",
+    "n_witnesses": 277,
+    "schedule_pairs": {
+     "sch5/sch6": 22,
+     "sch5/sch7": 27,
+     "sch5/sch8": 23,
+     "sch5/sch9": 32,
+     "sch6/sch7": 13,
+     "sch6/sch8": 22,
+     "sch6/sch9": 28,
+     "sch7/sch8": 34,
+     "sch7/sch9": 68,
+     "sch7/sch7": 2,
+     "sch9/sch9": 6
+    },
+    "secs": 20.161
+   },
+   "general-paramountcy": {
+    "premises": "sat",
+    "result": "proved",
+    "n_witnesses": 0,
+    "schedule_pairs": {},
+    "secs": 0.422,
+    "core": [
+     "reading:C-excl-excl=general-paramountcy"
+    ]
+   },
+   "scale-partition": {
+    "premises": "sat",
+    "result": "refuted",
+    "n_witnesses": 277,
+    "schedule_pairs": {
+     "sch5/sch6": 22,
+     "sch5/sch7": 27,
+     "sch5/sch8": 23,
+     "sch5/sch9": 32,
+     "sch6/sch7": 13,
+     "sch6/sch8": 22,
+     "sch6/sch9": 28,
+     "sch7/sch8": 34,
+     "sch7/sch9": 68,
+     "sch7/sch7": 2,
+     "sch9/sch9": 6
+    },
+    "secs": 19.558
+   }
+  }
+ },
+ "total_secs": 308.3
+}

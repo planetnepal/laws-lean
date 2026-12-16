@@ -1,0 +1,13 @@
+2026-12-16T10:52:55Z  log: <repo>/experiments/method-pilot/clingo/runs/20261216T105255Z-c-cases.log
+2026-12-16T10:52:55Z  C ground readings=default atoms=6650 ground=0.007s solve=0.001s
+2026-12-16T10:52:55Z  C ground readings={'C2-dup': 'local-scale-exclusive'} atoms=6645 ground=0.006s solve=0.001s
+2026-12-16T10:52:55Z  C ground readings={'C2-dup': 'by-constitutional-matter'} atoms=6650 ground=0.006s solve=0.001s
+2026-12-16T10:52:55Z  C ground readings={'C2-dup': 'concurrent-prevails'} atoms=6650 ground=0.006s solve=0.001s
+2026-12-16T10:52:55Z  C ground readings={'C2-s11.7': 'read-down'} atoms=6650 ground=0.006s solve=0.001s
+2026-12-16T10:52:55Z  C ground readings={'C2-s11.7': 'delegated-legislation'} atoms=6648 ground=0.006s solve=0.001s
+2026-12-16T10:52:55Z  C ground readings={'C2-s11.7': 'invalid-pro-tanto'} atoms=6650 ground=0.006s solve=0.001s
+2026-12-16T10:52:56Z  C ground readings={'C3-breadth': 'narrow'} atoms=6650 ground=0.006s solve=0.001s
+2026-12-16T10:52:56Z  C ground readings={'C3-breadth': 'broad'} atoms=6771 ground=0.006s solve=0.001s
+2026-12-16T10:52:56Z  C ground readings={'C-excl': 'A'} atoms=6650 ground=0.006s solve=0.001s
+2026-12-16T10:52:56Z  C ground readings={'C-excl-excl': 'gap'} atoms=6650 ground=0.006s solve=0.001s
+2026-12-16T10:52:56Z  C answers: 675 entries, 0.53s; distinct groundings 11

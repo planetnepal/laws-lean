@@ -1,0 +1,18 @@
+{
+ "fault": "C-fault-4",
+ "lib_build_rc": 1,
+ "property_errors": [
+  "error: LawsLean/C/Props.lean:43:40: (kernel) application type mismatch",
+  "error: LawsLean/C/Props.lean:46:2: Tactic `decide` proved that the proposition",
+  "error: LawsLean/C/Props.lean:49:2: Tactic `decide` proved that the proposition"
+ ],
+ "exe_build_rc": 0,
+ "exe_build_tail": "",
+ "cases": {
+  "match": 954,
+  "mismatch": [
+   "C-sch5.25-province",
+   "C-sch6.21-federation"
+  ]
+ }
+}

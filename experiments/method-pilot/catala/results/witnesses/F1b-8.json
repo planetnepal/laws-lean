@@ -1,0 +1,1 @@
+{"revenue": {"Royalty": "Electricity"}, "collector": "GovernmentOfNepal", "pool": 3, "affected_provinces": [{"id": 1, "weight": 1}], "affected_locals": [{"id": 1, "weight": 1}], "dcc_weight": 0, "readings": {"rounding": "HolderKeeps", "dcc": "NotRecipient"}}

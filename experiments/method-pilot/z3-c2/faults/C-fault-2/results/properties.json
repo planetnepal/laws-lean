@@ -1,0 +1,262 @@
+{
+ "premises": {
+  "all readings free": "sat",
+  "C-excl=A": "sat",
+  "C-excl=B": "sat",
+  "C-excl=B-general-paramountcy": "sat",
+  "C-residual=R1": "sat",
+  "C-residual=R2": "sat",
+  "C-residual=R3": "sat",
+  "C-excl-excl=gap": "sat",
+  "C-excl-excl=scale-partition": "sat",
+  "C-excl-excl=general-paramountcy": "sat",
+  "C-excl-conc=concurrent-operates": "sat",
+  "C-excl-conc=exclusive-prevails": "sat",
+  "C-excl-conc=split-by-aspect": "sat",
+  "C2-dup=local-scale-exclusive": "sat",
+  "C2-dup=by-constitutional-matter": "sat",
+  "C2-dup=concurrent-prevails": "sat",
+  "C2-additional=valid-within-federal-competence": "sat",
+  "C2-additional=invalid": "sat",
+  "C2-additional=valid-in-full": "sat",
+  "C2-additional=covered-by-schedules": "sat",
+  "C2-s11.4-subject-to=paramountcy": "sat",
+  "C2-s11.4-subject-to=enabling-law-required": "sat",
+  "C2-sch8-qualifier=tracks-overlap": "sat",
+  "C2-sch8-qualifier=ineffective": "sat",
+  "C2-sch8-qualifier=harmonisation": "sat",
+  "C2-s11.7=read-down": "sat",
+  "C2-s11.7=delegated-legislation": "sat",
+  "C2-s11.7=invalid-pro-tanto": "sat",
+  "C3-breadth=narrow": "sat",
+  "C3-breadth=broad": "sat"
+ },
+ "C1": {
+  "closed_world_items": {
+   "query": "exists schedule item i: not grant(l,i) for every level l",
+   "result": "unsat",
+   "secs": 0.253,
+   "core": [
+    "art57.1",
+    "art57.2",
+    "art57.3",
+    "art57.4",
+    "art57.5"
+   ]
+  },
+  "open_world": {
+   "R1": {
+    "premises": "sat",
+    "result": "sat",
+    "secs": 0.017,
+    "witness": {
+     "matter": "m (a matter)",
+     "in_items": []
+    }
+   },
+   "R2": {
+    "premises": "sat",
+    "result": "sat",
+    "secs": 0.018,
+    "witness": {
+     "matter": "m (a matter)",
+     "in_items": []
+    }
+   },
+   "R3": {
+    "premises": "sat",
+    "result": "sat",
+    "secs": 0.018,
+    "witness": {
+     "matter": "m (a matter)",
+     "in_items": []
+    }
+   }
+  },
+  "without_art58_and_sch5.35": {
+   "open_world": {
+    "premises": "sat",
+    "result": "sat",
+    "secs": 0.016,
+    "witness": {
+     "matter": "m (a matter)",
+     "in_items": []
+    }
+   },
+   "some_node_loses_all_power": "unsat"
+  }
+ },
+ "C2": {
+  "result": "refuted",
+  "n_witness_pairs": 67,
+  "n_direct_same": 6,
+  "secs": 5.248,
+  "schedule_pairs": {
+   "sch5/sch6": 22,
+   "sch5/sch8": 23,
+   "sch6/sch8": 22
+  }
+ },
+ "C3": {
+  "narrow": {
+   "result": "refuted",
+   "n_uncovered": 29,
+   "uncovered": [
+    "s11.2.d.4",
+    "s11.2.g.5",
+    "s11.2.g.6",
+    "s11.2.g.9",
+    "s11.2.g.10",
+    "s11.2.j.3",
+    "s11.2.j.5",
+    "s11.2.j.6",
+    "s11.2.j.10",
+    "s11.2.k.4",
+    "s11.2.n.1",
+    "s11.2.n.3",
+    "s11.2.q.5",
+    "s11.2.q.6",
+    "s11.2.q.7",
+    "s11.2.q.8",
+    "s11.2.u.8",
+    "s11.4.k.1",
+    "s11.4.l.1",
+    "s11.4.l.2",
+    "s11.5.a.1",
+    "s11.5.a.2",
+    "s11.5.a.3",
+    "s11.5.b.1",
+    "s11.5.b.2",
+    "s11.5.c.1",
+    "s11.5.c.2",
+    "s11.5.d.1",
+    "s11.5.d.2"
+   ],
+   "secs": 2.58
+  },
+  "broad": {
+   "result": "refuted",
+   "n_uncovered": 23,
+   "uncovered": [
+    "s11.2.d.4",
+    "s11.2.g.6",
+    "s11.2.g.10",
+    "s11.2.h.19",
+    "s11.2.j.10",
+    "s11.2.k.4",
+    "s11.2.n.1",
+    "s11.2.n.3",
+    "s11.2.q.6",
+    "s11.2.q.7",
+    "s11.2.q.8",
+    "s11.4.k.1",
+    "s11.4.k.3",
+    "s11.4.l.1",
+    "s11.4.l.2",
+    "s11.5.a.1",
+    "s11.5.a.2",
+    "s11.5.b.1",
+    "s11.5.b.2",
+    "s11.5.c.1",
+    "s11.5.c.2",
+    "s11.5.d.1",
+    "s11.5.d.2"
+   ],
+   "secs": 2.089
+  },
+  "both": [
+   "s11.2.d.4",
+   "s11.2.g.6",
+   "s11.2.g.10",
+   "s11.2.j.10",
+   "s11.2.k.4",
+   "s11.2.n.1",
+   "s11.2.n.3",
+   "s11.2.q.6",
+   "s11.2.q.7",
+   "s11.2.q.8",
+   "s11.4.k.1",
+   "s11.4.l.1",
+   "s11.4.l.2",
+   "s11.5.a.1",
+   "s11.5.a.2",
+   "s11.5.b.1",
+   "s11.5.b.2",
+   "s11.5.c.1",
+   "s11.5.c.2",
+   "s11.5.d.1",
+   "s11.5.d.2"
+  ],
+  "only_narrow": [
+   "s11.2.g.5",
+   "s11.2.g.9",
+   "s11.2.j.3",
+   "s11.2.j.5",
+   "s11.2.j.6",
+   "s11.2.q.5",
+   "s11.2.u.8",
+   "s11.5.a.3"
+  ],
+  "only_broad": [
+   "s11.2.h.19",
+   "s11.4.k.3"
+  ],
+  "monotonicity_observation": {
+   "query": "functions covered under narrow but not under broad",
+   "witnesses": [
+    "s11.2.h.19",
+    "s11.4.k.3"
+   ]
+  }
+ },
+ "C4": {
+  "concurrent_lists": {
+   "query": "exists concurrent item i (sch7/sch9) and levels l1 != l2 both granted on i with neither prevailing",
+   "result": "unsat",
+   "secs": 0.233,
+   "core": [
+    "art57.6",
+    "art57.7",
+    "closed-grants(art109/197/221.2/226.1)"
+   ],
+   "premises": "sat"
+  },
+  "shared_through_ontology": {
+   "gap": {
+    "premises": "sat",
+    "result": "refuted",
+    "n_witnesses": 101,
+    "schedule_pairs": {
+     "sch5/sch6": 22,
+     "sch5/sch8": 23,
+     "sch6/sch8": 22,
+     "sch7/sch8": 34
+    },
+    "secs": 8.205
+   },
+   "general-paramountcy": {
+    "premises": "sat",
+    "result": "proved",
+    "n_witnesses": 0,
+    "schedule_pairs": {},
+    "secs": 0.464,
+    "core": [
+     "reading:C-excl-excl=general-paramountcy"
+    ]
+   },
+   "scale-partition": {
+    "premises": "sat",
+    "result": "refuted",
+    "n_witnesses": 101,
+    "schedule_pairs": {
+     "sch5/sch6": 22,
+     "sch5/sch8": 23,
+     "sch6/sch8": 22,
+     "sch7/sch8": 34
+    },
+    "secs": 8.498
+   }
+  }
+ },
+ "total_secs": 184.5
+}

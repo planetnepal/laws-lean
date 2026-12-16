@@ -1,0 +1,11 @@
+--- src/f2_model.py
++++ faults/F2-fault-1/src/f2_model.py
+@@ -49,7 +49,7 @@
+     "individual": {
+         "clause": f"{FY}:sch1.1.1",
+         # Each clause states its own edges; F2-wf checks that they meet.
+-        "a_hi": 50_000_000,     # sch1.1.1.a  "up to Rs 5,00,000" (inclusive)
++        "a_hi": 500_000_000,    # FAULT: fifty lakh. sch1.1.1.a  "up to Rs 5,00,000" (inclusive)
+         "b_lo": 50_000_000,     # sch1.1.1.b  "exceeds 5 lakh ...
+         "b_hi": 70_000_000,     #              ... not exceeding 7 lakh"
+         "c_lo": 70_000_000,     # sch1.1.1.c  "exceeds 7 lakh ...

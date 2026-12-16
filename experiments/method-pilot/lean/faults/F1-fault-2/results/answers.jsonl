@@ -1,0 +1,956 @@
+{"id": "C-sch5.1-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.1-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.1", "sch7.3"]}, "note": ""}
+{"id": "C-sch5.1-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.2-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.2-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.2-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.3-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.3-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.3-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.4-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.4-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.1", "sch7.3"]}, "note": ""}
+{"id": "C-sch5.4-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.1"]}, "note": ""}
+{"id": "C-sch5.5-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.5-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.2", "sch7.10"]}, "note": ""}
+{"id": "C-sch5.5-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.6-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.6-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.6-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.7-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.7-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.19"]}, "note": ""}
+{"id": "C-sch5.7-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.8-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.8-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.3", "sch7.14"]}, "note": ""}
+{"id": "C-sch5.8-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.3"]}, "note": ""}
+{"id": "C-sch5.9-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.9-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.4", "sch9.6"]}, "note": ""}
+{"id": "C-sch5.9-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.4", "sch9.6"]}, "note": ""}
+{"id": "C-sch5.10-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.10-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.5"]}, "note": ""}
+{"id": "C-sch5.10-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.5"]}, "note": ""}
+{"id": "C-sch5.11-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.11-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.19", "sch6.7", "sch7.13", "sch7.23", "sch9.7"]}, "note": ""}
+{"id": "C-sch5.11-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.19", "sch8.21", "sch9.7"]}, "note": ""}
+{"id": "C-sch5.12-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.12-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.5"]}, "note": ""}
+{"id": "C-sch5.12-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.5"]}, "note": ""}
+{"id": "C-sch5.13-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.13-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.6", "sch9.11"]}, "note": ""}
+{"id": "C-sch5.13-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.6", "sch9.11"]}, "note": ""}
+{"id": "C-sch5.14-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.14-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.7", "sch9.5"]}, "note": ""}
+{"id": "C-sch5.14-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.11", "sch9.5"]}, "note": ""}
+{"id": "C-sch5.15-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.15-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.8", "sch9.2"]}, "note": ""}
+{"id": "C-sch5.15-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.2"]}, "note": ""}
+{"id": "C-sch5.16-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.16-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.9", "sch7.10", "sch7.12", "sch7.9", "sch9.3"]}, "note": ""}
+{"id": "C-sch5.16-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.9", "sch9.3"]}, "note": ""}
+{"id": "C-sch5.17-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.17-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.17-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.12", "sch8.5"]}, "note": ""}
+{"id": "C-sch5.18-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.18-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.20", "sch7.2", "sch9.3"]}, "note": ""}
+{"id": "C-sch5.18-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.15", "sch9.3"]}, "note": ""}
+{"id": "C-sch5.19-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.19-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.19-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.20-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.20-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.20", "sch6.7", "sch7.15", "sch9.15"]}, "note": ""}
+{"id": "C-sch5.20-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.11", "sch9.15"]}, "note": ""}
+{"id": "C-sch5.21-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.21-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.1"]}, "note": ""}
+{"id": "C-sch5.21-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.12"]}, "note": ""}
+{"id": "C-sch5.22-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.22-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.22-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.23-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.23-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.23-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.24-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.24-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.24-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.25-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.25-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.25-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.26-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.26-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.17", "sch7.15", "sch9.8"]}, "note": ""}
+{"id": "C-sch5.26-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.21", "sch9.8"]}, "note": ""}
+{"id": "C-sch5.27-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.27-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.19", "sch7.13", "sch7.23", "sch9.7"]}, "note": ""}
+{"id": "C-sch5.27-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.10", "sch8.21", "sch9.7"]}, "note": ""}
+{"id": "C-sch5.28-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.28-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.2", "sch7.20", "sch7.7", "sch9.1"]}, "note": ""}
+{"id": "C-sch5.28-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.15", "sch8.2", "sch9.1"]}, "note": ""}
+{"id": "C-sch5.29-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.29-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.16", "sch6.19", "sch7.13", "sch7.18", "sch7.24", "sch9.13", "sch9.7"]}, "note": ""}
+{"id": "C-sch5.29-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.10", "sch8.7", "sch9.13", "sch9.7"]}, "note": ""}
+{"id": "C-sch5.30-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.30-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.1", "sch7.5", "sch7.6", "sch7.7", "sch7.8"]}, "note": ""}
+{"id": "C-sch5.30-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.31-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.31-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.31-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.32-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.32-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.11", "sch7.21", "sch9.10"]}, "note": ""}
+{"id": "C-sch5.32-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.16", "sch9.10"]}, "note": ""}
+{"id": "C-sch5.33-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.33-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.33-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.34-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.34-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.18", "sch9.12"]}, "note": ""}
+{"id": "C-sch5.34-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.22", "sch9.12"]}, "note": ""}
+{"id": "C-sch5.35-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch5.35-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.35-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch6.1-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.1", "sch5.4", "sch7.3"]}, "note": ""}
+{"id": "C-sch6.1-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch6.1-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.1"]}, "note": ""}
+{"id": "C-sch6.2-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.28", "sch5.5", "sch7.7", "sch9.1"]}, "note": ""}
+{"id": "C-sch6.2-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch6.2-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.15", "sch8.2", "sch9.1"]}, "note": ""}
+{"id": "C-sch6.3-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.8", "sch7.14"]}, "note": ""}
+{"id": "C-sch6.3-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch6.3-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.3"]}, "note": ""}
+{"id": "C-sch6.4-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.9", "sch9.15", "sch9.6"]}, "note": ""}
+{"id": "C-sch6.4-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch6.4-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.4", "sch9.15", "sch9.6"]}, "note": ""}
+{"id": "C-sch6.5-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.10"]}, "note": ""}
+{"id": "C-sch6.5-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch6.5-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.5"]}, "note": ""}
+{"id": "C-sch6.6-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.13", "sch9.11"]}, "note": ""}
+{"id": "C-sch6.6-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch6.6-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.6", "sch9.11"]}, "note": ""}
+{"id": "C-sch6.7-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.11", "sch5.14", "sch5.20", "sch7.18", "sch9.15", "sch9.5"]}, "note": ""}
+{"id": "C-sch6.7-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch6.7-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.11", "sch8.19", "sch9.15", "sch9.5"]}, "note": ""}
+{"id": "C-sch6.8-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.15", "sch9.12", "sch9.2"]}, "note": ""}
+{"id": "C-sch6.8-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch6.8-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.12", "sch9.2"]}, "note": ""}
+{"id": "C-sch6.9-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.16", "sch9.3"]}, "note": ""}
+{"id": "C-sch6.9-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch6.9-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.9", "sch9.3"]}, "note": ""}
+{"id": "C-sch6.10-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch6.10-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch6.10-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch6.11-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.2"]}, "note": ""}
+{"id": "C-sch6.11-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch6.11-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.10"]}, "note": ""}
+{"id": "C-sch6.12-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.15"]}, "note": ""}
+{"id": "C-sch6.12-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch6.12-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch6.13-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch6.13-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch6.13-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch6.14-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch6.14-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch6.14-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch6.15-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch6.15-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch6.15-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch6.16-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.29", "sch7.24", "sch7.6", "sch9.13"]}, "note": ""}
+{"id": "C-sch6.16-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch6.16-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.13", "sch8.14", "sch8.4", "sch9.13"]}, "note": ""}
+{"id": "C-sch6.17-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.26", "sch7.15", "sch9.8"]}, "note": ""}
+{"id": "C-sch6.17-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch6.17-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.21", "sch9.8"]}, "note": ""}
+{"id": "C-sch6.18-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.34"]}, "note": ""}
+{"id": "C-sch6.18-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch6.18-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.22"]}, "note": ""}
+{"id": "C-sch6.19-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.11", "sch5.27", "sch5.29", "sch5.7", "sch7.13", "sch9.7"]}, "note": ""}
+{"id": "C-sch6.19-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch6.19-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.10", "sch8.21", "sch9.7"]}, "note": ""}
+{"id": "C-sch6.20-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.18", "sch5.20", "sch7.15", "sch7.2", "sch7.21", "sch9.15", "sch9.4"]}, "note": ""}
+{"id": "C-sch6.20-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch6.20-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.10", "sch8.11", "sch8.15", "sch8.18", "sch9.15", "sch9.4"]}, "note": ""}
+{"id": "C-sch6.21-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch6.21-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch6.21-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch7.1-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.1-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.1-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.12"]}, "note": ""}
+{"id": "C-sch7.2-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.2-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.2-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.10", "sch9.5"]}, "note": ""}
+{"id": "C-sch7.3-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.3-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.3-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.1"]}, "note": ""}
+{"id": "C-sch7.4-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.4-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.4-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch7.5-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.5-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.5-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.11"]}, "note": ""}
+{"id": "C-sch7.6-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.6-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.6-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch7.7-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.7-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.7-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.2", "sch9.1"]}, "note": ""}
+{"id": "C-sch7.8-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.8-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.8-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch7.9-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.9-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.9-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.3"]}, "note": ""}
+{"id": "C-sch7.10-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.10-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.10-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.7", "sch9.3"]}, "note": ""}
+{"id": "C-sch7.11-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.11-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.11-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.16", "sch9.10"]}, "note": ""}
+{"id": "C-sch7.12-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.12-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.12-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.15", "sch9.3"]}, "note": ""}
+{"id": "C-sch7.13-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.13-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.13-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.10", "sch9.7"]}, "note": ""}
+{"id": "C-sch7.14-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.14-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.14-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.3", "sch9.2"]}, "note": ""}
+{"id": "C-sch7.15-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.15-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.15-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.11", "sch8.21", "sch8.7", "sch9.8"]}, "note": ""}
+{"id": "C-sch7.16-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.16-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.16-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch7.17-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.17-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.17-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.20", "sch9.9"]}, "note": ""}
+{"id": "C-sch7.18-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.18-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.18-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.19", "sch8.9", "sch9.5"]}, "note": ""}
+{"id": "C-sch7.19-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.19-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.19-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.2"]}, "note": ""}
+{"id": "C-sch7.20-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.20-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.20-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch7.21-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.21-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.21-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.10"]}, "note": ""}
+{"id": "C-sch7.22-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.22-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.22-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.2"]}, "note": ""}
+{"id": "C-sch7.23-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.23-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.23-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.21", "sch9.7"]}, "note": ""}
+{"id": "C-sch7.24-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.24-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.24-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.13"]}, "note": ""}
+{"id": "C-sch7.25-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch7.25-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch7.25-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.17"]}, "note": ""}
+{"id": "C-sch8.1-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.4", "sch7.3"]}, "note": ""}
+{"id": "C-sch8.1-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.1", "sch7.3"]}, "note": ""}
+{"id": "C-sch8.1-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch8.2-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.28", "sch7.7", "sch9.1"]}, "note": ""}
+{"id": "C-sch8.2-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.2", "sch7.7", "sch9.1"]}, "note": ""}
+{"id": "C-sch8.2-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch8.3-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.8", "sch7.14"]}, "note": ""}
+{"id": "C-sch8.3-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.3", "sch7.14"]}, "note": ""}
+{"id": "C-sch8.3-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch8.4-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.9", "sch9.15", "sch9.6"]}, "note": ""}
+{"id": "C-sch8.4-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.16", "sch6.4", "sch9.15", "sch9.6"]}, "note": ""}
+{"id": "C-sch8.4-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch8.5-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.10", "sch5.17"]}, "note": ""}
+{"id": "C-sch8.5-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.5"]}, "note": ""}
+{"id": "C-sch8.5-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch8.6-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.13", "sch9.11"]}, "note": ""}
+{"id": "C-sch8.6-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.6", "sch9.11"]}, "note": ""}
+{"id": "C-sch8.6-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch8.7-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.29", "sch7.10", "sch7.15"]}, "note": ""}
+{"id": "C-sch8.7-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.10", "sch7.15"]}, "note": ""}
+{"id": "C-sch8.7-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch8.8-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.2"]}, "note": ""}
+{"id": "C-sch8.8-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.2"]}, "note": ""}
+{"id": "C-sch8.8-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch8.9-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.16", "sch7.18", "sch9.3"]}, "note": ""}
+{"id": "C-sch8.9-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.9", "sch7.18", "sch9.3"]}, "note": ""}
+{"id": "C-sch8.9-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch8.10-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.27", "sch5.29", "sch7.13", "sch7.2", "sch9.7"]}, "note": ""}
+{"id": "C-sch8.10-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.11", "sch6.19", "sch6.20", "sch7.13", "sch7.2", "sch9.7"]}, "note": ""}
+{"id": "C-sch8.10-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch8.11-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.14", "sch5.20", "sch7.15", "sch9.5"]}, "note": ""}
+{"id": "C-sch8.11-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.20", "sch6.7", "sch7.15", "sch9.5"]}, "note": ""}
+{"id": "C-sch8.11-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch8.12-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.17", "sch5.21", "sch7.1"]}, "note": ""}
+{"id": "C-sch8.12-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.1"]}, "note": ""}
+{"id": "C-sch8.12-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch8.13-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch8.13-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.16"]}, "note": ""}
+{"id": "C-sch8.13-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch8.14-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch8.14-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.16"]}, "note": ""}
+{"id": "C-sch8.14-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch8.15-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.18", "sch5.28", "sch7.12", "sch9.1", "sch9.4"]}, "note": ""}
+{"id": "C-sch8.15-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.2", "sch6.20", "sch7.12", "sch9.1", "sch9.4"]}, "note": ""}
+{"id": "C-sch8.15-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch8.16-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.32", "sch7.11", "sch9.10"]}, "note": ""}
+{"id": "C-sch8.16-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.11", "sch9.10"]}, "note": ""}
+{"id": "C-sch8.16-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch8.17-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.25", "sch9.11"]}, "note": ""}
+{"id": "C-sch8.17-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.25", "sch9.11"]}, "note": ""}
+{"id": "C-sch8.17-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch8.18-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.4"]}, "note": ""}
+{"id": "C-sch8.18-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.20", "sch9.4"]}, "note": ""}
+{"id": "C-sch8.18-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch8.19-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.11", "sch7.18", "sch9.5"]}, "note": ""}
+{"id": "C-sch8.19-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.7", "sch7.18", "sch9.5"]}, "note": ""}
+{"id": "C-sch8.19-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch8.20-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.17", "sch9.9"]}, "note": ""}
+{"id": "C-sch8.20-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.17", "sch9.9"]}, "note": ""}
+{"id": "C-sch8.20-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch8.21-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.11", "sch5.26", "sch5.27", "sch7.15", "sch7.23", "sch9.7", "sch9.8"]}, "note": ""}
+{"id": "C-sch8.21-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.17", "sch6.19", "sch7.15", "sch7.23", "sch9.7", "sch9.8"]}, "note": ""}
+{"id": "C-sch8.21-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch8.22-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.34"]}, "note": ""}
+{"id": "C-sch8.22-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.18"]}, "note": ""}
+{"id": "C-sch8.22-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": ""}
+{"id": "C-sch9.1-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch9.1-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch9.1-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": ""}
+{"id": "C-sch9.2-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch9.2-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch9.2-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": ""}
+{"id": "C-sch9.3-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch9.3-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch9.3-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": ""}
+{"id": "C-sch9.4-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch9.4-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch9.4-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": ""}
+{"id": "C-sch9.5-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch9.5-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch9.5-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": ""}
+{"id": "C-sch9.6-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch9.6-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch9.6-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": ""}
+{"id": "C-sch9.7-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch9.7-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch9.7-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": ""}
+{"id": "C-sch9.8-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch9.8-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch9.8-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": ""}
+{"id": "C-sch9.9-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch9.9-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch9.9-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": ""}
+{"id": "C-sch9.10-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch9.10-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch9.10-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": ""}
+{"id": "C-sch9.11-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch9.11-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch9.11-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": ""}
+{"id": "C-sch9.12-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch9.12-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch9.12-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": ""}
+{"id": "C-sch9.13-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch9.13-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch9.13-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": ""}
+{"id": "C-sch9.14-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch9.14-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch9.14-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": ""}
+{"id": "C-sch9.15-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": ""}
+{"id": "C-sch9.15-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": ""}
+{"id": "C-sch9.15-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": ""}
+{"id": "C-s11.2.a.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.a.2.a", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.a.2.b", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.a.2.c", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.a.2.d", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.a.2.e", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.a.2.f", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.a.2.g", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.a.2.h", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.a.2.i", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.a.2.j", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.a.2.k", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.a.2.l", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.b.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.b.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.b.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.b.4", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.b.5", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.b.6", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.b.7", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.c.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.c.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.d.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.d.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.d.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.d.4", "readings": {}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.2.d.5", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.d.6", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.d.7", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.d.8", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.d.9", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.d.10", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.d.11", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.d.12", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.d.13", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.e.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.e.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.e.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.e.4", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.e.5", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.e.6", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.e.7", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.f.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.f.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.f.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.f.4", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.f.5", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.g.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.g.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.g.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.g.4", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.g.5", "readings": {"C3-breadth": "narrow"}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.2.g.5", "readings": {"C3-breadth": "broad"}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.g.6", "readings": {}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.2.g.7", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.g.8", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.g.9", "readings": {"C3-breadth": "narrow"}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.2.g.9", "readings": {"C3-breadth": "broad"}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.g.10", "readings": {}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.2.g.11", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.g.12", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.g.13", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.h.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.h.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.h.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.h.4", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.h.5", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.h.6", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.h.7", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.h.8", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.h.9", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.h.10", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.h.11", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.h.12", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.h.13", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.h.14", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.h.15", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.h.16", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.h.17", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.h.18", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.h.19", "readings": {}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.2.h.20", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.h.21", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.h.22", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.h.23", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.i.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.i.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.i.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.i.4", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.i.5", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.i.6", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.i.7", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.i.8", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.i.9", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.i.10", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.i.11", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.i.12", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.j.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.j.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.j.3", "readings": {"C3-breadth": "narrow"}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.2.j.3", "readings": {"C3-breadth": "broad"}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.j.4", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.j.5", "readings": {"C3-breadth": "narrow"}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.2.j.5", "readings": {"C3-breadth": "broad"}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.j.6", "readings": {"C3-breadth": "narrow"}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.2.j.6", "readings": {"C3-breadth": "broad"}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.j.7", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.j.8", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.j.9", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.j.10", "readings": {}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.2.j.11", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.j.12", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.j.13", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.j.14", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.j.15", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.j.16", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.j.17", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.j.18", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.j.19", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.k.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.k.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.k.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.k.4", "readings": {}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.2.k.5", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.l.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.l.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.l.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.l.4", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.l.5", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.l.6", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.l.7", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.l.8", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.l.9", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.m.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.m.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.m.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.m.4", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.m.5", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.m.6", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.m.7", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.n.1", "readings": {}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.2.n.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.n.3", "readings": {}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.2.n.4", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.n.5", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.n.6", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.o.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.o.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.o.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.o.4", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.o.5", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.o.6", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.o.7", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.o.8", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.o.9", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.o.10", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.o.11", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.o.12", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.o.13", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.p.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.p.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.p.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.p.4", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.p.5", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.p.6", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.q.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.q.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.q.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.q.4", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.q.5", "readings": {"C3-breadth": "narrow"}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.2.q.5", "readings": {"C3-breadth": "broad"}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.q.6", "readings": {}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.2.q.7", "readings": {}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.2.q.8", "readings": {}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.2.q.9", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.r.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.r.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.r.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.r.4", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.r.5", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.r.6", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.r.7", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.r.8", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.r.9", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.r.10", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.s.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.s.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.s.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.s.4", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.s.5", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.s.6", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.s.7", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.t.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.t.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.t.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.t.4", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.t.5", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.t.6", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.t.7", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.t.8", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.t.9", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.t.10", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.t.11", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.t.11a", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.t.12", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.u.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.u.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.u.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.u.4", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.u.5", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.u.6", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.u.7", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.u.8", "readings": {"C3-breadth": "narrow"}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.2.u.8", "readings": {"C3-breadth": "broad"}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.v.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.v.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.v.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.v.4", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.2.v.5", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.a.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.a.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.a.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.a.4", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.a.5", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.a.6", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.b.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.b.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.b.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.b.4", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.b.5", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.b.6", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.b.7", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.b.8", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.b.9", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.b.10", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.b.11", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.b.12", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.b.13", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.b.14", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.b.15", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.b.16", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.b.17", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.c.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.c.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.c.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.d.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.d.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.d.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.d.4", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.d.5", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.4", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.5", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.6", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.7", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.8", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.9", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.10", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.11", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.12", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.13", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.14", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.15", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.16", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.17", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.18", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.19", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.20", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.21", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.22", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.23", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.24", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.25", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.e.26", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.f.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.f.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.f.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.f.4", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.f.5", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.f.6", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.g.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.g.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.g.3", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.h", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.i.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.i.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.j.1", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.j.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.k.1", "readings": {}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.4.k.2", "readings": {}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.4.k.3", "readings": {}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.4.l.1", "readings": {}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.4.l.2", "readings": {}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.5.a.1", "readings": {}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.5.a.2", "readings": {}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.5.a.3", "readings": {"C3-breadth": "narrow"}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.5.a.3", "readings": {"C3-breadth": "broad"}, "outcome": {"covered": true}, "note": ""}
+{"id": "C-s11.5.b.1", "readings": {}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.5.b.2", "readings": {}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.5.c.1", "readings": {}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.5.c.2", "readings": {}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.5.d.1", "readings": {}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-s11.5.d.2", "readings": {}, "outcome": {"covered": false}, "note": ""}
+{"id": "C-law-01", "readings": {}, "outcome": {"law": "valid"}, "note": ""}
+{"id": "C-law-02", "readings": {}, "outcome": {"law": "valid"}, "note": ""}
+{"id": "C-law-03", "readings": {}, "outcome": {"law": "valid"}, "note": ""}
+{"id": "C-law-04", "readings": {"C-excl": "A"}, "outcome": {"law": "invalid"}, "note": ""}
+{"id": "C-law-05", "readings": {"C-excl": "A"}, "outcome": {"law": "invalid"}, "note": ""}
+{"id": "C-law-06", "readings": {"C-excl": "A"}, "outcome": {"law": "invalid"}, "note": ""}
+{"id": "C-law-07", "readings": {}, "outcome": {"law": "invalid to the extent of the conflict"}, "note": ""}
+{"id": "C-law-08", "readings": {}, "outcome": {"law": "invalid to the extent of the conflict"}, "note": ""}
+{"id": "C-law-09", "readings": {}, "outcome": {"law": "valid"}, "note": ""}
+{"id": "C-law-10", "readings": {"C-excl-excl": "gap"}, "outcome": {"law": "no rule settles the conflict"}, "note": ""}
+{"id": "C-law-11", "readings": {"C2-dup": "local-scale-exclusive"}, "outcome": {"law": "valid"}, "note": ""}
+{"id": "C-law-11", "readings": {"C2-dup": "by-constitutional-matter"}, "outcome": {"law": "invalid to the extent of the conflict"}, "note": ""}
+{"id": "C-law-11", "readings": {"C2-dup": "concurrent-prevails"}, "outcome": {"law": "invalid to the extent of the conflict"}, "note": ""}
+{"id": "C-law-12", "readings": {"C2-s11.7": "read-down"}, "outcome": {"law": "invalid"}, "note": ""}
+{"id": "C-law-12", "readings": {"C2-s11.7": "delegated-legislation"}, "outcome": {"law": "valid"}, "note": ""}
+{"id": "C-law-12", "readings": {"C2-s11.7": "invalid-pro-tanto"}, "outcome": {"law": "invalid"}, "note": ""}
+{"id": "F1-s5.2-0", "readings": {}, "outcome": {"shares": {"province": 0, "local": 0}}, "note": ""}
+{"id": "F1-s5.2-1", "readings": {}, "outcome": {"shares": {"province": 0, "local": 1}}, "note": ""}
+{"id": "F1-s5.2-19", "readings": {"F1-round": "largest-remainder"}, "outcome": {"shares": {"province": 8, "local": 11}}, "note": ""}
+{"id": "F1-s5.2-19", "readings": {"F1-round": "holder-keeps"}, "outcome": {"shares": {"province": 7, "local": 12}}, "note": ""}
+{"id": "F1-s5.2-20", "readings": {}, "outcome": {"shares": {"province": 8, "local": 12}}, "note": ""}
+{"id": "F1-s5.2-21", "readings": {}, "outcome": {"shares": {"province": 8, "local": 13}}, "note": ""}
+{"id": "F1-s5.2-1000003", "readings": {}, "outcome": {"shares": {"province": 400001, "local": 600002}}, "note": ""}
+{"id": "F1-s5.2-100000000000000", "readings": {}, "outcome": {"shares": {"province": 40000000000000, "local": 60000000000000}}, "note": ""}
+{"id": "F1-s5.2-100000000000001", "readings": {}, "outcome": {"shares": {"province": 40000000000000, "local": 60000000000001}}, "note": ""}
+{"id": "F1-s6.2-0", "readings": {}, "outcome": {"shares": {"federation": 0, "province": 0, "local": 0}}, "note": ""}
+{"id": "F1-s6.2-1", "readings": {}, "outcome": {"shares": {"federation": 1, "province": 0, "local": 0}}, "note": ""}
+{"id": "F1-s6.2-19", "readings": {"F1-round": "largest-remainder"}, "outcome": {"shares": {"federation": 13, "province": 3, "local": 3}}, "note": ""}
+{"id": "F1-s6.2-19", "readings": {"F1-round": "holder-keeps"}, "outcome": {"shares": {"federation": 15, "province": 2, "local": 2}}, "note": ""}
+{"id": "F1-s6.2-20", "readings": {}, "outcome": {"shares": {"federation": 14, "province": 3, "local": 3}}, "note": ""}
+{"id": "F1-s6.2-21", "readings": {}, "outcome": {"shares": {"federation": 15, "province": 3, "local": 3}}, "note": ""}
+{"id": "F1-s6.2-1000003", "readings": {"F1-round": "largest-remainder"}, "outcome": {"shares": {"federation": 700002, "province": 150001, "local": 150000}}, "note": ""}
+{"id": "F1-s6.2-1000003", "readings": {"F1-round": "holder-keeps"}, "outcome": {"shares": {"federation": 700003, "province": 150000, "local": 150000}}, "note": ""}
+{"id": "F1-s6.2-100000000000000", "readings": {}, "outcome": {"shares": {"federation": 70000000000000, "province": 15000000000000, "local": 15000000000000}}, "note": ""}
+{"id": "F1-s6.2-100000000000001", "readings": {}, "outcome": {"shares": {"federation": 70000000000001, "province": 15000000000000, "local": 15000000000000}}, "note": ""}
+{"id": "F1-s6a.2-0", "readings": {}, "outcome": {"unsupported": "unknown provision"}, "note": ""}
+{"id": "F1-s6a.2-1", "readings": {}, "outcome": {"unsupported": "unknown provision"}, "note": ""}
+{"id": "F1-s6a.2-19", "readings": {"F1-round": "largest-remainder"}, "outcome": {"unsupported": "unknown provision"}, "note": ""}
+{"id": "F1-s6a.2-19", "readings": {"F1-round": "holder-keeps"}, "outcome": {"unsupported": "unknown provision"}, "note": ""}
+{"id": "F1-s6a.2-20", "readings": {}, "outcome": {"unsupported": "unknown provision"}, "note": ""}
+{"id": "F1-s6a.2-21", "readings": {}, "outcome": {"unsupported": "unknown provision"}, "note": ""}
+{"id": "F1-s6a.2-1000003", "readings": {}, "outcome": {"unsupported": "unknown provision"}, "note": ""}
+{"id": "F1-s6a.2-100000000000000", "readings": {}, "outcome": {"unsupported": "unknown provision"}, "note": ""}
+{"id": "F1-s6a.2-100000000000001", "readings": {}, "outcome": {"unsupported": "unknown provision"}, "note": ""}
+{"id": "F1-s7.2-0", "readings": {}, "outcome": {"shares": {"federation": 0, "province": 0, "local": 0}}, "note": ""}
+{"id": "F1-s7.2-1", "readings": {}, "outcome": {"shares": {"federation": 1, "province": 0, "local": 0}}, "note": ""}
+{"id": "F1-s7.2-19", "readings": {"F1-round": "largest-remainder"}, "outcome": {"shares": {"federation": 9, "province": 5, "local": 5}}, "note": ""}
+{"id": "F1-s7.2-19", "readings": {"F1-round": "holder-keeps"}, "outcome": {"shares": {"federation": 11, "province": 4, "local": 4}}, "note": ""}
+{"id": "F1-s7.2-20", "readings": {}, "outcome": {"shares": {"federation": 10, "province": 5, "local": 5}}, "note": ""}
+{"id": "F1-s7.2-21", "readings": {}, "outcome": {"shares": {"federation": 11, "province": 5, "local": 5}}, "note": ""}
+{"id": "F1-s7.2-1000003", "readings": {"F1-round": "largest-remainder"}, "outcome": {"shares": {"federation": 500001, "province": 250001, "local": 250001}}, "note": ""}
+{"id": "F1-s7.2-1000003", "readings": {"F1-round": "holder-keeps"}, "outcome": {"shares": {"federation": 500003, "province": 250000, "local": 250000}}, "note": ""}
+{"id": "F1-s7.2-100000000000000", "readings": {}, "outcome": {"shares": {"federation": 50000000000000, "province": 25000000000000, "local": 25000000000000}}, "note": ""}
+{"id": "F1-s7.2-100000000000001", "readings": {}, "outcome": {"shares": {"federation": 50000000000001, "province": 25000000000000, "local": 25000000000000}}, "note": ""}
+{"id": "F1-royalty-one-local", "readings": {}, "outcome": {"shares": {"federation": 5000000000, "P1": 2500000000, "M1": 2500000000}}, "note": ""}
+{"id": "F1-royalty-two-locals-3-1", "readings": {}, "outcome": {"shares": {"federation": 5000000000, "P1": 2500000000, "M1": 1875000000, "M2": 625000000}}, "note": ""}
+{"id": "F1-royalty-three-locals-equal", "readings": {"F1-round": "largest-remainder"}, "outcome": {"shares": {"federation": 5000000000, "P1": 2500000000, "M1": 833333334, "M2": 833333333, "M3": 833333333}}, "note": ""}
+{"id": "F1-royalty-three-locals-equal", "readings": {"F1-round": "holder-keeps"}, "outcome": {"shares": {"federation": 5000000001, "P1": 2500000000, "M1": 833333333, "M2": 833333333, "M3": 833333333}}, "note": ""}
+{"id": "F1-royalty-three-locals-5-3-2", "readings": {}, "outcome": {"shares": {"federation": 5000000000, "P1": 2500000000, "M1": 1250000000, "M2": 750000000, "M3": 500000000}}, "note": ""}
+{"id": "F1-royalty-two-provinces-2-1", "readings": {"F1-round": "largest-remainder"}, "outcome": {"shares": {"federation": 5000000000, "P1": 1666666667, "P2": 833333333, "M1": 1250000000, "M2": 1250000000}}, "note": ""}
+{"id": "F1-royalty-two-provinces-2-1", "readings": {"F1-round": "holder-keeps"}, "outcome": {"shares": {"federation": 5000000001, "P1": 1666666666, "P2": 833333333, "M1": 1250000000, "M2": 1250000000}}, "note": ""}
+{"id": "F1-royalty-with-dcc-3-1-1", "readings": {"F1-dcc": "not-recipient"}, "outcome": {"shares": {"federation": 5000000000, "P1": 2500000000, "M1": 1875000000, "M2": 625000000}}, "note": ""}
+{"id": "F1-royalty-with-dcc-3-1-1", "readings": {"F1-dcc": "co-recipient"}, "outcome": {"shares": {"federation": 5000000000, "P1": 2500000000, "M1": 1500000000, "M2": 500000000, "DCC": 500000000}}, "note": ""}
+{"id": "F1-royalty-small-pool-three-locals", "readings": {"F1-round": "largest-remainder"}, "outcome": {"shares": {"federation": 11, "P1": 5, "M1": 2, "M2": 2, "M3": 1}}, "note": ""}
+{"id": "F1-royalty-small-pool-three-locals", "readings": {"F1-round": "holder-keeps"}, "outcome": {"shares": {"federation": 13, "P1": 5, "M1": 1, "M2": 1, "M3": 1}}, "note": ""}
+{"id": "F1-royalty-no-affected-local", "readings": {}, "outcome": {"unsettled": "The Act does not say who takes a royalty column when no unit in it is affected."}, "note": ""}
+{"id": "F1-vehicle-tax-tanga", "readings": {}, "outcome": {"shares": {"province": 0, "local": 100000}}, "note": ""}
+{"id": "F2-2082-83-individual-employment-0", "readings": {}, "outcome": {"tax": 0}, "note": ""}
+{"id": "F2-2082-83-individual-employment-1", "readings": {}, "outcome": {"tax": "1/100"}, "note": ""}
+{"id": "F2-2082-83-individual-employment-49999999", "readings": {}, "outcome": {"tax": "49999999/100"}, "note": ""}
+{"id": "F2-2082-83-individual-employment-50000000", "readings": {}, "outcome": {"tax": 500000}, "note": ""}
+{"id": "F2-2082-83-individual-employment-50000001", "readings": {}, "outcome": {"tax": "5000001/10"}, "note": ""}
+{"id": "F2-2082-83-individual-employment-69999999", "readings": {}, "outcome": {"tax": "24999999/10"}, "note": ""}
+{"id": "F2-2082-83-individual-employment-70000000", "readings": {}, "outcome": {"tax": 2500000}, "note": ""}
+{"id": "F2-2082-83-individual-employment-70000001", "readings": {}, "outcome": {"tax": "12500001/5"}, "note": ""}
+{"id": "F2-2082-83-individual-employment-99999999", "readings": {}, "outcome": {"tax": "42499999/5"}, "note": ""}
+{"id": "F2-2082-83-individual-employment-100000000", "readings": {}, "outcome": {"tax": 8500000}, "note": ""}
+{"id": "F2-2082-83-individual-employment-100000001", "readings": {}, "outcome": {"tax": "85000003/10"}, "note": ""}
+{"id": "F2-2082-83-individual-employment-199999999", "readings": {}, "outcome": {"tax": "384999997/10"}, "note": ""}
+{"id": "F2-2082-83-individual-employment-200000000", "readings": {}, "outcome": {"tax": 38500000}, "note": ""}
+{"id": "F2-2082-83-individual-employment-200000001", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "962500009/25"}, "note": ""}
+{"id": "F2-2082-83-individual-employment-499999999", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "3662499991/25"}, "note": ""}
+{"id": "F2-2082-83-individual-employment-500000000", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": 146500000}, "note": ""}
+{"id": "F2-2082-83-individual-employment-500000001", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "14650000039/100"}, "note": ""}
+{"id": "F2-2082-83-individual-employment-100000000000", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": 38951500000}, "note": ""}
+{"id": "F2-2082-83-individual-other-0", "readings": {}, "outcome": {"tax": 0}, "note": ""}
+{"id": "F2-2082-83-individual-other-1", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": "1/100"}, "note": ""}
+{"id": "F2-2082-83-individual-other-1", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"tax": 0}, "note": ""}
+{"id": "F2-2082-83-individual-other-1", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": 0}, "note": ""}
+{"id": "F2-2082-83-individual-other-49999999", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": "49999999/100"}, "note": ""}
+{"id": "F2-2082-83-individual-other-49999999", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"tax": 0}, "note": ""}
+{"id": "F2-2082-83-individual-other-49999999", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": 0}, "note": ""}
+{"id": "F2-2082-83-individual-other-50000000", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": 500000}, "note": ""}
+{"id": "F2-2082-83-individual-other-50000000", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"tax": 0}, "note": ""}
+{"id": "F2-2082-83-individual-other-50000000", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": 0}, "note": ""}
+{"id": "F2-2082-83-individual-other-50000001", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": "5000001/10"}, "note": ""}
+{"id": "F2-2082-83-individual-other-50000001", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"unsettled": {"min": "1/10", "max": "5000001/10"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-individual-other-50000001", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": "5000001/10"}, "note": ""}
+{"id": "F2-2082-83-individual-other-69999999", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": "24999999/10"}, "note": ""}
+{"id": "F2-2082-83-individual-other-69999999", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"unsettled": {"min": "19999999/10", "max": "24999999/10"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-individual-other-69999999", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": "24999999/10"}, "note": ""}
+{"id": "F2-2082-83-individual-other-70000000", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": 2500000}, "note": ""}
+{"id": "F2-2082-83-individual-other-70000000", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"unsettled": {"min": 2000000, "max": 2500000}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-individual-other-70000000", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": 2500000}, "note": ""}
+{"id": "F2-2082-83-individual-other-70000001", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": "12500001/5"}, "note": ""}
+{"id": "F2-2082-83-individual-other-70000001", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"unsettled": {"min": "10000001/5", "max": "12500001/5"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-individual-other-70000001", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": "12500001/5"}, "note": ""}
+{"id": "F2-2082-83-individual-other-80000000", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": 4500000}, "note": ""}
+{"id": "F2-2082-83-individual-other-80000000", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"unsettled": {"min": 4000000, "max": 4500000}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-individual-other-80000000", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": 4500000}, "note": ""}
+{"id": "F2-2082-83-individual-other-90000000", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": 6500000}, "note": ""}
+{"id": "F2-2082-83-individual-other-90000000", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"unsettled": {"min": 6000000, "max": 6500000}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-individual-other-90000000", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": 6500000}, "note": ""}
+{"id": "F2-2082-83-individual-other-99999999", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": "42499999/5"}, "note": ""}
+{"id": "F2-2082-83-individual-other-99999999", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"unsettled": {"min": "39999999/5", "max": "42499999/5"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-individual-other-99999999", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": "42499999/5"}, "note": ""}
+{"id": "F2-2082-83-individual-other-100000000", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": 8500000}, "note": ""}
+{"id": "F2-2082-83-individual-other-100000000", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"unsettled": {"min": 8000000, "max": 8500000}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-individual-other-100000000", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": 8500000}, "note": ""}
+{"id": "F2-2082-83-individual-other-100000001", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": "85000003/10"}, "note": ""}
+{"id": "F2-2082-83-individual-other-100000001", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"unsettled": {"min": "80000003/10", "max": "85000003/10"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-individual-other-100000001", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": "85000003/10"}, "note": ""}
+{"id": "F2-2082-83-individual-other-120000000", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": 14500000}, "note": ""}
+{"id": "F2-2082-83-individual-other-120000000", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"unsettled": {"min": 14000000, "max": 14500000}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-individual-other-120000000", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": 14500000}, "note": ""}
+{"id": "F2-2082-83-individual-other-199999999", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": "384999997/10"}, "note": ""}
+{"id": "F2-2082-83-individual-other-199999999", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"unsettled": {"min": "379999997/10", "max": "384999997/10"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-individual-other-199999999", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": "384999997/10"}, "note": ""}
+{"id": "F2-2082-83-individual-other-200000000", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": 38500000}, "note": ""}
+{"id": "F2-2082-83-individual-other-200000000", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"unsettled": {"min": 38000000, "max": 38500000}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-individual-other-200000000", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": 38500000}, "note": ""}
+{"id": "F2-2082-83-individual-other-200000001", "readings": {"F2-first-band-scope": "all-income", "F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "962500009/25"}, "note": ""}
+{"id": "F2-2082-83-individual-other-200000001", "readings": {"F2-first-band-scope": "employment-only", "F2-surcharge": "pct-of-rate"}, "outcome": {"unsettled": {"min": "950000009/25", "max": "962500009/25"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-individual-other-200000001", "readings": {"F2-first-band-scope": "literal-cliff", "F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "962500009/25"}, "note": ""}
+{"id": "F2-2082-83-individual-other-499999999", "readings": {"F2-first-band-scope": "all-income", "F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "3662499991/25"}, "note": ""}
+{"id": "F2-2082-83-individual-other-499999999", "readings": {"F2-first-band-scope": "employment-only", "F2-surcharge": "pct-of-rate"}, "outcome": {"unsettled": {"min": "3649999991/25", "max": "3662499991/25"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-individual-other-499999999", "readings": {"F2-first-band-scope": "literal-cliff", "F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "3662499991/25"}, "note": ""}
+{"id": "F2-2082-83-individual-other-500000000", "readings": {"F2-first-band-scope": "all-income", "F2-surcharge": "pct-of-rate"}, "outcome": {"tax": 146500000}, "note": ""}
+{"id": "F2-2082-83-individual-other-500000000", "readings": {"F2-first-band-scope": "employment-only", "F2-surcharge": "pct-of-rate"}, "outcome": {"unsettled": {"min": 146000000, "max": 146500000}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-individual-other-500000000", "readings": {"F2-first-band-scope": "literal-cliff", "F2-surcharge": "pct-of-rate"}, "outcome": {"tax": 146500000}, "note": ""}
+{"id": "F2-2082-83-individual-other-500000001", "readings": {"F2-first-band-scope": "all-income", "F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "14650000039/100"}, "note": ""}
+{"id": "F2-2082-83-individual-other-500000001", "readings": {"F2-first-band-scope": "employment-only", "F2-surcharge": "pct-of-rate"}, "outcome": {"unsettled": {"min": "14600000039/100", "max": "14650000039/100"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-individual-other-500000001", "readings": {"F2-first-band-scope": "literal-cliff", "F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "14650000039/100"}, "note": ""}
+{"id": "F2-2082-83-individual-other-100000000000", "readings": {"F2-first-band-scope": "all-income", "F2-surcharge": "pct-of-rate"}, "outcome": {"tax": 38951500000}, "note": ""}
+{"id": "F2-2082-83-individual-other-100000000000", "readings": {"F2-first-band-scope": "employment-only", "F2-surcharge": "pct-of-rate"}, "outcome": {"unsettled": {"min": 38951000000, "max": 38951500000}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-individual-other-100000000000", "readings": {"F2-first-band-scope": "literal-cliff", "F2-surcharge": "pct-of-rate"}, "outcome": {"tax": 38951500000}, "note": ""}
+{"id": "F2-2082-83-individual-exempt-0", "readings": {}, "outcome": {"tax": 0}, "note": ""}
+{"id": "F2-2082-83-individual-exempt-1", "readings": {}, "outcome": {"tax": 0}, "note": ""}
+{"id": "F2-2082-83-individual-exempt-49999999", "readings": {}, "outcome": {"tax": 0}, "note": ""}
+{"id": "F2-2082-83-individual-exempt-50000000", "readings": {}, "outcome": {"tax": 0}, "note": ""}
+{"id": "F2-2082-83-individual-exempt-50000001", "readings": {}, "outcome": {"tax": "1/10"}, "note": ""}
+{"id": "F2-2082-83-individual-exempt-69999999", "readings": {}, "outcome": {"tax": "19999999/10"}, "note": ""}
+{"id": "F2-2082-83-individual-exempt-70000000", "readings": {}, "outcome": {"tax": 2000000}, "note": ""}
+{"id": "F2-2082-83-individual-exempt-70000001", "readings": {}, "outcome": {"tax": "10000001/5"}, "note": ""}
+{"id": "F2-2082-83-individual-exempt-99999999", "readings": {}, "outcome": {"tax": "39999999/5"}, "note": ""}
+{"id": "F2-2082-83-individual-exempt-100000000", "readings": {}, "outcome": {"tax": 8000000}, "note": ""}
+{"id": "F2-2082-83-individual-exempt-100000001", "readings": {}, "outcome": {"tax": "80000003/10"}, "note": ""}
+{"id": "F2-2082-83-individual-exempt-199999999", "readings": {}, "outcome": {"tax": "379999997/10"}, "note": ""}
+{"id": "F2-2082-83-individual-exempt-200000000", "readings": {}, "outcome": {"tax": 38000000}, "note": ""}
+{"id": "F2-2082-83-individual-exempt-200000001", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "950000009/25"}, "note": ""}
+{"id": "F2-2082-83-individual-exempt-499999999", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "3649999991/25"}, "note": ""}
+{"id": "F2-2082-83-individual-exempt-500000000", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": 146000000}, "note": ""}
+{"id": "F2-2082-83-individual-exempt-500000001", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "14600000039/100"}, "note": ""}
+{"id": "F2-2082-83-individual-exempt-100000000000", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": 38951000000}, "note": ""}
+{"id": "F2-2082-83-woman-remuneration-0", "readings": {}, "outcome": {"tax": 0}, "note": ""}
+{"id": "F2-2082-83-woman-remuneration-1", "readings": {}, "outcome": {"tax": "9/1000"}, "note": ""}
+{"id": "F2-2082-83-woman-remuneration-49999999", "readings": {}, "outcome": {"tax": "449999991/1000"}, "note": ""}
+{"id": "F2-2082-83-woman-remuneration-50000000", "readings": {}, "outcome": {"tax": 450000}, "note": ""}
+{"id": "F2-2082-83-woman-remuneration-50000001", "readings": {}, "outcome": {"tax": "45000009/100"}, "note": ""}
+{"id": "F2-2082-83-woman-remuneration-69999999", "readings": {}, "outcome": {"tax": "224999991/100"}, "note": ""}
+{"id": "F2-2082-83-woman-remuneration-70000000", "readings": {}, "outcome": {"tax": 2250000}, "note": ""}
+{"id": "F2-2082-83-woman-remuneration-70000001", "readings": {}, "outcome": {"tax": "112500009/50"}, "note": ""}
+{"id": "F2-2082-83-woman-remuneration-99999999", "readings": {}, "outcome": {"tax": "382499991/50"}, "note": ""}
+{"id": "F2-2082-83-woman-remuneration-100000000", "readings": {}, "outcome": {"tax": 7650000}, "note": ""}
+{"id": "F2-2082-83-woman-remuneration-100000001", "readings": {}, "outcome": {"tax": "765000027/100"}, "note": ""}
+{"id": "F2-2082-83-woman-remuneration-199999999", "readings": {}, "outcome": {"tax": "3464999973/100"}, "note": ""}
+{"id": "F2-2082-83-woman-remuneration-200000000", "readings": {}, "outcome": {"tax": 34650000}, "note": ""}
+{"id": "F2-2082-83-woman-remuneration-200000001", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "8662500081/250"}, "note": ""}
+{"id": "F2-2082-83-woman-remuneration-499999999", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "32962499919/250"}, "note": ""}
+{"id": "F2-2082-83-woman-remuneration-500000000", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": 131850000}, "note": ""}
+{"id": "F2-2082-83-woman-remuneration-500000001", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "131850000351/1000"}, "note": ""}
+{"id": "F2-2082-83-woman-remuneration-100000000000", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": 35056350000}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-0", "readings": {}, "outcome": {"tax": 0}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-1", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": "1/100"}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-1", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"tax": 0}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-1", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": 0}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-49999999", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": "49999999/100"}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-49999999", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"tax": "39999999/100"}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-49999999", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": 0}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-50000000", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": 500000}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-50000000", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"tax": 400000}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-50000000", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": 0}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-50000001", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": "5000001/10"}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-50000001", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"unsettled": {"min": "4000001/10", "max": "5000001/10"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-woman-mixed-50000001", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": "5000001/10"}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-69999999", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": "24999999/10"}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-69999999", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"unsettled": {"min": "23999999/10", "max": "24999999/10"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-woman-mixed-69999999", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": "24999999/10"}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-70000000", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": 2500000}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-70000000", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"unsettled": {"min": 2400000, "max": 2500000}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-woman-mixed-70000000", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": 2500000}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-70000001", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": "12500001/5"}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-70000001", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"unsettled": {"min": "12000001/5", "max": "12500001/5"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-woman-mixed-70000001", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": "12500001/5"}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-80000000", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": 4500000}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-80000000", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"unsettled": {"min": 4400000, "max": 4500000}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-woman-mixed-80000000", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": 4500000}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-90000000", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": 6500000}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-90000000", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"unsettled": {"min": 6400000, "max": 6500000}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-woman-mixed-90000000", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": 6500000}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-99999999", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": "42499999/5"}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-99999999", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"unsettled": {"min": "41999999/5", "max": "42499999/5"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-woman-mixed-99999999", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": "42499999/5"}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-100000000", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": 8500000}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-100000000", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"unsettled": {"min": 8400000, "max": 8500000}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-woman-mixed-100000000", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": 8500000}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-100000001", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": "85000003/10"}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-100000001", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"unsettled": {"min": "84000003/10", "max": "85000003/10"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-woman-mixed-100000001", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": "85000003/10"}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-120000000", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": 14500000}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-120000000", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"unsettled": {"min": 14400000, "max": 14500000}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-woman-mixed-120000000", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": 14500000}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-199999999", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": "384999997/10"}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-199999999", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"unsettled": {"min": "383999997/10", "max": "384999997/10"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-woman-mixed-199999999", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": "384999997/10"}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-200000000", "readings": {"F2-first-band-scope": "all-income"}, "outcome": {"tax": 38500000}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-200000000", "readings": {"F2-first-band-scope": "employment-only"}, "outcome": {"unsettled": {"min": 38400000, "max": 38500000}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-woman-mixed-200000000", "readings": {"F2-first-band-scope": "literal-cliff"}, "outcome": {"tax": 38500000}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-200000001", "readings": {"F2-first-band-scope": "all-income", "F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "962500009/25"}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-200000001", "readings": {"F2-first-band-scope": "employment-only", "F2-surcharge": "pct-of-rate"}, "outcome": {"unsettled": {"min": "960000009/25", "max": "962500009/25"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-woman-mixed-200000001", "readings": {"F2-first-band-scope": "literal-cliff", "F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "962500009/25"}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-499999999", "readings": {"F2-first-band-scope": "all-income", "F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "3662499991/25"}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-499999999", "readings": {"F2-first-band-scope": "employment-only", "F2-surcharge": "pct-of-rate"}, "outcome": {"unsettled": {"min": "3659999991/25", "max": "3662499991/25"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-woman-mixed-499999999", "readings": {"F2-first-band-scope": "literal-cliff", "F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "3662499991/25"}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-500000000", "readings": {"F2-first-band-scope": "all-income", "F2-surcharge": "pct-of-rate"}, "outcome": {"tax": 146500000}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-500000000", "readings": {"F2-first-band-scope": "employment-only", "F2-surcharge": "pct-of-rate"}, "outcome": {"unsettled": {"min": 146400000, "max": 146500000}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-woman-mixed-500000000", "readings": {"F2-first-band-scope": "literal-cliff", "F2-surcharge": "pct-of-rate"}, "outcome": {"tax": 146500000}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-500000001", "readings": {"F2-first-band-scope": "all-income", "F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "14650000039/100"}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-500000001", "readings": {"F2-first-band-scope": "employment-only", "F2-surcharge": "pct-of-rate"}, "outcome": {"unsettled": {"min": "14640000039/100", "max": "14650000039/100"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-woman-mixed-500000001", "readings": {"F2-first-band-scope": "literal-cliff", "F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "14650000039/100"}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-100000000000", "readings": {"F2-first-band-scope": "all-income", "F2-surcharge": "pct-of-rate"}, "outcome": {"tax": 38951500000}, "note": ""}
+{"id": "F2-2082-83-woman-mixed-100000000000", "readings": {"F2-first-band-scope": "employment-only", "F2-surcharge": "pct-of-rate"}, "outcome": {"unsettled": {"min": 38951400000, "max": 38951500000}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-woman-mixed-100000000000", "readings": {"F2-first-band-scope": "literal-cliff", "F2-surcharge": "pct-of-rate"}, "outcome": {"tax": 38951500000}, "note": ""}
+{"id": "F2-2082-83-couple-employment-0", "readings": {}, "outcome": {"tax": 0}, "note": ""}
+{"id": "F2-2082-83-couple-employment-1", "readings": {}, "outcome": {"tax": "1/100"}, "note": ""}
+{"id": "F2-2082-83-couple-employment-59999999", "readings": {}, "outcome": {"tax": "59999999/100"}, "note": ""}
+{"id": "F2-2082-83-couple-employment-60000000", "readings": {}, "outcome": {"tax": 600000}, "note": ""}
+{"id": "F2-2082-83-couple-employment-60000001", "readings": {}, "outcome": {"tax": "6000001/10"}, "note": ""}
+{"id": "F2-2082-83-couple-employment-79999999", "readings": {}, "outcome": {"tax": "25999999/10"}, "note": ""}
+{"id": "F2-2082-83-couple-employment-80000000", "readings": {}, "outcome": {"tax": 2600000}, "note": ""}
+{"id": "F2-2082-83-couple-employment-80000001", "readings": {}, "outcome": {"tax": "13000001/5"}, "note": ""}
+{"id": "F2-2082-83-couple-employment-109999999", "readings": {}, "outcome": {"tax": "42999999/5"}, "note": ""}
+{"id": "F2-2082-83-couple-employment-110000000", "readings": {}, "outcome": {"tax": 8600000}, "note": ""}
+{"id": "F2-2082-83-couple-employment-110000001", "readings": {}, "outcome": {"tax": "86000003/10"}, "note": ""}
+{"id": "F2-2082-83-couple-employment-199999999", "readings": {}, "outcome": {"tax": "355999997/10"}, "note": ""}
+{"id": "F2-2082-83-couple-employment-200000000", "readings": {}, "outcome": {"tax": 35600000}, "note": ""}
+{"id": "F2-2082-83-couple-employment-200000001", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "890000009/25"}, "note": ""}
+{"id": "F2-2082-83-couple-employment-499999999", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "3589999991/25"}, "note": ""}
+{"id": "F2-2082-83-couple-employment-500000000", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": 143600000}, "note": ""}
+{"id": "F2-2082-83-couple-employment-500000001", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "14360000039/100"}, "note": ""}
+{"id": "F2-2082-83-couple-employment-100000000000", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": 38948600000}, "note": ""}
+{"id": "F2-2082-83-couple-exempt-0", "readings": {}, "outcome": {"tax": 0}, "note": ""}
+{"id": "F2-2082-83-couple-exempt-1", "readings": {}, "outcome": {"tax": 0}, "note": ""}
+{"id": "F2-2082-83-couple-exempt-59999999", "readings": {}, "outcome": {"tax": 0}, "note": ""}
+{"id": "F2-2082-83-couple-exempt-60000000", "readings": {}, "outcome": {"tax": 0}, "note": ""}
+{"id": "F2-2082-83-couple-exempt-60000001", "readings": {}, "outcome": {"tax": "1/10"}, "note": ""}
+{"id": "F2-2082-83-couple-exempt-79999999", "readings": {}, "outcome": {"tax": "19999999/10"}, "note": ""}
+{"id": "F2-2082-83-couple-exempt-80000000", "readings": {}, "outcome": {"tax": 2000000}, "note": ""}
+{"id": "F2-2082-83-couple-exempt-80000001", "readings": {}, "outcome": {"tax": "10000001/5"}, "note": ""}
+{"id": "F2-2082-83-couple-exempt-109999999", "readings": {}, "outcome": {"tax": "39999999/5"}, "note": ""}
+{"id": "F2-2082-83-couple-exempt-110000000", "readings": {}, "outcome": {"tax": 8000000}, "note": ""}
+{"id": "F2-2082-83-couple-exempt-110000001", "readings": {}, "outcome": {"tax": "80000003/10"}, "note": ""}
+{"id": "F2-2082-83-couple-exempt-199999999", "readings": {}, "outcome": {"tax": "349999997/10"}, "note": ""}
+{"id": "F2-2082-83-couple-exempt-200000000", "readings": {}, "outcome": {"tax": 35000000}, "note": ""}
+{"id": "F2-2082-83-couple-exempt-200000001", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "875000009/25"}, "note": ""}
+{"id": "F2-2082-83-couple-exempt-499999999", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "3574999991/25"}, "note": ""}
+{"id": "F2-2082-83-couple-exempt-500000000", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": 143000000}, "note": ""}
+{"id": "F2-2082-83-couple-exempt-500000001", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": "14300000039/100"}, "note": ""}
+{"id": "F2-2082-83-couple-exempt-100000000000", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"tax": 38948000000}, "note": ""}
+{"id": "F2-2082-83-couple-one-exempt-0", "readings": {}, "outcome": {"tax": 0}, "note": ""}
+{"id": "F2-2082-83-couple-one-exempt-1", "readings": {}, "outcome": {"unsettled": {"min": 0, "max": "1/100"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-couple-one-exempt-59999999", "readings": {}, "outcome": {"unsettled": {"min": 0, "max": "59999999/100"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-couple-one-exempt-60000000", "readings": {}, "outcome": {"unsettled": {"min": 0, "max": 600000}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-couple-one-exempt-60000001", "readings": {}, "outcome": {"unsettled": {"min": "1/10", "max": "6000001/10"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-couple-one-exempt-79999999", "readings": {}, "outcome": {"unsettled": {"min": "19999999/10", "max": "25999999/10"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-couple-one-exempt-80000000", "readings": {}, "outcome": {"unsettled": {"min": 2000000, "max": 2600000}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-couple-one-exempt-80000001", "readings": {}, "outcome": {"unsettled": {"min": "10000001/5", "max": "13000001/5"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-couple-one-exempt-109999999", "readings": {}, "outcome": {"unsettled": {"min": "39999999/5", "max": "42999999/5"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-couple-one-exempt-110000000", "readings": {}, "outcome": {"unsettled": {"min": 8000000, "max": 8600000}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-couple-one-exempt-110000001", "readings": {}, "outcome": {"unsettled": {"min": "80000003/10", "max": "86000003/10"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-couple-one-exempt-199999999", "readings": {}, "outcome": {"unsettled": {"min": "349999997/10", "max": "355999997/10"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-couple-one-exempt-200000000", "readings": {}, "outcome": {"unsettled": {"min": 35000000, "max": 35600000}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-couple-one-exempt-200000001", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"unsettled": {"min": "875000009/25", "max": "890000009/25"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-couple-one-exempt-499999999", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"unsettled": {"min": "3574999991/25", "max": "3589999991/25"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-couple-one-exempt-500000000", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"unsettled": {"min": 143000000, "max": 143600000}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-couple-one-exempt-500000001", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"unsettled": {"min": "14300000039/100", "max": "14360000039/100"}}, "note": "the text gives no single answer; range over the open choices"}
+{"id": "F2-2082-83-couple-one-exempt-100000000000", "readings": {"F2-surcharge": "pct-of-rate"}, "outcome": {"unsettled": {"min": 38948000000, "max": 38948600000}}, "note": "the text gives no single answer; range over the open choices"}

@@ -1,0 +1,13 @@
+2026-12-16T11:02:03Z log file: <repo>/experiments/method-pilot/z3/runs/cases.log
+2026-12-16T11:02:03Z C matters: start
+2026-12-16T11:02:07Z C matters: done
+2026-12-16T11:02:07Z C functions: start
+2026-12-16T11:02:07Z C functions: done
+2026-12-16T11:02:07Z C laws: start
+2026-12-16T11:02:29Z C laws: done
+2026-12-16T11:02:29Z F1: start
+2026-12-16T11:02:29Z F1: done
+2026-12-16T11:02:29Z F2: start
+2026-12-16T11:02:31Z F2: done
+2026-12-16T11:02:31Z answers=956 mismatches=0 unsettled=52 unsupported=0 time=27.2s
+2026-12-16T11:02:31Z DONE

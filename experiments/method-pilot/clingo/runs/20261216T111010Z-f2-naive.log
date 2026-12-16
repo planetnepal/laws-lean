@@ -1,0 +1,10 @@
+2026-12-16T11:10:10Z  log: <repo>/experiments/method-pilot/clingo/runs/20261216T111010Z-f2-naive.log
+2026-12-16T11:10:10Z  income 100000000: clingo tax*100 = 850000000 -> tax 8500000 paisa; atoms=11
+2026-12-16T11:10:10Z  income 200000000: clingo tax*100 = -444967296 -> tax -111241824/25 paisa; atoms=12
+2026-12-16T11:10:10Z  income 500000000: clingo tax*100 = 1765098112 -> tax 441274528/25 paisa; atoms=13
+2026-12-16T11:10:10Z  income 500000001: clingo tax*100 = 1765098151 -> tax 1765098151/100 paisa; atoms=14
+2026-12-16T11:10:10Z  income 100000000000: cannot even be written as a clingo integer (> 2^31-1); it would wrap to 1215752192
+2026-12-16T11:10:10Z  domain 0..10000: atoms=30008 ground=0.041s solve=0.025s
+2026-12-16T11:10:11Z  domain 0..100000: atoms=300008 ground=0.477s solve=0.267s
+2026-12-16T11:10:20Z  domain 0..1000000: atoms=3000008 ground=6.686s solve=2.72s
+2026-12-16T11:10:20Z  DONE

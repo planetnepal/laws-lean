@@ -1,0 +1,43 @@
+# Amendment cost, clingo arm: FY 2082/83 frozen encoding -> FY 2082/83 + FY 2083/84 (Finance Act 2083).
+start = "2026-12-16T16:26:33Z"   # AMENDMENT entry in ../EFFORT.md
+end = "2026-12-16T16:37:08Z"
+hours = 0.18
+
+# Counted with: diff -ruN between the frozen sources (../enc/f2.lp, props_f2.lp, props_f2f.lp,
+# readings_default.lp; ../tools/asp.py, log.py, run_f2.py, props_f2.py, compare.py) and the copies in
+# enc/ and tools/ here, plus the three new files. Code only: diff lines that are not blank and not
+# comments (% in .lp, # or docstring openers in .py). No quoted law; results, logs and JSON excluded.
+lines_added = 261
+lines_removed = 60
+files_changed = 9   # 6 modified (f2.lp, props_f2f.lp, asp.py, compare.py, props_f2.py, run_f2.py) + 3 new (props_f2g.lp, props_f2g.py, write_props_f2.py)
+lines_raw_including_comments = { added = 323, removed = 75 }
+
+[by_part]
+encoding_lp = { added = 61, removed = 37, note = "f2.lp +40 -35 (the FY 2083/84 law itself is 12 fact/rule lines; the rest is the year dimension and the clause (e) rewrite), props_f2f.lp +2 -2, props_f2g.lp +19 new (F2g)" }
+glue_python = { added = 200, removed = 23, note = "run_f2.py +20 -14, props_f2.py +7 -6, asp.py +2 -1, compare.py +2 -2 (year plumbing, packet paths); props_f2g.py +83 new (F2g driver and range merging); write_props_f2.py +86 new (F2-only replacement of the F2 part of ../tools/write_props.py, which also writes C and F1 and was not copied)" }
+amendment_proper = "The FY 2083/84 provisions are 12 lines of ASP: four band facts with stated amounts, one surcharge tier, three rules deriving the couple table from the individual one (sch1.1.2 deleted), one srate rule for 'percentage points', two year/kind facts and the 'top' constant. Everything else is restructuring so two years coexist, and F2g."
+
+# Not applicable to clingo: proofs_broken, proofs_repaired, manual_proofs_new.
+
+[outcomes]
+fy2083_84_cases = { match = 194, mismatch = 0, unsettled_matched = 38, unsupported = 0 }
+fy2082_83_rerun = { match = 230, mismatch = 0, identical_to_frozen = true }
+fixes_after_first_run = 0
+
+[grounding]
+f2_fy2083_84_cases = "all 126 cases in one grounding: 36,064 atoms (51,136 under employment-only), 0.04-0.06 s ground, < 0.01 s solve"
+f2_fy2083_84_random = "10,000 incomes x 8 statuses: 1,344,438 atoms over 8 groundings (max 265,372), 10.5 s wall"
+f2_fy2083_84_properties = "per reading 4.32M atoms over 6 groundings (max 839,847), ~5.4 s ground, ~3.3 s solve; employment-only 5.14M (max 969,866)"
+f2g = "per reading 5.38M atoms over 8 groundings (max 899,859), 7.1-7.7 s ground, 4.3 s solve; employment-only 6.82M (max 1,139,898), 8.8 s ground, 5.5 s solve"
+growth = "A single-year property run grounds +24% atoms vs the frozen FY 2082/83 run (3.48M -> 4.32M) because the schedules of both years are grounded at every point. Every grounding stays far below 10^7 atoms and 60 s."
+
+[surprises]
+# What had to change that a lawyer would not expect from the text of the amendment.
+items = [
+  "Clause (e) had to be rewritten, not edited. The frozen encoding wrote the two FY 2082/83 tiers (20 and 50 lakh) into about 20 rules as literal numbers, so 'one tier above 40 lakh at +2 points' could not be a fact change. Tiers became data, surcharge(S, Tier, Lo, Hi, Kind), summed with #sum.",
+  "A year dimension went through everything: the schedule constants individual/couple became s(Year, Kind). The women's rebate is unchanged in the law but its rule changed, because its 'not for a couple' test named the schedule constant. The F2f search space now chooses the year too.",
+  "The FY 2082/83 disputes had to be fenced off from FY 2083/84. F2-surcharge (percent of the rate or percentage points) is now tied to the wording of each tier: pct(P) for 2082/83, points(P) for 2083/84, which is not disputed. F2-surcharge-base applies only to tiers marked base_disputed. The FY 2082/83-only alternatives are run on FY 2083/84 to show they change nothing there.",
+  "Deleting sch1.1.2 is three rules, not a deletion: the couple status survives (cases, the s.50 election, the rebate exclusion), so the FY 2083/84 couple table is derived from the individual table.",
+  "No change was needed for 32-bit integers, but only by luck of drafting: every new edge (10, 15, 25, 40 lakh) is a whole lakh, so the Rs 1 lakh block model carried over. An edge such as Rs 12.5 lakh would have forced a smaller block and a re-check of every unit bound. The F2g crossing test had to avoid multiplying two differences (Lo x Hi overflows 2^31), and uses sign tests instead.",
+  "F2g needed both years in one grounding as two statuses of the same taxpayer, with variants paired by name. Pairing different variants across the years (different apportionment readings in each year) would compare different taxpayers.",
+]

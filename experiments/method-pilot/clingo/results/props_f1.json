@@ -1,0 +1,588 @@
+{
+ "largest-remainder": {
+  "stats": {
+   "atoms": 3174612,
+   "ground_s": 6.878,
+   "solve_s": 2.384,
+   "max_atoms_one_grounding": 651066,
+   "sat_by_family": {
+    "s5.2": true,
+    "s6.2": true,
+    "s6a.2": true,
+    "s7.2": true,
+    "s7.2-units-3-1": true,
+    "s7.2-units-1-1-1": true,
+    "s7.2-prov-2-1": true,
+    "s5.1.a.proviso1": true
+   }
+  },
+  "summary": {
+   "f1a_premise": [
+    8176,
+    [
+     [
+      "s5.2@0"
+     ],
+     [
+      "s5.2@1"
+     ],
+     [
+      "s5.2@2"
+     ]
+    ]
+   ],
+   "f1a_fail_limbs": [
+    0,
+    []
+   ],
+   "f1a_fail": [
+    0,
+    []
+   ],
+   "f1b_negative": [
+    0,
+    []
+   ],
+   "f1b_fail": [
+    0,
+    []
+   ],
+   "f1c_fail": [
+    0,
+    []
+   ],
+   "f1c_ratio_fail": [
+    0,
+    []
+   ]
+  }
+ },
+ "holder-keeps": {
+  "stats": {
+   "atoms": 3173709,
+   "ground_s": 5.8519999999999985,
+   "solve_s": 2.356,
+   "max_atoms_one_grounding": 649879,
+   "sat_by_family": {
+    "s5.2": true,
+    "s6.2": true,
+    "s6a.2": true,
+    "s7.2": true,
+    "s7.2-units-3-1": true,
+    "s7.2-units-1-1-1": true,
+    "s7.2-prov-2-1": true,
+    "s5.1.a.proviso1": true
+   }
+  },
+  "summary": {
+   "f1a_premise": [
+    8176,
+    [
+     [
+      "s5.2@0"
+     ],
+     [
+      "s5.2@1"
+     ],
+     [
+      "s5.2@2"
+     ]
+    ]
+   ],
+   "f1a_fail_limbs": [
+    0,
+    []
+   ],
+   "f1a_fail": [
+    0,
+    []
+   ],
+   "f1b_negative": [
+    0,
+    []
+   ],
+   "f1b_fail": [
+    855,
+    [
+     [
+      "federation",
+      "s6.2@6",
+      6,
+      "s6.2@7",
+      5
+     ],
+     [
+      "federation",
+      "s6.2@13",
+      11,
+      "s6.2@14",
+      10
+     ],
+     [
+      "federation",
+      "s6.2@19",
+      15,
+      "s6.2@20",
+      14
+     ]
+    ]
+   ],
+   "f1c_fail": [
+    4065,
+    [
+     [
+      "s6.2@4",
+      "federation",
+      4,
+      70,
+      100
+     ],
+     [
+      "s6.2@5",
+      "federation",
+      5,
+      70,
+      100
+     ],
+     [
+      "s6.2@6",
+      "federation",
+      6,
+      70,
+      100
+     ]
+    ]
+   ],
+   "f1c_ratio_fail": [
+    0,
+    []
+   ]
+  }
+ },
+ "truncate-to-federation": {
+  "stats": {
+   "atoms": 3178407,
+   "ground_s": 5.735,
+   "solve_s": 2.3129999999999997,
+   "max_atoms_one_grounding": 649879,
+   "sat_by_family": {
+    "s5.2": true,
+    "s6.2": true,
+    "s6a.2": true,
+    "s7.2": true,
+    "s7.2-units-3-1": true,
+    "s7.2-units-1-1-1": true,
+    "s7.2-prov-2-1": true,
+    "s5.1.a.proviso1": true
+   }
+  },
+  "summary": {
+   "f1a_premise": [
+    8176,
+    [
+     [
+      "s5.2@0"
+     ],
+     [
+      "s5.2@1"
+     ],
+     [
+      "s5.2@2"
+     ]
+    ]
+   ],
+   "f1a_fail_limbs": [
+    1632,
+    [
+     [
+      "s5.2@1"
+     ],
+     [
+      "s5.2@2"
+     ],
+     [
+      "s5.2@3"
+     ]
+    ]
+   ],
+   "f1a_fail": [
+    1632,
+    [
+     [
+      "s5.2@1",
+      0,
+      1
+     ],
+     [
+      "s5.2@2",
+      1,
+      2
+     ],
+     [
+      "s5.2@3",
+      2,
+      3
+     ]
+    ]
+   ],
+   "f1b_negative": [
+    0,
+    []
+   ],
+   "f1b_fail": [
+    855,
+    [
+     [
+      "federation",
+      "s6.2@6",
+      6,
+      "s6.2@7",
+      5
+     ],
+     [
+      "federation",
+      "s6.2@13",
+      11,
+      "s6.2@14",
+      10
+     ],
+     [
+      "federation",
+      "s6.2@19",
+      15,
+      "s6.2@20",
+      14
+     ]
+    ]
+   ],
+   "f1c_fail": [
+    4065,
+    [
+     [
+      "s6.2@4",
+      "federation",
+      4,
+      70,
+      100
+     ],
+     [
+      "s6.2@5",
+      "federation",
+      5,
+      70,
+      100
+     ],
+     [
+      "s6.2@6",
+      "federation",
+      6,
+      70,
+      100
+     ]
+    ]
+   ],
+   "f1c_ratio_fail": [
+    0,
+    []
+   ]
+  }
+ },
+ "d-act-silent": {
+  "stats": {
+   "atoms": 7763077,
+   "ground_s": 14.432,
+   "solve_s": 32.866,
+   "max_atoms_one_grounding": 2603972,
+   "sat_by_family": {
+    "s5.2": true,
+    "s6.2": true,
+    "s6a.2": true,
+    "s7.2": true,
+    "s7.2-units-3-1": true,
+    "s7.2-units-1-1-1": true,
+    "s7.2-prov-2-1": true,
+    "s5.1.a.proviso1": true
+   }
+  },
+  "summary": {
+   "f1a_premise": [
+    8176,
+    [
+     [
+      "s5.2@0"
+     ],
+     [
+      "s5.2@1"
+     ],
+     [
+      "s5.2@2"
+     ]
+    ]
+   ],
+   "f1a_fail_limbs": [
+    0,
+    []
+   ],
+   "f1a_fail": [
+    0,
+    []
+   ],
+   "f1b_negative": [
+    0,
+    []
+   ],
+   "f1b_fail": [
+    1088,
+    [
+     [
+      "province",
+      "s6.2@9",
+      2,
+      "s6.2@10",
+      1
+     ],
+     [
+      "province",
+      "s6.2@29",
+      5,
+      "s6.2@30",
+      4
+     ],
+     [
+      "province",
+      "s6.2@49",
+      8,
+      "s6.2@50",
+      7
+     ]
+    ]
+   ],
+   "f1c_fail": [
+    0,
+    []
+   ],
+   "f1c_ratio_fail": [
+    0,
+    []
+   ]
+  }
+ },
+ "largest-remainder-big-pools": {
+  "stats": {
+   "atoms": 15848,
+   "ground_s": 0.044,
+   "solve_s": 0.011,
+   "max_atoms_one_grounding": 3229,
+   "sat_by_family": {
+    "s5.2": true,
+    "s6.2": true,
+    "s6a.2": true,
+    "s7.2": true,
+    "s7.2-units-3-1": true,
+    "s7.2-units-1-1-1": true,
+    "s7.2-prov-2-1": true,
+    "s5.1.a.proviso1": true
+   }
+  },
+  "summary": {
+   "f1a_premise": [
+    8,
+    [
+     [
+      "s5.2@1000003"
+     ],
+     [
+      "s6.2@1000003"
+     ],
+     [
+      "s6a.2@1000003"
+     ]
+    ]
+   ],
+   "f1a_fail_limbs": [
+    0,
+    []
+   ],
+   "f1a_fail": [
+    0,
+    []
+   ],
+   "f1b_negative": [
+    0,
+    []
+   ],
+   "f1b_fail": [
+    0,
+    []
+   ],
+   "f1c_fail": [
+    0,
+    []
+   ],
+   "f1c_ratio_fail": [
+    0,
+    []
+   ]
+  }
+ },
+ "holder-keeps-big-pools": {
+  "stats": {
+   "atoms": 15832,
+   "ground_s": 0.041999999999999996,
+   "solve_s": 0.011,
+   "max_atoms_one_grounding": 3218,
+   "sat_by_family": {
+    "s5.2": true,
+    "s6.2": true,
+    "s6a.2": true,
+    "s7.2": true,
+    "s7.2-units-3-1": true,
+    "s7.2-units-1-1-1": true,
+    "s7.2-prov-2-1": true,
+    "s5.1.a.proviso1": true
+   }
+  },
+  "summary": {
+   "f1a_premise": [
+    8,
+    [
+     [
+      "s5.2@1000003"
+     ],
+     [
+      "s6.2@1000003"
+     ],
+     [
+      "s6a.2@1000003"
+     ]
+    ]
+   ],
+   "f1a_fail_limbs": [
+    0,
+    []
+   ],
+   "f1a_fail": [
+    0,
+    []
+   ],
+   "f1b_negative": [
+    0,
+    []
+   ],
+   "f1b_fail": [
+    0,
+    []
+   ],
+   "f1c_fail": [
+    5,
+    [
+     [
+      "s7.2@1000003",
+      "federation",
+      500003,
+      50,
+      100
+     ],
+     [
+      "s7.2-units-3-1@1000003",
+      "federation",
+      500003,
+      50,
+      100
+     ],
+     [
+      "s7.2-units-1-1-1@1000003",
+      "federation",
+      500004,
+      50,
+      100
+     ]
+    ]
+   ],
+   "f1c_ratio_fail": [
+    0,
+    []
+   ]
+  }
+ },
+ "d-act-silent-monotone-search": {
+  "stats": {
+   "atoms": 7538184,
+   "ground_s": 14.75,
+   "solve_s": 34.608,
+   "max_atoms_one_grounding": 2603973,
+   "sat_by_family": {
+    "s5.2": true,
+    "s6.2": true,
+    "s6a.2": true,
+    "s7.2": true,
+    "s7.2-units-3-1": true,
+    "s7.2-units-1-1-1": true,
+    "s7.2-prov-2-1": true,
+    "s5.1.a.proviso1": false
+   }
+  },
+  "summary": {
+   "f1a_premise": [
+    7154,
+    [
+     [
+      "s5.2@0"
+     ],
+     [
+      "s5.2@1"
+     ],
+     [
+      "s5.2@2"
+     ]
+    ]
+   ],
+   "f1a_fail_limbs": [
+    0,
+    []
+   ],
+   "f1a_fail": [
+    0,
+    []
+   ],
+   "f1b_negative": [
+    0,
+    []
+   ],
+   "f1b_fail": [
+    1092,
+    [
+     [
+      "province",
+      "s5.2@1",
+      1,
+      "s5.2@2",
+      0
+     ],
+     [
+      "local",
+      "s5.2@2",
+      2,
+      "s5.2@3",
+      1
+     ],
+     [
+      "province",
+      "s6.2@9",
+      2,
+      "s6.2@10",
+      1
+     ]
+    ]
+   ],
+   "f1c_fail": [
+    0,
+    []
+   ],
+   "f1c_ratio_fail": [
+    0,
+    []
+   ]
+  }
+ }
+}

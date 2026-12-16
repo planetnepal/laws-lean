@@ -1,0 +1,3 @@
+2026-12-16T10:59:07Z  log: <repo>/experiments/method-pilot/clingo/runs/20261216T105907Z-f1-props.log
+2026-12-16T11:00:02Z  F1 props F1-round=largest-remainder find_violation=False atoms=4825661 ground=47.517s solve=7.707s models=1
+2026-12-16T11:00:02Z  largest-remainder: {"f1a_premise": [8176, [["s5.2@0"], ["s5.2@1"], ["s5.2@2"]]], "f1a_fail": [0, []], "f1b_negative": [0, []], "f1b_fail": [0, []], "f1c_fail": [0, []], "f1c_ratio_fail": [0, []]}

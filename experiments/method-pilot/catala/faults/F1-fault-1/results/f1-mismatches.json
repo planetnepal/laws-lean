@@ -1,0 +1,103 @@
+[
+ {
+  "id": "F1-s6.2-19",
+  "readings": {
+   "F1-round": "holder-keeps"
+  },
+  "ours": {
+   "shares": {
+    "federation": 14,
+    "province": 2,
+    "local": 3
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 15,
+    "province": 2,
+    "local": 2
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"} and revenue heads \"ExciseOnDomesticProduction\", \"ValueAddedTax\": all agree; within the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s6.2-1000003",
+  "readings": {
+   "F1-round": "largest-remainder"
+  },
+  "ours": {
+   "shares": {
+    "federation": 700002,
+    "province": 150000,
+    "local": 160000
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 700002,
+    "province": 150001,
+    "local": 150000
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads \"ExciseOnDomesticProduction\", \"ValueAddedTax\": all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s6.2-1000003",
+  "readings": {
+   "F1-round": "holder-keeps"
+  },
+  "ours": {
+   "shares": {
+    "federation": 690003,
+    "province": 150000,
+    "local": 160000
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 700003,
+    "province": 150000,
+    "local": 150000
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"} and revenue heads \"ExciseOnDomesticProduction\", \"ValueAddedTax\": all agree; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s6.2-100000000000000",
+  "readings": {},
+  "ours": {
+   "shares": {
+    "federation": 70000000000000,
+    "province": 15000000000000,
+    "local": 16000000000000
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 70000000000000,
+    "province": 15000000000000,
+    "local": 15000000000000
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads \"ExciseOnDomesticProduction\", \"ValueAddedTax\": they DISAGREE; first reported; OUTSIDE the admissible class of reading D-act-silent"
+ },
+ {
+  "id": "F1-s6.2-100000000000001",
+  "readings": {},
+  "ours": {
+   "shares": {
+    "federation": 70000000000000,
+    "province": 15000000000000,
+    "local": 16000000000000
+   }
+  },
+  "expected": {
+   "shares": {
+    "federation": 70000000000001,
+    "province": 15000000000000,
+    "local": 15000000000000
+   }
+  },
+  "note": "run under readings {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"co-recipient\", \"F1-round\": \"largest-remainder\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"holder-keeps\"}; {\"F1-dcc\": \"not-recipient\", \"F1-round\": \"largest-remainder\"} and revenue heads \"ExciseOnDomesticProduction\", \"ValueAddedTax\": they DISAGREE; first reported; OUTSIDE the admissible class of reading D-act-silent"
+ }
+]

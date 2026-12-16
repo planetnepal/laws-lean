@@ -1,0 +1,279 @@
+{
+ "F1": {
+  "pools": {
+   "exhaustive": "0..2000",
+   "random": 2000,
+   "random_range": "0..10^15 paisa, seed 20261216",
+   "case_pools": [
+    0,
+    1,
+    19,
+    20,
+    21,
+    1000003,
+    100000000000000,
+    100000000000001,
+    10000000000
+   ],
+   "total_distinct": 4005
+  },
+  "configs": [
+   "s5.2 local fees and taxes / \"EntertainmentTax\"",
+   "s5.2 local fees and taxes / \"HouseLandRegistrationFee\"",
+   "s5.2 local fees and taxes / \"AdvertisementTax\"",
+   "s6.2 VAT / \"ValueAddedTax\"",
+   "s6.2 domestic excise / \"ExciseOnDomesticProduction\"",
+   "s6a.2 vehicle tax / \"VehicleTax\"",
+   "s5.1.a proviso vehicle tax / \"VehicleTax\"",
+   "s7.2 royalty, one unit per column / {\"Royalty\": \"Electricity\"}",
+   "s7.2 royalty, three equal locals / {\"Royalty\": \"Forest\"}",
+   "s7.2 royalty, provinces 2:1, locals 5:3:2 / {\"Royalty\": \"MinesAndMinerals\"}",
+   "s7.2 royalty, locals 3:1 plus DCC 1 / {\"Royalty\": \"Mountaineering\"}"
+  ],
+  "errors": []
+ },
+ "summary": {
+  "F1a": {
+   "checked_points": 96120,
+   "failing_readings": [],
+   "witnesses": {}
+  },
+  "F1b": {
+   "checked_points": 96120,
+   "failing_readings": [
+    "holder-keeps"
+   ],
+   "witnesses": {
+    "holder-keeps": [
+     [
+      "s6.2 VAT | holder-keeps | not-recipient",
+      [
+       {
+        "pool": 6,
+        "next_pool": 7,
+        "recipient": "\"Federation\"",
+        "share": 6,
+        "next_share": 5,
+        "replay": "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1b-2.json' (run in F1-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1b-3.json' (run in F1-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "s6.2 domestic excise | holder-keeps | not-recipient",
+      [
+       {
+        "pool": 6,
+        "next_pool": 7,
+        "recipient": "\"Federation\"",
+        "share": 6,
+        "next_share": 5,
+        "replay": "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1b-5.json' (run in F1-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1b-6.json' (run in F1-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "s7.2 royalty, one unit per column | holder-keeps | not-recipient",
+      [
+       {
+        "pool": 3,
+        "next_pool": 4,
+        "recipient": "\"Federation\"",
+        "share": 3,
+        "next_share": 2,
+        "replay": "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1b-10.json' (run in F1-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1b-11.json' (run in F1-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "s7.2 royalty, three equal locals | holder-keeps | not-recipient",
+      [
+       {
+        "pool": 11,
+        "next_pool": 12,
+        "recipient": "\"Federation\"",
+        "share": 9,
+        "next_share": 6,
+        "replay": "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1b-13.json' (run in F1-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1b-14.json' (run in F1-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "s7.2 royalty, provinces 2:1, locals 5:3:2 | holder-keeps | not-recipient",
+      [
+       {
+        "pool": 11,
+        "next_pool": 12,
+        "recipient": "\"Federation\"",
+        "share": 9,
+        "next_share": 8,
+        "replay": "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1b-16.json' (run in F1-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1b-17.json' (run in F1-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "s7.2 royalty, locals 3:1 plus DCC 1 | holder-keeps | not-recipient",
+      [
+       {
+        "pool": 15,
+        "next_pool": 16,
+        "recipient": "\"Federation\"",
+        "share": 10,
+        "next_share": 8,
+        "replay": "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1b-19.json' (run in F1-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1b-20.json' (run in F1-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "s7.2 royalty, locals 3:1 plus DCC 1 | holder-keeps | co-recipient",
+      [
+       {
+        "pool": 19,
+        "next_pool": 20,
+        "recipient": "\"Federation\"",
+        "share": 13,
+        "next_share": 10,
+        "replay": "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1b-22.json' (run in F1-fault-2/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1b-23.json' (run in F1-fault-2/)"
+       }
+      ]
+     ]
+    ]
+   }
+  },
+  "F1c": {
+   "checked_points": 96120,
+   "failing_readings": [
+    "holder-keeps",
+    "largest-remainder"
+   ],
+   "witnesses": {
+    "holder-keeps": [
+     [
+      "s6.2 VAT | holder-keeps | not-recipient",
+      [
+       {
+        "pool": 4,
+        "recipient": "\"Federation\"",
+        "share": 4,
+        "exact": "14/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1c-1.json' (run in F1-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "s6.2 domestic excise | holder-keeps | not-recipient",
+      [
+       {
+        "pool": 4,
+        "recipient": "\"Federation\"",
+        "share": 4,
+        "exact": "14/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1c-4.json' (run in F1-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "s6a.2 vehicle tax | holder-keeps | not-recipient",
+      [
+       {
+        "pool": 0,
+        "ratios": [
+         "1"
+        ],
+        "statutory": [
+         "3/5",
+         "2/5"
+        ],
+        "replay": "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1c-8.json' (run in F1-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "s7.2 royalty, one unit per column | holder-keeps | not-recipient",
+      [
+       {
+        "pool": 2,
+        "recipient": "\"Federation\"",
+        "share": 2,
+        "exact": "1",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1c-9.json' (run in F1-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "s7.2 royalty, three equal locals | holder-keeps | not-recipient",
+      [
+       {
+        "pool": 2,
+        "recipient": "\"Federation\"",
+        "share": 2,
+        "exact": "1",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1c-12.json' (run in F1-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "s7.2 royalty, provinces 2:1, locals 5:3:2 | holder-keeps | not-recipient",
+      [
+       {
+        "pool": 2,
+        "recipient": "\"Federation\"",
+        "share": 2,
+        "exact": "1",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1c-15.json' (run in F1-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "s7.2 royalty, locals 3:1 plus DCC 1 | holder-keeps | not-recipient",
+      [
+       {
+        "pool": 2,
+        "recipient": "\"Federation\"",
+        "share": 2,
+        "exact": "1",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1c-18.json' (run in F1-fault-2/)"
+       }
+      ]
+     ],
+     [
+      "s7.2 royalty, locals 3:1 plus DCC 1 | holder-keeps | co-recipient",
+      [
+       {
+        "pool": 2,
+        "recipient": "\"Federation\"",
+        "share": 2,
+        "exact": "1",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1c-21.json' (run in F1-fault-2/)"
+       }
+      ]
+     ]
+    ],
+    "largest-remainder": [
+     [
+      "s6a.2 vehicle tax | largest-remainder | not-recipient",
+      [
+       {
+        "pool": 0,
+        "ratios": [
+         "1"
+        ],
+        "statutory": [
+         "3/5",
+         "2/5"
+        ],
+        "replay": "zsh -lc 'catala interpret --disable-warnings f1_revenue_sharing.catala_en -s RevenueSharing -F json --input=results/witnesses/F1c-7.json' (run in F1-fault-2/)"
+       }
+      ]
+     ]
+    ]
+   }
+  }
+ }
+}

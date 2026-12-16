@@ -1,0 +1,17 @@
+✔ [3/23] Built LawsLean.Default (408ms)
+✔ [5/23] Built LawsLean.C.Base (427ms)
+⚠ [7/23] Built LawsLean.F1.Model (393ms)
+warning: LawsLean/F1/Model.lean:136:16: Variable name `r` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _r
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9/23] Built LawsLean.C.Data (523ms)
+✔ [11/23] Built LawsLean.F2.Model (515ms)
+✔ [13/23] Built LawsLean.C.Model (1.7s)
+✔ [15/23] Built LawsLean.F2.Props (13s)
+✔ [17/23] Built LawsLean.C.Props (15s)
+✔ [19/23] Built LawsLean.F1.Props (74s)
+✔ [21/23] Built LawsLean (187ms)
+Build completed successfully (23 jobs).

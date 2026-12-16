@@ -1,0 +1,12 @@
+--- src/f1_model.py
++++ faults/F1-fault-2/src/f1_model.py
+@@ -36,8 +36,7 @@
+     "s6.2": {"shares": {"federation": F(7, 10), "province": F(3, 20), "local": F(3, 20)},
+              "holder": "federation", "clause": "s6.2"},
+     # s6a.2: vehicle tax levied and collected by the province (s6a.1): 60% province, 40% locals.
+-    "s6a.2": {"shares": {"province": F(3, 5), "local": F(2, 5)}, "holder": "province",
+-              "clause": "s6a.2"},
++    # FAULT: section 6A deleted
+     # s7.2 with sch4.1-sch4.5: royalty, 50% GoN, 25% concerned provinces, 25% concerned locals.
+     "s7.2": {"shares": {"federation": F(1, 2), "province": F(1, 4), "local": F(1, 4)},
+              "holder": "federation", "clause": "sch4"},

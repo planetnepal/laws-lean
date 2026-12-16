@@ -1,0 +1,16 @@
+{
+ "fault": "C-fault-1",
+ "lib_build_rc": 0,
+ "property_errors": [],
+ "exe_build_rc": 0,
+ "exe_build_tail": "",
+ "cases": {
+  "match": 952,
+  "mismatch": [
+   "C-sch5.22-federation",
+   "C-sch5.22-province",
+   "C-law-01",
+   "C-law-04"
+  ]
+ }
+}

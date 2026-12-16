@@ -1,0 +1,122 @@
+2026-12-16T11:18:23Z  log: <repo>/experiments/method-pilot/clingo/runs/20261216T111823Z-faults.log
+2026-12-16T11:18:23Z  C props readings=default atoms=6650 ground=0.007s solve=0.004s
+2026-12-16T11:18:23Z  C props readings={'C3-breadth': 'broad'} atoms=6771 ground=0.006s solve=0.004s
+2026-12-16T11:18:23Z  F1 props F1-round=largest-remainder fams=['s5.2'] find_violation=False atoms=226532 ground=0.446s solve=0.161s models=1
+2026-12-16T11:18:24Z  F1 props F1-round=largest-remainder fams=['s6.2'] find_violation=False atoms=318716 ground=0.732s solve=0.236s models=1
+2026-12-16T11:18:25Z  F1 props F1-round=largest-remainder fams=['s6a.2'] find_violation=False atoms=226532 ground=0.559s solve=0.167s models=1
+2026-12-16T11:18:26Z  F1 props F1-round=largest-remainder fams=['s7.2'] find_violation=False atoms=317900 ground=0.718s solve=0.236s models=1
+2026-12-16T11:18:28Z  F1 props F1-round=largest-remainder fams=['s7.2-units-3-1'] find_violation=False atoms=558582 ground=1.203s solve=0.418s models=1
+2026-12-16T11:18:30Z  F1 props F1-round=largest-remainder fams=['s7.2-units-1-1-1'] find_violation=False atoms=651066 ground=1.282s solve=0.485s models=1
+2026-12-16T11:18:31Z  F1 props F1-round=largest-remainder fams=['s7.2-prov-2-1'] find_violation=False atoms=650384 ground=1.316s solve=0.481s models=1
+2026-12-16T11:18:32Z  F1 props F1-round=largest-remainder fams=['s5.1.a.proviso1'] find_violation=False atoms=224900 ground=0.752s solve=0.158s models=1
+2026-12-16T11:18:33Z  F2 props readings=default statuses=['individual-other'] atoms=480048 ground=0.559s solve=0.358s
+2026-12-16T11:18:34Z  F2 props readings=default statuses=['woman-remuneration'] atoms=480051 ground=0.563s solve=0.37s
+2026-12-16T11:18:35Z  F2 props readings=default statuses=['woman-mixed'] atoms=480049 ground=0.585s solve=0.357s
+2026-12-16T11:18:37Z  F2 props readings=default statuses=['couple-one-exempt'] atoms=640092 ground=0.758s solve=0.482s
+2026-12-16T11:18:38Z  F2 props readings=default statuses=['individual-employment', 'individual-exempt'] atoms=700105 ground=0.822s solve=0.506s
+2026-12-16T11:18:39Z  F2 props readings=default statuses=['couple-employment', 'couple-exempt'] atoms=700107 ground=0.826s solve=0.504s
+2026-12-16T11:18:39Z  F2f premise models=1 counterexample models=0 atoms=234/234
+2026-12-16T11:18:40Z  C props readings=default atoms=6650 ground=0.006s solve=0.004s
+2026-12-16T11:18:40Z  C props readings={'C3-breadth': 'broad'} atoms=6771 ground=0.006s solve=0.004s
+2026-12-16T11:18:40Z  C props readings=default atoms=6624 ground=0.007s solve=0.004s
+2026-12-16T11:18:40Z  C props readings={'C3-breadth': 'broad'} atoms=6745 ground=0.006s solve=0.004s
+2026-12-16T11:18:41Z  C props readings=default atoms=6489 ground=0.006s solve=0.004s
+2026-12-16T11:18:41Z  C props readings={'C3-breadth': 'broad'} atoms=6610 ground=0.007s solve=0.004s
+2026-12-16T11:18:41Z  C props readings=default atoms=6661 ground=0.007s solve=0.004s
+2026-12-16T11:18:41Z  C props readings={'C3-breadth': 'broad'} atoms=6782 ground=0.006s solve=0.004s
+2026-12-16T11:18:42Z  F1 props F1-round=largest-remainder fams=['s5.2'] find_violation=False atoms=226532 ground=0.42s solve=0.167s models=1
+2026-12-16T11:18:43Z  F1 props F1-round=largest-remainder fams=['s6.2'] find_violation=False atoms=319560 ground=0.603s solve=0.241s models=1
+2026-12-16T11:18:43Z  F1 props F1-round=largest-remainder fams=['s6a.2'] find_violation=False atoms=226532 ground=0.434s solve=0.167s models=1
+2026-12-16T11:18:44Z  F1 props F1-round=largest-remainder fams=['s7.2'] find_violation=False atoms=317900 ground=0.61s solve=0.239s models=1
+2026-12-16T11:18:46Z  F1 props F1-round=largest-remainder fams=['s7.2-units-3-1'] find_violation=False atoms=558582 ground=0.938s solve=0.419s models=1
+2026-12-16T11:18:48Z  F1 props F1-round=largest-remainder fams=['s7.2-units-1-1-1'] find_violation=False atoms=651066 ground=1.159s solve=0.49s models=1
+2026-12-16T11:18:49Z  F1 props F1-round=largest-remainder fams=['s7.2-prov-2-1'] find_violation=False atoms=650384 ground=1.187s solve=0.491s models=1
+2026-12-16T11:18:50Z  F1 props F1-round=largest-remainder fams=['s5.1.a.proviso1'] find_violation=False atoms=224900 ground=0.442s solve=0.167s models=1
+2026-12-16T11:18:51Z  F1 props F1-round=largest-remainder fams=['s5.2'] find_violation=False atoms=226530 ground=0.417s solve=0.166s models=1
+2026-12-16T11:18:52Z  F1 props F1-round=largest-remainder fams=['s6.2'] find_violation=False atoms=318714 ground=0.594s solve=0.234s models=1
+2026-12-16T11:18:52Z  F1 props F1-round=largest-remainder fams=['s6a.2'] find_violation=False atoms=59333 ground=0.054s solve=0.045s models=1
+2026-12-16T11:18:53Z  F1 props F1-round=largest-remainder fams=['s7.2'] find_violation=False atoms=317898 ground=0.607s solve=0.232s models=1
+2026-12-16T11:18:54Z  F1 props F1-round=largest-remainder fams=['s7.2-units-3-1'] find_violation=False atoms=558580 ground=0.946s solve=0.412s models=1
+2026-12-16T11:18:56Z  F1 props F1-round=largest-remainder fams=['s7.2-units-1-1-1'] find_violation=False atoms=651064 ground=1.163s solve=0.479s models=1
+2026-12-16T11:18:58Z  F1 props F1-round=largest-remainder fams=['s7.2-prov-2-1'] find_violation=False atoms=650382 ground=1.192s solve=0.496s models=1
+2026-12-16T11:18:58Z  F1 props F1-round=largest-remainder fams=['s5.1.a.proviso1'] find_violation=False atoms=224898 ground=0.445s solve=0.166s models=1
+2026-12-16T11:19:00Z  F1 props F1-round=floor-nobody fams=['s5.2'] find_violation=False atoms=226532 ground=0.443s solve=0.171s models=1
+2026-12-16T11:19:00Z  F1 props F1-round=floor-nobody fams=['s6.2'] find_violation=False atoms=317798 ground=0.61s solve=0.241s models=1
+2026-12-16T11:19:01Z  F1 props F1-round=floor-nobody fams=['s6a.2'] find_violation=False atoms=226532 ground=0.441s solve=0.165s models=1
+2026-12-16T11:19:02Z  F1 props F1-round=floor-nobody fams=['s7.2'] find_violation=False atoms=317390 ground=0.595s solve=0.237s models=1
+2026-12-16T11:19:03Z  F1 props F1-round=floor-nobody fams=['s7.2-units-3-1'] find_violation=False atoms=557115 ground=0.966s solve=0.412s models=1
+2026-12-16T11:19:05Z  F1 props F1-round=floor-nobody fams=['s7.2-units-1-1-1'] find_violation=False atoms=648858 ground=1.178s solve=0.485s models=1
+2026-12-16T11:19:07Z  F1 props F1-round=floor-nobody fams=['s7.2-prov-2-1'] find_violation=False atoms=648092 ground=1.184s solve=0.478s models=1
+2026-12-16T11:19:08Z  F1 props F1-round=floor-nobody fams=['s5.1.a.proviso1'] find_violation=False atoms=224900 ground=0.442s solve=0.162s models=1
+2026-12-16T11:19:08Z  F2 cases ground readings=default n=80 atoms=28372 ground=0.035s solve=0.004s
+2026-12-16T11:19:08Z  F2 cases ground readings={'F2-surcharge': 'pct-of-rate'} n=30 atoms=4782 ground=0.008s solve=0.001s
+2026-12-16T11:19:08Z  F2 cases ground readings={'F2-first-band-scope': 'all-income'} n=30 atoms=12387 ground=0.016s solve=0.002s
+2026-12-16T11:19:09Z  F2 cases ground readings={'F2-first-band-scope': 'employment-only'} n=30 atoms=20683 ground=0.025s solve=0.003s
+2026-12-16T11:19:09Z  F2 cases ground readings={'F2-first-band-scope': 'literal-cliff'} n=30 atoms=12521 ground=0.016s solve=0.002s
+2026-12-16T11:19:09Z  F2 cases ground readings={'F2-first-band-scope': 'all-income', 'F2-surcharge': 'pct-of-rate'} n=10 atoms=1853 ground=0.004s solve=0.0s
+2026-12-16T11:19:09Z  F2 cases ground readings={'F2-first-band-scope': 'employment-only', 'F2-surcharge': 'pct-of-rate'} n=10 atoms=2928 ground=0.005s solve=0.0s
+2026-12-16T11:19:09Z  F2 cases ground readings={'F2-first-band-scope': 'literal-cliff', 'F2-surcharge': 'pct-of-rate'} n=10 atoms=1847 ground=0.004s solve=0.0s
+2026-12-16T11:19:10Z  F2 props readings=default statuses=['individual-other'] atoms=481604 ground=0.562s solve=0.357s
+2026-12-16T11:19:11Z  F2 props readings=default statuses=['woman-remuneration'] atoms=481607 ground=0.565s solve=0.357s
+2026-12-16T11:19:12Z  F2 props readings=default statuses=['woman-mixed'] atoms=481605 ground=0.562s solve=0.357s
+2026-12-16T11:19:13Z  F2 props readings=default statuses=['couple-one-exempt'] atoms=640183 ground=0.746s solve=0.471s
+2026-12-16T11:19:14Z  F2 props readings=default statuses=['individual-employment', 'individual-exempt'] atoms=723426 ground=0.835s solve=0.525s
+2026-12-16T11:19:16Z  F2 props readings=default statuses=['couple-employment', 'couple-exempt'] atoms=700198 ground=0.826s solve=0.521s
+2026-12-16T11:19:16Z  F2f premise models=1 counterexample models=0 atoms=260/260
+2026-12-16T11:19:16Z  F2 cases ground readings=default n=80 atoms=19178 ground=0.024s solve=0.003s
+2026-12-16T11:19:16Z  F2 cases ground readings={'F2-surcharge': 'pct-of-rate'} n=30 atoms=3712 ground=0.006s solve=0.001s
+2026-12-16T11:19:16Z  F2 cases ground readings={'F2-first-band-scope': 'all-income'} n=30 atoms=6489 ground=0.009s solve=0.001s
+2026-12-16T11:19:16Z  F2 cases ground readings={'F2-first-band-scope': 'employment-only'} n=30 atoms=8835 ground=0.011s solve=0.001s
+2026-12-16T11:19:16Z  F2 cases ground readings={'F2-first-band-scope': 'literal-cliff'} n=30 atoms=6489 ground=0.009s solve=0.001s
+2026-12-16T11:19:17Z  F2 cases ground readings={'F2-first-band-scope': 'all-income', 'F2-surcharge': 'pct-of-rate'} n=10 atoms=1251 ground=0.004s solve=0.0s
+2026-12-16T11:19:17Z  F2 cases ground readings={'F2-first-band-scope': 'employment-only', 'F2-surcharge': 'pct-of-rate'} n=10 atoms=1521 ground=0.004s solve=0.0s
+2026-12-16T11:19:17Z  F2 cases ground readings={'F2-first-band-scope': 'literal-cliff', 'F2-surcharge': 'pct-of-rate'} n=10 atoms=1251 ground=0.003s solve=0.0s
+2026-12-16T11:19:18Z  F2 props readings=default statuses=['individual-other'] atoms=480017 ground=0.545s solve=0.358s
+2026-12-16T11:19:18Z  F2 props readings=default statuses=['woman-remuneration'] atoms=480020 ground=0.558s solve=0.361s
+2026-12-16T11:19:19Z  F2 props readings=default statuses=['woman-mixed'] atoms=480018 ground=0.555s solve=0.356s
+2026-12-16T11:19:21Z  F2 props readings=default statuses=['couple-one-exempt'] atoms=640086 ground=0.756s solve=0.471s
+2026-12-16T11:19:22Z  F2 props readings=default statuses=['individual-employment', 'individual-exempt'] atoms=600110 ground=0.685s solve=0.443s
+2026-12-16T11:19:23Z  F2 props readings=default statuses=['couple-employment', 'couple-exempt'] atoms=700101 ground=0.823s solve=0.504s
+2026-12-16T11:19:23Z  F2f premise models=1 counterexample models=0 atoms=227/227
+2026-12-16T11:19:23Z  F2 cases ground readings=default n=80 atoms=20507 ground=0.027s solve=0.003s
+2026-12-16T11:19:23Z  F2 cases ground readings={'F2-surcharge': 'pct-of-rate'} n=30 atoms=3993 ground=0.007s solve=0.001s
+2026-12-16T11:19:23Z  F2 cases ground readings={'F2-first-band-scope': 'all-income'} n=30 atoms=7036 ground=0.01s solve=0.001s
+2026-12-16T11:19:23Z  F2 cases ground readings={'F2-first-band-scope': 'employment-only'} n=30 atoms=11176 ground=0.017s solve=0.002s
+2026-12-16T11:19:24Z  F2 cases ground readings={'F2-first-band-scope': 'literal-cliff'} n=30 atoms=7036 ground=0.01s solve=0.001s
+2026-12-16T11:19:24Z  F2 cases ground readings={'F2-first-band-scope': 'all-income', 'F2-surcharge': 'pct-of-rate'} n=10 atoms=1322 ground=0.004s solve=0.0s
+2026-12-16T11:19:24Z  F2 cases ground readings={'F2-first-band-scope': 'employment-only', 'F2-surcharge': 'pct-of-rate'} n=10 atoms=1972 ground=0.005s solve=0.0s
+2026-12-16T11:19:24Z  F2 cases ground readings={'F2-first-band-scope': 'literal-cliff', 'F2-surcharge': 'pct-of-rate'} n=10 atoms=1322 ground=0.004s solve=0.0s
+2026-12-16T11:19:25Z  F2 props readings=default statuses=['individual-other'] atoms=480052 ground=0.563s solve=0.361s
+2026-12-16T11:19:26Z  F2 props readings=default statuses=['woman-remuneration'] atoms=480055 ground=0.569s solve=0.361s
+2026-12-16T11:19:27Z  F2 props readings=default statuses=['woman-mixed'] atoms=480053 ground=0.56s solve=0.36s
+2026-12-16T11:19:28Z  F2 props readings=default statuses=['couple-one-exempt'] atoms=640094 ground=0.725s solve=0.48s
+2026-12-16T11:19:29Z  F2 props readings=default statuses=['individual-employment', 'individual-exempt'] atoms=700111 ground=0.816s solve=0.52s
+2026-12-16T11:19:30Z  F2 props readings=default statuses=['couple-employment', 'couple-exempt'] atoms=700109 ground=0.84s solve=0.504s
+2026-12-16T11:19:31Z  F2f premise models=1 counterexample models=0 atoms=236/236
+2026-12-16T11:19:31Z  F2 cases ground readings=default n=80 atoms=20507 ground=0.025s solve=0.003s
+2026-12-16T11:19:31Z  F2 cases ground readings={'F2-surcharge': 'pct-of-rate'} n=30 atoms=3993 ground=0.007s solve=0.001s
+2026-12-16T11:19:31Z  F2 cases ground readings={'F2-first-band-scope': 'all-income'} n=30 atoms=7036 ground=0.01s solve=0.001s
+2026-12-16T11:19:31Z  F2 cases ground readings={'F2-first-band-scope': 'employment-only'} n=30 atoms=11176 ground=0.015s solve=0.002s
+2026-12-16T11:19:31Z  F2 cases ground readings={'F2-first-band-scope': 'literal-cliff'} n=30 atoms=7036 ground=0.01s solve=0.001s
+2026-12-16T11:19:31Z  F2 cases ground readings={'F2-first-band-scope': 'all-income', 'F2-surcharge': 'pct-of-rate'} n=10 atoms=1322 ground=0.004s solve=0.0s
+2026-12-16T11:19:31Z  F2 cases ground readings={'F2-first-band-scope': 'employment-only', 'F2-surcharge': 'pct-of-rate'} n=10 atoms=1972 ground=0.005s solve=0.0s
+2026-12-16T11:19:31Z  F2 cases ground readings={'F2-first-band-scope': 'literal-cliff', 'F2-surcharge': 'pct-of-rate'} n=10 atoms=1322 ground=0.004s solve=0.0s
+2026-12-16T11:19:32Z  F2 props readings=default statuses=['individual-other'] atoms=480048 ground=0.581s solve=0.363s
+2026-12-16T11:19:33Z  F2 props readings=default statuses=['woman-remuneration'] atoms=480051 ground=0.567s solve=0.358s
+2026-12-16T11:19:34Z  F2 props readings=default statuses=['woman-mixed'] atoms=480049 ground=0.571s solve=0.357s
+2026-12-16T11:19:35Z  F2 props readings=default statuses=['couple-one-exempt'] atoms=640092 ground=0.752s solve=0.485s
+2026-12-16T11:19:37Z  F2 props readings=default statuses=['individual-employment', 'individual-exempt'] atoms=720111 ground=0.866s solve=0.531s
+2026-12-16T11:19:38Z  F2 props readings=default statuses=['couple-employment', 'couple-exempt'] atoms=700107 ground=0.83s solve=0.527s
+2026-12-16T11:19:38Z  F2f premise models=1 counterexample models=0 atoms=234/234
+2026-12-16T11:19:38Z  C-fault-1: detected=True props=[] cases=4
+2026-12-16T11:19:38Z  C-fault-2: detected=True props=['C1'] cases=2
+2026-12-16T11:19:38Z  C-fault-3: detected=True props=['C4'] cases=59
+2026-12-16T11:19:38Z  C-fault-4: detected=True props=['C2'] cases=2
+2026-12-16T11:19:38Z  F1-fault-1: detected=True props=['F1A', 'F1C'] cases=5
+2026-12-16T11:19:38Z  F1-fault-2: detected=True props=['F1A', 'premise'] cases=9
+2026-12-16T11:19:38Z  F1-fault-3: detected=True props=['F1A', 'F1C'] cases=32
+2026-12-16T11:19:38Z  F2-fault-1: detected=True props=['F2B', 'F2C', 'F2D', 'F2E', 'well-defined'] cases=176
+2026-12-16T11:19:38Z  F2-fault-2: detected=True props=[] cases=66
+2026-12-16T11:19:38Z  F2-fault-3: detected=True props=['F2B', 'F2C', 'F2D'] cases=39
+2026-12-16T11:19:38Z  F2-fault-4: detected=True props=['F2E'] cases=17
+2026-12-16T11:19:38Z  DONE

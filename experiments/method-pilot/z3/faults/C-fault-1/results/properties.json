@@ -1,0 +1,159 @@
+[
+ {
+  "id": "C1",
+  "kind": "L",
+  "slice": "C",
+  "readings": {
+   "C-excl": "A",
+   "C-residual": "R1",
+   "C-excl-excl": "gap",
+   "C-excl-conc": "concurrent-operates",
+   "C2-dup": "by-constitutional-matter",
+   "C2-s11.7": "read-down",
+   "C3-breadth": "narrow",
+   "C2-s11.4-subject-to": "paramountcy"
+  },
+  "premises": "sat",
+  "result": "proved",
+  "time_s": 0.02,
+  "unsat_core": [
+   "art57.1",
+   "art57.2",
+   "art57.3",
+   "art57.4",
+   "art57.5",
+   "art58",
+   "power:def",
+   "residual:def"
+  ],
+  "witness": "",
+  "replay": "/opt/homebrew/bin/z3 -T:60 witnesses/C1.smt2",
+  "art58_alone": [
+   "UNLISTED"
+  ],
+  "note": "Matters are the 118 schedule items plus UNLISTED (any subject in no list). Under R1 only UNLISTED depends on art58/sch5.35 alone: ['UNLISTED']."
+ },
+ {
+  "id": "C2",
+  "kind": "L",
+  "slice": "C",
+  "readings": {
+   "C-excl": "A",
+   "C-residual": "R1",
+   "C-excl-excl": "gap",
+   "C-excl-conc": "concurrent-operates",
+   "C2-dup": "by-constitutional-matter",
+   "C2-s11.7": "read-down",
+   "C3-breadth": "narrow",
+   "C2-s11.4-subject-to": "paramountcy"
+  },
+  "premises": "sat",
+  "result": "refuted with a replayable witness",
+  "time_s": 0.034,
+  "unsat_core": [],
+  "witness": "67 pairs; first ['sch5.1', 'sch6.1']; all in witnesses/C2.witnesses.json (enumeration 1.7s)",
+  "replay": "/opt/homebrew/bin/z3 -T:60 witnesses/C2.smt2",
+  "cause": "the law: the Constitution names the same or overlapping subjects in two exclusive lists (as curated in the signed matters.json edges); not a rounding or encoding artefact",
+  "n_witnesses": 67
+ },
+ {
+  "id": "C3",
+  "kind": "L",
+  "slice": "C",
+  "readings": {
+   "C-excl": "A",
+   "C-residual": "R1",
+   "C-excl-excl": "gap",
+   "C-excl-conc": "concurrent-operates",
+   "C2-dup": "by-constitutional-matter",
+   "C2-s11.7": "read-down",
+   "C3-breadth": "narrow",
+   "C2-s11.4-subject-to": "paramountcy"
+  },
+  "premises": "sat",
+  "result": "refuted with a replayable witness",
+  "time_s": 0.001,
+  "unsat_core": [],
+  "witness": "31 uncovered functions: ['s11.2.d.4', 's11.2.g.10', 's11.2.g.5', 's11.2.g.6', 's11.2.g.9', 's11.2.h.19', 's11.2.j.10', 's11.2.j.3', 's11.2.j.5', 's11.2.j.6', 's11.2.k.4', 's11.2.n.1', 's11.2.n.3', 's11.2.q.5', 's11.2.q.6', 's11.2.q.7', 's11.2.q.8', 's11.2.u.8', 's11.4.k.1', 's11.4.k.3', 's11.4.l.1', 's11.4.l.2', 's11.5.a.1', 's11.5.a.2', 's11.5.a.3', 's11.5.b.1', 's11.5.b.2', 's11.5.c.1', 's11.5.c.2', 's11.5.d.1', 's11.5.d.2']",
+  "replay": "/opt/homebrew/bin/z3 -T:60 witnesses/C3-narrow.smt2",
+  "cause": "the law (LGOA s11 assigns functions that Schedules 8/9 do not name, on this reader's reading); s11.5 functions are valid under C2-additional=valid-within-federal-competence, so a witness is a coverage gap, not necessarily a defect",
+  "n_witnesses": 31
+ },
+ {
+  "id": "C3",
+  "kind": "L",
+  "slice": "C",
+  "readings": {
+   "C-excl": "A",
+   "C-residual": "R1",
+   "C-excl-excl": "gap",
+   "C-excl-conc": "concurrent-operates",
+   "C2-dup": "by-constitutional-matter",
+   "C2-s11.7": "read-down",
+   "C3-breadth": "broad",
+   "C2-s11.4-subject-to": "paramountcy"
+  },
+  "premises": "sat",
+  "result": "refuted with a replayable witness",
+  "time_s": 0.0,
+  "unsat_core": [],
+  "witness": "23 uncovered functions: ['s11.2.d.4', 's11.2.g.10', 's11.2.g.6', 's11.2.h.19', 's11.2.j.10', 's11.2.k.4', 's11.2.n.1', 's11.2.n.3', 's11.2.q.6', 's11.2.q.7', 's11.2.q.8', 's11.4.k.1', 's11.4.k.3', 's11.4.l.1', 's11.4.l.2', 's11.5.a.1', 's11.5.a.2', 's11.5.b.1', 's11.5.b.2', 's11.5.c.1', 's11.5.c.2', 's11.5.d.1', 's11.5.d.2']",
+  "replay": "/opt/homebrew/bin/z3 -T:60 witnesses/C3-broad.smt2",
+  "cause": "the law (LGOA s11 assigns functions that Schedules 8/9 do not name, on this reader's reading); s11.5 functions are valid under C2-additional=valid-within-federal-competence, so a witness is a coverage gap, not necessarily a defect",
+  "n_witnesses": 23
+ },
+ {
+  "id": "C4",
+  "kind": "L",
+  "slice": "C",
+  "readings": {
+   "C-excl": "A",
+   "C-residual": "R1",
+   "C-excl-excl": "gap",
+   "C-excl-conc": "concurrent-operates",
+   "C2-dup": "by-constitutional-matter",
+   "C2-s11.7": "read-down",
+   "C3-breadth": "narrow",
+   "C2-s11.4-subject-to": "paramountcy"
+  },
+  "premises": "sat",
+  "result": "proved",
+  "time_s": 0.036,
+  "unsat_core": [
+   "art57.6",
+   "art57.7",
+   "closure:art109/art197/art221.2/art226.1",
+   "power:def",
+   "sch7",
+   "sch8"
+  ],
+  "witness": "",
+  "replay": "/opt/homebrew/bin/z3 -T:60 witnesses/C4-listed.smt2",
+  "scope": "matters listed in Schedules 7 and 9",
+  "note": "art57.6 and art57.7 settle every pair of levels on every listed concurrent matter."
+ },
+ {
+  "id": "C4",
+  "kind": "L",
+  "slice": "C",
+  "readings": {
+   "C-excl": "A",
+   "C-residual": "R1",
+   "C-excl-excl": "gap",
+   "C-excl-conc": "concurrent-operates",
+   "C2-dup": "by-constitutional-matter",
+   "C2-s11.7": "read-down",
+   "C3-breadth": "narrow",
+   "C2-s11.4-subject-to": "paramountcy"
+  },
+  "premises": "sat",
+  "result": "refuted with a replayable witness",
+  "time_s": 0.068,
+  "unsat_core": [],
+  "witness": "67 subject pairs with no priority rule, e.g. [('sch5.1', 'sch6.1'), ('sch5.10', 'sch6.5'), ('sch5.10', 'sch8.5'), ('sch5.11', 'sch6.19'), ('sch5.11', 'sch6.7')]; same pairs as C2",
+  "replay": "/opt/homebrew/bin/z3 -T:60 witnesses/C4-shared-exclusive.smt2",
+  "scope": "subjects shared through two exclusive lists (ontology edges), C-excl-excl=gap",
+  "cause": "the law: art57.6/57.7 cover only clauses (3) and (5); the conflict goes to the Constitutional Bench",
+  "n_witnesses": 67
+ }
+]

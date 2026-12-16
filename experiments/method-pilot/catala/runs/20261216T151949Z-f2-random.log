@@ -1,0 +1,28 @@
+2026-12-16T15:19:49Z log: <repo>/experiments/method-pilot/catala/runs/20261216T151949Z-f2-random.log
+2026-12-16T15:19:49Z 10000 incomes, statuses ['individual-employment', 'individual-other', 'individual-exempt', 'woman-remuneration', 'woman-mixed', 'couple-employment', 'couple-exempt', 'couple-one-exempt']
+2026-12-16T15:19:49Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala
+2026-12-16T15:19:51Z end catala Batch rc=0 2.16s
+2026-12-16T15:19:51Z status individual-employment done
+2026-12-16T15:19:51Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala
+2026-12-16T15:19:53Z end catala Batch rc=0 2.16s
+2026-12-16T15:19:53Z status individual-other done
+2026-12-16T15:19:53Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala
+2026-12-16T15:19:56Z end catala Batch rc=0 2.19s
+2026-12-16T15:19:56Z status individual-exempt done
+2026-12-16T15:19:56Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala
+2026-12-16T15:19:58Z end catala Batch rc=0 2.19s
+2026-12-16T15:19:58Z status woman-remuneration done
+2026-12-16T15:19:58Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala
+2026-12-16T15:20:00Z end catala Batch rc=0 2.20s
+2026-12-16T15:20:00Z status woman-mixed done
+2026-12-16T15:20:00Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala
+2026-12-16T15:20:02Z end catala Batch rc=0 2.13s
+2026-12-16T15:20:02Z status couple-employment done
+2026-12-16T15:20:02Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala
+2026-12-16T15:20:05Z end catala Batch rc=0 2.18s
+2026-12-16T15:20:05Z status couple-exempt done
+2026-12-16T15:20:05Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala
+2026-12-16T15:20:07Z end catala Batch rc=0 2.22s
+2026-12-16T15:20:07Z status couple-one-exempt done
+2026-12-16T15:20:07Z wrote 80000 rows
+2026-12-16T15:20:07Z DONE

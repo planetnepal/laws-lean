@@ -1,0 +1,7 @@
+2026-12-16T15:36:43Z log: <repo>/experiments/method-pilot/catala/runs/20261216T153643Z-f2-cases.log
+2026-12-16T15:36:43Z source dir <repo>/experiments/method-pilot/catala/faults/F2-fault-2
+2026-12-16T15:36:43Z 150 cases, 570 runs
+2026-12-16T15:36:43Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-2
+2026-12-16T15:36:46Z end catala Batch rc=0 3.04s
+2026-12-16T15:36:46Z expected entries 230, mismatches 27; not-adopted entries 60, mismatches 0
+2026-12-16T15:36:46Z DONE

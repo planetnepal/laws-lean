@@ -1,0 +1,36 @@
+2026-12-16T11:04:41Z log file: <repo>/experiments/method-pilot/z3/runs/faults.log
+2026-12-16T11:04:41Z C-fault-1: start
+2026-12-16T11:05:17Z C-fault-1: exit=0 36.5s
+2026-12-16T11:05:17Z C-fault-1: detected=True cases=4 props_changed=0 missing=0 by=[]
+2026-12-16T11:05:17Z C-fault-2: start
+2026-12-16T11:05:52Z C-fault-2: exit=0 34.6s
+2026-12-16T11:05:52Z C-fault-2: detected=True cases=4 props_changed=1 missing=0 by=['C1']
+2026-12-16T11:05:52Z C-fault-3: start
+2026-12-16T11:06:26Z C-fault-3: exit=0 34.2s
+2026-12-16T11:06:26Z C-fault-3: detected=True cases=59 props_changed=0 missing=0 by=[]
+2026-12-16T11:06:26Z C-fault-4: start
+2026-12-16T11:07:02Z C-fault-4: exit=0 36.1s
+2026-12-16T11:07:02Z C-fault-4: detected=True cases=2 props_changed=2 missing=0 by=['C2', 'C4']
+2026-12-16T11:07:02Z F1-fault-1: start
+2026-12-16T11:07:32Z F1-fault-1: exit=0 29.4s
+2026-12-16T11:07:32Z F1-fault-1: detected=True cases=5 props_changed=0 missing=6 by=[]
+2026-12-16T11:07:32Z F1-fault-2: start
+2026-12-16T11:08:01Z F1-fault-2: exit=0 29.0s
+2026-12-16T11:08:01Z F1-fault-2: detected=True cases=9 props_changed=0 missing=12 by=[]
+2026-12-16T11:08:01Z F1-fault-3: start
+2026-12-16T11:08:29Z F1-fault-3: exit=0 28.9s
+2026-12-16T11:08:30Z F1-fault-3: detected=True cases=30 props_changed=28 missing=0 by=['F1a', 'F1b', 'F1c']
+2026-12-16T11:08:30Z F2-fault-1: start
+2026-12-16T11:09:02Z F2-fault-1: exit=0 32.2s
+2026-12-16T11:09:02Z F2-fault-1: detected=True cases=130 props_changed=43 missing=0 by=['F2b', 'F2c', 'F2d']
+2026-12-16T11:09:02Z F2-fault-2: start
+2026-12-16T11:09:34Z F2-fault-2: exit=0 32.1s
+2026-12-16T11:09:34Z F2-fault-2: detected=True cases=27 props_changed=34 missing=0 by=['F2b', 'F2d']
+2026-12-16T11:09:34Z F2-fault-3: start
+2026-12-16T11:10:05Z F2-fault-3: exit=0 31.0s
+2026-12-16T11:10:05Z F2-fault-3: detected=True cases=39 props_changed=79 missing=0 by=['F2b', 'F2c', 'F2d']
+2026-12-16T11:10:05Z F2-fault-4: start
+2026-12-16T11:11:36Z F2-fault-4: exit=0 91.5s
+2026-12-16T11:11:36Z F2-fault-4: detected=True cases=17 props_changed=3 missing=0 by=['F2e']
+2026-12-16T11:11:36Z detected 11/11
+2026-12-16T11:11:36Z DONE

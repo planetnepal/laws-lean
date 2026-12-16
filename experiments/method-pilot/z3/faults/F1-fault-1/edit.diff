@@ -1,0 +1,11 @@
+--- src/f1_model.py
++++ faults/F1-fault-1/src/f1_model.py
+@@ -33,7 +33,7 @@
+     "s5.2": {"shares": {"province": F(2, 5), "local": F(3, 5)}, "holder": "local",
+              "clause": "s5.2"},
+     # s6.2: federal divisible fund (VAT + domestic excise, s6.1): 70% GoN, 15% provinces, 15% locals.
+-    "s6.2": {"shares": {"federation": F(7, 10), "province": F(3, 20), "local": F(3, 20)},
++    "s6.2": {"shares": {"federation": F(7, 10), "province": F(3, 20), "local": F(4, 25)},  # FAULT: sixteen percent
+              "holder": "federation", "clause": "s6.2"},
+     # s6a.2: vehicle tax levied and collected by the province (s6a.1): 60% province, 40% locals.
+     "s6a.2": {"shares": {"province": F(3, 5), "local": F(2, 5)}, "holder": "province",

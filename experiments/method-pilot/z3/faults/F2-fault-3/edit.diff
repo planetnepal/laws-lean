@@ -1,0 +1,11 @@
+--- src/f2_model.py
++++ faults/F2-fault-3/src/f2_model.py
+@@ -63,7 +63,7 @@
+         "rate_c": F(1, 5),      # sch1.1.1.c  twenty percent
+         "rate_d": F(3, 10),     # sch1.1.1.d  thirty percent
+         "fixed_b": 500_000,     # sch1.1.1.b  Rs 5,000 on the first 5 lakh "as per clause (a)"
+-        "fixed_c": 2_500_000,   # sch1.1.1.c  Rs 25,000 on the first 7 lakh "as per clause (b)"
++        "fixed_c": 3_500_000,   # FAULT: Rs 35,000. sch1.1.1.c  Rs 25,000 on the first 7 lakh "as per clause (b)"
+         "fixed_d": 8_500_000,   # sch1.1.1.d  Rs 85,000 on the first 10 lakh "as per clause (c)"
+         "sur1": F(1, 5),        # sch1.1.1.e  additional 20 percent (20 lakh to 50 lakh)
+         "sur2": F(3, 10),       # sch1.1.1.e  additional 30 percent (above 50 lakh)

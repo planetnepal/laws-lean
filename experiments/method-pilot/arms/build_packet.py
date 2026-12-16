@@ -62,6 +62,12 @@ def interpretation():
     return "\n".join(out) + "\n"
 
 
+def as_handed_out(protocol: str) -> str:
+    """The protocol as the arms received it: amendments made after the arms ran (2 onwards) are left out."""
+    head, sep, tail = protocol.partition("\n## Amendments\n")
+    return head + sep + re.split(r"\n(?=2\. \*\*)", tail)[0].rstrip("\n") + "\n" if sep else protocol
+
+
 def faults():
     """The seeded faults as edits only: which property should catch each, and which cases it
     changes, stay out of the packet so that detection is blind."""
@@ -76,6 +82,7 @@ def faults():
 def protocol():
     s = (ROOT / "docs/decisions/2026-12-15-method-pilot-protocol.md").read_text(encoding="utf-8")
     s = re.sub(r"## Prior from outside research\n.*?\n(?=## )", "", s, flags=re.S)  # not given to the arms
+    s = as_handed_out(s)
     keep = []
     for line in s.splitlines():
         if LEAK.search(line):
@@ -132,6 +139,7 @@ def build_amendment(dest: Path):
     shutil.copyfile(HERE / "AMENDMENT.md", dest / "AMENDMENT.md")
     s = (ROOT / "docs/decisions/2026-12-15-method-pilot-protocol.md").read_text(encoding="utf-8")
     s = re.sub(r"## Prior from outside research\n.*?\n(?=## )", "", s, flags=re.S)  # not given to the arms
+    s = as_handed_out(s)
     (dest / "protocol.md").write_text(s, encoding="utf-8")
 
 

@@ -1,0 +1,159 @@
+# Property results, clingo arm (FY 2082/83). Result classes: proved | refuted | checked-within-bound | timeout-unknown | not-attempted.
+# Every check first shows its premise is satisfiable (premise_sat). Replay commands run from the repo root.
+# 'proved' for C means exhaustive over the finite universe (118 ontology items, 297 LGOA functions, 2 synthetic unlisted subjects).
+
+[C1]
+kind = "L"
+result = "proved"
+readings = ["C-residual=R1", "C-excl=A"]
+premise_sat = true
+failures = []
+rests_on_art58_alone = ["association_registration", "unnamed_subject"]
+note = "No ontology item depends on art58/sch5.35 alone (R1); only the two synthetic unlisted subjects do. sch5.35 is the residual rule itself (an item of Schedule 5)."
+replay = ".venv/bin/python experiments/method-pilot/clingo/tools/props_c.py  # atoms c1_fail/1 (none), c1_residual_only/1"
+grounding = "{'atoms': 6650, 'rules': 6650, 'ground_s': 0.007, 'solve_s': 0.004}"
+
+[C2]
+kind = "L"
+result = "refuted"
+readings = ["C-excl-excl=gap (signed)", "any"]
+premise_sat = true
+witness_pairs = 67
+witness_edges = 95
+witnesses = ["sch5.1~sch6.1", "sch5.10~sch6.5", "sch5.10~sch8.5", "sch5.11~sch6.19", "sch5.11~sch6.7", "sch5.11~sch8.19", "sch5.11~sch8.21", "sch5.13~sch6.6", "sch5.13~sch8.6", "sch5.14~sch6.7", "sch5.14~sch8.11", "sch5.15~sch6.8", "sch5.16~sch6.9", "sch5.16~sch8.9", "sch5.17~sch8.12", "sch5.17~sch8.5", "sch5.18~sch6.20", "sch5.18~sch8.15", "sch5.20~sch6.20", "sch5.20~sch6.7", "sch5.20~sch8.11", "sch5.21~sch8.12", "sch5.26~sch6.17", "sch5.26~sch8.21", "sch5.27~sch6.19", "sch5.27~sch8.10", "sch5.27~sch8.21", "sch5.28~sch6.2", "sch5.28~sch8.15", "sch5.28~sch8.2", "sch5.29~sch6.16", "sch5.29~sch6.19", "sch5.29~sch8.10", "sch5.29~sch8.7", "sch5.32~sch8.16", "sch5.34~sch6.18", "sch5.34~sch8.22", "sch5.4~sch6.1", "sch5.4~sch8.1", "sch5.5~sch6.2", "sch5.7~sch6.19", "sch5.8~sch6.3", "sch5.8~sch8.3", "sch5.9~sch6.4", "sch5.9~sch8.4", "sch6.1~sch8.1", "sch6.11~sch8.10", "sch6.16~sch8.13", "sch6.16~sch8.14", "sch6.16~sch8.4", "sch6.17~sch8.21", "sch6.18~sch8.22", "sch6.19~sch8.10", "sch6.19~sch8.21", "sch6.2~sch8.15", "sch6.2~sch8.2", "sch6.20~sch8.10", "sch6.20~sch8.11", "sch6.20~sch8.15", "sch6.20~sch8.18", "sch6.3~sch8.3", "sch6.4~sch8.4", "sch6.5~sch8.5", "sch6.6~sch8.6", "sch6.7~sch8.11", "sch6.7~sch8.19", "sch6.9~sch8.9"]
+cause = "the law: the Constitution names the same or overlapping matters in two exclusive lists (e.g. health services sch5.16/sch6.9, edge e021). The 95 edges are exactly the ontology edges marked property_impact=C2."
+replay = ".venv/bin/python experiments/method-pilot/clingo/tools/props_c.py  # atoms c2_fail(Edge,Kind,Item1,Item2,Confidence)"
+
+[C3]
+kind = "L"
+result = "refuted"
+readings = ["C3-breadth=narrow", "C3-breadth=broad"]
+premise_sat = true
+witnesses_narrow = ["s11.2.d.4", "s11.2.g.10", "s11.2.g.5", "s11.2.g.6", "s11.2.g.9", "s11.2.h.19", "s11.2.j.10", "s11.2.j.3", "s11.2.j.5", "s11.2.j.6", "s11.2.k.4", "s11.2.n.1", "s11.2.n.3", "s11.2.q.5", "s11.2.q.6", "s11.2.q.7", "s11.2.q.8", "s11.2.u.8", "s11.4.k.1", "s11.4.k.3", "s11.4.l.1", "s11.4.l.2", "s11.5.a.1", "s11.5.a.2", "s11.5.a.3", "s11.5.b.1", "s11.5.b.2", "s11.5.c.1", "s11.5.c.2", "s11.5.d.1", "s11.5.d.2"]
+n_narrow = 31
+witnesses_broad = ["s11.2.d.4", "s11.2.g.10", "s11.2.g.6", "s11.2.h.19", "s11.2.j.10", "s11.2.k.4", "s11.2.n.1", "s11.2.n.3", "s11.2.q.6", "s11.2.q.7", "s11.2.q.8", "s11.4.k.1", "s11.4.k.3", "s11.4.l.1", "s11.4.l.2", "s11.5.a.1", "s11.5.a.2", "s11.5.b.1", "s11.5.b.2", "s11.5.c.1", "s11.5.c.2", "s11.5.d.1", "s11.5.d.2"]
+n_broad = 23
+note = "Coverage is curated data (signed reading A, reader B, heading items); clingo derives the property and the explanation why_uncovered/2 (reader reason, or heading with no Schedule 8/9 item). Narrow = A plus B witnesses (a narrow reading cannot cover what the broad one leaves uncovered)."
+cause = "the law (LGOA s11 assigns functions beyond Schedules 8 and 9); each witness goes to the reviewer"
+replay = ".venv/bin/python experiments/method-pilot/clingo/tools/props_c.py  # atoms c3_fail/1, why_uncovered/2"
+
+[C4]
+kind = "L"
+result = "proved"
+readings = ["C-excl-excl=gap", "C-excl-conc=concurrent-operates"]
+premise_sat = true
+concurrent_holder_pairs = 70
+failures = []
+no_priority_rule_exclusive_pairs = 67
+note = "Every pair of holders of a Schedule 7 or 9 item is settled by art57.6 or art57.7. Separately reported, not a C4 failure: the C2 pairs (two exclusive lists) have no priority rule at all (C-excl-excl = gap)."
+replay = ".venv/bin/python experiments/method-pilot/clingo/tools/props_c.py  # atoms c4_fail/3 (none), c4_no_rule_excl_excl/2"
+
+[F1a]
+kind = "L"
+result = "checked-within-bound"
+bound = "pools 0..1000 and 9990..10010 paisa for 8 families (s5.2, s6.2, s6a.2, s7.2, s7.2 with three unit configurations, s5.1.a proviso), 8,176 allocations; plus F1a on pools 10^12, 10^14, 10^14+1, 1000003, 10^15-1 in limb arithmetic"
+readings = ["F1-round=largest-remainder", "F1-round=holder-keeps", "F1-round=D-act-silent"]
+premise_sat = true
+failures = { largest_remainder = 0, holder_keeps = 0, d_act_silent = 0, truncate_to_federation = 1632, big_pools_limbs_lr = 0, big_pools_limbs_hk = 0 }
+note = "truncate-to-federation fails on s5.2 and s6a (no federation share to take the leftover), as the interpretation says; it is not a defect of the law. Beyond the bound the shares are periodic in the pool modulo 100*W (shares grow by exact amounts), so the bound covers a full period of every family; that argument is outside clingo."
+replay = ".venv/bin/python experiments/method-pilot/clingo/tools/props_f1.py  # atoms f1a_fail/3, f1a_fail_limbs/1"
+
+[F1b]
+kind = "L"
+result = "checked-within-bound (largest-remainder); refuted (holder-keeps, truncate-to-federation, D-act-silent class)"
+bound = "pools 0..1000 and 9990..10010 paisa for 8 families (s5.2, s6.2, s6a.2, s7.2, s7.2 with three unit configurations, s5.1.a proviso), 8,176 allocations; plus F1a on pools 10^12, 10^14, 10^14+1, 1000003, 10^15-1 in limb arithmetic"
+failures = { largest_remainder = 0, holder_keeps = 855, d_act_silent_class = 1088, negative_shares = 0 }
+witness_holder_keeps = "[['federation', 's6.2@6', 6, 's6.2@7', 5], ['federation', 's6.2@13', 11, 's6.2@14', 10], ['federation', 's6.2@19', 15, 's6.2@20', 14]]"
+witness_d_act_silent = "[['province', 's5.2@1', 1, 's5.2@2', 0], ['local', 's5.2@2', 2, 's5.2@3', 1], ['province', 's6.2@9', 2, 's6.2@10', 1]]"
+cause = "rounding convention, not the law: under holder-keeps the federation gets 15 at pool 19 and 14 at pool 20 under s6.2 (refuted by convention, as the interpretation anticipates). Under D-act-silent the solver finds lawful allocations that are not monotone (e.g. s5.2 province 1 at pool 1, 0 at pool 2); the Act does not require a monotone rule."
+replay = ".venv/bin/python experiments/method-pilot/clingo/tools/props_f1.py  # D witness: the run with ':- not viol.' returns a model containing f1b_fail/5"
+
+[F1c]
+kind = "L"
+result = "checked-within-bound (largest-remainder, D-act-silent); refuted (holder-keeps, truncate-to-federation)"
+bound = "pools 0..1000 and 9990..10010 paisa for 8 families (s5.2, s6.2, s6a.2, s7.2, s7.2 with three unit configurations, s5.1.a proviso), 8,176 allocations; plus F1a on pools 10^12, 10^14, 10^14+1, 1000003, 10^15-1 in limb arithmetic"
+failures = { largest_remainder = 0, holder_keeps = 4065, d_act_silent = 0, ratio_sums_not_100 = 0 }
+witness_holder_keeps = "[['s6.2@4', 'federation', 4, 70, 100], ['s6.2@5', 'federation', 5, 70, 100], ['s6.2@6', 'federation', 6, 70, 100]]"
+note = "Checked as |share*Den - pool*Num| < Den against the one-stage exact share (for s7 units: pct*w / (100*W)); the stated ratios 70/15/15, 60/40, 50/25/25 sum to 100."
+cause = "rounding convention (holder-keeps keeps up to 2 leftover paisa at the holder)"
+replay = ".venv/bin/python experiments/method-pilot/clingo/tools/props_f1.py  # atoms f1c_fail/5, f1c_ratio_fail/2"
+
+[F2]
+bound = "every income from 0 to 10,001 lakh rupees (0 to 1.0001x10^11 paisa), exhaustively, via the block model: each paisa step is one of into-block, within-block, out-of-block"
+failures_by_reading = {
+  "adopted (first-band-scope=all-income)" = { f2a = 0, f2b = 0, f2c = 0, f2d = 0, f2e = 0, ambiguous = 0, atoms = 3480452, ground_s = 4.053 },
+  "first-band-scope=employment-only" = { f2a = 0, f2b = 0, f2c = 0, f2d = 2, f2e = 0, ambiguous = 0, atoms = 4300552, ground_s = 4.995 },
+  "first-band-scope=literal-cliff" = { f2a = 0, f2b = 0, f2c = 0, f2d = 2, f2e = 0, ambiguous = 0, atoms = 3480454, ground_s = 3.843 },
+  "womens-rebate=exclude-1pct" = { f2a = 0, f2b = 0, f2c = 0, f2d = 0, f2e = 0, ambiguous = 0, atoms = 3480452, ground_s = 3.814 },
+  "observation: surcharge=percentage-points" = { f2a = 0, f2b = 0, f2c = 0, f2d = 0, f2e = 0, ambiguous = 0, atoms = 3480452, ground_s = 4.058 },
+  "observation: surcharge-base=whole-d-band" = { f2a = 0, f2b = 0, f2c = 0, f2d = 9, f2e = 0, ambiguous = 0, atoms = 3480461, ground_s = 3.903 },
+  "observation: surcharge-base=tiers-exclusive" = { f2a = 0, f2b = 0, f2c = 9, f2d = 0, f2e = 0, ambiguous = 0, atoms = 3480461, ground_s = 3.831 },
+  "observation: 1pct=only-within-band-a" = { f2a = 0, f2b = 0, f2c = 0, f2d = 3, f2e = 39982, ambiguous = 0, atoms = 3500447, ground_s = 3.854 },
+}
+
+[F2a]
+kind = "L"
+result = "checked-within-bound"
+bound = "every income from 0 to 10,001 lakh rupees (0 to 1.0001x10^11 paisa), exhaustively, via the block model: each paisa step is one of into-block, within-block, out-of-block"
+readings = ["adopted", "F2-first-band-scope: all three", "F2-womens-rebate: both"]
+premise_sat = true
+failures = 0
+replay = ".venv/bin/python experiments/method-pilot/clingo/tools/props_f2.py  # atoms f2a_fail/4"
+
+[F2b]
+kind = "L"
+result = "proved"
+readings = ["any (law only)"]
+premise_sat = true
+failures = 0
+note = "All six stated fixed amounts (Rs 5,000/25,000/85,000 individual; 6,000/26,000/86,000 couple) equal the lower bands at their rates. Finite check over the stated facts."
+replay = ".venv/bin/python experiments/method-pilot/clingo/tools/props_f2.py  # atoms f2b_fail/4"
+
+[F2c]
+kind = "O"
+result = "checked-within-bound"
+bound = "every income from 0 to 10,001 lakh rupees (0 to 1.0001x10^11 paisa), exhaustively, via the block model: each paisa step is one of into-block, within-block, out-of-block"
+years = ["2082-83"]  # 2083-84 withheld
+premise_sat = true
+failures_adopted = 0
+failures_tiers_exclusive_alternative = 9
+witness_tiers_exclusive = "[['couple_employment', 'v(no,stated)', '50', 'into_block', '-180000'], ['couple_exempt', 'v(yes,computed)', '50', 'into_block', '-180000']]"
+note = "Non-decreasing for all 8 statuses under the adopted readings and under every pending alternative. The signed-away tiers-exclusive alternative drops Rs 180,000 just above Rs 50 lakh, as the interpretation says."
+replay = ".venv/bin/python experiments/method-pilot/clingo/tools/props_f2.py  # atoms f2c_fail(Status,Variant,Q,Step,DeltaRs)"
+
+[F2d]
+kind = "O"
+result = "checked-within-bound (adopted: no cliff); refuted under pending alternatives employment-only and literal-cliff"
+bound = "every income from 0 to 10,001 lakh rupees (0 to 1.0001x10^11 paisa), exhaustively, via the block model: each paisa step is one of into-block, within-block, out-of-block"
+failures_adopted = 0
+witness_employment_only = "[['individual_other', 'v(no,stated)', '5', 'into_block', '5000'], ['woman_mixed', 'v(no,stated)', '5', 'into_block', '1000']]"
+witness_literal_cliff = "[['individual_other', 'v(no,stated)', '5', 'into_block', '5000'], ['woman_mixed', 'v(no,stated)', '5', 'into_block', '5000']]"
+witness_whole_d_band_alternative = "[['couple_employment', 'v(no,stated)', '20', 'into_block', '54000'], ['couple_exempt', 'v(yes,computed)', '20', 'into_block', '54000']]"
+cause = "the reading, not rounding: under employment-only (stated-figure variant) and literal-cliff the fixed Rs 5,000 in clause (b) arrives in one step at Rs 5 lakh for non-employment income (Rs 5,000 for individual-other, Rs 1,000 for woman-mixed under employment-only). The signed-away whole-d-band alternative gives the Rs 60,000 / 54,000 cliff at Rs 20 lakh."
+replay = ".venv/bin/python experiments/method-pilot/clingo/tools/props_f2.py  # atoms f2d_fail(Status,Variant,Q,Step,DeltaRs)"
+
+[F2e]
+kind = "L"
+result = "checked-within-bound"
+bound = "every income from 0 to 10,001 lakh rupees (0 to 1.0001x10^11 paisa), exhaustively, via the block model: each paisa step is one of into-block, within-block, out-of-block"
+readings = ["F2-1pct=rate-only (signed)"]
+premise_sat = true
+failures = 0
+failures_only_within_band_a_alternative = 39982
+note = "Compared individual-exempt with individual-employment and couple-exempt with couple-employment at every block edge and every slope."
+replay = ".venv/bin/python experiments/method-pilot/clingo/tools/props_f2.py  # atoms f2e_fail/6"
+
+[F2f]
+kind = "L"
+result = "proved"
+readings = ["F2-womens-rebate=whole-tax (signed)"]
+premise_sat = true
+premise_model = "['other_blocks(t,0)', 'resident(t)', 'female(t)', 'rebate_eligible(t)', 'sched(individual)']"
+counterexample = "None"
+note = "The solver searches every combination of sex, residence, schedule (individual/couple) and income mix for a taxpayer who gets the rebate without being a resident woman with remuneration only: none exists (UNSAT). Finite attribute space."
+replay = ".venv/bin/python experiments/method-pilot/clingo/tools/props_f2.py  # check_f2f: program enc/f2.lp + enc/props_f2f.lp with ':- not bad.' is UNSAT"
+
+[F2g]
+result = "not-attempted"
+reason = "needs FY 2083/84, withheld until every arm freezes"
+

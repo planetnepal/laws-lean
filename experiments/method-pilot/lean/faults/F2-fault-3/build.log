@@ -1,0 +1,120 @@
+✔ [3/23] Built LawsLean.Default (260ms)
+✔ [5/23] Built LawsLean.C.Base (273ms)
+✔ [7/23] Built LawsLean.F1.Model (348ms)
+✔ [9/23] Built LawsLean.C.Data (468ms)
+✔ [11/23] Built LawsLean.F2.Model (469ms)
+✔ [13/23] Built LawsLean.C.Model (735ms)
+✖ [15/23] Building LawsLean.F2.Props (10s)
+trace: .> LEAN_PATH=<repo>/experiments/method-pilot/lean/faults/F2-fault-3/.lake/build/lib/lean <home>/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean <repo>/experiments/method-pilot/lean/faults/F2-fault-3/LawsLean/F2/Props.lean -o <repo>/experiments/method-pilot/lean/faults/F2-fault-3/.lake/build/lib/lean/LawsLean/F2/Props.olean -i <repo>/experiments/method-pilot/lean/faults/F2-fault-3/.lake/build/lib/lean/LawsLean/F2/Props.ilean -c <repo>/experiments/method-pilot/lean/faults/F2-fault-3/.lake/build/ir/LawsLean/F2/Props.c --setup <repo>/experiments/method-pilot/lean/faults/F2-fault-3/.lake/build/ir/LawsLean/F2/Props.setup.json --json
+error: LawsLean/F2/Props.lean:52:55: Tactic `decide` proved that the proposition
+  indiv.fixedConsistent = true
+is false
+error: LawsLean/F2/Props.lean:64:114: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  100000001 ≤ b ≤ 200000000
+  70000001 ≤ a ≤ 100000000
+  a - b ≤ 0
+  2*a - 3*b ≥ -109999999
+where
+ a := y1
+ b := y2
+error: LawsLean/F2/Props.lean:65:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  100000001 ≤ b ≤ 200000000
+  70000001 ≤ a ≤ 100000000
+  a - b ≤ 0
+  2*a - 3*b ≥ -109999999
+where
+ a := y1
+ b := y2
+error: LawsLean/F2/Props.lean:66:102: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  100000001 ≤ b ≤ 200000000
+  70000001 ≤ a ≤ 100000000
+  a - b ≤ 0
+  2*a - 3*b ≥ -109999999
+where
+ a := y1
+ b := y2
+error: LawsLean/F2/Props.lean:67:111: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  100000001 ≤ b ≤ 200000000
+  70000001 ≤ a ≤ 100000000
+  a - b ≤ 0
+  2*a - 3*b ≥ -109999999
+where
+ a := y1
+ b := y2
+error: LawsLean/F2/Props.lean:68:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  100000001 ≤ b ≤ 200000000
+  70000001 ≤ a ≤ 100000000
+  a - b ≤ 0
+  2*a - 3*b ≥ -109999999
+where
+ a := y1
+ b := y2
+error: LawsLean/F2/Props.lean:73:116: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  100000001 ≤ b ≤ 200000000
+  70000001 ≤ a ≤ 100000000
+  a - b ≤ 0
+  2*a - 3*b ≥ -109999999
+where
+ a := y1
+ b := y2
+error: LawsLean/F2/Props.lean:75:112: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  100000001 ≤ b ≤ 200000000
+  70000001 ≤ a ≤ 100000000
+  a - b ≤ 0
+  2*a - 3*b ≥ -109999999
+where
+ a := y1
+ b := y2
+error: LawsLean/F2/Props.lean:77:116: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  100000001 ≤ b ≤ 200000000
+  70000001 ≤ a ≤ 100000000
+  a - b ≤ 0
+  2*a - 3*b ≥ -109999999
+where
+ a := y1
+ b := y2
+error: LawsLean/F2/Props.lean:79:112: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  100000001 ≤ b ≤ 200000000
+  70000001 ≤ a ≤ 100000000
+  a - b ≤ 0
+  2*a - 3*b ≥ -109999999
+where
+ a := y1
+ b := y2
+error: LawsLean/F2/Props.lean:82:126: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  100000001 ≤ b ≤ 200000000
+  70000001 ≤ a ≤ 100000000
+  a - b ≤ 0
+  2*a - 3*b ≥ -109999999
+where
+ a := y1
+ b := y2
+error: LawsLean/F2/Props.lean:91:122: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+error: LawsLean/F2/Props.lean:92:107: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+error: LawsLean/F2/Props.lean:93:110: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+error: LawsLean/F2/Props.lean:94:119: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+error: LawsLean/F2/Props.lean:95:107: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+error: LawsLean/F2/Props.lean:99:134: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+error: LawsLean/F2/Props.lean:122:2: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+✔ [17/23] Built LawsLean.C.Props (11s)
+✔ [19/23] Built LawsLean.F1.Props (72s)
+Some required targets logged failures:
+- LawsLean.F2.Props
+error: build failed

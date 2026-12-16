@@ -1,0 +1,1849 @@
+{
+ "F2": {
+  "errors": [
+   {
+    "status": "individual-employment",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-1.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-other",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-2.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-exempt",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-3.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-remuneration",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-4.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-mixed",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-5.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-employment",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-6.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-other",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-7.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-exempt",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-8.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-remuneration",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-9.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-mixed",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-10.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-employment",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-11.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-other",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-12.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-exempt",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-13.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-remuneration",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-14.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-mixed",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-15.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-employment",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-16.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-other",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-17.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-exempt",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-18.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-remuneration",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-19.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-mixed",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-20.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-employment",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-21.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-other",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-22.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-exempt",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-23.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-remuneration",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-24.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-mixed",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-25.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-employment",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-26.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-other",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-27.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-exempt",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-28.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-remuneration",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-29.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-mixed",
+    "readings": {
+     "F2-first-band-scope": "all-income",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-30.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-employment",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-31.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-other",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-32.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-exempt",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-33.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-remuneration",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-34.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-mixed",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-35.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-employment",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-36.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-other",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-37.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-exempt",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-38.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-remuneration",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-39.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-mixed",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-40.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-employment",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-41.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-other",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-42.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-exempt",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-43.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-remuneration",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-44.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-mixed",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-45.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-employment",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-46.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-other",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-47.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-exempt",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-48.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-remuneration",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-49.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-mixed",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-50.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-employment",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-51.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-other",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-52.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-exempt",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-53.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-remuneration",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-54.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-mixed",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-55.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-employment",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-56.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-other",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-57.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-exempt",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-58.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-remuneration",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-59.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-mixed",
+    "readings": {
+     "F2-first-band-scope": "employment-only",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-60.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-employment",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-61.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-other",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-62.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-exempt",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-63.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-remuneration",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-64.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-mixed",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-65.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-employment",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-66.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-other",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-67.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-exempt",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-68.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-remuneration",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-69.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-mixed",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-70.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-employment",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-71.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-other",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-72.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-exempt",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-73.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-remuneration",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-74.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-mixed",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "pct-of-rate",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-75.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-employment",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-76.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-other",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-77.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-exempt",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-78.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-remuneration",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-79.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-mixed",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "slice-wise"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-80.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-employment",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-81.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-other",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-82.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-exempt",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-83.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-remuneration",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-84.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-mixed",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "whole-d-band"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-85.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-employment",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-86.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-other",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-87.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "individual-exempt",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-88.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-remuneration",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-89.json' (run in F2-fault-1/)"
+   },
+   {
+    "status": "woman-mixed",
+    "readings": {
+     "F2-first-band-scope": "literal-cliff",
+     "F2-surcharge": "percentage-points",
+     "F2-surcharge-base": "tiers-exclusive"
+    },
+    "income": 50000001,
+    "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83",
+    "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2-error-90.json' (run in F2-fault-1/)"
+   }
+  ],
+  "F2e_premise_exempt_positive_income": 115578,
+  "F2f_premise": {
+   "eligible_positive_income": 0,
+   "ineligible_women_positive_income": 0
+  },
+  "domain": {
+   "adopted_readings_pairs": 13411,
+   "other_readings_pairs": 4411,
+   "edges": [
+    0,
+    50000000,
+    60000000,
+    70000000,
+    80000000,
+    100000000,
+    110000000,
+    200000000,
+    500000000
+   ],
+   "edge_neighbourhood": "every edge -200..+200 paisa",
+   "random": "all 10,000 random incomes (adopted readings), first 1,000 (other readings)",
+   "large": [
+    100000000000,
+    1000000000000
+   ],
+   "reading_combinations": 18,
+   "statuses": [
+    "individual-employment",
+    "individual-other",
+    "individual-exempt",
+    "woman-remuneration",
+    "woman-mixed",
+    "couple-employment",
+    "couple-exempt",
+    "couple-one-exempt"
+   ]
+  }
+ },
+ "summary": {
+  "F2a": {
+   "checked_points": 265194,
+   "failing_readings": [],
+   "witnesses": {}
+  },
+  "F2c": {
+   "checked_points": 265194,
+   "failing_readings": [
+    "{\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"tiers-exclusive\"}",
+    "{\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"tiers-exclusive\"}",
+    "{\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"tiers-exclusive\"}",
+    "{\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"tiers-exclusive\"}",
+    "{\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"tiers-exclusive\"}",
+    "{\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"tiers-exclusive\"}"
+   ],
+   "witnesses": {
+    "{\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"tiers-exclusive\"}": [
+     [
+      "couple-employment",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "143600000"
+        },
+        "next_tax": {
+         "Settled": "12560000039/100"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-92.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-93.json' (run in F2-fault-1/)"
+       }
+      ]
+     ],
+     [
+      "couple-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "143000000"
+        },
+        "next_tax": {
+         "Settled": "12500000039/100"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-94.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-95.json' (run in F2-fault-1/)"
+       }
+      ]
+     ],
+     [
+      "couple-one-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Unsettled": {
+          "low": "143000000",
+          "high": "143600000"
+         }
+        },
+        "next_tax": {
+         "Unsettled": {
+          "low": "12500000039/100",
+          "high": "12560000039/100"
+         }
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-96.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-97.json' (run in F2-fault-1/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"tiers-exclusive\"}": [
+     [
+      "couple-employment",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "185600000"
+        },
+        "next_tax": {
+         "Settled": "628000003/5"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-98.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-99.json' (run in F2-fault-1/)"
+       }
+      ]
+     ],
+     [
+      "couple-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "185000000"
+        },
+        "next_tax": {
+         "Settled": "625000003/5"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-100.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-101.json' (run in F2-fault-1/)"
+       }
+      ]
+     ],
+     [
+      "couple-one-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Unsettled": {
+          "low": "185000000",
+          "high": "185600000"
+         }
+        },
+        "next_tax": {
+         "Unsettled": {
+          "low": "625000003/5",
+          "high": "628000003/5"
+         }
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-102.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-103.json' (run in F2-fault-1/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"tiers-exclusive\"}": [
+     [
+      "couple-employment",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "143600000"
+        },
+        "next_tax": {
+         "Settled": "12560000039/100"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-104.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-105.json' (run in F2-fault-1/)"
+       }
+      ]
+     ],
+     [
+      "couple-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "143000000"
+        },
+        "next_tax": {
+         "Settled": "12500000039/100"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-106.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-107.json' (run in F2-fault-1/)"
+       }
+      ]
+     ],
+     [
+      "couple-one-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Unsettled": {
+          "low": "143000000",
+          "high": "143600000"
+         }
+        },
+        "next_tax": {
+         "Unsettled": {
+          "low": "12500000039/100",
+          "high": "12560000039/100"
+         }
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-108.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-109.json' (run in F2-fault-1/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"tiers-exclusive\"}": [
+     [
+      "couple-employment",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "185600000"
+        },
+        "next_tax": {
+         "Settled": "628000003/5"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-110.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-111.json' (run in F2-fault-1/)"
+       }
+      ]
+     ],
+     [
+      "couple-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "185000000"
+        },
+        "next_tax": {
+         "Settled": "625000003/5"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-112.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-113.json' (run in F2-fault-1/)"
+       }
+      ]
+     ],
+     [
+      "couple-one-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Unsettled": {
+          "low": "185000000",
+          "high": "185600000"
+         }
+        },
+        "next_tax": {
+         "Unsettled": {
+          "low": "625000003/5",
+          "high": "628000003/5"
+         }
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-114.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-115.json' (run in F2-fault-1/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"tiers-exclusive\"}": [
+     [
+      "couple-employment",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "143600000"
+        },
+        "next_tax": {
+         "Settled": "12560000039/100"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-116.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-117.json' (run in F2-fault-1/)"
+       }
+      ]
+     ],
+     [
+      "couple-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "143000000"
+        },
+        "next_tax": {
+         "Settled": "12500000039/100"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-118.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-119.json' (run in F2-fault-1/)"
+       }
+      ]
+     ],
+     [
+      "couple-one-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Unsettled": {
+          "low": "143000000",
+          "high": "143600000"
+         }
+        },
+        "next_tax": {
+         "Unsettled": {
+          "low": "12500000039/100",
+          "high": "12560000039/100"
+         }
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-120.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-121.json' (run in F2-fault-1/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"tiers-exclusive\"}": [
+     [
+      "couple-employment",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "185600000"
+        },
+        "next_tax": {
+         "Settled": "628000003/5"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-122.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-123.json' (run in F2-fault-1/)"
+       }
+      ]
+     ],
+     [
+      "couple-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Settled": "185000000"
+        },
+        "next_tax": {
+         "Settled": "625000003/5"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-124.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-125.json' (run in F2-fault-1/)"
+       }
+      ]
+     ],
+     [
+      "couple-one-exempt",
+      [
+       {
+        "income": 500000000,
+        "next_income": 500000001,
+        "tax": {
+         "Unsettled": {
+          "low": "185000000",
+          "high": "185600000"
+         }
+        },
+        "next_tax": {
+         "Unsettled": {
+          "low": "625000003/5",
+          "high": "628000003/5"
+         }
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-126.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2c-127.json' (run in F2-fault-1/)"
+       }
+      ]
+     ]
+    ]
+   }
+  },
+  "F2d": {
+   "checked_points": 265194,
+   "failing_readings": [
+    "{\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"whole-d-band\"}",
+    "{\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"whole-d-band\"}",
+    "{\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"whole-d-band\"}",
+    "{\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"whole-d-band\"}",
+    "{\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"whole-d-band\"}",
+    "{\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"whole-d-band\"}"
+   ],
+   "witnesses": {
+    "{\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"whole-d-band\"}": [
+     [
+      "couple-employment",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Settled": "35600000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "1025000009/25"
+        },
+        "jump": "135000009/25",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-128.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-129.json' (run in F2-fault-1/)"
+       }
+      ]
+     ],
+     [
+      "couple-exempt",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Settled": "35000000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "1010000009/25"
+        },
+        "jump": "135000009/25",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-130.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-131.json' (run in F2-fault-1/)"
+       }
+      ]
+     ],
+     [
+      "couple-one-exempt",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Unsettled": {
+          "low": "35000000",
+          "high": "35600000"
+         }
+        },
+        "tax_plus_1_paisa": {
+         "Unsettled": {
+          "low": "1010000009/25",
+          "high": "1025000009/25"
+         }
+        },
+        "jump": "135000009/25",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-132.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-133.json' (run in F2-fault-1/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"all-income\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"whole-d-band\"}": [
+     [
+      "couple-employment",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Settled": "35600000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "107200001/2"
+        },
+        "jump": "36000001/2",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-134.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-135.json' (run in F2-fault-1/)"
+       }
+      ]
+     ],
+     [
+      "couple-exempt",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Settled": "35000000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "106000001/2"
+        },
+        "jump": "36000001/2",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-136.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-137.json' (run in F2-fault-1/)"
+       }
+      ]
+     ],
+     [
+      "couple-one-exempt",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Unsettled": {
+          "low": "35000000",
+          "high": "35600000"
+         }
+        },
+        "tax_plus_1_paisa": {
+         "Unsettled": {
+          "low": "106000001/2",
+          "high": "107200001/2"
+         }
+        },
+        "jump": "36000001/2",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-138.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-139.json' (run in F2-fault-1/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"whole-d-band\"}": [
+     [
+      "couple-employment",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Settled": "35600000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "1025000009/25"
+        },
+        "jump": "135000009/25",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-140.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-141.json' (run in F2-fault-1/)"
+       }
+      ]
+     ],
+     [
+      "couple-exempt",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Settled": "35000000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "1010000009/25"
+        },
+        "jump": "135000009/25",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-142.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-143.json' (run in F2-fault-1/)"
+       }
+      ]
+     ],
+     [
+      "couple-one-exempt",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Unsettled": {
+          "low": "35000000",
+          "high": "35600000"
+         }
+        },
+        "tax_plus_1_paisa": {
+         "Unsettled": {
+          "low": "1010000009/25",
+          "high": "1025000009/25"
+         }
+        },
+        "jump": "135000009/25",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-144.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-145.json' (run in F2-fault-1/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"employment-only\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"whole-d-band\"}": [
+     [
+      "couple-employment",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Settled": "35600000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "107200001/2"
+        },
+        "jump": "36000001/2",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-146.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-147.json' (run in F2-fault-1/)"
+       }
+      ]
+     ],
+     [
+      "couple-exempt",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Settled": "35000000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "106000001/2"
+        },
+        "jump": "36000001/2",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-148.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-149.json' (run in F2-fault-1/)"
+       }
+      ]
+     ],
+     [
+      "couple-one-exempt",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Unsettled": {
+          "low": "35000000",
+          "high": "35600000"
+         }
+        },
+        "tax_plus_1_paisa": {
+         "Unsettled": {
+          "low": "106000001/2",
+          "high": "107200001/2"
+         }
+        },
+        "jump": "36000001/2",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-150.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-151.json' (run in F2-fault-1/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"pct-of-rate\", \"F2-surcharge-base\": \"whole-d-band\"}": [
+     [
+      "couple-employment",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Settled": "35600000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "1025000009/25"
+        },
+        "jump": "135000009/25",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-152.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-153.json' (run in F2-fault-1/)"
+       }
+      ]
+     ],
+     [
+      "couple-exempt",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Settled": "35000000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "1010000009/25"
+        },
+        "jump": "135000009/25",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-154.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-155.json' (run in F2-fault-1/)"
+       }
+      ]
+     ],
+     [
+      "couple-one-exempt",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Unsettled": {
+          "low": "35000000",
+          "high": "35600000"
+         }
+        },
+        "tax_plus_1_paisa": {
+         "Unsettled": {
+          "low": "1010000009/25",
+          "high": "1025000009/25"
+         }
+        },
+        "jump": "135000009/25",
+        "top_rate": "39/100",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-156.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-157.json' (run in F2-fault-1/)"
+       }
+      ]
+     ]
+    ],
+    "{\"F2-first-band-scope\": \"literal-cliff\", \"F2-surcharge\": \"percentage-points\", \"F2-surcharge-base\": \"whole-d-band\"}": [
+     [
+      "couple-employment",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Settled": "35600000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "107200001/2"
+        },
+        "jump": "36000001/2",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-158.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-159.json' (run in F2-fault-1/)"
+       }
+      ]
+     ],
+     [
+      "couple-exempt",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Settled": "35000000"
+        },
+        "tax_plus_1_paisa": {
+         "Settled": "106000001/2"
+        },
+        "jump": "36000001/2",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-160.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-161.json' (run in F2-fault-1/)"
+       }
+      ]
+     ],
+     [
+      "couple-one-exempt",
+      [
+       {
+        "income": 200000000,
+        "tax": {
+         "Unsettled": {
+          "low": "35000000",
+          "high": "35600000"
+         }
+        },
+        "tax_plus_1_paisa": {
+         "Unsettled": {
+          "low": "106000001/2",
+          "high": "107200001/2"
+         }
+        },
+        "jump": "36000001/2",
+        "top_rate": "3/5",
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-162.json' (run in F2-fault-1/)",
+        "replay_next": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2d-163.json' (run in F2-fault-1/)"
+       }
+      ]
+     ]
+    ]
+   }
+  },
+  "F2e": {
+   "checked_points": 115596,
+   "failing_readings": [],
+   "witnesses": {}
+  },
+  "F2f": {
+   "checked_points": 0,
+   "failing_readings": [
+    "adopted"
+   ],
+   "witnesses": {
+    "adopted": [
+     [
+      "various",
+      [
+       {
+        "error": "\u250c\u2500[ERROR]\u2500\n\u2502\n\u2502  During evaluation: conflict between multiple valid consequences for\n\u2502  assigning the same variable.\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:470.5-19:\n\u2502     \u2502\n\u2502 470 \u2502     first_band_tax\n\u2502     \u2502     \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u251c\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83\n\u2502  \u2514\u2500 The tax under the table\n\u2502\n\u251c\u2500\u27a4 f2_income_tax_fy2082_83.catala_en:80.10-57:\n\u2502    \u2502\n\u2502 80 \u2502   equals Range { -- low: r.low + d -- high: r.high + d }\n\u2502    \u2502          \u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\u203e\n\u2514\u2500 Income Tax Act 2058, Schedule 1, \u00a71: natural persons, FY 2082/83"
+       }
+      ]
+     ]
+    ]
+   }
+  },
+  "F2b": {
+   "checked_points": 2,
+   "failing_readings": [
+    "all"
+   ],
+   "witnesses": {
+    "all": [
+     [
+      "both schedules",
+      [
+       {
+        "schedule": "Individual",
+        "check": "edge (a)=(b) lower",
+        "values": {
+         "band_a_upper": "500000000",
+         "band_b_lower": "50000000",
+         "band_b_upper": "70000000",
+         "band_c_lower": "70000000",
+         "band_c_upper": "100000000",
+         "band_d_lower": "100000000",
+         "stated_fixed_b": "500000",
+         "stated_fixed_c": "2500000",
+         "stated_fixed_d": "8500000",
+         "rate_a": "1/100",
+         "rate_b": "1/10",
+         "rate_c": "1/5"
+        },
+        "replay": "zsh -lc 'catala interpret --disable-warnings f2_income_tax_fy2082_83.catala_en -s IncomeTaxFY2082_83 -F json --input=results/witnesses/F2b-91.json' (run in F2-fault-1/)"
+       }
+      ]
+     ]
+    ]
+   }
+  }
+ }
+}

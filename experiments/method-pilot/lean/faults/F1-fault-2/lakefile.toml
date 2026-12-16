@@ -1,0 +1,10 @@
+name = "lawslean"
+version = "0.1.0"
+defaultTargets = ["lawslean"]
+
+[[lean_lib]]
+name = "LawsLean"
+
+[[lean_exe]]
+name = "lawslean"
+root = "Main"

@@ -1,0 +1,98 @@
+# Lean 4 arm — seeded faults (phase 2). All 11 faults touch this arm's slices.
+# Method: gen/faults.py copies the frozen encoding to faults/<id>/, re-encodes the edited
+# provision (the edit is marked in the source with the fault id), rebuilds every property
+# theorem (`lake build LawsLean`) and the executable, and reruns all 956 case entries.
+# "detected" = some property theorem that held on the frozen encoding no longer checks, or some
+# case answer changes away from the signed expectation. Per-fault detail: faults/<id>/report.json
+# and faults/<id>/build.log. Run log: runs/faults-20261216T152749Z.log.
+# Replay: cd faults/<id> && lake build LawsLean  (property failures)  ;
+#         python3 -I gen/run_cases.py ../../../arms/packet .   (case failures)
+
+[C-fault-1]
+edit = "sch5.22 (citizenship, passport, visa, immigration) moved into Schedule 6"
+detected = true
+by_property = "none: C1, C2, C3, C4 all still hold (sch5.22 has no ontology edge, so C2's witness set is unchanged)"
+by_cases = ["C-sch5.22-federation", "C-sch5.22-province", "C-law-01", "C-law-04"]
+witness = "C-law-01: a federal Act on passports is now invalid (expected valid); C-law-04: a provincial Act on passports is now valid (expected invalid)"
+note = "properties alone do not flag a re-allocation between exclusive lists; only the signed cases do"
+
+[C-fault-2]
+edit = "art58 and sch5.35 deleted"
+detected = true
+by_property = "C1 refuted: c1_unlisted and c1_all fail; c1_art58_unlisted fails"
+witness = "competent Subject.unlisted = [] (no level has power over a subject in no list); #eval LawsLean.C.competent .unlisted in faults/C-fault-2"
+by_cases = []
+note = "no case changes: C-law-06 (provincial Act on an unlisted subject) is invalid with or without art58, and the sch5.35 matter cases are read from the item's schedule number"
+
+[C-fault-3]
+edit = "art57(6) and art57(7) deleted"
+detected = true
+by_property = "C4 refuted: c4_proved fails"
+witness = "priority sch7.16 federation province = none: no rule settles a federal/provincial conflict on a concurrent matter (#eval LawsLean.C.priority ⟨7,16⟩ .fed .prov)"
+by_cases = "59 entries: every yields_to on Sch7/Sch9 (federation over province/local, province over local) and C-law-07, C-law-08, C-law-11 (now 'no rule settles the conflict')"
+
+[C-fault-4]
+edit = "ontology edge sch5.25 (measurement) overlaps sch6.21 (management of trusts)"
+detected = true
+by_property = "C2: the witness set grows from 95 to 96; c2_refuted (pinned to 95), c2_by_kind and c2_by_conf fail"
+witness = "edge 240 sch5.25 ~ sch6.21, both exclusive lists"
+by_cases = ["C-sch5.25-province", "C-sch6.21-federation"]
+
+[F1-fault-1]
+edit = "s6(2): sixteen percent to the local level (70/15/16)"
+detected = true
+by_property = "F1c (f1c_ratios: the stated shares sum to 101, not 100) and F1a (f1a_lr_s6_2: largest-remainder shares sum to more than the pool); f1c_lr_s6_2 and f1b_lr_s6_2 also fail (two by heartbeat timeout after the counterexample search); f1a_hk_s6_2 still holds because the holder takes whatever is left"
+witness = "pool 100 paisa: largest remainder gives [70, 15, 16], sum 101; holder-keeps gives [69, 15, 16], not admissible (#eval LawsLean.F1.divide .largestRemainder 100 LawsLean.F1.s6_2)"
+by_cases = ["F1-s6.2-19", "F1-s6.2-1000003 (x2)", "F1-s6.2-100000000000000", "F1-s6.2-100000000000001"]
+
+[F1-fault-2]
+edit = "section 6A deleted"
+detected = true
+by_property = "none: the s6A theorems have nothing left to apply to and were removed with the section; every remaining property holds"
+by_cases = "9 entries F1-s6a.2-*: the provision no longer exists (answer 'unsupported: unknown provision')"
+witness = "F1-s6a.2-19: no s6A split; the province keeps the vehicle tax it collects (s26 default)"
+note = "a deleted provision can only be caught by cases or by an inventory check, not by a property of the remaining text"
+
+[F1-fault-3]
+edit = "rounding convention for s6(2): floor every share, leftover paisa to nobody"
+detected = true
+by_property = "F1a (f1a_lr_s6_2) and F1c (f1c_lr_s6_2: shares no longer conserve the pool); f1b_lr_s6_2 also fails, but only because the re-encoding's `if` on the split stops the simp/omega script (floor-all is monotone): an automation false alarm, not a counterexample"
+witness = "pool 1 paisa: shares [0, 0, 0], sum 0 (#eval LawsLean.F1.divide .largestRemainder 1 LawsLean.F1.s6_2 in faults/F1-fault-3)"
+by_cases = ["F1-s6.2-1", "F1-s6.2-19", "F1-s6.2-21", "F1-s6.2-1000003", "F1-s6.2-100000000000001"]
+cause = "rounding convention"
+
+[F2-fault-1]
+edit = "sch1.1.1.a: 'up to fifty lakh rupees' (band (a) for individuals now overlaps bands (b)-(e))"
+detected = true
+by_property = "F2b (fixB Rs 5,000 is not 1% of Rs 50 lakh), band well-formedness (bands_ordered: band (a) ends above where (b) begins), F2d (no cliff) for every individual status, F2e (indiv), and the decided witness theorems"
+witness = "individual employment income: tax(Rs 50,00,000) = Rs 50,000; tax(Rs 50,00,000 + 1 paisa) = Rs 14,65,000.0039 — a cliff of about Rs 14.15 lakh"
+by_cases = "126 entries (every individual income between Rs 5 lakh and Rs 50 lakh)"
+note = "the if-chain gives band (a) priority where the bands overlap; the well-formedness check reports the overlap itself"
+
+[F2-fault-2]
+edit = "sch1.1.1.b: one percent instead of ten"
+detected = true
+by_property = "F2b (fixC Rs 25,000 is not Rs 5,000 + 1% of Rs 2 lakh) and F2d (cliff) for every individual status"
+witness = "tax(Rs 7,00,000) = Rs 7,000; tax(Rs 7,00,000 + 1 paisa) = Rs 25,000.002"
+by_cases = "27 entries (individual incomes in band (b) and at its edges)"
+
+[F2-fault-3]
+edit = "sch1.1.1.c: Rs 35,000 on the first seven lakh"
+detected = true
+by_property = "F2b, F2c (tax falls at Rs 10 lakh) and F2d (cliff at Rs 7 lakh) for every individual status"
+witness = "tax(Rs 7,00,000) = Rs 25,000 -> tax(+1 paisa) = Rs 35,000.002 (cliff); tax(Rs 10,00,000) = Rs 95,000 -> tax(+1 paisa) = Rs 85,000.003 (decrease)"
+by_cases = "39 entries (individual incomes in band (c) and at its edges)"
+
+[F2-fault-4]
+edit = "the band-(a) proviso deleted: exempt taxpayers pay the 1%"
+detected = true
+by_property = "F2e (f2e_indiv, f2e_couple): the proviso no longer lowers tax by 1% x min(y, E)"
+witness = "y = 1 paisa: tax(not exempt) - tax(exempt) = 0, expected 10 milli-paisa (1/100 paisa)"
+by_cases = "51 entries (individual-exempt, couple-exempt, couple-one-exempt)"
+
+[summary]
+faults = 11
+detected = 11
+detected_by_property = 9
+detected_only_by_cases = ["C-fault-1", "F1-fault-2"]
+detection_rate_per_slice = { C = "4/4", F1 = "3/3", F2 = "4/4" }

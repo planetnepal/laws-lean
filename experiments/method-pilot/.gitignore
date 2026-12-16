@@ -1,0 +1,9 @@
+# Build caches: rebuilt by `lake build` (Lean) and `clerk` (Catala).
+.lake/
+_build/
+_targets/
+# Seeded-fault copies keep their sources, diffs and summaries; their bulk outputs are rerun from
+# each arm's fault script.
+**/faults/**/random*.tsv
+**/faults/**/witnesses/
+**/faults/**/runs/

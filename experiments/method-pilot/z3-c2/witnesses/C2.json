@@ -1,0 +1,968 @@
+[
+ {
+  "items": [
+   "sch5.1",
+   "sch6.1"
+  ],
+  "schedules": [
+   "sch5",
+   "sch6"
+  ],
+  "edges": [
+   "e002:overlaps:low"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.4",
+   "sch6.1"
+  ],
+  "schedules": [
+   "sch5",
+   "sch6"
+  ],
+  "edges": [
+   "e001:overlaps:high"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.4",
+   "sch8.1"
+  ],
+  "schedules": [
+   "sch5",
+   "sch8"
+  ],
+  "edges": [
+   "e036:overlaps:medium"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.5",
+   "sch6.2"
+  ],
+  "schedules": [
+   "sch5",
+   "sch6"
+  ],
+  "edges": [
+   "e003:overlaps:high",
+   "e004:overlaps:medium",
+   "e005:broader:high",
+   "e006:broader:high"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.7",
+   "sch6.19"
+  ],
+  "schedules": [
+   "sch5",
+   "sch6"
+  ],
+  "edges": [
+   "e035:overlaps:low"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.8",
+   "sch6.3"
+  ],
+  "schedules": [
+   "sch5",
+   "sch6"
+  ],
+  "edges": [
+   "e007:broader:high",
+   "e008:broader:high",
+   "e009:broader:high"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.8",
+   "sch8.3"
+  ],
+  "schedules": [
+   "sch5",
+   "sch8"
+  ],
+  "edges": [
+   "e037:broader:high"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.9",
+   "sch6.4"
+  ],
+  "schedules": [
+   "sch5",
+   "sch6"
+  ],
+  "edges": [
+   "e010:same:high",
+   "e011:same:high",
+   "e012:overlaps:high",
+   "e013:overlaps:medium"
+  ],
+  "direct": true
+ },
+ {
+  "items": [
+   "sch5.9",
+   "sch8.4"
+  ],
+  "schedules": [
+   "sch5",
+   "sch8"
+  ],
+  "edges": [
+   "e038:same:high",
+   "e039:same:high",
+   "e040:overlaps:high"
+  ],
+  "direct": true
+ },
+ {
+  "items": [
+   "sch5.10",
+   "sch6.5"
+  ],
+  "schedules": [
+   "sch5",
+   "sch6"
+  ],
+  "edges": [
+   "e014:overlaps:medium"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.10",
+   "sch8.5"
+  ],
+  "schedules": [
+   "sch5",
+   "sch8"
+  ],
+  "edges": [
+   "e041:overlaps:low"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.11",
+   "sch6.7"
+  ],
+  "schedules": [
+   "sch5",
+   "sch6"
+  ],
+  "edges": [
+   "e016:overlaps:low"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.11",
+   "sch6.19"
+  ],
+  "schedules": [
+   "sch5",
+   "sch6"
+  ],
+  "edges": [
+   "e015:overlaps:high"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.11",
+   "sch8.19"
+  ],
+  "schedules": [
+   "sch5",
+   "sch8"
+  ],
+  "edges": [
+   "e043:overlaps:low"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.11",
+   "sch8.21"
+  ],
+  "schedules": [
+   "sch5",
+   "sch8"
+  ],
+  "edges": [
+   "e042:overlaps:medium"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.13",
+   "sch6.6"
+  ],
+  "schedules": [
+   "sch5",
+   "sch6"
+  ],
+  "edges": [
+   "e017:overlaps:low"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.13",
+   "sch8.6"
+  ],
+  "schedules": [
+   "sch5",
+   "sch8"
+  ],
+  "edges": [
+   "e044:overlaps:low"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.14",
+   "sch6.7"
+  ],
+  "schedules": [
+   "sch5",
+   "sch6"
+  ],
+  "edges": [
+   "e018:overlaps:low"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.14",
+   "sch8.11"
+  ],
+  "schedules": [
+   "sch5",
+   "sch8"
+  ],
+  "edges": [
+   "e045:overlaps:low"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.15",
+   "sch6.8"
+  ],
+  "schedules": [
+   "sch5",
+   "sch6"
+  ],
+  "edges": [
+   "e019:overlaps:high",
+   "e020:overlaps:high"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.16",
+   "sch6.9"
+  ],
+  "schedules": [
+   "sch5",
+   "sch6"
+  ],
+  "edges": [
+   "e021:same:high",
+   "e022:overlaps:medium"
+  ],
+  "direct": true
+ },
+ {
+  "items": [
+   "sch5.16",
+   "sch8.9"
+  ],
+  "schedules": [
+   "sch5",
+   "sch8"
+  ],
+  "edges": [
+   "e046:broader:high",
+   "e047:overlaps:medium"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.17",
+   "sch8.5"
+  ],
+  "schedules": [
+   "sch5",
+   "sch8"
+  ],
+  "edges": [
+   "e049:overlaps:medium"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.17",
+   "sch8.12"
+  ],
+  "schedules": [
+   "sch5",
+   "sch8"
+  ],
+  "edges": [
+   "e048:overlaps:high"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.18",
+   "sch6.20"
+  ],
+  "schedules": [
+   "sch5",
+   "sch6"
+  ],
+  "edges": [
+   "e023:overlaps:medium"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.18",
+   "sch8.15"
+  ],
+  "schedules": [
+   "sch5",
+   "sch8"
+  ],
+  "edges": [
+   "e062:overlaps:low"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.20",
+   "sch6.7"
+  ],
+  "schedules": [
+   "sch5",
+   "sch6"
+  ],
+  "edges": [
+   "e025:overlaps:medium"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.20",
+   "sch6.20"
+  ],
+  "schedules": [
+   "sch5",
+   "sch6"
+  ],
+  "edges": [
+   "e024:overlaps:high",
+   "e026:overlaps:medium"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.20",
+   "sch8.11"
+  ],
+  "schedules": [
+   "sch5",
+   "sch8"
+  ],
+  "edges": [
+   "e061:overlaps:low"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.21",
+   "sch8.12"
+  ],
+  "schedules": [
+   "sch5",
+   "sch8"
+  ],
+  "edges": [
+   "e050:overlaps:medium",
+   "e051:overlaps:medium"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.26",
+   "sch6.17"
+  ],
+  "schedules": [
+   "sch5",
+   "sch6"
+  ],
+  "edges": [
+   "e027:overlaps:high"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.26",
+   "sch8.21"
+  ],
+  "schedules": [
+   "sch5",
+   "sch8"
+  ],
+  "edges": [
+   "e052:overlaps:medium"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.27",
+   "sch6.19"
+  ],
+  "schedules": [
+   "sch5",
+   "sch6"
+  ],
+  "edges": [
+   "e028:overlaps:high",
+   "e029:overlaps:medium",
+   "e030:overlaps:low"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.27",
+   "sch8.10"
+  ],
+  "schedules": [
+   "sch5",
+   "sch8"
+  ],
+  "edges": [
+   "e053:overlaps:medium"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.27",
+   "sch8.21"
+  ],
+  "schedules": [
+   "sch5",
+   "sch8"
+  ],
+  "edges": [
+   "e054:overlaps:medium"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.28",
+   "sch6.2"
+  ],
+  "schedules": [
+   "sch5",
+   "sch6"
+  ],
+  "edges": [
+   "e031:overlaps:high"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.28",
+   "sch8.2"
+  ],
+  "schedules": [
+   "sch5",
+   "sch8"
+  ],
+  "edges": [
+   "e055:overlaps:high"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.28",
+   "sch8.15"
+  ],
+  "schedules": [
+   "sch5",
+   "sch8"
+  ],
+  "edges": [
+   "e056:overlaps:high"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.29",
+   "sch6.16"
+  ],
+  "schedules": [
+   "sch5",
+   "sch6"
+  ],
+  "edges": [
+   "e032:overlaps:medium"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.29",
+   "sch6.19"
+  ],
+  "schedules": [
+   "sch5",
+   "sch6"
+  ],
+  "edges": [
+   "e033:overlaps:medium"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.29",
+   "sch8.7"
+  ],
+  "schedules": [
+   "sch5",
+   "sch8"
+  ],
+  "edges": [
+   "e057:overlaps:low"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.29",
+   "sch8.10"
+  ],
+  "schedules": [
+   "sch5",
+   "sch8"
+  ],
+  "edges": [
+   "e058:overlaps:medium"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.32",
+   "sch8.16"
+  ],
+  "schedules": [
+   "sch5",
+   "sch8"
+  ],
+  "edges": [
+   "e059:overlaps:medium"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.34",
+   "sch6.18"
+  ],
+  "schedules": [
+   "sch5",
+   "sch6"
+  ],
+  "edges": [
+   "e034:overlaps:low"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch5.34",
+   "sch8.22"
+  ],
+  "schedules": [
+   "sch5",
+   "sch8"
+  ],
+  "edges": [
+   "e060:overlaps:low"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch6.1",
+   "sch8.1"
+  ],
+  "schedules": [
+   "sch6",
+   "sch8"
+  ],
+  "edges": [
+   "e063:overlaps:medium"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch6.2",
+   "sch8.2"
+  ],
+  "schedules": [
+   "sch6",
+   "sch8"
+  ],
+  "edges": [
+   "e064:same:high"
+  ],
+  "direct": true
+ },
+ {
+  "items": [
+   "sch6.2",
+   "sch8.15"
+  ],
+  "schedules": [
+   "sch6",
+   "sch8"
+  ],
+  "edges": [
+   "e065:overlaps:high"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch6.3",
+   "sch8.3"
+  ],
+  "schedules": [
+   "sch6",
+   "sch8"
+  ],
+  "edges": [
+   "e066:same:high"
+  ],
+  "direct": true
+ },
+ {
+  "items": [
+   "sch6.4",
+   "sch8.4"
+  ],
+  "schedules": [
+   "sch6",
+   "sch8"
+  ],
+  "edges": [
+   "e067:same:high",
+   "e068:same:high",
+   "e069:same:high",
+   "e070:same:high",
+   "e071:overlaps:high",
+   "e072:same:high",
+   "e073:same:high"
+  ],
+  "direct": true
+ },
+ {
+  "items": [
+   "sch6.5",
+   "sch8.5"
+  ],
+  "schedules": [
+   "sch6",
+   "sch8"
+  ],
+  "edges": [
+   "e074:overlaps:low"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch6.6",
+   "sch8.6"
+  ],
+  "schedules": [
+   "sch6",
+   "sch8"
+  ],
+  "edges": [
+   "e075:overlaps:low"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch6.7",
+   "sch8.11"
+  ],
+  "schedules": [
+   "sch6",
+   "sch8"
+  ],
+  "edges": [
+   "e077:overlaps:medium"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch6.7",
+   "sch8.19"
+  ],
+  "schedules": [
+   "sch6",
+   "sch8"
+  ],
+  "edges": [
+   "e076:overlaps:medium",
+   "e078:overlaps:medium",
+   "e079:overlaps:low"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch6.9",
+   "sch8.9"
+  ],
+  "schedules": [
+   "sch6",
+   "sch8"
+  ],
+  "edges": [
+   "e080:broader:high"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch6.11",
+   "sch8.10"
+  ],
+  "schedules": [
+   "sch6",
+   "sch8"
+  ],
+  "edges": [
+   "e081:overlaps:medium"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch6.16",
+   "sch8.4"
+  ],
+  "schedules": [
+   "sch6",
+   "sch8"
+  ],
+  "edges": [
+   "e084:overlaps:low"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch6.16",
+   "sch8.13"
+  ],
+  "schedules": [
+   "sch6",
+   "sch8"
+  ],
+  "edges": [
+   "e083:overlaps:low"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch6.16",
+   "sch8.14"
+  ],
+  "schedules": [
+   "sch6",
+   "sch8"
+  ],
+  "edges": [
+   "e082:overlaps:high"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch6.17",
+   "sch8.21"
+  ],
+  "schedules": [
+   "sch6",
+   "sch8"
+  ],
+  "edges": [
+   "e085:overlaps:medium"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch6.18",
+   "sch8.22"
+  ],
+  "schedules": [
+   "sch6",
+   "sch8"
+  ],
+  "edges": [
+   "e086:overlaps:high"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch6.19",
+   "sch8.10"
+  ],
+  "schedules": [
+   "sch6",
+   "sch8"
+  ],
+  "edges": [
+   "e087:overlaps:medium"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch6.19",
+   "sch8.21"
+  ],
+  "schedules": [
+   "sch6",
+   "sch8"
+  ],
+  "edges": [
+   "e088:overlaps:medium",
+   "e089:overlaps:low"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch6.20",
+   "sch8.10"
+  ],
+  "schedules": [
+   "sch6",
+   "sch8"
+  ],
+  "edges": [
+   "e093:overlaps:medium"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch6.20",
+   "sch8.11"
+  ],
+  "schedules": [
+   "sch6",
+   "sch8"
+  ],
+  "edges": [
+   "e094:overlaps:low"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch6.20",
+   "sch8.15"
+  ],
+  "schedules": [
+   "sch6",
+   "sch8"
+  ],
+  "edges": [
+   "e090:overlaps:high",
+   "e091:overlaps:high",
+   "e095:overlaps:low"
+  ],
+  "direct": false
+ },
+ {
+  "items": [
+   "sch6.20",
+   "sch8.18"
+  ],
+  "schedules": [
+   "sch6",
+   "sch8"
+  ],
+  "edges": [
+   "e092:overlaps:medium"
+  ],
+  "direct": false
+ }
+]

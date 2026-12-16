@@ -1,0 +1,42 @@
+FROZEN 2026-12-16T16:34:01Z
+Lean 4 arm, amendment FY 2083/84 (both years), slices C, F1, F2. sha256 of every file in amend-fy2083-84/ except .lake/ (build cache, rebuilt by 'lake build'); the executable's hash is listed separately.
+
+1941035634fc9cb6f9c168453f893fb44679bc146e17512ec5cae2b27c5c060e  ./Axioms.lean
+c14fe9c03397c74db8a3bf568a718237a2068b051101d9e9bd20c50732b6eb78  ./gen/faults.py
+b977da3643a90798c8e027b1a4a73b5b090353bcb2c5395d1624e1c16a3a6482  ./gen/gen_c_data.py
+9e901cef16ae8dcd4b5b83e689d2e34a6f07e125bb00bab3621d6846d8d75a2d  ./gen/run_cases.py
+33a07d16f293b11b508b5886416ec79ea9bf5e5e6911a9df82f6e0ab40d31d6b  ./lake-manifest.json
+5528628a48131bd90d72ca71cb8b67242a5486f39da1faf3d5c98fdf1d5ff5fb  ./lakefile.toml
+737d46a1fab40013b6686a440491dcdf5c3f219a45acf6919d238e154416db6f  ./LawsLean.lean
+b2c22614a6aed944eac0dba4f1a9626f54c81cbd5b51d4bc3eeffa9c2db1a515  ./LawsLean/C/Base.lean
+3e9c40d34d6c9d9f0a963e2419fd8a4bef102e3ec163e20be15de5ac0fd1bf6f  ./LawsLean/C/Data.lean
+e0dda3e297e19412575041adbe39197ab30e8f54f9569b266efb703aec6e81c6  ./LawsLean/C/Model.lean
+be57e5b40f0744fdf14753e6e21f624fca0120c31cd5b5908f4bd970fa1be74a  ./LawsLean/C/Props.lean
+ec21c74fc0b1fb3b263d6f5224d72b28a5c436a104649e1f5e00b7bbffa9ae8b  ./LawsLean/Default.lean
+d0accfce5c994f03eaa3acdc89ea6d0872d3986f0663bf9883c23064adad187d  ./LawsLean/F1/Model.lean
+30191fd1d3cc9a0c6dda0e62e178792a91d80b3d423267c71df8bc1fb4df1dce  ./LawsLean/F1/Props.lean
+4704b6623ea9c5b71f669b6094dba4f1db099971a41307017acee3bd5969f92f  ./LawsLean/F2/Model.lean
+3a98f64b61660705464900640dc1ed39c92c30f5dcaac2149fac68a29549511d  ./LawsLean/F2/Props.lean
+eed72c02c50d2d54ed0ed1f2e8d75528e3d66ecf1544ee406b6af82ad426cb93  ./LawsLean/F2/PropsFY8384.lean
+32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e  ./lean-toolchain
+88bc0d2075fc02eb1f67c7866ee42dcb9b499621181b640cb51699cc04966fc1  ./Main.lean
+c78b00840c5b4afa69998526ccbecde27b7ba7390bde5fb1055a841464e518b0  ./results/amendment.toml
+febcd129144dadc812a7e971d3164b4a6358cbd2be6ed2469746f140d49974be  ./results/answers-fy2082-83.jsonl
+60512cded4c615e20bf39d1db2d8809b6dfd0ea52f08d73b004b7360d3bb0828  ./results/answers.jsonl
+a6cf4db319c4ed191af9ee2f5967cc0c8ec986df59048242e8ee1b1659a0d00b  ./results/axioms.txt
+91bbee2143847152bea3d129dd345877c5e8fdc1b23622ff106e0c81399c2f4a  ./results/cases_input.tsv
+fadfaec1d6de19223711e2b682a5577be3a091637819985b69419782489982ce  ./results/compare-fy2082-83.json
+f6ad934b4352bc85cf536877f2710c02b4b4371bd6f39d89f2e897e955521fe1  ./results/compare.json
+fb20f95d3c6c2d66d7924fdf18728634b2a986ea56cf25db8d52465519873ac1  ./results/mismatches.md
+b0960bd77a8923c62c3caae30804ebfd9803adc22d9005aecb1e261da1f647bd  ./results/properties.toml
+c7ff20b58bbc6cb0ced4527196b4e2f0b3d140cd15ccbb8098aa23f5b7390517  ./results/random.tsv
+5709163c9fb4c7a9b04eaffab9acdd050f30abf0405f92e5f6028860caa583fb  ./runs/build-all.log
+a371b45d2176fbba61f6d7ab347f79a3d3b888ac15fb5ab669894730e6ce7237  ./runs/build-baseline.log
+1fc8af219b2759484bb8ee22e8343aee7241b6cff5273270b455214ad542a1da  ./runs/build-f2-8384.log
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./runs/build-f2-repaired.log
+b24b1739925be2733fec1b0a9c40c55ddd56b50f3c09f952ce00ce0851668f3b  ./runs/build-f2-unrepaired-full.log
+2c44a561f3f9008ad69660dbac5805c20a5c4df37d6bdd60ef22d53eaaa7c408  ./runs/build-f2-unrepaired.log
+8e916a9d5003bf3bb169d5d1b51c172efccf2c80c832d98a277e25c1260408f8  ./runs/cases-20261216T163254Z.log
+
+executable:
+0cf7713dee63d57a88c07461a5abb4333ff7f24b5597b1018acc68dbba05db34  .lake/build/bin/lawslean

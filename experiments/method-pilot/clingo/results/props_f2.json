@@ -1,0 +1,1461 @@
+{
+ "adopted (first-band-scope=all-income)": {
+  "readings": {},
+  "stats": {
+   "atoms": 3480452,
+   "ground_s": 4.053,
+   "solve_s": 2.678,
+   "max_atoms_one_grounding": 700107
+  },
+  "summary": {
+   "ambiguous": {
+    "n": 0,
+    "first": []
+   },
+   "f2a_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2a_premise": {
+    "n": 8,
+    "first": [
+     [
+      "couple_employment"
+     ],
+     [
+      "couple_exempt"
+     ],
+     [
+      "couple_one_exempt"
+     ],
+     [
+      "individual_employment"
+     ],
+     [
+      "individual_exempt"
+     ],
+     [
+      "individual_other"
+     ]
+    ]
+   },
+   "f2b_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2b_premise": {
+    "n": 6,
+    "first": [
+     [
+      "couple",
+      "b"
+     ],
+     [
+      "couple",
+      "c"
+     ],
+     [
+      "couple",
+      "d"
+     ],
+     [
+      "individual",
+      "b"
+     ],
+     [
+      "individual",
+      "c"
+     ],
+     [
+      "individual",
+      "d"
+     ]
+    ]
+   },
+   "f2c_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2c_premise": {
+    "n": 8,
+    "first": [
+     [
+      "couple_employment"
+     ],
+     [
+      "couple_exempt"
+     ],
+     [
+      "couple_one_exempt"
+     ],
+     [
+      "individual_employment"
+     ],
+     [
+      "individual_exempt"
+     ],
+     [
+      "individual_other"
+     ]
+    ]
+   },
+   "f2d_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2e_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2e_premise": {
+    "n": 2,
+    "first": [
+     [
+      "couple_exempt",
+      "couple_employment"
+     ],
+     [
+      "individual_exempt",
+      "individual_employment"
+     ]
+    ]
+   },
+   "rebate_not_exact": {
+    "n": 0,
+    "first": []
+   },
+   "top_rate": {
+    "n": 8,
+    "first": [
+     [
+      "couple_employment",
+      "39000"
+     ],
+     [
+      "couple_exempt",
+      "39000"
+     ],
+     [
+      "couple_one_exempt",
+      "39000"
+     ],
+     [
+      "individual_employment",
+      "39000"
+     ],
+     [
+      "individual_exempt",
+      "39000"
+     ],
+     [
+      "individual_other",
+      "39000"
+     ]
+    ]
+   }
+  }
+ },
+ "first-band-scope=employment-only": {
+  "readings": {
+   "F2-first-band-scope": "employment-only"
+  },
+  "stats": {
+   "atoms": 4300552,
+   "ground_s": 4.995,
+   "solve_s": 3.314,
+   "max_atoms_one_grounding": 830126
+  },
+  "summary": {
+   "ambiguous": {
+    "n": 0,
+    "first": []
+   },
+   "f2a_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2a_premise": {
+    "n": 8,
+    "first": [
+     [
+      "couple_employment"
+     ],
+     [
+      "couple_exempt"
+     ],
+     [
+      "couple_one_exempt"
+     ],
+     [
+      "individual_employment"
+     ],
+     [
+      "individual_exempt"
+     ],
+     [
+      "individual_other"
+     ]
+    ]
+   },
+   "f2b_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2b_premise": {
+    "n": 6,
+    "first": [
+     [
+      "couple",
+      "b"
+     ],
+     [
+      "couple",
+      "c"
+     ],
+     [
+      "couple",
+      "d"
+     ],
+     [
+      "individual",
+      "b"
+     ],
+     [
+      "individual",
+      "c"
+     ],
+     [
+      "individual",
+      "d"
+     ]
+    ]
+   },
+   "f2c_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2c_premise": {
+    "n": 8,
+    "first": [
+     [
+      "couple_employment"
+     ],
+     [
+      "couple_exempt"
+     ],
+     [
+      "couple_one_exempt"
+     ],
+     [
+      "individual_employment"
+     ],
+     [
+      "individual_exempt"
+     ],
+     [
+      "individual_other"
+     ]
+    ]
+   },
+   "f2d_fail": {
+    "n": 2,
+    "first": [
+     [
+      "individual_other",
+      "v(no,stated)",
+      "5",
+      "into_block",
+      "5000"
+     ],
+     [
+      "woman_mixed",
+      "v(no,stated)",
+      "5",
+      "into_block",
+      "1000"
+     ]
+    ]
+   },
+   "f2e_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2e_premise": {
+    "n": 2,
+    "first": [
+     [
+      "couple_exempt",
+      "couple_employment"
+     ],
+     [
+      "individual_exempt",
+      "individual_employment"
+     ]
+    ]
+   },
+   "rebate_not_exact": {
+    "n": 0,
+    "first": []
+   },
+   "top_rate": {
+    "n": 8,
+    "first": [
+     [
+      "couple_employment",
+      "39000"
+     ],
+     [
+      "couple_exempt",
+      "39000"
+     ],
+     [
+      "couple_one_exempt",
+      "39000"
+     ],
+     [
+      "individual_employment",
+      "39000"
+     ],
+     [
+      "individual_exempt",
+      "39000"
+     ],
+     [
+      "individual_other",
+      "39000"
+     ]
+    ]
+   }
+  }
+ },
+ "first-band-scope=literal-cliff": {
+  "readings": {
+   "F2-first-band-scope": "literal-cliff"
+  },
+  "stats": {
+   "atoms": 3480454,
+   "ground_s": 3.843,
+   "solve_s": 2.644,
+   "max_atoms_one_grounding": 700107
+  },
+  "summary": {
+   "ambiguous": {
+    "n": 0,
+    "first": []
+   },
+   "f2a_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2a_premise": {
+    "n": 8,
+    "first": [
+     [
+      "couple_employment"
+     ],
+     [
+      "couple_exempt"
+     ],
+     [
+      "couple_one_exempt"
+     ],
+     [
+      "individual_employment"
+     ],
+     [
+      "individual_exempt"
+     ],
+     [
+      "individual_other"
+     ]
+    ]
+   },
+   "f2b_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2b_premise": {
+    "n": 6,
+    "first": [
+     [
+      "couple",
+      "b"
+     ],
+     [
+      "couple",
+      "c"
+     ],
+     [
+      "couple",
+      "d"
+     ],
+     [
+      "individual",
+      "b"
+     ],
+     [
+      "individual",
+      "c"
+     ],
+     [
+      "individual",
+      "d"
+     ]
+    ]
+   },
+   "f2c_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2c_premise": {
+    "n": 8,
+    "first": [
+     [
+      "couple_employment"
+     ],
+     [
+      "couple_exempt"
+     ],
+     [
+      "couple_one_exempt"
+     ],
+     [
+      "individual_employment"
+     ],
+     [
+      "individual_exempt"
+     ],
+     [
+      "individual_other"
+     ]
+    ]
+   },
+   "f2d_fail": {
+    "n": 2,
+    "first": [
+     [
+      "individual_other",
+      "v(no,stated)",
+      "5",
+      "into_block",
+      "5000"
+     ],
+     [
+      "woman_mixed",
+      "v(no,stated)",
+      "5",
+      "into_block",
+      "5000"
+     ]
+    ]
+   },
+   "f2e_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2e_premise": {
+    "n": 2,
+    "first": [
+     [
+      "couple_exempt",
+      "couple_employment"
+     ],
+     [
+      "individual_exempt",
+      "individual_employment"
+     ]
+    ]
+   },
+   "rebate_not_exact": {
+    "n": 0,
+    "first": []
+   },
+   "top_rate": {
+    "n": 8,
+    "first": [
+     [
+      "couple_employment",
+      "39000"
+     ],
+     [
+      "couple_exempt",
+      "39000"
+     ],
+     [
+      "couple_one_exempt",
+      "39000"
+     ],
+     [
+      "individual_employment",
+      "39000"
+     ],
+     [
+      "individual_exempt",
+      "39000"
+     ],
+     [
+      "individual_other",
+      "39000"
+     ]
+    ]
+   }
+  }
+ },
+ "womens-rebate=exclude-1pct": {
+  "readings": {
+   "F2-womens-rebate": "exclude-1pct"
+  },
+  "stats": {
+   "atoms": 3480452,
+   "ground_s": 3.814,
+   "solve_s": 2.653,
+   "max_atoms_one_grounding": 700107
+  },
+  "summary": {
+   "ambiguous": {
+    "n": 0,
+    "first": []
+   },
+   "f2a_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2a_premise": {
+    "n": 8,
+    "first": [
+     [
+      "couple_employment"
+     ],
+     [
+      "couple_exempt"
+     ],
+     [
+      "couple_one_exempt"
+     ],
+     [
+      "individual_employment"
+     ],
+     [
+      "individual_exempt"
+     ],
+     [
+      "individual_other"
+     ]
+    ]
+   },
+   "f2b_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2b_premise": {
+    "n": 6,
+    "first": [
+     [
+      "couple",
+      "b"
+     ],
+     [
+      "couple",
+      "c"
+     ],
+     [
+      "couple",
+      "d"
+     ],
+     [
+      "individual",
+      "b"
+     ],
+     [
+      "individual",
+      "c"
+     ],
+     [
+      "individual",
+      "d"
+     ]
+    ]
+   },
+   "f2c_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2c_premise": {
+    "n": 8,
+    "first": [
+     [
+      "couple_employment"
+     ],
+     [
+      "couple_exempt"
+     ],
+     [
+      "couple_one_exempt"
+     ],
+     [
+      "individual_employment"
+     ],
+     [
+      "individual_exempt"
+     ],
+     [
+      "individual_other"
+     ]
+    ]
+   },
+   "f2d_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2e_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2e_premise": {
+    "n": 2,
+    "first": [
+     [
+      "couple_exempt",
+      "couple_employment"
+     ],
+     [
+      "individual_exempt",
+      "individual_employment"
+     ]
+    ]
+   },
+   "rebate_not_exact": {
+    "n": 0,
+    "first": []
+   },
+   "top_rate": {
+    "n": 8,
+    "first": [
+     [
+      "couple_employment",
+      "39000"
+     ],
+     [
+      "couple_exempt",
+      "39000"
+     ],
+     [
+      "couple_one_exempt",
+      "39000"
+     ],
+     [
+      "individual_employment",
+      "39000"
+     ],
+     [
+      "individual_exempt",
+      "39000"
+     ],
+     [
+      "individual_other",
+      "39000"
+     ]
+    ]
+   }
+  }
+ },
+ "observation: surcharge=percentage-points": {
+  "readings": {
+   "F2-surcharge": "percentage-points"
+  },
+  "stats": {
+   "atoms": 3480452,
+   "ground_s": 4.058,
+   "solve_s": 2.623,
+   "max_atoms_one_grounding": 700107
+  },
+  "summary": {
+   "ambiguous": {
+    "n": 0,
+    "first": []
+   },
+   "f2a_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2a_premise": {
+    "n": 8,
+    "first": [
+     [
+      "couple_employment"
+     ],
+     [
+      "couple_exempt"
+     ],
+     [
+      "couple_one_exempt"
+     ],
+     [
+      "individual_employment"
+     ],
+     [
+      "individual_exempt"
+     ],
+     [
+      "individual_other"
+     ]
+    ]
+   },
+   "f2b_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2b_premise": {
+    "n": 6,
+    "first": [
+     [
+      "couple",
+      "b"
+     ],
+     [
+      "couple",
+      "c"
+     ],
+     [
+      "couple",
+      "d"
+     ],
+     [
+      "individual",
+      "b"
+     ],
+     [
+      "individual",
+      "c"
+     ],
+     [
+      "individual",
+      "d"
+     ]
+    ]
+   },
+   "f2c_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2c_premise": {
+    "n": 8,
+    "first": [
+     [
+      "couple_employment"
+     ],
+     [
+      "couple_exempt"
+     ],
+     [
+      "couple_one_exempt"
+     ],
+     [
+      "individual_employment"
+     ],
+     [
+      "individual_exempt"
+     ],
+     [
+      "individual_other"
+     ]
+    ]
+   },
+   "f2d_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2e_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2e_premise": {
+    "n": 2,
+    "first": [
+     [
+      "couple_exempt",
+      "couple_employment"
+     ],
+     [
+      "individual_exempt",
+      "individual_employment"
+     ]
+    ]
+   },
+   "rebate_not_exact": {
+    "n": 0,
+    "first": []
+   },
+   "top_rate": {
+    "n": 8,
+    "first": [
+     [
+      "couple_employment",
+      "60000"
+     ],
+     [
+      "couple_exempt",
+      "60000"
+     ],
+     [
+      "couple_one_exempt",
+      "60000"
+     ],
+     [
+      "individual_employment",
+      "60000"
+     ],
+     [
+      "individual_exempt",
+      "60000"
+     ],
+     [
+      "individual_other",
+      "60000"
+     ]
+    ]
+   }
+  }
+ },
+ "observation: surcharge-base=whole-d-band": {
+  "readings": {
+   "F2-surcharge-base": "whole-d-band"
+  },
+  "stats": {
+   "atoms": 3480461,
+   "ground_s": 3.903,
+   "solve_s": 2.646,
+   "max_atoms_one_grounding": 700109
+  },
+  "summary": {
+   "ambiguous": {
+    "n": 0,
+    "first": []
+   },
+   "f2a_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2a_premise": {
+    "n": 8,
+    "first": [
+     [
+      "couple_employment"
+     ],
+     [
+      "couple_exempt"
+     ],
+     [
+      "couple_one_exempt"
+     ],
+     [
+      "individual_employment"
+     ],
+     [
+      "individual_exempt"
+     ],
+     [
+      "individual_other"
+     ]
+    ]
+   },
+   "f2b_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2b_premise": {
+    "n": 6,
+    "first": [
+     [
+      "couple",
+      "b"
+     ],
+     [
+      "couple",
+      "c"
+     ],
+     [
+      "couple",
+      "d"
+     ],
+     [
+      "individual",
+      "b"
+     ],
+     [
+      "individual",
+      "c"
+     ],
+     [
+      "individual",
+      "d"
+     ]
+    ]
+   },
+   "f2c_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2c_premise": {
+    "n": 8,
+    "first": [
+     [
+      "couple_employment"
+     ],
+     [
+      "couple_exempt"
+     ],
+     [
+      "couple_one_exempt"
+     ],
+     [
+      "individual_employment"
+     ],
+     [
+      "individual_exempt"
+     ],
+     [
+      "individual_other"
+     ]
+    ]
+   },
+   "f2d_fail": {
+    "n": 9,
+    "first": [
+     [
+      "couple_employment",
+      "v(no,stated)",
+      "20",
+      "into_block",
+      "54000"
+     ],
+     [
+      "couple_exempt",
+      "v(yes,computed)",
+      "20",
+      "into_block",
+      "54000"
+     ],
+     [
+      "couple_one_exempt",
+      "v(no,stated)",
+      "20",
+      "into_block",
+      "54000"
+     ],
+     [
+      "couple_one_exempt",
+      "v(yes,computed)",
+      "20",
+      "into_block",
+      "54000"
+     ],
+     [
+      "individual_employment",
+      "v(no,stated)",
+      "20",
+      "into_block",
+      "60000"
+     ],
+     [
+      "individual_exempt",
+      "v(yes,computed)",
+      "20",
+      "into_block",
+      "60000"
+     ]
+    ]
+   },
+   "f2e_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2e_premise": {
+    "n": 2,
+    "first": [
+     [
+      "couple_exempt",
+      "couple_employment"
+     ],
+     [
+      "individual_exempt",
+      "individual_employment"
+     ]
+    ]
+   },
+   "rebate_not_exact": {
+    "n": 0,
+    "first": []
+   },
+   "top_rate": {
+    "n": 8,
+    "first": [
+     [
+      "couple_employment",
+      "39000"
+     ],
+     [
+      "couple_exempt",
+      "39000"
+     ],
+     [
+      "couple_one_exempt",
+      "39000"
+     ],
+     [
+      "individual_employment",
+      "39000"
+     ],
+     [
+      "individual_exempt",
+      "39000"
+     ],
+     [
+      "individual_other",
+      "39000"
+     ]
+    ]
+   }
+  }
+ },
+ "observation: surcharge-base=tiers-exclusive": {
+  "readings": {
+   "F2-surcharge-base": "tiers-exclusive"
+  },
+  "stats": {
+   "atoms": 3480461,
+   "ground_s": 3.831,
+   "solve_s": 2.597,
+   "max_atoms_one_grounding": 700109
+  },
+  "summary": {
+   "ambiguous": {
+    "n": 0,
+    "first": []
+   },
+   "f2a_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2a_premise": {
+    "n": 8,
+    "first": [
+     [
+      "couple_employment"
+     ],
+     [
+      "couple_exempt"
+     ],
+     [
+      "couple_one_exempt"
+     ],
+     [
+      "individual_employment"
+     ],
+     [
+      "individual_exempt"
+     ],
+     [
+      "individual_other"
+     ]
+    ]
+   },
+   "f2b_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2b_premise": {
+    "n": 6,
+    "first": [
+     [
+      "couple",
+      "b"
+     ],
+     [
+      "couple",
+      "c"
+     ],
+     [
+      "couple",
+      "d"
+     ],
+     [
+      "individual",
+      "b"
+     ],
+     [
+      "individual",
+      "c"
+     ],
+     [
+      "individual",
+      "d"
+     ]
+    ]
+   },
+   "f2c_fail": {
+    "n": 9,
+    "first": [
+     [
+      "couple_employment",
+      "v(no,stated)",
+      "50",
+      "into_block",
+      "-180000"
+     ],
+     [
+      "couple_exempt",
+      "v(yes,computed)",
+      "50",
+      "into_block",
+      "-180000"
+     ],
+     [
+      "couple_one_exempt",
+      "v(no,stated)",
+      "50",
+      "into_block",
+      "-180000"
+     ],
+     [
+      "couple_one_exempt",
+      "v(yes,computed)",
+      "50",
+      "into_block",
+      "-180000"
+     ],
+     [
+      "individual_employment",
+      "v(no,stated)",
+      "50",
+      "into_block",
+      "-180000"
+     ],
+     [
+      "individual_exempt",
+      "v(yes,computed)",
+      "50",
+      "into_block",
+      "-180000"
+     ]
+    ]
+   },
+   "f2c_premise": {
+    "n": 8,
+    "first": [
+     [
+      "couple_employment"
+     ],
+     [
+      "couple_exempt"
+     ],
+     [
+      "couple_one_exempt"
+     ],
+     [
+      "individual_employment"
+     ],
+     [
+      "individual_exempt"
+     ],
+     [
+      "individual_other"
+     ]
+    ]
+   },
+   "f2d_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2e_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2e_premise": {
+    "n": 2,
+    "first": [
+     [
+      "couple_exempt",
+      "couple_employment"
+     ],
+     [
+      "individual_exempt",
+      "individual_employment"
+     ]
+    ]
+   },
+   "rebate_not_exact": {
+    "n": 0,
+    "first": []
+   },
+   "top_rate": {
+    "n": 8,
+    "first": [
+     [
+      "couple_employment",
+      "39000"
+     ],
+     [
+      "couple_exempt",
+      "39000"
+     ],
+     [
+      "couple_one_exempt",
+      "39000"
+     ],
+     [
+      "individual_employment",
+      "39000"
+     ],
+     [
+      "individual_exempt",
+      "39000"
+     ],
+     [
+      "individual_other",
+      "39000"
+     ]
+    ]
+   }
+  }
+ },
+ "observation: 1pct=only-within-band-a": {
+  "readings": {
+   "F2-1pct": "only-within-band-a"
+  },
+  "stats": {
+   "atoms": 3500447,
+   "ground_s": 3.854,
+   "solve_s": 2.658,
+   "max_atoms_one_grounding": 720098
+  },
+  "summary": {
+   "ambiguous": {
+    "n": 0,
+    "first": []
+   },
+   "f2a_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2a_premise": {
+    "n": 8,
+    "first": [
+     [
+      "couple_employment"
+     ],
+     [
+      "couple_exempt"
+     ],
+     [
+      "couple_one_exempt"
+     ],
+     [
+      "individual_employment"
+     ],
+     [
+      "individual_exempt"
+     ],
+     [
+      "individual_other"
+     ]
+    ]
+   },
+   "f2b_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2b_premise": {
+    "n": 6,
+    "first": [
+     [
+      "couple",
+      "b"
+     ],
+     [
+      "couple",
+      "c"
+     ],
+     [
+      "couple",
+      "d"
+     ],
+     [
+      "individual",
+      "b"
+     ],
+     [
+      "individual",
+      "c"
+     ],
+     [
+      "individual",
+      "d"
+     ]
+    ]
+   },
+   "f2c_fail": {
+    "n": 0,
+    "first": []
+   },
+   "f2c_premise": {
+    "n": 8,
+    "first": [
+     [
+      "couple_employment"
+     ],
+     [
+      "couple_exempt"
+     ],
+     [
+      "couple_one_exempt"
+     ],
+     [
+      "individual_employment"
+     ],
+     [
+      "individual_exempt"
+     ],
+     [
+      "individual_other"
+     ]
+    ]
+   },
+   "f2d_fail": {
+    "n": 3,
+    "first": [
+     [
+      "couple_exempt",
+      "v(yes,stated)",
+      "6",
+      "into_block",
+      "6000"
+     ],
+     [
+      "couple_one_exempt",
+      "v(yes,stated)",
+      "6",
+      "into_block",
+      "6000"
+     ],
+     [
+      "individual_exempt",
+      "v(yes,stated)",
+      "5",
+      "into_block",
+      "5000"
+     ]
+    ]
+   },
+   "f2e_fail": {
+    "n": 39982,
+    "first": [
+     [
+      "couple_exempt",
+      "couple_employment",
+      "10",
+      "at",
+      "0",
+      "6000"
+     ],
+     [
+      "couple_exempt",
+      "couple_employment",
+      "10",
+      "open",
+      "0",
+      "6000"
+     ],
+     [
+      "couple_exempt",
+      "couple_employment",
+      "100",
+      "at",
+      "0",
+      "6000"
+     ],
+     [
+      "couple_exempt",
+      "couple_employment",
+      "100",
+      "open",
+      "0",
+      "6000"
+     ],
+     [
+      "couple_exempt",
+      "couple_employment",
+      "1000",
+      "at",
+      "0",
+      "6000"
+     ],
+     [
+      "couple_exempt",
+      "couple_employment",
+      "1000",
+      "open",
+      "0",
+      "6000"
+     ]
+    ]
+   },
+   "f2e_premise": {
+    "n": 2,
+    "first": [
+     [
+      "couple_exempt",
+      "couple_employment"
+     ],
+     [
+      "individual_exempt",
+      "individual_employment"
+     ]
+    ]
+   },
+   "rebate_not_exact": {
+    "n": 0,
+    "first": []
+   },
+   "top_rate": {
+    "n": 8,
+    "first": [
+     [
+      "couple_employment",
+      "39000"
+     ],
+     [
+      "couple_exempt",
+      "39000"
+     ],
+     [
+      "couple_one_exempt",
+      "39000"
+     ],
+     [
+      "individual_employment",
+      "39000"
+     ],
+     [
+      "individual_exempt",
+      "39000"
+     ],
+     [
+      "individual_other",
+      "39000"
+     ]
+    ]
+   }
+  }
+ },
+ "F2f": {
+  "premise_model": [
+   "other_blocks(t,0)",
+   "resident(t)",
+   "female(t)",
+   "rebate_eligible(t)",
+   "sched(individual)"
+  ],
+  "counterexample": null
+ }
+}

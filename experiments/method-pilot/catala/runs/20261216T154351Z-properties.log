@@ -1,0 +1,336 @@
+2026-12-16T15:43:51Z log: <repo>/experiments/method-pilot/catala/runs/20261216T154351Z-properties.log
+2026-12-16T15:43:51Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:43:56Z end catala Batch rc=0 4.73s
+2026-12-16T15:43:56Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:43:57Z end catala Batch rc=0 0.70s
+2026-12-16T15:43:57Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:02Z end catala Batch rc=0 4.75s
+2026-12-16T15:44:02Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:02Z end catala Batch rc=0 0.70s
+2026-12-16T15:44:02Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:07Z end catala Batch rc=0 4.72s
+2026-12-16T15:44:07Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:08Z end catala Batch rc=0 0.70s
+2026-12-16T15:44:08Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:13Z end catala Batch rc=0 4.77s
+2026-12-16T15:44:13Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:13Z end catala Batch rc=0 0.70s
+2026-12-16T15:44:14Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:18Z end catala Batch rc=0 4.74s
+2026-12-16T15:44:18Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:19Z end catala Batch rc=0 0.70s
+2026-12-16T15:44:19Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:24Z end catala Batch rc=0 4.70s
+2026-12-16T15:44:24Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:24Z end catala Batch rc=0 0.70s
+2026-12-16T15:44:25Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:29Z end catala Batch rc=0 4.69s
+2026-12-16T15:44:29Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:30Z end catala Batch rc=0 0.70s
+2026-12-16T15:44:30Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:35Z end catala Batch rc=0 4.86s
+2026-12-16T15:44:35Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:36Z end catala Batch rc=0 0.72s
+2026-12-16T15:44:36Z F2 readings {"F2-first-band-scope": "all-income", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "slice-wise"} done
+2026-12-16T15:44:36Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:37Z end catala Batch rc=0 1.12s
+2026-12-16T15:44:37Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:38Z end catala Batch rc=0 1.13s
+2026-12-16T15:44:38Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:39Z end catala Batch rc=0 1.11s
+2026-12-16T15:44:39Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:40Z end catala Batch rc=0 1.12s
+2026-12-16T15:44:40Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:41Z end catala Batch rc=0 1.11s
+2026-12-16T15:44:41Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:42Z end catala Batch rc=0 1.13s
+2026-12-16T15:44:43Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:44Z end catala Batch rc=0 1.10s
+2026-12-16T15:44:44Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:45Z end catala Batch rc=0 1.15s
+2026-12-16T15:44:45Z F2 readings {"F2-first-band-scope": "all-income", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "whole-d-band"} done
+2026-12-16T15:44:45Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:46Z end catala Batch rc=0 1.13s
+2026-12-16T15:44:46Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:47Z end catala Batch rc=0 1.11s
+2026-12-16T15:44:47Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:48Z end catala Batch rc=0 1.11s
+2026-12-16T15:44:48Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:49Z end catala Batch rc=0 1.12s
+2026-12-16T15:44:49Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:51Z end catala Batch rc=0 1.13s
+2026-12-16T15:44:51Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:52Z end catala Batch rc=0 1.11s
+2026-12-16T15:44:52Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:53Z end catala Batch rc=0 1.11s
+2026-12-16T15:44:53Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:54Z end catala Batch rc=0 1.17s
+2026-12-16T15:44:54Z F2 readings {"F2-first-band-scope": "all-income", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "tiers-exclusive"} done
+2026-12-16T15:44:54Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:55Z end catala Batch rc=0 1.11s
+2026-12-16T15:44:55Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:56Z end catala Batch rc=0 1.11s
+2026-12-16T15:44:56Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:57Z end catala Batch rc=0 1.11s
+2026-12-16T15:44:57Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:44:58Z end catala Batch rc=0 1.12s
+2026-12-16T15:44:58Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:00Z end catala Batch rc=0 1.11s
+2026-12-16T15:45:00Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:01Z end catala Batch rc=0 1.12s
+2026-12-16T15:45:01Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:02Z end catala Batch rc=0 1.11s
+2026-12-16T15:45:02Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:03Z end catala Batch rc=0 1.14s
+2026-12-16T15:45:03Z F2 readings {"F2-first-band-scope": "all-income", "F2-surcharge": "percentage-points", "F2-surcharge-base": "slice-wise"} done
+2026-12-16T15:45:03Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:04Z end catala Batch rc=0 1.11s
+2026-12-16T15:45:04Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:05Z end catala Batch rc=0 1.12s
+2026-12-16T15:45:05Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:06Z end catala Batch rc=0 1.13s
+2026-12-16T15:45:06Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:08Z end catala Batch rc=0 1.12s
+2026-12-16T15:45:08Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:09Z end catala Batch rc=0 1.12s
+2026-12-16T15:45:09Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:10Z end catala Batch rc=0 1.12s
+2026-12-16T15:45:10Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:11Z end catala Batch rc=0 1.10s
+2026-12-16T15:45:11Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:12Z end catala Batch rc=0 1.15s
+2026-12-16T15:45:12Z F2 readings {"F2-first-band-scope": "all-income", "F2-surcharge": "percentage-points", "F2-surcharge-base": "whole-d-band"} done
+2026-12-16T15:45:12Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:13Z end catala Batch rc=0 1.10s
+2026-12-16T15:45:13Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:14Z end catala Batch rc=0 1.11s
+2026-12-16T15:45:14Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:16Z end catala Batch rc=0 1.12s
+2026-12-16T15:45:16Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:17Z end catala Batch rc=0 1.12s
+2026-12-16T15:45:17Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:18Z end catala Batch rc=0 1.11s
+2026-12-16T15:45:18Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:19Z end catala Batch rc=0 1.12s
+2026-12-16T15:45:19Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:20Z end catala Batch rc=0 1.10s
+2026-12-16T15:45:20Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:21Z end catala Batch rc=0 1.16s
+2026-12-16T15:45:21Z F2 readings {"F2-first-band-scope": "all-income", "F2-surcharge": "percentage-points", "F2-surcharge-base": "tiers-exclusive"} done
+2026-12-16T15:45:21Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:22Z end catala Batch rc=0 1.11s
+2026-12-16T15:45:22Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:24Z end catala Batch rc=0 1.15s
+2026-12-16T15:45:24Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:25Z end catala Batch rc=0 1.12s
+2026-12-16T15:45:25Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:26Z end catala Batch rc=0 1.12s
+2026-12-16T15:45:26Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:27Z end catala Batch rc=0 1.15s
+2026-12-16T15:45:27Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:28Z end catala Batch rc=0 1.12s
+2026-12-16T15:45:28Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:29Z end catala Batch rc=0 1.10s
+2026-12-16T15:45:29Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:30Z end catala Batch rc=0 1.15s
+2026-12-16T15:45:30Z F2 readings {"F2-first-band-scope": "employment-only", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "slice-wise"} done
+2026-12-16T15:45:30Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:32Z end catala Batch rc=0 1.11s
+2026-12-16T15:45:32Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:33Z end catala Batch rc=0 1.14s
+2026-12-16T15:45:33Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:34Z end catala Batch rc=0 1.13s
+2026-12-16T15:45:34Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:35Z end catala Batch rc=0 1.12s
+2026-12-16T15:45:35Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:36Z end catala Batch rc=0 1.15s
+2026-12-16T15:45:36Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:37Z end catala Batch rc=0 1.11s
+2026-12-16T15:45:37Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:39Z end catala Batch rc=0 1.11s
+2026-12-16T15:45:39Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:40Z end catala Batch rc=0 1.14s
+2026-12-16T15:45:40Z F2 readings {"F2-first-band-scope": "employment-only", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "whole-d-band"} done
+2026-12-16T15:45:40Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:41Z end catala Batch rc=0 1.11s
+2026-12-16T15:45:41Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:42Z end catala Batch rc=0 1.15s
+2026-12-16T15:45:42Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:43Z end catala Batch rc=0 1.11s
+2026-12-16T15:45:43Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:44Z end catala Batch rc=0 1.13s
+2026-12-16T15:45:44Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:45Z end catala Batch rc=0 1.17s
+2026-12-16T15:45:46Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:47Z end catala Batch rc=0 1.11s
+2026-12-16T15:45:47Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:48Z end catala Batch rc=0 1.11s
+2026-12-16T15:45:48Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:49Z end catala Batch rc=0 1.14s
+2026-12-16T15:45:49Z F2 readings {"F2-first-band-scope": "employment-only", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "tiers-exclusive"} done
+2026-12-16T15:45:49Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:50Z end catala Batch rc=0 1.11s
+2026-12-16T15:45:50Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:51Z end catala Batch rc=0 1.14s
+2026-12-16T15:45:51Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:52Z end catala Batch rc=0 1.11s
+2026-12-16T15:45:52Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:53Z end catala Batch rc=0 1.12s
+2026-12-16T15:45:54Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:55Z end catala Batch rc=0 1.15s
+2026-12-16T15:45:55Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:56Z end catala Batch rc=0 1.11s
+2026-12-16T15:45:56Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:57Z end catala Batch rc=0 1.11s
+2026-12-16T15:45:57Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:58Z end catala Batch rc=0 1.14s
+2026-12-16T15:45:58Z F2 readings {"F2-first-band-scope": "employment-only", "F2-surcharge": "percentage-points", "F2-surcharge-base": "slice-wise"} done
+2026-12-16T15:45:58Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:45:59Z end catala Batch rc=0 1.11s
+2026-12-16T15:45:59Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:00Z end catala Batch rc=0 1.15s
+2026-12-16T15:46:00Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:02Z end catala Batch rc=0 1.12s
+2026-12-16T15:46:02Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:03Z end catala Batch rc=0 1.12s
+2026-12-16T15:46:03Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:04Z end catala Batch rc=0 1.14s
+2026-12-16T15:46:04Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:05Z end catala Batch rc=0 1.12s
+2026-12-16T15:46:05Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:06Z end catala Batch rc=0 1.11s
+2026-12-16T15:46:06Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:07Z end catala Batch rc=0 1.14s
+2026-12-16T15:46:07Z F2 readings {"F2-first-band-scope": "employment-only", "F2-surcharge": "percentage-points", "F2-surcharge-base": "whole-d-band"} done
+2026-12-16T15:46:07Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:08Z end catala Batch rc=0 1.11s
+2026-12-16T15:46:08Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:10Z end catala Batch rc=0 1.15s
+2026-12-16T15:46:10Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:11Z end catala Batch rc=0 1.11s
+2026-12-16T15:46:11Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:12Z end catala Batch rc=0 1.13s
+2026-12-16T15:46:12Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:13Z end catala Batch rc=0 1.14s
+2026-12-16T15:46:13Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:14Z end catala Batch rc=0 1.10s
+2026-12-16T15:46:14Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:15Z end catala Batch rc=0 1.12s
+2026-12-16T15:46:15Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:17Z end catala Batch rc=0 1.14s
+2026-12-16T15:46:17Z F2 readings {"F2-first-band-scope": "employment-only", "F2-surcharge": "percentage-points", "F2-surcharge-base": "tiers-exclusive"} done
+2026-12-16T15:46:17Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:18Z end catala Batch rc=0 1.12s
+2026-12-16T15:46:18Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:19Z end catala Batch rc=0 1.12s
+2026-12-16T15:46:19Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:20Z end catala Batch rc=0 1.11s
+2026-12-16T15:46:20Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:21Z end catala Batch rc=0 1.12s
+2026-12-16T15:46:21Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:22Z end catala Batch rc=0 1.12s
+2026-12-16T15:46:22Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:23Z end catala Batch rc=0 1.11s
+2026-12-16T15:46:23Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:24Z end catala Batch rc=0 1.10s
+2026-12-16T15:46:24Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:26Z end catala Batch rc=0 1.15s
+2026-12-16T15:46:26Z F2 readings {"F2-first-band-scope": "literal-cliff", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "slice-wise"} done
+2026-12-16T15:46:26Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:27Z end catala Batch rc=0 1.13s
+2026-12-16T15:46:27Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:28Z end catala Batch rc=0 1.12s
+2026-12-16T15:46:28Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:29Z end catala Batch rc=0 1.11s
+2026-12-16T15:46:29Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:30Z end catala Batch rc=0 1.12s
+2026-12-16T15:46:30Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:31Z end catala Batch rc=0 1.13s
+2026-12-16T15:46:31Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:32Z end catala Batch rc=0 1.11s
+2026-12-16T15:46:33Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:34Z end catala Batch rc=0 1.11s
+2026-12-16T15:46:34Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:35Z end catala Batch rc=0 1.14s
+2026-12-16T15:46:35Z F2 readings {"F2-first-band-scope": "literal-cliff", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "whole-d-band"} done
+2026-12-16T15:46:35Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:36Z end catala Batch rc=0 1.13s
+2026-12-16T15:46:36Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:37Z end catala Batch rc=0 1.13s
+2026-12-16T15:46:37Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:38Z end catala Batch rc=0 1.12s
+2026-12-16T15:46:38Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:39Z end catala Batch rc=0 1.12s
+2026-12-16T15:46:39Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:41Z end catala Batch rc=0 1.14s
+2026-12-16T15:46:41Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:42Z end catala Batch rc=0 1.12s
+2026-12-16T15:46:42Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:43Z end catala Batch rc=0 1.11s
+2026-12-16T15:46:43Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:44Z end catala Batch rc=0 1.14s
+2026-12-16T15:46:44Z F2 readings {"F2-first-band-scope": "literal-cliff", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "tiers-exclusive"} done
+2026-12-16T15:46:44Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:45Z end catala Batch rc=0 1.11s
+2026-12-16T15:46:45Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:46Z end catala Batch rc=0 1.12s
+2026-12-16T15:46:46Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:47Z end catala Batch rc=0 1.11s
+2026-12-16T15:46:47Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:49Z end catala Batch rc=0 1.12s
+2026-12-16T15:46:49Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:50Z end catala Batch rc=0 1.11s
+2026-12-16T15:46:50Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:51Z end catala Batch rc=0 1.12s
+2026-12-16T15:46:51Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:52Z end catala Batch rc=0 1.12s
+2026-12-16T15:46:52Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:53Z end catala Batch rc=0 1.14s
+2026-12-16T15:46:53Z F2 readings {"F2-first-band-scope": "literal-cliff", "F2-surcharge": "percentage-points", "F2-surcharge-base": "slice-wise"} done
+2026-12-16T15:46:53Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:54Z end catala Batch rc=0 1.12s
+2026-12-16T15:46:54Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:55Z end catala Batch rc=0 1.11s
+2026-12-16T15:46:55Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:57Z end catala Batch rc=0 1.12s
+2026-12-16T15:46:57Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:58Z end catala Batch rc=0 1.12s
+2026-12-16T15:46:58Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:46:59Z end catala Batch rc=0 1.13s
+2026-12-16T15:46:59Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:47:00Z end catala Batch rc=0 1.11s
+2026-12-16T15:47:00Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:47:01Z end catala Batch rc=0 1.10s
+2026-12-16T15:47:01Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:47:02Z end catala Batch rc=0 1.14s
+2026-12-16T15:47:02Z F2 readings {"F2-first-band-scope": "literal-cliff", "F2-surcharge": "percentage-points", "F2-surcharge-base": "whole-d-band"} done
+2026-12-16T15:47:02Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:47:03Z end catala Batch rc=0 1.11s
+2026-12-16T15:47:03Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:47:05Z end catala Batch rc=0 1.11s
+2026-12-16T15:47:05Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:47:06Z end catala Batch rc=0 1.11s
+2026-12-16T15:47:06Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:47:07Z end catala Batch rc=0 1.12s
+2026-12-16T15:47:07Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:47:08Z end catala Batch rc=0 1.11s
+2026-12-16T15:47:08Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:47:09Z end catala Batch rc=0 1.10s
+2026-12-16T15:47:09Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:47:10Z end catala Batch rc=0 1.12s
+2026-12-16T15:47:10Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:47:11Z end catala Batch rc=0 1.14s
+2026-12-16T15:47:11Z F2 readings {"F2-first-band-scope": "literal-cliff", "F2-surcharge": "percentage-points", "F2-surcharge-base": "tiers-exclusive"} done
+2026-12-16T15:47:18Z start catala Batch (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:47:21Z end catala Batch rc=0 2.47s
+2026-12-16T15:47:21Z start catala IncomeTaxFY2082_83 (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:47:21Z end catala IncomeTaxFY2082_83 rc=0 0.03s
+2026-12-16T15:47:21Z start catala IncomeTaxFY2082_83 (f2_income_tax_fy2082_83.catala_en) in <repo>/experiments/method-pilot/catala/faults/F2-fault-4
+2026-12-16T15:47:21Z end catala IncomeTaxFY2082_83 rc=0 0.03s
+2026-12-16T15:47:21Z F2a: checked 707184, failing under none
+2026-12-16T15:47:21Z F2c: checked 707184, failing under ['{"F2-first-band-scope": "all-income", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "tiers-exclusive"}', '{"F2-first-band-scope": "all-income", "F2-surcharge": "percentage-points", "F2-surcharge-base": "tiers-exclusive"}', '{"F2-first-band-scope": "employment-only", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "tiers-exclusive"}', '{"F2-first-band-scope": "employment-only", "F2-surcharge": "percentage-points", "F2-surcharge-base": "tiers-exclusive"}', '{"F2-first-band-scope": "literal-cliff", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "tiers-exclusive"}', '{"F2-first-band-scope": "literal-cliff", "F2-surcharge": "percentage-points", "F2-surcharge-base": "tiers-exclusive"}']
+2026-12-16T15:47:21Z F2d: checked 707184, failing under ['{"F2-first-band-scope": "all-income", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "whole-d-band"}', '{"F2-first-band-scope": "all-income", "F2-surcharge": "percentage-points", "F2-surcharge-base": "whole-d-band"}', '{"F2-first-band-scope": "employment-only", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "slice-wise"}', '{"F2-first-band-scope": "employment-only", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "tiers-exclusive"}', '{"F2-first-band-scope": "employment-only", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "whole-d-band"}', '{"F2-first-band-scope": "employment-only", "F2-surcharge": "percentage-points", "F2-surcharge-base": "slice-wise"}', '{"F2-first-band-scope": "employment-only", "F2-surcharge": "percentage-points", "F2-surcharge-base": "tiers-exclusive"}', '{"F2-first-band-scope": "employment-only", "F2-surcharge": "percentage-points", "F2-surcharge-base": "whole-d-band"}', '{"F2-first-band-scope": "literal-cliff", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "slice-wise"}', '{"F2-first-band-scope": "literal-cliff", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "tiers-exclusive"}', '{"F2-first-band-scope": "literal-cliff", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "whole-d-band"}', '{"F2-first-band-scope": "literal-cliff", "F2-surcharge": "percentage-points", "F2-surcharge-base": "slice-wise"}', '{"F2-first-band-scope": "literal-cliff", "F2-surcharge": "percentage-points", "F2-surcharge-base": "tiers-exclusive"}', '{"F2-first-band-scope": "literal-cliff", "F2-surcharge": "percentage-points", "F2-surcharge-base": "whole-d-band"}']
+2026-12-16T15:47:21Z F2e: checked 115632, failing under ['{"F2-first-band-scope": "all-income", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "slice-wise"}', '{"F2-first-band-scope": "all-income", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "tiers-exclusive"}', '{"F2-first-band-scope": "all-income", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "whole-d-band"}', '{"F2-first-band-scope": "all-income", "F2-surcharge": "percentage-points", "F2-surcharge-base": "slice-wise"}', '{"F2-first-band-scope": "all-income", "F2-surcharge": "percentage-points", "F2-surcharge-base": "tiers-exclusive"}', '{"F2-first-band-scope": "all-income", "F2-surcharge": "percentage-points", "F2-surcharge-base": "whole-d-band"}', '{"F2-first-band-scope": "employment-only", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "slice-wise"}', '{"F2-first-band-scope": "employment-only", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "tiers-exclusive"}', '{"F2-first-band-scope": "employment-only", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "whole-d-band"}', '{"F2-first-band-scope": "employment-only", "F2-surcharge": "percentage-points", "F2-surcharge-base": "slice-wise"}', '{"F2-first-band-scope": "employment-only", "F2-surcharge": "percentage-points", "F2-surcharge-base": "tiers-exclusive"}', '{"F2-first-band-scope": "employment-only", "F2-surcharge": "percentage-points", "F2-surcharge-base": "whole-d-band"}', '{"F2-first-band-scope": "literal-cliff", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "slice-wise"}', '{"F2-first-band-scope": "literal-cliff", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "tiers-exclusive"}', '{"F2-first-band-scope": "literal-cliff", "F2-surcharge": "pct-of-rate", "F2-surcharge-base": "whole-d-band"}', '{"F2-first-band-scope": "literal-cliff", "F2-surcharge": "percentage-points", "F2-surcharge-base": "slice-wise"}', '{"F2-first-band-scope": "literal-cliff", "F2-surcharge": "percentage-points", "F2-surcharge-base": "tiers-exclusive"}', '{"F2-first-band-scope": "literal-cliff", "F2-surcharge": "percentage-points", "F2-surcharge-base": "whole-d-band"}']
+2026-12-16T15:47:21Z F2f: checked 5652, failing under none
+2026-12-16T15:47:21Z F2b: checked 2, failing under none
+2026-12-16T15:47:21Z DONE

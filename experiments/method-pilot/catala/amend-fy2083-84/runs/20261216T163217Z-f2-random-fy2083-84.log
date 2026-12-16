@@ -1,0 +1,28 @@
+2026-12-16T16:32:17Z log: <repo>/experiments/method-pilot/catala/amend-fy2083-84/runs/20261216T163217Z-f2-random-fy2083-84.log
+2026-12-16T16:32:17Z 10000 incomes, statuses ['individual-employment', 'individual-other', 'individual-exempt', 'woman-remuneration', 'woman-mixed', 'couple-employment', 'couple-exempt', 'couple-one-exempt']
+2026-12-16T16:32:17Z start catala Batch (f2_income_tax.catala_en) in <repo>/experiments/method-pilot/catala/amend-fy2083-84
+2026-12-16T16:32:19Z end catala Batch rc=0 2.27s
+2026-12-16T16:32:19Z status individual-employment done
+2026-12-16T16:32:20Z start catala Batch (f2_income_tax.catala_en) in <repo>/experiments/method-pilot/catala/amend-fy2083-84
+2026-12-16T16:32:22Z end catala Batch rc=0 2.27s
+2026-12-16T16:32:22Z status individual-other done
+2026-12-16T16:32:22Z start catala Batch (f2_income_tax.catala_en) in <repo>/experiments/method-pilot/catala/amend-fy2083-84
+2026-12-16T16:32:24Z end catala Batch rc=0 2.33s
+2026-12-16T16:32:24Z status individual-exempt done
+2026-12-16T16:32:24Z start catala Batch (f2_income_tax.catala_en) in <repo>/experiments/method-pilot/catala/amend-fy2083-84
+2026-12-16T16:32:27Z end catala Batch rc=0 2.28s
+2026-12-16T16:32:27Z status woman-remuneration done
+2026-12-16T16:32:27Z start catala Batch (f2_income_tax.catala_en) in <repo>/experiments/method-pilot/catala/amend-fy2083-84
+2026-12-16T16:32:29Z end catala Batch rc=0 2.20s
+2026-12-16T16:32:29Z status woman-mixed done
+2026-12-16T16:32:29Z start catala Batch (f2_income_tax.catala_en) in <repo>/experiments/method-pilot/catala/amend-fy2083-84
+2026-12-16T16:32:31Z end catala Batch rc=0 2.16s
+2026-12-16T16:32:31Z status couple-employment done
+2026-12-16T16:32:31Z start catala Batch (f2_income_tax.catala_en) in <repo>/experiments/method-pilot/catala/amend-fy2083-84
+2026-12-16T16:32:33Z end catala Batch rc=0 2.14s
+2026-12-16T16:32:33Z status couple-exempt done
+2026-12-16T16:32:33Z start catala Batch (f2_income_tax.catala_en) in <repo>/experiments/method-pilot/catala/amend-fy2083-84
+2026-12-16T16:32:35Z end catala Batch rc=0 2.17s
+2026-12-16T16:32:35Z status couple-one-exempt done
+2026-12-16T16:32:35Z wrote 80000 rows
+2026-12-16T16:32:35Z DONE

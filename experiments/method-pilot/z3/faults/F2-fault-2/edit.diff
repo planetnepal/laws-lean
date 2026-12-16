@@ -1,0 +1,11 @@
+--- src/f2_model.py
++++ faults/F2-fault-2/src/f2_model.py
+@@ -59,7 +59,7 @@
+         "e_lo": 200_000_000,    # sch1.1.1.e  "exceeds 20 lakh up to 50 lakh" (tier 1)
+         "G": 500_000_000,       # sch1.1.1.e  "exceeds 50 lakh" (tier 2)
+         "rate_a": F(1, 100),    # sch1.1.1.a  one percent
+-        "rate_b": F(1, 10),     # sch1.1.1.b  ten percent
++        "rate_b": F(1, 100),    # FAULT: one percent. sch1.1.1.b
+         "rate_c": F(1, 5),      # sch1.1.1.c  twenty percent
+         "rate_d": F(3, 10),     # sch1.1.1.d  thirty percent
+         "fixed_b": 500_000,     # sch1.1.1.b  Rs 5,000 on the first 5 lakh "as per clause (a)"

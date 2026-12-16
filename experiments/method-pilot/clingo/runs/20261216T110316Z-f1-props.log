@@ -1,0 +1,24 @@
+2026-12-16T11:03:16Z  log: <repo>/experiments/method-pilot/clingo/runs/20261216T110316Z-f1-props.log
+2026-12-16T11:03:17Z  F1 props F1-round=largest-remainder fams=['s5.2'] find_violation=False atoms=256287 ground=0.972s solve=0.187s models=1
+2026-12-16T11:03:19Z  F1 props F1-round=largest-remainder fams=['s6.2'] find_violation=False atoms=429498 ground=1.624s solve=0.315s models=1
+2026-12-16T11:03:20Z  F1 props F1-round=largest-remainder fams=['s6a.2'] find_violation=False atoms=256287 ground=1.04s solve=0.183s models=1
+2026-12-16T11:03:22Z  F1 props F1-round=largest-remainder fams=['s7.2'] find_violation=False atoms=371158 ground=1.65s solve=0.291s models=1
+2026-12-16T11:03:28Z  F1 props F1-round=largest-remainder fams=['s7.2-units-3-1'] find_violation=False atoms=1027965 ground=4.525s solve=0.896s models=1
+2026-12-16T11:03:33Z  F1 props F1-round=largest-remainder fams=['s7.2-units-1-1-1'] find_violation=False atoms=1123956 ground=4.401s solve=1.219s models=1
+2026-12-16T11:03:42Z  F1 props F1-round=largest-remainder fams=['s7.2-prov-2-1'] find_violation=False atoms=1646485 ground=6.042s solve=2.046s models=1
+2026-12-16T11:03:43Z  F1 props F1-round=largest-remainder fams=['s5.1.a.proviso1'] find_violation=False atoms=195262 ground=1.286s solve=0.149s models=1
+2026-12-16T11:03:43Z  largest-remainder: {"f1a_premise": [8176, [["s5.2@0"], ["s5.2@1"], ["s5.2@2"]]], "f1a_fail": [0, []], "f1b_negative": [0, []], "f1b_fail": [0, []], "f1c_fail": [0, []], "f1c_ratio_fail": [0, []]}
+2026-12-16T11:03:44Z  F1 props F1-round=holder-keeps fams=['s5.2'] find_violation=False atoms=224390 ground=0.674s solve=0.216s models=1
+2026-12-16T11:03:45Z  F1 props F1-round=holder-keeps fams=['s6.2'] find_violation=False atoms=332561 ground=0.888s solve=0.356s models=1
+2026-12-16T11:03:46Z  F1 props F1-round=holder-keeps fams=['s6a.2'] find_violation=False atoms=224390 ground=0.693s solve=0.217s models=1
+2026-12-16T11:03:48Z  F1 props F1-round=holder-keeps fams=['s7.2'] find_violation=False atoms=323117 ground=1.152s solve=0.325s models=1
+2026-12-16T11:03:56Z  F1 props F1-round=holder-keeps fams=['s7.2-units-3-1'] find_violation=False atoms=1048839 ground=3.787s solve=3.926s models=1
+2026-12-16T11:05:05Z  F1 props F1-round=holder-keeps fams=['s7.2-units-1-1-1'] find_violation=False atoms=2966654 ground=15.877s solve=52.716s models=1
+2026-12-16T11:05:31Z  F1 props F1-round=holder-keeps fams=['s7.2-prov-2-1'] find_violation=False atoms=2234364 ground=9.928s solve=16.373s models=1
+2026-12-16T11:05:32Z  F1 props F1-round=holder-keeps fams=['s5.1.a.proviso1'] find_violation=False atoms=196284 ground=1.003s solve=0.162s models=1
+2026-12-16T11:05:32Z  holder-keeps: {"f1a_premise": [8176, [["s5.2@0"], ["s5.2@1"], ["s5.2@2"]]], "f1a_fail": [0, []], "f1b_negative": [0, []], "f1b_fail": [855, [["federation", "s6.2@6", 6, "s6.2@7", 5], ["federation", "s6.2@13", 11, "s6.2@14", 10], ["federation", "s6.2@19", 15, "s6.2@20", 14]]], "f1c_fail": [4065, [["s6.2@4", "federation", 4, 70, 100], ["s6.2@5", "federation", 5, 70, 100], ["s6.2@6", "federation", 6, 70, 100]]], "f1c_ratio_fail": [0, []]}
+2026-12-16T11:05:33Z  F1 props F1-round=truncate-to-federation fams=['s5.2'] find_violation=False atoms=211366 ground=0.548s solve=0.183s models=1
+2026-12-16T11:05:34Z  F1 props F1-round=truncate-to-federation fams=['s6.2'] find_violation=False atoms=332561 ground=0.963s solve=0.369s models=1
+2026-12-16T11:05:35Z  F1 props F1-round=truncate-to-federation fams=['s6a.2'] find_violation=False atoms=211366 ground=0.562s solve=0.186s models=1
+2026-12-16T11:05:37Z  F1 props F1-round=truncate-to-federation fams=['s7.2'] find_violation=False atoms=323117 ground=1.145s solve=0.331s models=1
+2026-12-16T11:05:45Z  F1 props F1-round=truncate-to-federation fams=['s7.2-units-3-1'] find_violation=False atoms=1048839 ground=4.043s solve=3.963s models=1

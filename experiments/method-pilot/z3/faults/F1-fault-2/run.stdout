@@ -1,0 +1,85 @@
+2026-12-16T11:07:32Z log file: <repo>/experiments/method-pilot/z3/faults/F1-fault-2/runs/cases.log
+2026-12-16T11:07:32Z C matters: start
+2026-12-16T11:07:35Z C matters: done
+2026-12-16T11:07:35Z C functions: start
+2026-12-16T11:07:35Z C functions: done
+2026-12-16T11:07:35Z C laws: start
+2026-12-16T11:07:58Z C laws: done
+2026-12-16T11:07:58Z F1: start
+2026-12-16T11:07:58Z F1: done
+2026-12-16T11:07:58Z F2: start
+2026-12-16T11:08:00Z F2: done
+2026-12-16T11:08:00Z answers=956 mismatches=9 unsettled=52 unsupported=9 time=28.2s
+2026-12-16T11:08:00Z DONE
+2026-12-16T11:08:00Z log file: <repo>/experiments/method-pilot/z3/faults/F1-fault-2/runs/properties.log
+2026-12-16T11:08:00Z F1 properties
+2026-12-16T11:08:00Z   F1a-s5.2-largest-remainder: premises=sat negation=unsat t=0.000s core=['F1-round=largest-remainder@s5.2']
+2026-12-16T11:08:00Z   F1b-nonneg-s5.2-largest-remainder: premises=sat negation=unsat t=0.000s core=['F1-round=largest-remainder@s5.2', 's5.2:floor']
+2026-12-16T11:08:00Z   F1b-mono-s5.2-largest-remainder: premises=sat negation=unsat t=0.000s core=['F1-round=largest-remainder@s5.2', 's5.2:floor']
+2026-12-16T11:08:00Z   F1c-s5.2-largest-remainder: premises=sat negation=unsat t=0.001s core=['F1-round=largest-remainder@s5.2', 's5.2:floor']
+2026-12-16T11:08:00Z   F1a-s5.2-holder-keeps: premises=sat negation=unsat t=0.000s core=['F1-round=holder-keeps@s5.2']
+2026-12-16T11:08:00Z   F1b-nonneg-s5.2-holder-keeps: premises=sat negation=unsat t=0.000s core=['F1-round=holder-keeps@s5.2', 's5.2:floor']
+2026-12-16T11:08:00Z   F1b-mono-s5.2-holder-keeps: premises=sat negation=unsat t=0.000s core=['F1-round=holder-keeps@s5.2', 's5.2:floor']
+2026-12-16T11:08:00Z   F1c-s5.2-holder-keeps: premises=sat negation=unsat t=0.000s core=['F1-round=holder-keeps@s5.2', 's5.2:floor']
+2026-12-16T11:08:00Z   F1a-s5.2-D-act-silent: premises=sat negation=unsat t=0.000s core=['F1-round=D@s5.2']
+2026-12-16T11:08:00Z   F1b-nonneg-s5.2-D-act-silent: premises=sat negation=unsat t=0.000s core=['F1-round=D@s5.2']
+2026-12-16T11:08:00Z   F1b-mono-s5.2-D-act-silent: premises=sat negation=sat t=0.000s core=[]
+2026-12-16T11:08:00Z   F1c-s5.2-D-act-silent: premises=sat negation=unsat t=0.000s core=['F1-round=D@s5.2']
+2026-12-16T11:08:00Z   F1a-s6.2-largest-remainder: premises=sat negation=unsat t=0.000s core=['F1-round=largest-remainder@s6.2']
+2026-12-16T11:08:00Z   F1b-nonneg-s6.2-largest-remainder: premises=sat negation=unsat t=0.000s core=['F1-round=largest-remainder@s6.2', 's6.2:floor']
+2026-12-16T11:08:00Z   F1b-mono-s6.2-largest-remainder: premises=sat negation=unsat t=0.005s core=['F1-round=largest-remainder@s6.2', 's6.2:floor']
+2026-12-16T11:08:00Z   F1c-s6.2-largest-remainder: premises=sat negation=unsat t=0.002s core=['F1-round=largest-remainder@s6.2', 's6.2:floor']
+2026-12-16T11:08:00Z   F1a-s6.2-holder-keeps: premises=sat negation=unsat t=0.000s core=['F1-round=holder-keeps@s6.2']
+2026-12-16T11:08:00Z   F1b-nonneg-s6.2-holder-keeps: premises=sat negation=unsat t=0.000s core=['F1-round=holder-keeps@s6.2', 's6.2:floor']
+2026-12-16T11:08:00Z   F1b-mono-s6.2-holder-keeps: premises=sat negation=sat t=0.001s core=[]
+2026-12-16T11:08:00Z   F1c-s6.2-holder-keeps: premises=sat negation=sat t=0.001s core=[]
+2026-12-16T11:08:00Z   F1a-s6.2-D-act-silent: premises=sat negation=unsat t=0.000s core=['F1-round=D@s6.2']
+2026-12-16T11:08:00Z   F1b-nonneg-s6.2-D-act-silent: premises=sat negation=unsat t=0.000s core=['F1-round=D@s6.2']
+2026-12-16T11:08:00Z   F1b-mono-s6.2-D-act-silent: premises=sat negation=sat t=0.000s core=[]
+2026-12-16T11:08:00Z   F1c-s6.2-D-act-silent: premises=sat negation=unsat t=0.001s core=['F1-round=D@s6.2']
+2026-12-16T11:08:00Z   F1a-s7.2-largest-remainder: premises=sat negation=unsat t=0.000s core=['F1-round=largest-remainder@sch4']
+2026-12-16T11:08:00Z   F1b-nonneg-s7.2-largest-remainder: premises=sat negation=unsat t=0.000s core=['F1-round=largest-remainder@sch4', 'sch4:floor']
+2026-12-16T11:08:00Z   F1b-mono-s7.2-largest-remainder: premises=sat negation=unsat t=0.003s core=['F1-round=largest-remainder@sch4', 'sch4:floor']
+2026-12-16T11:08:00Z   F1c-s7.2-largest-remainder: premises=sat negation=unsat t=0.001s core=['F1-round=largest-remainder@sch4', 'sch4:floor']
+2026-12-16T11:08:00Z   F1a-s7.2-holder-keeps: premises=sat negation=unsat t=0.000s core=['F1-round=holder-keeps@sch4']
+2026-12-16T11:08:00Z   F1b-nonneg-s7.2-holder-keeps: premises=sat negation=unsat t=0.000s core=['F1-round=holder-keeps@sch4', 'sch4:floor']
+2026-12-16T11:08:00Z   F1b-mono-s7.2-holder-keeps: premises=sat negation=sat t=0.001s core=[]
+2026-12-16T11:08:00Z   F1c-s7.2-holder-keeps: premises=sat negation=sat t=0.001s core=[]
+2026-12-16T11:08:00Z   F1a-s7.2-D-act-silent: premises=sat negation=unsat t=0.000s core=['F1-round=D@sch4']
+2026-12-16T11:08:00Z   F1b-nonneg-s7.2-D-act-silent: premises=sat negation=unsat t=0.000s core=['F1-round=D@sch4']
+2026-12-16T11:08:00Z   F1b-mono-s7.2-D-act-silent: premises=sat negation=sat t=0.000s core=[]
+2026-12-16T11:08:00Z   F1c-s7.2-D-act-silent: premises=sat negation=unsat t=0.002s core=['F1-round=D@sch4']
+2026-12-16T11:08:00Z   F1a-roy-P11-M11-largest-remainder: premises=sat negation=unsat t=0.000s core=['F1-round=largest-remainder@sch4', 'F1-round=largest-remainder@sch4.explanation1']
+2026-12-16T11:08:00Z   F1b-mono-roy-P11-M11-largest-remainder: premises=sat negation=unsat t=0.006s core=['F1-round=largest-remainder@sch4', 'F1-round=largest-remainder@sch4.explanation1', 'sch4:floor']
+2026-12-16T11:08:00Z   F1c-roy-P11-M11-largest-remainder: premises=sat negation=unsat t=0.001s core=['F1-round=largest-remainder@sch4', 'F1-round=largest-remainder@sch4.explanation1', 'sch4:floor']
+2026-12-16T11:08:00Z   F1a-roy-P11-M13-M21-largest-remainder: premises=sat negation=unsat t=0.000s core=['F1-round=largest-remainder@sch4', 'F1-round=largest-remainder@sch4.explanation1']
+2026-12-16T11:08:00Z   F1b-mono-roy-P11-M13-M21-largest-remainder: premises=sat negation=unsat t=0.020s core=['F1-round=largest-remainder@sch4', 'F1-round=largest-remainder@sch4.explanation1', 'sch4.explanation1:floor', 'sch4:floor']
+2026-12-16T11:08:00Z   F1c-roy-P11-M13-M21-largest-remainder: premises=sat negation=unsat t=0.001s core=['F1-round=largest-remainder@sch4', 'F1-round=largest-remainder@sch4.explanation1', 'sch4.explanation1:floor', 'sch4:floor']
+2026-12-16T11:08:00Z   F1a-roy-P11-M11-M21-M31-largest-remainder: premises=sat negation=unsat t=0.000s core=['F1-round=largest-remainder@sch4', 'F1-round=largest-remainder@sch4.explanation1']
+2026-12-16T11:08:00Z   F1b-mono-roy-P11-M11-M21-M31-largest-remainder: premises=sat negation=unsat t=0.017s core=['F1-round=largest-remainder@sch4', 'F1-round=largest-remainder@sch4.explanation1', 'sch4.explanation1:floor', 'sch4:floor']
+2026-12-16T11:08:00Z   F1c-roy-P11-M11-M21-M31-largest-remainder: premises=sat negation=unsat t=0.002s core=['F1-round=largest-remainder@sch4', 'F1-round=largest-remainder@sch4.explanation1', 'sch4.explanation1:floor', 'sch4:floor']
+2026-12-16T11:08:00Z   F1a-roy-P11-M15-M23-M32-largest-remainder: premises=sat negation=unsat t=0.000s core=['F1-round=largest-remainder@sch4', 'F1-round=largest-remainder@sch4.explanation1']
+2026-12-16T11:08:00Z   F1b-mono-roy-P11-M15-M23-M32-largest-remainder: premises=sat negation=unsat t=0.069s core=['F1-round=largest-remainder@sch4', 'F1-round=largest-remainder@sch4.explanation1', 'sch4.explanation1:floor', 'sch4:floor']
+2026-12-16T11:08:00Z   F1c-roy-P11-M15-M23-M32-largest-remainder: premises=sat negation=unsat t=0.002s core=['F1-round=largest-remainder@sch4', 'F1-round=largest-remainder@sch4.explanation1', 'sch4.explanation1:floor', 'sch4:floor']
+2026-12-16T11:08:00Z   F1a-roy-P12-P21-M11-M21-largest-remainder: premises=sat negation=unsat t=0.000s core=['F1-round=largest-remainder@sch4', 'F1-round=largest-remainder@sch4.explanation1']
+2026-12-16T11:08:00Z   F1b-mono-roy-P12-P21-M11-M21-largest-remainder: premises=sat negation=unsat t=0.039s core=['F1-round=largest-remainder@sch4', 'F1-round=largest-remainder@sch4.explanation1', 'sch4.explanation1:floor', 'sch4:floor']
+2026-12-16T11:08:00Z   F1c-roy-P12-P21-M11-M21-largest-remainder: premises=sat negation=unsat t=0.001s core=['F1-round=largest-remainder@sch4', 'F1-round=largest-remainder@sch4.explanation1', 'sch4.explanation1:floor', 'sch4:floor']
+2026-12-16T11:08:00Z   F1a-roy-P11-M11-holder-keeps: premises=sat negation=unsat t=0.000s core=['F1-round=holder-keeps@sch4', 'F1-round=holder-keeps@sch4.explanation1']
+2026-12-16T11:08:00Z   F1b-mono-roy-P11-M11-holder-keeps: premises=sat negation=sat t=0.000s core=[]
+2026-12-16T11:08:00Z   F1c-roy-P11-M11-holder-keeps: premises=sat negation=sat t=0.000s core=[]
+2026-12-16T11:08:00Z   F1a-roy-P11-M13-M21-holder-keeps: premises=sat negation=unsat t=0.000s core=['F1-round=holder-keeps@sch4', 'F1-round=holder-keeps@sch4.explanation1']
+2026-12-16T11:08:01Z   F1b-mono-roy-P11-M13-M21-holder-keeps: premises=sat negation=sat t=0.013s core=[]
+2026-12-16T11:08:01Z   F1c-roy-P11-M13-M21-holder-keeps: premises=sat negation=sat t=0.000s core=[]
+2026-12-16T11:08:01Z   F1a-roy-P11-M11-M21-M31-holder-keeps: premises=sat negation=unsat t=0.000s core=['F1-round=holder-keeps@sch4', 'F1-round=holder-keeps@sch4.explanation1']
+2026-12-16T11:08:01Z   F1b-mono-roy-P11-M11-M21-M31-holder-keeps: premises=sat negation=sat t=0.006s core=[]
+2026-12-16T11:08:01Z   F1c-roy-P11-M11-M21-M31-holder-keeps: premises=sat negation=sat t=0.001s core=[]
+2026-12-16T11:08:01Z   F1a-roy-P11-M15-M23-M32-holder-keeps: premises=sat negation=unsat t=0.000s core=['F1-round=holder-keeps@sch4', 'F1-round=holder-keeps@sch4.explanation1']
+2026-12-16T11:08:01Z   F1b-mono-roy-P11-M15-M23-M32-holder-keeps: premises=sat negation=sat t=0.027s core=[]
+2026-12-16T11:08:01Z   F1c-roy-P11-M15-M23-M32-holder-keeps: premises=sat negation=sat t=0.001s core=[]
+2026-12-16T11:08:01Z   F1a-roy-P12-P21-M11-M21-holder-keeps: premises=sat negation=unsat t=0.000s core=['F1-round=holder-keeps@sch4', 'F1-round=holder-keeps@sch4.explanation1']
+2026-12-16T11:08:01Z   F1b-mono-roy-P12-P21-M11-M21-holder-keeps: premises=sat negation=sat t=0.005s core=[]
+2026-12-16T11:08:01Z   F1c-roy-P12-P21-M11-M21-holder-keeps: premises=sat negation=sat t=0.000s core=[]
+2026-12-16T11:08:01Z 66 results; max time 0.069s; over 60 s: 0; total 0.7s
+2026-12-16T11:08:01Z DONE
+
+--- stderr ---

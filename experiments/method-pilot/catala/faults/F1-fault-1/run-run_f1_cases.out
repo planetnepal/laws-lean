@@ -1,0 +1,7 @@
+2026-12-16T15:31:03Z log: <repo>/experiments/method-pilot/catala/runs/20261216T153103Z-f1-cases.log
+2026-12-16T15:31:03Z source dir <repo>/experiments/method-pilot/catala/faults/F1-fault-1
+2026-12-16T15:31:03Z 41 cases, 516 runs
+2026-12-16T15:31:03Z start catala Batch (f1_revenue_sharing.catala_en) in <repo>/experiments/method-pilot/catala/faults/F1-fault-1
+2026-12-16T15:31:07Z end catala Batch rc=0 3.18s
+2026-12-16T15:31:07Z expected entries 51, mismatches 5
+2026-12-16T15:31:07Z DONE

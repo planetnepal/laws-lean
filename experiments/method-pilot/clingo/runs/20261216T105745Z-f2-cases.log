@@ -1,0 +1,10 @@
+2026-12-16T10:57:45Z  log: <repo>/experiments/method-pilot/clingo/runs/20261216T105745Z-f2-cases.log
+2026-12-16T10:57:45Z  F2 cases ground readings=default n=80 atoms=20507 ground=0.024s solve=0.003s
+2026-12-16T10:57:45Z  F2 cases ground readings={'F2-surcharge': 'pct-of-rate'} n=30 atoms=3993 ground=0.007s solve=0.001s
+2026-12-16T10:57:45Z  F2 cases ground readings={'F2-first-band-scope': 'all-income'} n=30 atoms=7036 ground=0.01s solve=0.001s
+2026-12-16T10:57:45Z  F2 cases ground readings={'F2-first-band-scope': 'employment-only'} n=30 atoms=11176 ground=0.014s solve=0.002s
+2026-12-16T10:57:45Z  F2 cases ground readings={'F2-first-band-scope': 'literal-cliff'} n=30 atoms=7036 ground=0.009s solve=0.001s
+2026-12-16T10:57:45Z  F2 cases ground readings={'F2-first-band-scope': 'all-income', 'F2-surcharge': 'pct-of-rate'} n=10 atoms=1322 ground=0.004s solve=0.0s
+2026-12-16T10:57:45Z  F2 cases ground readings={'F2-first-band-scope': 'employment-only', 'F2-surcharge': 'pct-of-rate'} n=10 atoms=1972 ground=0.004s solve=0.0s
+2026-12-16T10:57:45Z  F2 cases ground readings={'F2-first-band-scope': 'literal-cliff', 'F2-surcharge': 'pct-of-rate'} n=10 atoms=1322 ground=0.004s solve=0.0s
+2026-12-16T10:57:45Z  F2 answers: 230

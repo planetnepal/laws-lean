@@ -1,0 +1,43 @@
+# Lean 4 arm — amendment FY 2083/84 measurements
+
+start = "2026-12-16T16:26:34Z"
+end = "2026-12-16T16:33:53Z"
+hours = 0.13  # 16:26:34Z to 16:33:53Z (freeze at +1 min)
+
+# Counted with: diff -ruN -x .lake -x results -x runs -x amend-fy2083-84 -x faults -x EFFORT.md -x FROZEN <frozen lean/> <amend-fy2083-84/>,
+# counting '+'/'-' lines (comments and blank lines included; no file in the arm quotes law; the generated
+# C/Data.lean is unchanged). Axioms.lean's 60 new lines are generated '#print axioms' lines, counted separately.
+lines_added = 317
+lines_removed = 53
+files_changed = 6
+axioms_print_lines_added = 60
+files = { "LawsLean/F2/Model.lean" = "+73 -33", "LawsLean/F2/PropsFY8384.lean (new)" = "+188", "LawsLean/F2/Props.lean" = "+1 -1", "Main.lean" = "+7 -4", "gen/run_cases.py" = "+47 -15", "LawsLean.lean" = "+1", "Axioms.lean (generated lines)" = "+60" }
+c_f1_changed = false
+
+# Lean
+proofs_total_fy2082_83_f2 = 43
+proofs_broken = 30
+proofs_repaired = 30
+proofs_broken_list = "f2a_nonneg_* (7), f2c_* (12), f2d_* over all incomes (8), f2d_indivOther_employmentOnly_produced, f2e_indiv, f2e_couple"
+broken_cause = "Status.tp now looks the table up through Sched.forYear (year, couple?); the f2auto simp set did not unfold it, so omega saw table fields as opaque atoms (615 omega failures)"
+repair = "one line: add Sched.forYear and sched8384 to the f2auto simp set; no theorem statement or proof script edited. The 13 decide/rfl/manual F2 theorems never broke; C and F1 untouched"
+new_theorems = 60
+manual_proofs_new = 2
+manual_proofs_new_lines = { f2g_never_more = 27, f2g_nonpos_coupleOneExempt = 1 }
+automation_failures = "none in the new file: every f2auto proof closed on the first build"
+
+surprises = """
+- The deletion of §1(2) does not delete code in a two-year codebase: the couple table must stay for
+  FY 2082/83, and the year becomes a new input to every computation, which is what broke 30 proofs
+  although no FY 2082/83 rule changed.
+- Clause (e) changed shape, not just numbers: one tier instead of two, so the table type needed a
+  'second tier exists' flag and the surcharge rates moved from global constants into the table.
+- The FY 2082/83 surcharge disputes (pct-of-rate vs points, slice-wise vs whole-d-band vs
+  tiers-exclusive) must be switched off for FY 2083/84, where the text is express; a reading that
+  belongs to one year's clause is not a global switch.
+- Band (d) has no upper limit in FY 2083/84 and (e) is an addition on top of it, but the encoding
+  represents the 40-lakh threshold as the (d) upper edge with a 29% slice above it (same function).
+- The clause IDs in the default terms (rebate, proviso) had to carry the year prefix.
+- The women's rebate is still worded for a 'natural person' while §1(1) now covers couples; the
+  encoding keeps it individual-only as signed, and couple tax now equals individual tax exactly.
+"""

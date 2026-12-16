@@ -1,0 +1,31 @@
+FROZEN 2026-12-16T15:26:16Z
+Lean 4 arm, FY 2082/83, slices C, F1, F2. sha256 of every file in the arm folder except .lake/ (build cache, rebuilt by 'lake build') and EFFORT.md (the log keeps growing); the executable's hash is listed separately.
+
+d58697ab6fd0b3313099bc7c890e56cd58a48b99971672ecac10e03ce2736af4  ./Axioms.lean
+e40e7fb9768e9ae632adcd35231ca6acfd7e929a33458ba2c49d5e01ba6ddc2a  ./LawsLean.lean
+b2c22614a6aed944eac0dba4f1a9626f54c81cbd5b51d4bc3eeffa9c2db1a515  ./LawsLean/C/Base.lean
+3e9c40d34d6c9d9f0a963e2419fd8a4bef102e3ec163e20be15de5ac0fd1bf6f  ./LawsLean/C/Data.lean
+e0dda3e297e19412575041adbe39197ab30e8f54f9569b266efb703aec6e81c6  ./LawsLean/C/Model.lean
+be57e5b40f0744fdf14753e6e21f624fca0120c31cd5b5908f4bd970fa1be74a  ./LawsLean/C/Props.lean
+ec21c74fc0b1fb3b263d6f5224d72b28a5c436a104649e1f5e00b7bbffa9ae8b  ./LawsLean/Default.lean
+d0accfce5c994f03eaa3acdc89ea6d0872d3986f0663bf9883c23064adad187d  ./LawsLean/F1/Model.lean
+30191fd1d3cc9a0c6dda0e62e178792a91d80b3d423267c71df8bc1fb4df1dce  ./LawsLean/F1/Props.lean
+29e47a81f69be34a0a78e53c2dc4016b96cc2657aafc757aa22d560c0a0a4133  ./LawsLean/F2/Model.lean
+c2bd996eace4e32749f43c80950a097bd1c9512e3fd74f26babdb263ad5801ce  ./LawsLean/F2/Props.lean
+2556befab327b0c0be64d64d0fac910b70b02afe03546a6b61191afebcb682b1  ./Main.lean
+b977da3643a90798c8e027b1a4a73b5b090353bcb2c5395d1624e1c16a3a6482  ./gen/gen_c_data.py
+975ed3c5b4323443c5767b011602bab06399f225cdab7724606b8f3b91c75de3  ./gen/run_cases.py
+33a07d16f293b11b508b5886416ec79ea9bf5e5e6911a9df82f6e0ab40d31d6b  ./lake-manifest.json
+5528628a48131bd90d72ca71cb8b67242a5486f39da1faf3d5c98fdf1d5ff5fb  ./lakefile.toml
+32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e  ./lean-toolchain
+26796452f6b26cb7b0d950ce7572cfbad24c98242840357d7c19bfdc9a62ce1c  ./results/answers.jsonl
+27cdd70f3003ac88f67537221e39fcaeee43073e72f6547afdc05392ec8732f5  ./results/axioms.txt
+f6d1442eb05bc9305de1140e074d5f277868983a8722e54a1f2bd0c48b7c5610  ./results/cases_input.tsv
+efcf23bbf41b13ceb5694fcd144daf42112545cc3d8c060b8389e9f4a74ed4b2  ./results/compare.json
+bfbd823c1f91f0b2665175e58826a99ca455508b5f8b37ab0d61562718fd4471  ./results/mismatches.md
+5c9a7ba014e5a162b9cfd28b038a39f51d61f597d5fcb78938fb777e1a47f5ce  ./results/properties.toml
+9104344bd53c8f73d217fa1ec11fe8375e251c2490d038034a5d99d731934399  ./results/random.tsv
+d8963ca13871860527a88610ddd03730891783cedc23ca35939632aa6ad39809  ./runs/cases-20261216T152325Z.log
+fdc069eaa0089dc87fc3b2a91c21654640b88a59b016ca9e20b3ebb79a7af3d1  ./runs/cases-20261216T152335Z.log
+
+397ecfe6d181baad97342655ba3072220a703a2b79e1fdad9981cdaa965cc8bc  .lake/build/bin/lawslean

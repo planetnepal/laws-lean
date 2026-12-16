@@ -1,0 +1,675 @@
+{"id": "C-sch5.1-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.1-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.1", "sch7.3"]}, "note": ""}
+{"id": "C-sch5.1-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.2-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.2-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.2-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.3-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.3-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.3-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.4-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.4-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.1", "sch7.3"]}, "note": ""}
+{"id": "C-sch5.4-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.1"]}, "note": ""}
+{"id": "C-sch5.5-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.5-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.2", "sch7.10"]}, "note": ""}
+{"id": "C-sch5.5-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.6-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.6-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.6-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.7-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.7-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.19"]}, "note": ""}
+{"id": "C-sch5.7-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.8-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.8-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.3", "sch7.14"]}, "note": ""}
+{"id": "C-sch5.8-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.3"]}, "note": ""}
+{"id": "C-sch5.9-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.9-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.4", "sch9.6"]}, "note": ""}
+{"id": "C-sch5.9-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.4", "sch9.6"]}, "note": ""}
+{"id": "C-sch5.10-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.10-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.5"]}, "note": ""}
+{"id": "C-sch5.10-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.5"]}, "note": ""}
+{"id": "C-sch5.11-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.11-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.19", "sch6.7", "sch7.13", "sch7.23", "sch9.7"]}, "note": ""}
+{"id": "C-sch5.11-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.19", "sch8.21", "sch9.7"]}, "note": ""}
+{"id": "C-sch5.12-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.12-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.5"]}, "note": ""}
+{"id": "C-sch5.12-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.5"]}, "note": ""}
+{"id": "C-sch5.13-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.13-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.6", "sch9.11"]}, "note": ""}
+{"id": "C-sch5.13-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.6", "sch9.11"]}, "note": ""}
+{"id": "C-sch5.14-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.14-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.7", "sch9.5"]}, "note": ""}
+{"id": "C-sch5.14-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.11", "sch9.5"]}, "note": ""}
+{"id": "C-sch5.15-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.15-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.8", "sch9.2"]}, "note": ""}
+{"id": "C-sch5.15-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.2"]}, "note": ""}
+{"id": "C-sch5.16-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.16-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.9", "sch7.10", "sch7.12", "sch7.9", "sch9.3"]}, "note": ""}
+{"id": "C-sch5.16-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.9", "sch9.3"]}, "note": ""}
+{"id": "C-sch5.17-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.17-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.17-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.12", "sch8.5"]}, "note": ""}
+{"id": "C-sch5.18-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.18-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.20", "sch7.2", "sch9.3"]}, "note": ""}
+{"id": "C-sch5.18-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.15", "sch9.3"]}, "note": ""}
+{"id": "C-sch5.19-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.19-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.19-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.20-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.20-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.20", "sch6.7", "sch7.15", "sch9.15"]}, "note": ""}
+{"id": "C-sch5.20-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.11", "sch9.15"]}, "note": ""}
+{"id": "C-sch5.21-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.21-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.1"]}, "note": ""}
+{"id": "C-sch5.21-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.12"]}, "note": ""}
+{"id": "C-sch5.22-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.22-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.22-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.23-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.23-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.23-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.24-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.24-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.24-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.25-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.25-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.25-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.26-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.26-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.17", "sch7.15", "sch9.8"]}, "note": ""}
+{"id": "C-sch5.26-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.21", "sch9.8"]}, "note": ""}
+{"id": "C-sch5.27-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.27-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.19", "sch7.13", "sch7.23", "sch9.7"]}, "note": ""}
+{"id": "C-sch5.27-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.10", "sch8.21", "sch9.7"]}, "note": ""}
+{"id": "C-sch5.28-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.28-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.2", "sch7.20", "sch7.7", "sch9.1"]}, "note": ""}
+{"id": "C-sch5.28-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.15", "sch8.2", "sch9.1"]}, "note": ""}
+{"id": "C-sch5.29-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.29-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.16", "sch6.19", "sch7.13", "sch7.18", "sch7.24", "sch9.13", "sch9.7"]}, "note": ""}
+{"id": "C-sch5.29-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.10", "sch8.7", "sch9.13", "sch9.7"]}, "note": ""}
+{"id": "C-sch5.30-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.30-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.1", "sch7.5", "sch7.6", "sch7.7", "sch7.8"]}, "note": ""}
+{"id": "C-sch5.30-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.31-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.31-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.31-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.32-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.32-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.11", "sch7.21", "sch9.10"]}, "note": ""}
+{"id": "C-sch5.32-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.16", "sch9.10"]}, "note": ""}
+{"id": "C-sch5.33-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.33-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.33-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.34-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.34-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.18", "sch9.12"]}, "note": ""}
+{"id": "C-sch5.34-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.22", "sch9.12"]}, "note": ""}
+{"id": "C-sch5.35-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch5"}
+{"id": "C-sch5.35-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch5.35-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch6.1-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.1", "sch5.4", "sch7.3"]}, "note": ""}
+{"id": "C-sch6.1-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch6"}
+{"id": "C-sch6.1-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.1"]}, "note": ""}
+{"id": "C-sch6.2-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.28", "sch5.5", "sch7.7", "sch9.1"]}, "note": ""}
+{"id": "C-sch6.2-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch6"}
+{"id": "C-sch6.2-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.15", "sch8.2", "sch9.1"]}, "note": ""}
+{"id": "C-sch6.3-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.8", "sch7.14"]}, "note": ""}
+{"id": "C-sch6.3-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch6"}
+{"id": "C-sch6.3-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.3"]}, "note": ""}
+{"id": "C-sch6.4-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.9", "sch9.15", "sch9.6"]}, "note": ""}
+{"id": "C-sch6.4-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch6"}
+{"id": "C-sch6.4-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.4", "sch9.15", "sch9.6"]}, "note": ""}
+{"id": "C-sch6.5-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.10"]}, "note": ""}
+{"id": "C-sch6.5-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch6"}
+{"id": "C-sch6.5-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.5"]}, "note": ""}
+{"id": "C-sch6.6-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.13", "sch9.11"]}, "note": ""}
+{"id": "C-sch6.6-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch6"}
+{"id": "C-sch6.6-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.6", "sch9.11"]}, "note": ""}
+{"id": "C-sch6.7-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.11", "sch5.14", "sch5.20", "sch7.18", "sch9.15", "sch9.5"]}, "note": ""}
+{"id": "C-sch6.7-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch6"}
+{"id": "C-sch6.7-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.11", "sch8.19", "sch9.15", "sch9.5"]}, "note": ""}
+{"id": "C-sch6.8-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.15", "sch9.12", "sch9.2"]}, "note": ""}
+{"id": "C-sch6.8-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch6"}
+{"id": "C-sch6.8-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.12", "sch9.2"]}, "note": ""}
+{"id": "C-sch6.9-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.16", "sch9.3"]}, "note": ""}
+{"id": "C-sch6.9-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch6"}
+{"id": "C-sch6.9-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.9", "sch9.3"]}, "note": ""}
+{"id": "C-sch6.10-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch6.10-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch6"}
+{"id": "C-sch6.10-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch6.11-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.2"]}, "note": ""}
+{"id": "C-sch6.11-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch6"}
+{"id": "C-sch6.11-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.10"]}, "note": ""}
+{"id": "C-sch6.12-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.15"]}, "note": ""}
+{"id": "C-sch6.12-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch6"}
+{"id": "C-sch6.12-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch6.13-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch6.13-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch6"}
+{"id": "C-sch6.13-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch6.14-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch6.14-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch6"}
+{"id": "C-sch6.14-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch6.15-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch6.15-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch6"}
+{"id": "C-sch6.15-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch6.16-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.29", "sch7.24", "sch7.6", "sch9.13"]}, "note": ""}
+{"id": "C-sch6.16-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch6"}
+{"id": "C-sch6.16-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.13", "sch8.14", "sch8.4", "sch9.13"]}, "note": ""}
+{"id": "C-sch6.17-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.26", "sch7.15", "sch9.8"]}, "note": ""}
+{"id": "C-sch6.17-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch6"}
+{"id": "C-sch6.17-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.21", "sch9.8"]}, "note": ""}
+{"id": "C-sch6.18-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.34"]}, "note": ""}
+{"id": "C-sch6.18-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch6"}
+{"id": "C-sch6.18-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.22"]}, "note": ""}
+{"id": "C-sch6.19-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.11", "sch5.27", "sch5.29", "sch5.7", "sch7.13", "sch9.7"]}, "note": ""}
+{"id": "C-sch6.19-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch6"}
+{"id": "C-sch6.19-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.10", "sch8.21", "sch9.7"]}, "note": ""}
+{"id": "C-sch6.20-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.18", "sch5.20", "sch7.15", "sch7.2", "sch7.21", "sch9.15", "sch9.4"]}, "note": ""}
+{"id": "C-sch6.20-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch6"}
+{"id": "C-sch6.20-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.10", "sch8.11", "sch8.15", "sch8.18", "sch9.15", "sch9.4"]}, "note": ""}
+{"id": "C-sch6.21-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch6.21-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch6"}
+{"id": "C-sch6.21-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch7.1-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.1-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.1-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.12"]}, "note": ""}
+{"id": "C-sch7.2-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.2-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.2-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.10", "sch9.5"]}, "note": ""}
+{"id": "C-sch7.3-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.3-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.3-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.1"]}, "note": ""}
+{"id": "C-sch7.4-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.4-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.4-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch7.5-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.5-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.5-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.11"]}, "note": ""}
+{"id": "C-sch7.6-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.6-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.6-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch7.7-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.7-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.7-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.2", "sch9.1"]}, "note": ""}
+{"id": "C-sch7.8-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.8-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.8-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch7.9-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.9-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.9-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.3"]}, "note": ""}
+{"id": "C-sch7.10-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.10-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.10-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.7", "sch9.3"]}, "note": ""}
+{"id": "C-sch7.11-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.11-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.11-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.16", "sch9.10"]}, "note": ""}
+{"id": "C-sch7.12-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.12-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.12-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.15", "sch9.3"]}, "note": ""}
+{"id": "C-sch7.13-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.13-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.13-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.10", "sch9.7"]}, "note": ""}
+{"id": "C-sch7.14-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.14-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.14-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.3", "sch9.2"]}, "note": ""}
+{"id": "C-sch7.15-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.15-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.15-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.11", "sch8.21", "sch8.7", "sch9.8"]}, "note": ""}
+{"id": "C-sch7.16-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.16-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.16-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch7.17-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.17-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.17-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.20", "sch9.9"]}, "note": ""}
+{"id": "C-sch7.18-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.18-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.18-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.19", "sch8.9", "sch9.5"]}, "note": ""}
+{"id": "C-sch7.19-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.19-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.19-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.2"]}, "note": ""}
+{"id": "C-sch7.20-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.20-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.20-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch7.21-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.21-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.21-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.10"]}, "note": ""}
+{"id": "C-sch7.22-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.22-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.22-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.2"]}, "note": ""}
+{"id": "C-sch7.23-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.23-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.23-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.21", "sch9.7"]}, "note": ""}
+{"id": "C-sch7.24-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.24-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.24-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.13"]}, "note": ""}
+{"id": "C-sch7.25-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch7"}
+{"id": "C-sch7.25-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch7"}
+{"id": "C-sch7.25-local", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch8.17"]}, "note": ""}
+{"id": "C-sch8.1-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.4", "sch7.3"]}, "note": ""}
+{"id": "C-sch8.1-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.1", "sch7.3"]}, "note": ""}
+{"id": "C-sch8.1-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch8"}
+{"id": "C-sch8.2-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.28", "sch7.7", "sch9.1"]}, "note": ""}
+{"id": "C-sch8.2-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.2", "sch7.7", "sch9.1"]}, "note": ""}
+{"id": "C-sch8.2-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch8"}
+{"id": "C-sch8.3-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.8", "sch7.14"]}, "note": ""}
+{"id": "C-sch8.3-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.3", "sch7.14"]}, "note": ""}
+{"id": "C-sch8.3-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch8"}
+{"id": "C-sch8.4-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.9", "sch9.15", "sch9.6"]}, "note": ""}
+{"id": "C-sch8.4-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.16", "sch6.4", "sch9.15", "sch9.6"]}, "note": ""}
+{"id": "C-sch8.4-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch8"}
+{"id": "C-sch8.5-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.10", "sch5.17"]}, "note": ""}
+{"id": "C-sch8.5-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.5"]}, "note": ""}
+{"id": "C-sch8.5-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch8"}
+{"id": "C-sch8.6-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.13", "sch9.11"]}, "note": ""}
+{"id": "C-sch8.6-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.6", "sch9.11"]}, "note": ""}
+{"id": "C-sch8.6-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch8"}
+{"id": "C-sch8.7-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.29", "sch7.10", "sch7.15"]}, "note": ""}
+{"id": "C-sch8.7-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.10", "sch7.15"]}, "note": ""}
+{"id": "C-sch8.7-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch8"}
+{"id": "C-sch8.8-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.2"]}, "note": ""}
+{"id": "C-sch8.8-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.2"]}, "note": ""}
+{"id": "C-sch8.8-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch8"}
+{"id": "C-sch8.9-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.16", "sch7.18", "sch9.3"]}, "note": ""}
+{"id": "C-sch8.9-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.9", "sch7.18", "sch9.3"]}, "note": ""}
+{"id": "C-sch8.9-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch8"}
+{"id": "C-sch8.10-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.27", "sch5.29", "sch7.13", "sch7.2", "sch9.7"]}, "note": ""}
+{"id": "C-sch8.10-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.11", "sch6.19", "sch6.20", "sch7.13", "sch7.2", "sch9.7"]}, "note": ""}
+{"id": "C-sch8.10-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch8"}
+{"id": "C-sch8.11-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.14", "sch5.20", "sch7.15", "sch9.5"]}, "note": ""}
+{"id": "C-sch8.11-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.20", "sch6.7", "sch7.15", "sch9.5"]}, "note": ""}
+{"id": "C-sch8.11-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch8"}
+{"id": "C-sch8.12-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.17", "sch5.21", "sch7.1"]}, "note": ""}
+{"id": "C-sch8.12-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.1"]}, "note": ""}
+{"id": "C-sch8.12-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch8"}
+{"id": "C-sch8.13-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch8.13-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.16"]}, "note": ""}
+{"id": "C-sch8.13-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch8"}
+{"id": "C-sch8.14-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": []}, "note": ""}
+{"id": "C-sch8.14-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.16"]}, "note": ""}
+{"id": "C-sch8.14-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch8"}
+{"id": "C-sch8.15-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.18", "sch5.28", "sch7.12", "sch9.1", "sch9.4"]}, "note": ""}
+{"id": "C-sch8.15-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.2", "sch6.20", "sch7.12", "sch9.1", "sch9.4"]}, "note": ""}
+{"id": "C-sch8.15-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch8"}
+{"id": "C-sch8.16-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.32", "sch7.11", "sch9.10"]}, "note": ""}
+{"id": "C-sch8.16-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.11", "sch9.10"]}, "note": ""}
+{"id": "C-sch8.16-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch8"}
+{"id": "C-sch8.17-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.25", "sch9.11"]}, "note": ""}
+{"id": "C-sch8.17-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.25", "sch9.11"]}, "note": ""}
+{"id": "C-sch8.17-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch8"}
+{"id": "C-sch8.18-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch9.4"]}, "note": ""}
+{"id": "C-sch8.18-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.20", "sch9.4"]}, "note": ""}
+{"id": "C-sch8.18-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch8"}
+{"id": "C-sch8.19-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.11", "sch7.18", "sch9.5"]}, "note": ""}
+{"id": "C-sch8.19-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.7", "sch7.18", "sch9.5"]}, "note": ""}
+{"id": "C-sch8.19-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch8"}
+{"id": "C-sch8.20-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.17", "sch9.9"]}, "note": ""}
+{"id": "C-sch8.20-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch7.17", "sch9.9"]}, "note": ""}
+{"id": "C-sch8.20-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch8"}
+{"id": "C-sch8.21-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.11", "sch5.26", "sch5.27", "sch7.15", "sch7.23", "sch9.7", "sch9.8"]}, "note": ""}
+{"id": "C-sch8.21-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.17", "sch6.19", "sch7.15", "sch7.23", "sch9.7", "sch9.8"]}, "note": ""}
+{"id": "C-sch8.21-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch8"}
+{"id": "C-sch8.22-federation", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch5.34"]}, "note": ""}
+{"id": "C-sch8.22-province", "readings": {}, "outcome": {"power_from_this_item": false, "overlapping_items_that_give_power": ["sch6.18"]}, "note": ""}
+{"id": "C-sch8.22-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "exclusive", "yields_to": []}, "note": "grant from sch8"}
+{"id": "C-sch9.1-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch9"}
+{"id": "C-sch9.1-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch9"}
+{"id": "C-sch9.1-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "grant from sch9"}
+{"id": "C-sch9.2-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch9"}
+{"id": "C-sch9.2-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch9"}
+{"id": "C-sch9.2-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "grant from sch9"}
+{"id": "C-sch9.3-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch9"}
+{"id": "C-sch9.3-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch9"}
+{"id": "C-sch9.3-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "grant from sch9"}
+{"id": "C-sch9.4-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch9"}
+{"id": "C-sch9.4-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch9"}
+{"id": "C-sch9.4-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "grant from sch9"}
+{"id": "C-sch9.5-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch9"}
+{"id": "C-sch9.5-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch9"}
+{"id": "C-sch9.5-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "grant from sch9"}
+{"id": "C-sch9.6-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch9"}
+{"id": "C-sch9.6-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch9"}
+{"id": "C-sch9.6-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "grant from sch9"}
+{"id": "C-sch9.7-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch9"}
+{"id": "C-sch9.7-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch9"}
+{"id": "C-sch9.7-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "grant from sch9"}
+{"id": "C-sch9.8-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch9"}
+{"id": "C-sch9.8-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch9"}
+{"id": "C-sch9.8-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "grant from sch9"}
+{"id": "C-sch9.9-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch9"}
+{"id": "C-sch9.9-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch9"}
+{"id": "C-sch9.9-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "grant from sch9"}
+{"id": "C-sch9.10-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch9"}
+{"id": "C-sch9.10-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch9"}
+{"id": "C-sch9.10-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "grant from sch9"}
+{"id": "C-sch9.11-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch9"}
+{"id": "C-sch9.11-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch9"}
+{"id": "C-sch9.11-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "grant from sch9"}
+{"id": "C-sch9.12-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch9"}
+{"id": "C-sch9.12-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch9"}
+{"id": "C-sch9.12-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "grant from sch9"}
+{"id": "C-sch9.13-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch9"}
+{"id": "C-sch9.13-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch9"}
+{"id": "C-sch9.13-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "grant from sch9"}
+{"id": "C-sch9.14-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch9"}
+{"id": "C-sch9.14-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch9"}
+{"id": "C-sch9.14-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "grant from sch9"}
+{"id": "C-sch9.15-federation", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": []}, "note": "grant from sch9"}
+{"id": "C-sch9.15-province", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation"]}, "note": "grant from sch9"}
+{"id": "C-sch9.15-local", "readings": {}, "outcome": {"power_from_this_item": true, "kind": "concurrent", "yields_to": ["federation", "province"]}, "note": "grant from sch9"}
+{"id": "C-s11.2.a.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.1"}
+{"id": "C-s11.2.a.2.a", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.1"}
+{"id": "C-s11.2.a.2.b", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.1"}
+{"id": "C-s11.2.a.2.c", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.1"}
+{"id": "C-s11.2.a.2.d", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.1"}
+{"id": "C-s11.2.a.2.e", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.1"}
+{"id": "C-s11.2.a.2.f", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.1"}
+{"id": "C-s11.2.a.2.g", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.1"}
+{"id": "C-s11.2.a.2.h", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.1"}
+{"id": "C-s11.2.a.2.i", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.1"}
+{"id": "C-s11.2.a.2.j", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.1"}
+{"id": "C-s11.2.a.2.k", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.1"}
+{"id": "C-s11.2.a.2.l", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.1"}
+{"id": "C-s11.2.b.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.2, sch9.1"}
+{"id": "C-s11.2.b.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.2, sch9.1"}
+{"id": "C-s11.2.b.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.2, sch9.1"}
+{"id": "C-s11.2.b.4", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.2, sch9.1"}
+{"id": "C-s11.2.b.5", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.2, sch9.1"}
+{"id": "C-s11.2.b.6", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.2, sch9.1"}
+{"id": "C-s11.2.b.7", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.2, sch9.1"}
+{"id": "C-s11.2.c.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.3"}
+{"id": "C-s11.2.c.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.3"}
+{"id": "C-s11.2.d.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.4, sch9.6"}
+{"id": "C-s11.2.d.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.4, sch9.6"}
+{"id": "C-s11.2.d.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.4, sch9.6"}
+{"id": "C-s11.2.d.4", "readings": {}, "outcome": {"covered": false}, "note": "uncovered: reader(\"A tax on herbs, scrap and animals is not among the taxes Sch 8 item 4 enumerates, and Sch 9 item 6 covers fees, charges and royalties, not taxes.\"), reader(\"A 'herbs, scrap and animal tax' is not among the taxes Sch8.4 names (nor in Sch9.6, which lists fees, penalties and royalty, not taxes); under art60.1 proviso, tax on matters not in a list is for the Government of Nepal to determine.\")"}
+{"id": "C-s11.2.d.5", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.4, sch9.6"}
+{"id": "C-s11.2.d.6", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.4, sch9.6"}
+{"id": "C-s11.2.d.7", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.4, sch9.6"}
+{"id": "C-s11.2.d.8", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.4, sch9.6"}
+{"id": "C-s11.2.d.9", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.4, sch9.6"}
+{"id": "C-s11.2.d.10", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.4, sch9.6"}
+{"id": "C-s11.2.d.11", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.4, sch9.6"}
+{"id": "C-s11.2.d.12", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.4, sch9.6"}
+{"id": "C-s11.2.d.13", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.4, sch9.6"}
+{"id": "C-s11.2.e.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.5"}
+{"id": "C-s11.2.e.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.5"}
+{"id": "C-s11.2.e.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.5"}
+{"id": "C-s11.2.e.4", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.5"}
+{"id": "C-s11.2.e.5", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.5"}
+{"id": "C-s11.2.e.6", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.5"}
+{"id": "C-s11.2.e.7", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.5"}
+{"id": "C-s11.2.f.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.6, sch9.11"}
+{"id": "C-s11.2.f.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.6, sch9.11"}
+{"id": "C-s11.2.f.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.6, sch9.11"}
+{"id": "C-s11.2.f.4", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.6, sch9.11"}
+{"id": "C-s11.2.f.5", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.6, sch9.11"}
+{"id": "C-s11.2.g.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.7"}
+{"id": "C-s11.2.g.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.7"}
+{"id": "C-s11.2.g.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.7"}
+{"id": "C-s11.2.g.4", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.7"}
+{"id": "C-s11.2.g.5", "readings": {"C3-breadth": "narrow"}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Urban development, settlement development and building policy and law are regulation, not 'development plans and projects'; human settlement development policy is federal (sch5.29). The leaf's own 'subject to federal and provincial law' signals this.\")"}
+{"id": "C-s11.2.g.5", "readings": {"C3-breadth": "broad"}, "outcome": {"covered": true}, "note": "covered by sch8.7"}
+{"id": "C-s11.2.g.6", "readings": {}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Permits for private building construction regulate private works, not 'local development projects'. No Sch 8 or 9 item names building or construction regulation.\"), reader(\"Building-permit regulation under the National Building Code is not a 'project'; no Sch8/9 item names building control.\")"}
+{"id": "C-s11.2.g.7", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.7"}
+{"id": "C-s11.2.g.8", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.7"}
+{"id": "C-s11.2.g.9", "readings": {"C3-breadth": "narrow"}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Safe-settlement development policy and regulation: same reason as g.5 (sch5.29 human settlement policy); arguable only via sch8.7.\")"}
+{"id": "C-s11.2.g.9", "readings": {"C3-breadth": "broad"}, "outcome": {"covered": true}, "note": "covered by sch8.7"}
+{"id": "C-s11.2.g.10", "readings": {}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Licensing class-D construction contractors is occupational or business licensing. No Sch 8 or 9 item covers it (cf. sch7.12 professions, sch6.20 business).\"), reader(\"Licensing of construction contractors (Gha class) is business/profession licensing (cf. sch7.12, sch7.15), not a local development project.\")"}
+{"id": "C-s11.2.g.11", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.7"}
+{"id": "C-s11.2.g.12", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.7"}
+{"id": "C-s11.2.g.13", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.7"}
+{"id": "C-s11.2.h.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.8, sch9.2"}
+{"id": "C-s11.2.h.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.8, sch9.2"}
+{"id": "C-s11.2.h.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.8, sch9.2"}
+{"id": "C-s11.2.h.4", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.8, sch9.2"}
+{"id": "C-s11.2.h.5", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.8, sch9.2"}
+{"id": "C-s11.2.h.6", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.8, sch9.2"}
+{"id": "C-s11.2.h.7", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.8, sch9.2"}
+{"id": "C-s11.2.h.8", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.8, sch9.2"}
+{"id": "C-s11.2.h.9", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.8, sch9.2"}
+{"id": "C-s11.2.h.10", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.8, sch9.2"}
+{"id": "C-s11.2.h.11", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.8, sch9.2"}
+{"id": "C-s11.2.h.12", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.8, sch9.2"}
+{"id": "C-s11.2.h.13", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.8, sch9.2"}
+{"id": "C-s11.2.h.14", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.8, sch9.2"}
+{"id": "C-s11.2.h.15", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.8, sch9.2"}
+{"id": "C-s11.2.h.16", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.8, sch9.2"}
+{"id": "C-s11.2.h.17", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.8, sch9.2"}
+{"id": "C-s11.2.h.18", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.8, sch9.2"}
+{"id": "C-s11.2.h.19", "readings": {}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Libraries are named in sch6.8 (provincial) and sch5.15 (central libraries) but in no Sch 8 or 9 item. Local libraries fit sch8.8 or sch9.2 'education' only on a broad reading.\")"}
+{"id": "C-s11.2.h.20", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.8, sch9.2"}
+{"id": "C-s11.2.h.21", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.8, sch9.2"}
+{"id": "C-s11.2.h.22", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.8, sch9.2"}
+{"id": "C-s11.2.h.23", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.8, sch9.2"}
+{"id": "C-s11.2.i.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.9, sch9.3"}
+{"id": "C-s11.2.i.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.9, sch9.3"}
+{"id": "C-s11.2.i.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.9, sch9.3"}
+{"id": "C-s11.2.i.4", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.9, sch9.3"}
+{"id": "C-s11.2.i.5", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.9, sch9.3"}
+{"id": "C-s11.2.i.6", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.9, sch9.3"}
+{"id": "C-s11.2.i.7", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.9, sch9.3"}
+{"id": "C-s11.2.i.8", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.9, sch9.3"}
+{"id": "C-s11.2.i.9", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.9, sch9.3"}
+{"id": "C-s11.2.i.10", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.9, sch9.3"}
+{"id": "C-s11.2.i.11", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.9, sch9.3"}
+{"id": "C-s11.2.i.12", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.9, sch9.3"}
+{"id": "C-s11.2.j.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.10"}
+{"id": "C-s11.2.j.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.10"}
+{"id": "C-s11.2.j.3", "readings": {"C3-breadth": "narrow"}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Price fixing and supply forecasting of goods is sch7.2 (supply, distribution, price control - federal and provincial only), not 'market management'.\")"}
+{"id": "C-s11.2.j.3", "readings": {"C3-breadth": "broad"}, "outcome": {"covered": true}, "note": "covered by sch8.10, sch9.7"}
+{"id": "C-s11.2.j.4", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.10"}
+{"id": "C-s11.2.j.5", "readings": {"C3-breadth": "narrow"}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Price and quality regulation of goods and services: sch7.2, a federal-provincial concurrent item with no local share.\")"}
+{"id": "C-s11.2.j.5", "readings": {"C3-breadth": "broad"}, "outcome": {"covered": true}, "note": "covered by sch8.10, sch9.7"}
+{"id": "C-s11.2.j.6", "readings": {"C3-breadth": "narrow"}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Registration and licensing of trading firms is trade/business regulation (sch6.20, sch6.11 provincial), not market management.\")"}
+{"id": "C-s11.2.j.6", "readings": {"C3-breadth": "broad"}, "outcome": {"covered": true}, "note": "covered by sch8.10, sch9.7"}
+{"id": "C-s11.2.j.7", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.10"}
+{"id": "C-s11.2.j.8", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.10"}
+{"id": "C-s11.2.j.9", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.10"}
+{"id": "C-s11.2.j.10", "readings": {}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Protecting and recording 'local intellectual property' is not market management or environment. Intellectual property is a federal exclusive matter (sch5.24), and no Sch 8 or 9 item covers it.\"), reader(\"Intellectual property is federal exclusive (sch5.24); no Sch8/9 item covers it.\")"}
+{"id": "C-s11.2.j.11", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.10"}
+{"id": "C-s11.2.j.12", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.10"}
+{"id": "C-s11.2.j.13", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.10"}
+{"id": "C-s11.2.j.14", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.10"}
+{"id": "C-s11.2.j.15", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.10"}
+{"id": "C-s11.2.j.16", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.10"}
+{"id": "C-s11.2.j.17", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.10"}
+{"id": "C-s11.2.j.18", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.10"}
+{"id": "C-s11.2.j.19", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.10"}
+{"id": "C-s11.2.k.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.11"}
+{"id": "C-s11.2.k.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.11"}
+{"id": "C-s11.2.k.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.11"}
+{"id": "C-s11.2.k.4", "readings": {}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Transport safety is regulation of traffic and transport, not road infrastructure. It falls within sch6.20 'transportation' (provincial) or sch5.20 (federal transport policy). sch9.15 covers only vehicle permits.\"), reader(\"Transport (road) safety management and regulation is transport regulation (sch6.20 provincial, sch5.20 national transport policy), not roads or irrigation as such.\")"}
+{"id": "C-s11.2.k.5", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.11"}
+{"id": "C-s11.2.l.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.12"}
+{"id": "C-s11.2.l.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.12"}
+{"id": "C-s11.2.l.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.12"}
+{"id": "C-s11.2.l.4", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.12"}
+{"id": "C-s11.2.l.5", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.12"}
+{"id": "C-s11.2.l.6", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.12"}
+{"id": "C-s11.2.l.7", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.12"}
+{"id": "C-s11.2.l.8", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.12"}
+{"id": "C-s11.2.l.9", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.12"}
+{"id": "C-s11.2.m.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.6, sch8.13"}
+{"id": "C-s11.2.m.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.6, sch8.13"}
+{"id": "C-s11.2.m.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.6, sch8.13"}
+{"id": "C-s11.2.m.4", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.6, sch8.13"}
+{"id": "C-s11.2.m.5", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.6, sch8.13"}
+{"id": "C-s11.2.m.6", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.6, sch8.13"}
+{"id": "C-s11.2.m.7", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.6, sch8.13"}
+{"id": "C-s11.2.n.1", "readings": {}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Cadastral survey, subdivision, registration and mutation go beyond 'distribution of ownership certificates'. They are land-records management, a provincial exclusive matter (sch6.16).\"), reader(\"Survey, plot subdivision, registration and mutation of land go beyond 'distribution' of ownership certificates; land records management is provincial exclusive (sch6.16).\")"}
+{"id": "C-s11.2.n.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.14"}
+{"id": "C-s11.2.n.3", "readings": {}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Keeping land records by land classification is land-records management (sch6.16) or land-use policy (sch5.29, sch7.24), not certificate distribution.\"), reader(\"Land-classification records are land records (sch6.16, provincial); not distribution of certificates.\")"}
+{"id": "C-s11.2.n.4", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.14"}
+{"id": "C-s11.2.n.5", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.14"}
+{"id": "C-s11.2.n.6", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.14"}
+{"id": "C-s11.2.o.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.15, sch9.4"}
+{"id": "C-s11.2.o.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.15, sch9.4"}
+{"id": "C-s11.2.o.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.15, sch9.4"}
+{"id": "C-s11.2.o.4", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.15, sch9.4"}
+{"id": "C-s11.2.o.5", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.15, sch9.4"}
+{"id": "C-s11.2.o.6", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.15, sch9.4"}
+{"id": "C-s11.2.o.7", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.15, sch9.4"}
+{"id": "C-s11.2.o.8", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.15, sch9.4"}
+{"id": "C-s11.2.o.9", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.15, sch9.4"}
+{"id": "C-s11.2.o.10", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.15, sch9.4"}
+{"id": "C-s11.2.o.11", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.15, sch9.4"}
+{"id": "C-s11.2.o.12", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.15, sch9.4"}
+{"id": "C-s11.2.o.13", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.15, sch9.4"}
+{"id": "C-s11.2.p.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.16, sch9.10"}
+{"id": "C-s11.2.p.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.16, sch9.10"}
+{"id": "C-s11.2.p.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.16, sch9.10"}
+{"id": "C-s11.2.p.4", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.16, sch9.10"}
+{"id": "C-s11.2.p.5", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.16, sch9.10"}
+{"id": "C-s11.2.p.6", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.16, sch9.10"}
+{"id": "C-s11.2.q.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.17"}
+{"id": "C-s11.2.q.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.17"}
+{"id": "C-s11.2.q.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.17"}
+{"id": "C-s11.2.q.4", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.17"}
+{"id": "C-s11.2.q.5", "readings": {"C3-breadth": "narrow"}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Running employment information centres is an employment service (sch7.11/sch7.25 employment), beyond statistics collection; arguable.\")"}
+{"id": "C-s11.2.q.5", "readings": {"C3-breadth": "broad"}, "outcome": {"covered": true}, "note": "covered by sch8.17"}
+{"id": "C-s11.2.q.6", "readings": {}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Training workers for foreign employment is not 'collection of statistics'. It falls under employment or human-resources development (sch7.11, sch7.22: federal-provincial), not Sch 8 or 9.\"), reader(\"Financial-literacy and skills training for migrant workers is employment/human-resource development (sch7.11, sch7.22), not statistics.\")"}
+{"id": "C-s11.2.q.7", "readings": {}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Reintegrating returnee migrants is a social programme, not statistics. It is arguably sch9.10 social security, but that is not evident.\"), reader(\"Social reintegration of returnees is a welfare/employment programme, not statistics; at most arguable via sch9.10 social security.\")"}
+{"id": "C-s11.2.q.8", "readings": {}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Using skills and entrepreneurship from foreign employment is an economic programme with no Sch 8 or 9 item.\"), reader(\"Using skills and entrepreneurship from foreign employment is employment and enterprise promotion, not statistics.\")"}
+{"id": "C-s11.2.q.9", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.17"}
+{"id": "C-s11.2.r.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.18, sch9.4"}
+{"id": "C-s11.2.r.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.18, sch9.4"}
+{"id": "C-s11.2.r.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.18, sch9.4"}
+{"id": "C-s11.2.r.4", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.18, sch9.4"}
+{"id": "C-s11.2.r.5", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.18, sch9.4"}
+{"id": "C-s11.2.r.6", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.18, sch9.4"}
+{"id": "C-s11.2.r.7", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.18, sch9.4"}
+{"id": "C-s11.2.r.8", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.18, sch9.4"}
+{"id": "C-s11.2.r.9", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.18, sch9.4"}
+{"id": "C-s11.2.r.10", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.18, sch9.4"}
+{"id": "C-s11.2.s.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.19, sch9.5"}
+{"id": "C-s11.2.s.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.19, sch9.5"}
+{"id": "C-s11.2.s.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.19, sch9.5"}
+{"id": "C-s11.2.s.4", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.19, sch9.5"}
+{"id": "C-s11.2.s.5", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.19, sch9.5"}
+{"id": "C-s11.2.s.6", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.19, sch9.5"}
+{"id": "C-s11.2.s.7", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.19, sch9.5"}
+{"id": "C-s11.2.t.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.20, sch9.9"}
+{"id": "C-s11.2.t.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.20, sch9.9"}
+{"id": "C-s11.2.t.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.20, sch9.9"}
+{"id": "C-s11.2.t.4", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.20, sch9.9"}
+{"id": "C-s11.2.t.5", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.20, sch9.9"}
+{"id": "C-s11.2.t.6", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.20, sch9.9"}
+{"id": "C-s11.2.t.7", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.20, sch9.9"}
+{"id": "C-s11.2.t.8", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.20, sch9.9"}
+{"id": "C-s11.2.t.9", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.20, sch9.9"}
+{"id": "C-s11.2.t.10", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.20, sch9.9"}
+{"id": "C-s11.2.t.11", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.20, sch9.9"}
+{"id": "C-s11.2.t.11a", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.20, sch9.9"}
+{"id": "C-s11.2.t.12", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.20, sch9.9"}
+{"id": "C-s11.2.u.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.21, sch9.8"}
+{"id": "C-s11.2.u.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.21, sch9.8"}
+{"id": "C-s11.2.u.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.21, sch9.8"}
+{"id": "C-s11.2.u.4", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.21, sch9.8"}
+{"id": "C-s11.2.u.5", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.21, sch9.8"}
+{"id": "C-s11.2.u.6", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.21, sch9.8"}
+{"id": "C-s11.2.u.7", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.21, sch9.8"}
+{"id": "C-s11.2.u.8", "readings": {"C3-breadth": "narrow"}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Publishing geological maps is survey/mapping, neither conservation (sch8.21) nor clearly 'mines and minerals' (sch9.8); arguable.\")"}
+{"id": "C-s11.2.u.8", "readings": {"C3-breadth": "broad"}, "outcome": {"covered": true}, "note": "covered by sch8.21, sch9.8"}
+{"id": "C-s11.2.v.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.22, sch9.12"}
+{"id": "C-s11.2.v.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.22, sch9.12"}
+{"id": "C-s11.2.v.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.22, sch9.12"}
+{"id": "C-s11.2.v.4", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.22, sch9.12"}
+{"id": "C-s11.2.v.5", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch8.22, sch9.12"}
+{"id": "C-s11.4.a.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.2"}
+{"id": "C-s11.4.a.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.2"}
+{"id": "C-s11.4.a.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.2"}
+{"id": "C-s11.4.a.4", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.2"}
+{"id": "C-s11.4.a.5", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.2"}
+{"id": "C-s11.4.a.6", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.2"}
+{"id": "C-s11.4.b.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.3"}
+{"id": "C-s11.4.b.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.3"}
+{"id": "C-s11.4.b.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.3"}
+{"id": "C-s11.4.b.4", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.3"}
+{"id": "C-s11.4.b.5", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.3"}
+{"id": "C-s11.4.b.6", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.3"}
+{"id": "C-s11.4.b.7", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.3"}
+{"id": "C-s11.4.b.8", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.3"}
+{"id": "C-s11.4.b.9", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.3"}
+{"id": "C-s11.4.b.10", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.3"}
+{"id": "C-s11.4.b.11", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.3"}
+{"id": "C-s11.4.b.12", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.3"}
+{"id": "C-s11.4.b.13", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.3"}
+{"id": "C-s11.4.b.14", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.3"}
+{"id": "C-s11.4.b.15", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.3"}
+{"id": "C-s11.4.b.16", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.3"}
+{"id": "C-s11.4.b.17", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.3"}
+{"id": "C-s11.4.c.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.5"}
+{"id": "C-s11.4.c.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.5"}
+{"id": "C-s11.4.c.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.5"}
+{"id": "C-s11.4.d.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.6"}
+{"id": "C-s11.4.d.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.6"}
+{"id": "C-s11.4.d.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.6"}
+{"id": "C-s11.4.d.4", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.6"}
+{"id": "C-s11.4.d.5", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.6"}
+{"id": "C-s11.4.e.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.4", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.5", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.6", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.7", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.8", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.9", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.10", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.11", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.12", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.13", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.14", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.15", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.16", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.17", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.18", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.19", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.20", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.21", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.22", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.23", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.24", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.25", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.e.26", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.7"}
+{"id": "C-s11.4.f.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.10"}
+{"id": "C-s11.4.f.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.10"}
+{"id": "C-s11.4.f.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.10"}
+{"id": "C-s11.4.f.4", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.10"}
+{"id": "C-s11.4.f.5", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.10"}
+{"id": "C-s11.4.f.6", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.10"}
+{"id": "C-s11.4.g.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.11"}
+{"id": "C-s11.4.g.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.11"}
+{"id": "C-s11.4.g.3", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.11"}
+{"id": "C-s11.4.h", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.12"}
+{"id": "C-s11.4.i.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.13"}
+{"id": "C-s11.4.i.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.13"}
+{"id": "C-s11.4.j.1", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.14"}
+{"id": "C-s11.4.j.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.14"}
+{"id": "C-s11.4.k.1", "readings": {}, "outcome": {"covered": false}, "note": "uncovered: reader(\"General transport-management policy and law go beyond 'vehicle permits'. Transportation is sch6.20 (provincial exclusive), and national transport policy is sch5.20.\"), reader(\"General transport-management policy and law go beyond 'vehicle permits'; transportation is provincial exclusive (sch6.20) and national transport policy federal (sch5.20). Arguable.\")"}
+{"id": "C-s11.4.k.2", "readings": {}, "outcome": {"covered": true}, "note": "covered by sch9.15"}
+{"id": "C-s11.4.k.3", "readings": {}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Promoting environment-, disability- and gender-friendly transport systems is transport policy, not vehicle permits. No Sch 8 or 9 item covers it.\")"}
+{"id": "C-s11.4.l.1", "readings": {}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Policy and regulation of associations and NGOs appear in no Sch 5–9 item (residual to the federation under art58 unless treated as sch7.7 or similar).\"), reader(\"No Schedule 8 or 9 item covers associations/organisations; residual federal power under art58 and sch5.35.\"), no_sch8_or_sch9_item_for_heading"}
+{"id": "C-s11.4.l.2", "readings": {}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Registering local associations is not a Sch 8 or 9 matter. The heading was added by amendment without a constitutional list item.\"), reader(\"Same: registration of associations is not in Sch8 or Sch9.\"), no_sch8_or_sch9_item_for_heading"}
+{"id": "C-s11.5.a.1", "readings": {}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Local land-use policy is in no Sch 8 or 9 item (cf. sch5.29, sch6.16, sch7.24).\"), reader(\"Land-use policy: sch5.29 federal, sch7.24 federal-provincial; no local list item.\"), no_sch8_or_sch9_item_for_heading"}
+{"id": "C-s11.5.a.2", "readings": {}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Planned settlement and land pooling are land management and settlement policy (sch6.16, sch5.29), not a Sch 8 or 9 matter.\"), reader(\"Settlement development and land pooling: sch5.29 human settlement development policy, sch6.16 land management; no local item.\"), no_sch8_or_sch9_item_for_heading"}
+{"id": "C-s11.5.a.3", "readings": {"C3-breadth": "narrow"}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Unplanned-settlement management: arguably sch9.13 (squatter management), otherwise not in Sch8/9.\"), no_sch8_or_sch9_item_for_heading"}
+{"id": "C-s11.5.a.3", "readings": {"C3-breadth": "broad"}, "outcome": {"covered": true}, "note": "covered by sch9.13"}
+{"id": "C-s11.5.b.1", "readings": {}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Licensing internet, cable and wireless TV is telecommunications and television, which is federal exclusive (sch5.8). No Sch 8 or 9 item covers it.\"), reader(\"Internet, cable and wireless TV licensing: sch5.8 federal exclusive and sch6.3 provincial exclusive; no local item.\"), no_sch8_or_sch9_item_for_heading"}
+{"id": "C-s11.5.b.2", "readings": {}, "outcome": {"covered": false}, "note": "uncovered: reader(\"IT development and promotion has no Sch 8 or 9 item (cf. sch7.22 science and technology).\"), reader(\"IT development: sch7.22 science and technology (federal-provincial); no local item.\"), no_sch8_or_sch9_item_for_heading"}
+{"id": "C-s11.5.c.1", "readings": {}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Mass-transit policy and planning go beyond vehicle permits (sch9.15). Transportation is sch6.20.\"), reader(\"Mass-transit policy and regulation is transportation (sch6.20 provincial) and national transport policy (sch5.20); sch9.15 covers only vehicle permits.\"), no_sch8_or_sch9_item_for_heading"}
+{"id": "C-s11.5.c.2", "readings": {}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Rail services are federal exclusive (sch5.20: management of railways). No Sch 8 or 9 item covers them.\"), reader(\"Railways are federal exclusive (sch5.20); no local item.\"), no_sch8_or_sch9_item_for_heading"}
+{"id": "C-s11.5.d.1", "readings": {}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Industry registration and regulation fall under sch6.20 (provincial exclusive) and sch7.15. No Sch 8 or 9 item covers them.\"), reader(\"Industry registration and regulation: sch6.20 provincial exclusive, sch7.15; no local item.\"), no_sch8_or_sch9_item_for_heading"}
+{"id": "C-s11.5.d.2", "readings": {}, "outcome": {"covered": false}, "note": "uncovered: reader(\"Entrepreneurship promotion has no Sch 8 or 9 item.\"), reader(\"Entrepreneurship promotion: industrialisation (sch6.20, sch7.21); no local item.\"), no_sch8_or_sch9_item_for_heading"}
+{"id": "C-law-01", "readings": {}, "outcome": {"law": "valid"}, "note": "sch5.22:eff_kind(exclusive); sch5.22:power_from(federation,sch5,exclusive)"}
+{"id": "C-law-02", "readings": {}, "outcome": {"law": "valid"}, "note": "sch6.15:eff_kind(exclusive); sch6.15:power_from(province,sch6,exclusive)"}
+{"id": "C-law-03", "readings": {}, "outcome": {"law": "valid"}, "note": "sch8.14:eff_kind(exclusive); sch8.14:power_from(local,sch8,exclusive)"}
+{"id": "C-law-04", "readings": {"C-excl": "A"}, "outcome": {"law": "invalid"}, "note": "sch5.22:no_power"}
+{"id": "C-law-05", "readings": {"C-excl": "A"}, "outcome": {"law": "invalid"}, "note": "sch6.15:no_power"}
+{"id": "C-law-06", "readings": {"C-excl": "A"}, "outcome": {"law": "invalid"}, "note": "unnamed_subject:no_power"}
+{"id": "C-law-07", "readings": {}, "outcome": {"law": "invalid to the extent of the conflict"}, "note": "sch7.16:eff_kind(concurrent); sch7.16:power_from(province,sch7,concurrent); sch7.16:prevailing_law(art57_6)"}
+{"id": "C-law-08", "readings": {}, "outcome": {"law": "invalid to the extent of the conflict"}, "note": "sch9.15:eff_kind(concurrent); sch9.15:power_from(local,sch9,concurrent); sch9.15:prevailing_law(art57_7)"}
+{"id": "C-law-09", "readings": {}, "outcome": {"law": "valid"}, "note": "sch9.15:eff_kind(concurrent); sch9.15:power_from(local,sch9,concurrent)"}
+{"id": "C-law-10", "readings": {"C-excl-excl": "gap"}, "outcome": {"law": "no rule settles the conflict"}, "note": "sch6.9:eff_kind(exclusive); sch6.9:no_priority_rule_between_exclusive_lists; sch6.9:power_from(province,sch6,exclusive)"}
+{"id": "C-law-11", "readings": {"C2-dup": "local-scale-exclusive"}, "outcome": {"law": "valid"}, "note": "sch8.19:eff_kind(exclusive); sch8.19:power_from(local,sch8,exclusive); sch9.5:eff_kind(exclusive); sch9.5:power_from(local,sch9,concurrent)"}
+{"id": "C-law-11", "readings": {"C2-dup": "by-constitutional-matter"}, "outcome": {"law": "invalid to the extent of the conflict"}, "note": "sch8.19:eff_kind(concurrent); sch8.19:power_from(local,sch8,exclusive); sch8.19:prevailing_law(art57_7); sch9.5:eff_kind(concurrent); sch9.5:power_from(local,sch9,concurrent); sch9.5:prevailing_law(art57_7)"}
+{"id": "C-law-11", "readings": {"C2-dup": "concurrent-prevails"}, "outcome": {"law": "invalid to the extent of the conflict"}, "note": "sch8.19:eff_kind(concurrent); sch8.19:power_from(local,sch8,exclusive); sch8.19:prevailing_law(art57_7); sch9.5:eff_kind(concurrent); sch9.5:power_from(local,sch9,concurrent); sch9.5:prevailing_law(art57_7)"}
+{"id": "C-law-12", "readings": {"C2-s11.7": "read-down"}, "outcome": {"law": "invalid"}, "note": "association_registration:no_power"}
+{"id": "C-law-12", "readings": {"C2-s11.7": "delegated-legislation"}, "outcome": {"law": "valid"}, "note": ""}
+{"id": "C-law-12", "readings": {"C2-s11.7": "invalid-pro-tanto"}, "outcome": {"law": "invalid"}, "note": "association_registration:no_power"}

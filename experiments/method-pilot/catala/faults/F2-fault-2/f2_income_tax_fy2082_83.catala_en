@@ -1,0 +1,617 @@
+# Income Tax Act 2058, Schedule 1, §1: natural persons, FY 2082/83
+
+This file is the Catala arm's encoding of slice F2 of the method pilot. It
+follows the signed reference interpretation (`interpretation.md` §5) and quotes
+the pinned clauses from `clauses/F2-ita-sch1.fy2082-83.ne.jsonl` (IRD
+consolidation as amended by the Finance Act 2082, page images p.157, p.158 and
+p.161). The Nepali is authoritative. The text layer of the pinned file is
+marked `garbled`; the quotations below are its `text_normalised` field, word for
+word, and where it misreads a word (for example `दि` for `दश`, ten) the English
+gloss says so and follows `interpretation.md`.
+
+All amounts are in **paisa** (1 rupee = 100 paisa) and are exact rationals
+(Catala's `decimal` type is an exact rational). The Act states no rounding, so
+none is done here.
+
+Readings. Every dispute in `interpretation.md` §1 that touches this slice is an
+input of type `Readings`:
+
+- `F2-first-band-scope` (**pending**): `AllIncome` (recommended),
+  `EmploymentOnly`, `LiteralCliff`;
+- `F2-surcharge` (signed `PctOfRate`; alternative `PercentagePoints` kept as a
+  switch);
+- `F2-surcharge-base` (signed `SliceWise`; alternatives `WholeDBand` and
+  `TiersExclusive` kept as switches, as seeds for property F2d).
+
+`F2-1pct` (signed: rate-only, per person or income, disjunctive) and
+`F2-womens-rebate` (signed: whole tax, individual only, remuneration only) are
+encoded as signed. Where the text gives no single answer the result is
+`Unsettled` with the range of possible taxes, not a number.
+
+```catala-metadata
+declaration enumeration Schedule:
+  -- Individual   # §1(1): a resident natural person
+  -- Couple       # §1(2): a couple that has elected under s.50 of the Act
+
+declaration structure Person:
+  data is_resident content boolean
+  data is_woman content boolean
+  data registered_sole_proprietorship_firm content boolean
+  data income_is_pension content boolean
+  data contributes_to_pension_fund_or_ssf content boolean
+
+declaration enumeration FirstBandScopeReading:
+  -- AllIncome
+  -- EmploymentOnly
+  -- LiteralCliff
+
+declaration enumeration SurchargeReading:
+  -- PctOfRate
+  -- PercentagePoints
+
+declaration enumeration SurchargeBaseReading:
+  -- SliceWise
+  -- WholeDBand
+  -- TiersExclusive
+
+declaration structure Readings:
+  data first_band_scope content FirstBandScopeReading
+  data surcharge content SurchargeReading
+  data surcharge_base content SurchargeBaseReading
+
+# A tax that the text may leave open: the lowest and the highest value it
+# allows. When the text settles the answer, low = high.
+declaration structure Range:
+  data low content decimal
+  data high content decimal
+
+declaration enumeration Answer:
+  -- Settled content decimal
+  -- Unsettled content Range
+
+declaration point
+  content Range
+  depends on d content decimal
+  equals Range { -- low: d -- high: d }
+
+declaration shift
+  content Range
+  depends on r content Range, d content decimal
+  equals Range { -- low: r.low + d -- high: r.high + d }
+
+declaration scale
+  content Range
+  depends on r content Range, k content decimal
+  equals Range { -- low: r.low * k -- high: r.high * k }
+
+# Amounts written in the text in rupees and lakhs, converted to paisa.
+declaration rs
+  content decimal
+  depends on n content integer
+  equals decimal of n * 100.0
+
+declaration lakh
+  content decimal
+  depends on n content integer
+  equals decimal of n * 10000000.0
+```
+
+## The scope
+
+```catala-metadata
+declaration scope IncomeTaxFY2082_83:
+  input schedule content Schedule
+  input taxable_income content integer        # paisa, after deductions
+  input employment_income content integer     # paisa: remuneration (पारिश्रमिक)
+  input other_income content integer          # paisa: any other income
+  input taxpayer content Person
+  input spouse content Person                 # read only for an electing couple
+  input readings content Readings
+
+  internal y content decimal
+
+  # The numbers each clause states. §1(1) gives them for individuals; §1(2)
+  # replaces them for an electing couple.
+  output band_a_upper content decimal
+  output rate_a content decimal
+  output band_b_lower content decimal
+  output band_b_upper content decimal
+  output stated_fixed_b content decimal
+  output rate_b content decimal
+  output band_c_lower content decimal
+  output band_c_upper content decimal
+  output stated_fixed_c content decimal
+  output rate_c content decimal
+  output band_d_lower content decimal
+  output band_d_upper content decimal
+  output stated_fixed_d content decimal
+  output rate_d content decimal
+  output band_e_lower content decimal
+  output band_e_split content decimal
+  output surcharge_pct_e1 content decimal
+  output surcharge_pct_e2 content decimal
+  output marginal_rate_e1 content decimal
+  output marginal_rate_e2 content decimal
+
+  # The tax under clause (a), which bands (b)-(d) carry forward.
+  output first_band_tax content Range
+    state before_proviso
+    state after_proviso
+  internal first_band_exempt_taxpayer content boolean
+  internal first_band_exempt_spouse content boolean
+
+  internal tax_at_d_upper content Range
+  internal tax_at_e_split content Range
+  output schedule_tax content Range
+  output womens_rebate_eligible content boolean
+  output tax_payable content Range
+  output answer content Answer
+```
+
+```catala
+scope IncomeTaxFY2082_83:
+  definition y equals decimal of taxable_income
+  assertion taxable_income >= 0
+  assertion taxable_income = employment_income + other_income
+```
+
+### §1(1): the rule for a resident natural person
+
+**sch1.1.1** कुनै आय वर्षमा बासिन्दा प्राकृतिक व्यक्तिको करयोग्य आयमा यस
+अनुसूचीको उपदफा (२), (४) र (4क) को अधीनमा रही देहाय बमोजिमको दरले कर
+लाग्नेछः-
+
+*Gloss:* in any income year, the taxable income of a resident natural person
+is taxed at the following rates, subject to sub-sections (2), (4) and (4a) of
+this Schedule.
+
+Only residents are covered (non-residents fall under §1(8), out of scope).
+"Subject to (2)" is encoded with Catala exceptions: every number of §1(1) is a
+default, and the matching number of §1(2) is an exception to it that applies to
+an electing couple. Sub-sections (4) and (4a) carve income out before the table
+and are outside the pinned slice.
+
+```catala
+scope IncomeTaxFY2082_83:
+  assertion taxpayer.is_resident
+```
+
+### §1(2): the rule for an electing couple
+
+**sch1.1.2** कुनै आय वर्षमा ऐनको दफा ५० बमोजिम छनौट गर्ने कुनै दम्पतीको
+करयोग्य आयमा यस अनुसूचीको उपदफा (४) र (4क) को अधीनमा रही देहाय बमोजिमको
+दरमा कर लाग्नेछः-
+
+*Gloss:* in any income year, the taxable income of a couple that has made the
+election under section 50 of the Act is taxed at the following rates, subject
+to sub-sections (4) and (4a).
+
+### Clause (a): the first band
+
+**sch1.1.1.a** पाँच लाख रुपैयाँसम्म रोजगारीको करयोग्य आय भएमा एक प्रतिवत,
+
+*Gloss:* where the taxable income from employment is up to five lakh rupees,
+one percent. (`प्रतिवत` is the text layer's misreading of `प्रतिशत`, percent.)
+
+**sch1.1.2.a** छ लाख रुपैयाँसम्म रोजगारीको करयोग्य आय भएमा एक प्रतिवत,
+
+*Gloss (couple):* up to six lakh rupees of taxable income from employment,
+one percent.
+
+```catala
+scope IncomeTaxFY2082_83:
+  # sch1.1.1.a
+  label individual definition band_a_upper equals lakh of 5
+  # sch1.1.2.a
+  exception individual definition band_a_upper
+    under condition schedule = Couple consequence equals lakh of 6
+
+  # sch1.1.1.a, sch1.1.2.a: "एक प्रतिशत", one percent
+  definition rate_a equals 1%
+```
+
+Which income bears the 1% is the pending dispute **F2-first-band-scope**
+(`interpretation.md` §1). Under `AllIncome` (recommended) the 1% falls on the
+first slice of all taxable income. Under `EmploymentOnly` it falls only on the
+employment income in that slice; above the edge the amount that clause (a)
+"produced" is open, because the text does not say in which order employment
+and other income fill the first slice: the lowest value puts the other income
+first, and the highest is the fixed amount the later clauses state. Under
+`LiteralCliff` clause (a) applies only to an all-employment income within the
+band; any other income there bears nothing.
+
+```catala
+scope IncomeTaxFY2082_83:
+  # sch1.1.1.a / sch1.1.2.a, reading AllIncome (the default)
+  label clause_a
+  definition first_band_tax state before_proviso equals
+    point of (rate_a * (if y <= band_a_upper then y else band_a_upper))
+
+  # Reading EmploymentOnly, income within the first band: settled.
+  exception clause_a
+  definition first_band_tax state before_proviso
+    under condition
+      readings.first_band_scope = EmploymentOnly and y <= band_a_upper
+    consequence equals
+      point of (rate_a * decimal of employment_income)
+
+  # Reading EmploymentOnly, income above the first band: open.
+  exception clause_a
+  definition first_band_tax state before_proviso
+    under condition
+      readings.first_band_scope = EmploymentOnly and y > band_a_upper
+    consequence equals
+      Range {
+        -- low: rate_a * (Decimal.positive of (band_a_upper - decimal of other_income))
+        -- high: rate_a * band_a_upper
+      }
+
+  # Reading LiteralCliff: clause (a) needs an all-employment income in the band.
+  exception clause_a
+  definition first_band_tax state before_proviso
+    under condition
+      readings.first_band_scope = LiteralCliff and y <= band_a_upper
+      and other_income > 0
+    consequence equals point of 0.0
+```
+
+### The proviso to clause (a)
+
+**sch1.1.1.a.proviso1** एकलौटी फर्म दर्ता भएका करदाताको हकमा, निवृत्त्रण बापतको
+आय, निवृत्त्रण कोषर योगदानमा आधारित सामाजिक सुरता कोषमा योगदान गर्ने प्राकृतिक
+व्यक्तिको आयमा यस खण्ड बमोजिमको कर लाग्ने छैन।
+
+*Gloss:* but the tax under this clause is not levied (i) for taxpayers
+registered as a sole-proprietorship firm, (ii) on income by way of pension,
+and (iii) on the income of a natural person contributing to the pension fund
+or the contribution-based social security fund. (Text layer garbled:
+`निवृत्त्रण` is `निवृत्तिभरण`, pension; `कोषर` is `कोष र`; `सुरता` is `सुरक्षा`.)
+
+**sch1.1.2.a.proviso1** (the same words, for the couple's clause (a)).
+
+Signed reading `F2-1pct = rate-only`: the proviso removes the 1% and keeps the
+band edges; the amount that bands (b)-(d) carry "as per clause (a)" becomes 0;
+any one head is enough. For a couple with only one qualifying spouse the text
+does not say how to divide the single first band, so the answer is open
+between "whole band exempt" and "no exemption".
+
+```catala
+scope IncomeTaxFY2082_83:
+  definition first_band_exempt_taxpayer equals
+    taxpayer.registered_sole_proprietorship_firm
+    or taxpayer.income_is_pension
+    or taxpayer.contributes_to_pension_fund_or_ssf
+
+  definition first_band_exempt_spouse equals
+    spouse.registered_sole_proprietorship_firm
+    or spouse.income_is_pension
+    or spouse.contributes_to_pension_fund_or_ssf
+
+  label no_proviso
+  definition first_band_tax state after_proviso equals first_band_tax
+
+  # sch1.1.1.a.proviso1: an exempt individual pays no tax under clause (a).
+  exception no_proviso
+  definition first_band_tax state after_proviso
+    under condition schedule = Individual and first_band_exempt_taxpayer
+    consequence equals point of 0.0
+
+  # sch1.1.2.a.proviso1: both spouses qualify, so the whole band is exempt.
+  exception no_proviso
+  definition first_band_tax state after_proviso
+    under condition
+      schedule = Couple and first_band_exempt_taxpayer
+      and first_band_exempt_spouse
+    consequence equals point of 0.0
+
+  # sch1.1.2.a.proviso1: one spouse qualifies. Gap in the text: open.
+  exception no_proviso
+  definition first_band_tax state after_proviso
+    under condition
+      schedule = Couple
+      and (first_band_exempt_taxpayer xor first_band_exempt_spouse)
+    consequence equals
+      Range { -- low: 0.0 -- high: first_band_tax.high }
+```
+
+### Clause (b)
+
+**sch1.1.1.b** पाँच लाख रुपैयाँभन्दा बढी तर सात लाख रुपैयाँसम्म करयोग्य आय
+भएमा खण्ड (क) बमोजिम पाँच लाख रुपैयाँसम्म पाँच हजार रुपैयाँ र पाँच लाख
+रुपैयाँभन्दा बढी करयोग्य आयमा एक प्रतिशत,
+
+*Gloss:* [SEEDED FAULT F2-fault-2: one percent] where taxable income exceeds five lakh but does not exceed seven lakh
+rupees: five thousand rupees on the first five lakh as per clause (a), and ten
+percent of the taxable income above five lakh. (`दि` is the text layer's
+misreading of `दश`, ten.)
+
+**sch1.1.2.b** छ लाख रुपैयाँभन्दा बढी तर आठ लाख रुपैयाँसम्मको करयोग्य आय
+भएमा खण्ड (क) बमोजिम छ लाख रुपैयाँसम्म छ हजार रुपैयाँ र छ लाख रुपैयाँभन्दा
+बढी करयोग्य आयमा दि प्रतिवत,
+
+*Gloss (couple):* above six lakh up to eight lakh: six thousand rupees on the
+first six lakh as per clause (a), and ten percent above six lakh.
+
+```catala
+scope IncomeTaxFY2082_83:
+  # sch1.1.1.b
+  label individual definition band_b_lower equals lakh of 5
+  label individual definition band_b_upper equals lakh of 7
+  label individual definition stated_fixed_b equals rs of 5000
+  # sch1.1.2.b
+  exception individual definition band_b_lower
+    under condition schedule = Couple consequence equals lakh of 6
+  exception individual definition band_b_upper
+    under condition schedule = Couple consequence equals lakh of 8
+  exception individual definition stated_fixed_b
+    under condition schedule = Couple consequence equals rs of 6000
+  # sch1.1.1.b as edited: "एक प्रतिशत", one percent (individual)
+  label individual definition rate_b equals 1%
+  # sch1.1.2.b: "दश प्रतिशत", ten percent (couple)
+  exception individual definition rate_b
+    under condition schedule = Couple consequence equals 10%
+```
+
+### Clause (c)
+
+**sch1.1.1.c** सात लाख रुपैयाँभन्दा बढी तर दि लाख रुपैयाँसम्म करयोग्य आय
+भएमा खण्ड (ख) बमोजिम सात लाख रुपैयाँसम्म पच्चीस हजार रुपैयाँ र सात लाख
+रुपैयाँभन्दा बढी करयोग्य आयमा बीस प्रतिवत,
+
+*Gloss:* above seven lakh up to ten lakh rupees: twenty-five thousand rupees
+on the first seven lakh as per clause (b), and twenty percent above seven lakh.
+
+**sch1.1.2.c** आठ लाख रुपैयाँभन्दा बढी तर एघार लाख रुपैयाँसम्म करयोग्य आय
+भएमा खण्ड (ख) बमोजिम आठ लाख रुपैयाँसम्म छब्बीस हजार रुपैयाँ र आठ लाख
+रुपैयाँभन्दा बढी करयोग्य आयमा बीस प्रतिवत,
+
+*Gloss (couple):* above eight lakh up to eleven lakh: twenty-six thousand
+rupees on the first eight lakh, and twenty percent above eight lakh.
+
+```catala
+scope IncomeTaxFY2082_83:
+  # sch1.1.1.c
+  label individual definition band_c_lower equals lakh of 7
+  label individual definition band_c_upper equals lakh of 10
+  label individual definition stated_fixed_c equals rs of 25000
+  # sch1.1.2.c
+  exception individual definition band_c_lower
+    under condition schedule = Couple consequence equals lakh of 8
+  exception individual definition band_c_upper
+    under condition schedule = Couple consequence equals lakh of 11
+  exception individual definition stated_fixed_c
+    under condition schedule = Couple consequence equals rs of 26000
+  # "बीस प्रतिशत", twenty percent
+  definition rate_c equals 20%
+```
+
+### Clause (d)
+
+**sch1.1.1.d** दि लाख रुपैयाँभन्दा बढी तर बीस लाख रुपैयाँसम्म करयोग्य आय
+भएमा खण्ड (ग) बमोजिम दि लाख रुपैयाँसम्म पचासी हजार रुपैयाँ र दि लाख
+रुपैयाँभन्दा बढी करयोग्य आयमा तीस प्रतिवत, र
+
+*Gloss:* above ten lakh up to twenty lakh rupees: eighty-five thousand rupees
+on the first ten lakh as per clause (c), and thirty percent above ten lakh.
+
+**sch1.1.2.d** एघार लाख रुपैयाँभन्दा बढी तर बीस लाख रुपैयाँसम्म करयोग्य आय
+भएमा खण्ड (ग) बमोजिम एघार लाख रुपैयाँसम्म छयासी हजार रुपैयाँ र एघार लाख
+रुपैयाँभन्दा बढी करयोग्य आयमा तीस प्रतिवत,
+
+*Gloss (couple):* above eleven lakh up to twenty lakh: eighty-six thousand
+rupees on the first eleven lakh, and thirty percent above eleven lakh.
+
+```catala
+scope IncomeTaxFY2082_83:
+  # sch1.1.1.d
+  label individual definition band_d_lower equals lakh of 10
+  label individual definition stated_fixed_d equals rs of 85000
+  # sch1.1.2.d
+  exception individual definition band_d_lower
+    under condition schedule = Couple consequence equals lakh of 11
+  exception individual definition stated_fixed_d
+    under condition schedule = Couple consequence equals rs of 86000
+  # sch1.1.1.d, sch1.1.2.d: "बीस लाख रुपैयाँसम्म", up to twenty lakh (both)
+  definition band_d_upper equals lakh of 20
+  # "तीस प्रतिशत", thirty percent
+  definition rate_d equals 30%
+```
+
+### Clause (e): the additional tax
+
+**sch1.1.1.e** बीस लाख रुपैयाँभन्दा बढी पचास लाख रुपैयाँसम्म करयोग्य आय भएमा
+खण्ड (घ) बमोजिम लागेको करको दरमा थप बीस प्रतिवत र पचास लाख रुपैयाँभन्दा बढी
+करयोग्य आय भएमा बढी भए जति करयोग्य आयको खण्ड (घ) बमोजिम लागेको करको दरमा थप
+तीस प्रतिवत अतिरित कर।
+
+*Gloss:* where taxable income exceeds twenty lakh up to fifty lakh rupees, an
+additional twenty percent on the rate of tax charged under clause (d); and
+where taxable income exceeds fifty lakh rupees, on the taxable income in
+excess, an additional thirty percent on the rate charged under clause (d), as
+additional tax. (`अतिरित` is `अतिरिक्त`, additional.)
+
+**sch1.1.2.e** (word for word the same, for a couple.)
+
+Signed readings: `F2-surcharge = pct-of-rate` (20% and 30% *of* the 30% rate:
+36% and 39% at the margin) and `F2-surcharge-base = slice-wise` (36% on the
+slice from 20 to 50 lakh, 39% on the excess over 50 lakh). The alternatives are
+kept as switches.
+
+```catala
+scope IncomeTaxFY2082_83:
+  # sch1.1.1.e, sch1.1.2.e: "बीस लाख रुपैयाँभन्दा बढी", "पचास लाख"
+  definition band_e_lower equals lakh of 20
+  definition band_e_split equals lakh of 50
+  # "थप बीस प्रतिशत", "थप तीस प्रतिशत"
+  definition surcharge_pct_e1 equals 20%
+  definition surcharge_pct_e2 equals 30%
+
+  # F2-surcharge = pct-of-rate (signed): a percentage of the clause (d) rate.
+  label pct_of_rate
+  definition marginal_rate_e1 equals rate_d * (1.0 + surcharge_pct_e1)
+  label pct_of_rate
+  definition marginal_rate_e2 equals rate_d * (1.0 + surcharge_pct_e2)
+  # Alternative percentage-points: added to the rate.
+  exception pct_of_rate definition marginal_rate_e1
+    under condition readings.surcharge = PercentagePoints
+    consequence equals rate_d + surcharge_pct_e1
+  exception pct_of_rate definition marginal_rate_e2
+    under condition readings.surcharge = PercentagePoints
+    consequence equals rate_d + surcharge_pct_e2
+```
+
+## The tax under the table
+
+Each clause applies only on its own stretch of income, as the text bounds it.
+If two clauses ever claimed the same income, Catala would stop with a conflict
+error rather than pick one.
+
+```catala
+scope IncomeTaxFY2082_83:
+  # Clause (a): the whole tax is the clause (a) tax.
+  definition schedule_tax under condition y <= band_a_upper consequence equals
+    first_band_tax
+
+  # Clause (b): the amount "as per clause (a)" plus 10% above the lower edge.
+  definition schedule_tax
+    under condition y > band_b_lower and y <= band_b_upper
+    consequence equals
+      shift of first_band_tax, (rate_b * (y - band_b_lower))
+
+  # Clause (c): the stated amount on the first 7 (6) lakh, plus 20% above it.
+  # The stated amount includes the clause (a) part (the amount stated in (b)),
+  # which is replaced by what clause (a) actually gives.
+  definition schedule_tax
+    under condition y > band_c_lower and y <= band_c_upper
+    consequence equals
+      shift of first_band_tax,
+        ((stated_fixed_c - stated_fixed_b) + rate_c * (y - band_c_lower))
+
+  # Clause (d): likewise, with 30%.
+  definition schedule_tax
+    under condition y > band_d_lower and y <= band_d_upper
+    consequence equals
+      shift of first_band_tax,
+        ((stated_fixed_d - stated_fixed_b) + rate_d * (y - band_d_lower))
+
+  # The clause (d) tax at its upper edge, twenty lakh.
+  definition tax_at_d_upper equals
+    shift of first_band_tax,
+      ((stated_fixed_d - stated_fixed_b) + rate_d * (band_d_upper - band_d_lower))
+
+  definition tax_at_e_split equals
+    shift of tax_at_d_upper, (marginal_rate_e1 * (band_e_split - band_e_lower))
+
+  # Clause (e), first tier (20 to 50 lakh), slice-wise.
+  label slice_wise
+  definition schedule_tax
+    under condition y > band_e_lower and y <= band_e_split
+    consequence equals
+      shift of tax_at_d_upper, (marginal_rate_e1 * (y - band_e_lower))
+
+  # Clause (e), second tier (above 50 lakh), on the excess, slice-wise.
+  label slice_wise
+  definition schedule_tax
+    under condition y > band_e_split
+    consequence equals
+      shift of tax_at_e_split, (marginal_rate_e2 * (y - band_e_split))
+
+  # Alternative whole-d-band: passing 20 lakh raises the rate on the clause (d)
+  # slice as well.
+  exception slice_wise
+  definition schedule_tax
+    under condition
+      readings.surcharge_base = WholeDBand and y > band_e_lower
+      and y <= band_e_split
+    consequence equals
+      shift of first_band_tax,
+        ((stated_fixed_d - stated_fixed_b) + marginal_rate_e1 * (y - band_d_lower))
+  exception slice_wise
+  definition schedule_tax
+    under condition readings.surcharge_base = WholeDBand and y > band_e_split
+    consequence equals
+      shift of first_band_tax,
+        ((stated_fixed_d - stated_fixed_b)
+         + marginal_rate_e1 * (band_e_split - band_d_lower)
+         + marginal_rate_e2 * (y - band_e_split))
+
+  # Alternative tiers-exclusive: above 50 lakh the first tier stops applying,
+  # so the slice from 20 to 50 lakh falls back to the clause (d) rate.
+  exception slice_wise
+  definition schedule_tax
+    under condition readings.surcharge_base = TiersExclusive and y > band_e_split
+    consequence equals
+      shift of tax_at_d_upper,
+        (rate_d * (band_e_split - band_e_lower)
+         + marginal_rate_e2 * (y - band_e_split))
+```
+
+## §1(11): the women's rebate
+
+**sch1.1.11** यस दफामा अन्यर जुनसुकै कुरा लेखिएको भए तापनि कुनै बासिन्दा
+प्राकृतिक व्यक्ति पारिश्रमिक आय मार आर्जन गर्ने महिला रहेछ भने त्यस्तो
+प्राकृतिक व्यक्तिले तिर्नु पर्ने कर रकममा दि प्रतिवत छुट हुनेछ।
+
+*Gloss:* notwithstanding anything written elsewhere in this section, if a
+resident natural person is a woman earning only remuneration income, that
+person gets a ten percent rebate on the tax she must pay. (`मार` is `मात्र`,
+only; `दि` is `दश`, ten, confirmed from the page image.)
+
+Signed reading `F2-womens-rebate = whole-tax`: 10% off the whole tax, the 1%
+included, applied last; not for an electing couple; mixed income does not
+qualify. "Notwithstanding" is a Catala exception to the default that the tax
+payable is the table tax.
+
+```catala
+scope IncomeTaxFY2082_83:
+  definition womens_rebate_eligible equals
+    schedule = Individual and taxpayer.is_resident and taxpayer.is_woman
+    and other_income = 0
+
+  label table_tax
+  definition tax_payable equals schedule_tax
+
+  exception table_tax
+  definition tax_payable under condition womens_rebate_eligible consequence equals
+    scale of schedule_tax, (1.0 - 10%)
+
+  definition answer equals
+    if tax_payable.low = tax_payable.high then Settled content tax_payable.low
+    else Unsettled content tax_payable
+```
+
+## Runner scopes (not law)
+
+`Batch` runs many queries in one call, for the random incomes and the property
+sweeps. `StatedAmounts` exposes the numbers each clause states, for property
+F2b.
+
+```catala-metadata
+declaration structure Query:
+  data schedule content Schedule
+  data taxable_income content integer
+  data employment_income content integer
+  data other_income content integer
+  data taxpayer content Person
+  data spouse content Person
+  data readings content Readings
+
+declaration scope Batch:
+  input queries content list of Query
+  output answers content list of Answer
+```
+
+```catala
+scope Batch:
+  definition answers equals
+    map each q among queries to
+      (output of IncomeTaxFY2082_83 with {
+        -- schedule: q.schedule
+        -- taxable_income: q.taxable_income
+        -- employment_income: q.employment_income
+        -- other_income: q.other_income
+        -- taxpayer: q.taxpayer
+        -- spouse: q.spouse
+        -- readings: q.readings
+      }).answer
+```

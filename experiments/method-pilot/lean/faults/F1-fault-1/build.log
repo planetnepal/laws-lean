@@ -1,0 +1,144 @@
+✔ [3/23] Built LawsLean.Default (254ms)
+✔ [5/23] Built LawsLean.C.Base (271ms)
+✔ [7/23] Built LawsLean.F1.Model (496ms)
+✔ [9/23] Built LawsLean.C.Data (586ms)
+✔ [11/23] Built LawsLean.F2.Model (614ms)
+✔ [13/23] Built LawsLean.C.Model (1.3s)
+✔ [15/23] Built LawsLean.F2.Props (13s)
+✔ [17/23] Built LawsLean.C.Props (15s)
+✖ [19/23] Building LawsLean.F1.Props (200s)
+trace: .> LEAN_PATH=<repo>/experiments/method-pilot/lean/faults/F1-fault-1/.lake/build/lib/lean <home>/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean <repo>/experiments/method-pilot/lean/faults/F1-fault-1/LawsLean/F1/Props.lean -o <repo>/experiments/method-pilot/lean/faults/F1-fault-1/.lake/build/lib/lean/LawsLean/F1/Props.olean -i <repo>/experiments/method-pilot/lean/faults/F1-fault-1/.lake/build/lib/lean/LawsLean/F1/Props.ilean -c <repo>/experiments/method-pilot/lean/faults/F1-fault-1/.lake/build/ir/LawsLean/F1/Props.c --setup <repo>/experiments/method-pilot/lean/faults/F1-fault-1/.lake/build/ir/LawsLean/F1/Props.setup.json --json
+error: LawsLean/F1/Props.lean:25:77: Tactic `decide` proved that the proposition
+  s5_2.num = [40, 60] ∧
+    s6_2.num = [70, 15, 15] ∧
+      s6a_2.num = [60, 40] ∧
+        s7_2.num = [50, 25, 25] ∧
+          s5_2.num.sum = 100 ∧
+            s6_2.num.sum = 100 ∧
+              s6a_2.num.sum = 100 ∧
+                s7_2.num.sum = 100 ∧ s5_2.den = 100 ∧ s6_2.den = 100 ∧ s6a_2.den = 100 ∧ s7_2.den = 100
+is false
+error: LawsLean/F1/Props.lean:31:70: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a - b - c - d ≥ 4
+  a + 100*b - 100*d ≥ 1
+  0 ≤ 3*a - 20*b ≤ 19
+  0 ≤ 4*a - 25*d ≤ 24
+  0 ≤ 7*a - 10*c ≤ 9
+  11*a + 20*b - 20*c ≤ -1
+  27*a - 50*c + 50*d ≤ -1
+where
+ a := p
+ b := p * 15 / 100
+ c := p * 70 / 100
+ d := p * 16 / 100
+error: LawsLean/F1/Props.lean:31:70: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a - b - c - d ≥ 4
+  a + 100*b - 100*d ≤ -1
+  0 ≤ 3*a - 20*b ≤ 19
+  0 ≤ 4*a - 25*d ≤ 24
+  0 ≤ 7*a - 10*c ≤ 9
+  11*a + 20*b - 20*c ≤ -1
+  27*a - 50*c + 50*d ≤ -1
+where
+ a := p
+ b := p * 15 / 100
+ c := p * 70 / 100
+ d := p * 16 / 100
+error: LawsLean/F1/Props.lean:31:70: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a - b - c - d ≤ -1
+  a + 100*b - 100*d ≥ 1
+  0 ≤ 3*a - 20*b ≤ 19
+  0 ≤ 4*a - 25*d ≤ 24
+  0 ≤ 7*a - 10*c ≤ 9
+  11*a + 20*b - 20*c ≤ -1
+  27*a - 50*c + 50*d ≤ -1
+where
+ a := p
+ b := p * 15 / 100
+ c := p * 70 / 100
+ d := p * 16 / 100
+error: LawsLean/F1/Props.lean:31:70: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a - b - c - d ≤ -1
+  a + 100*b - 100*d ≤ -1
+  0 ≤ 3*a - 20*b ≤ 19
+  0 ≤ 4*a - 25*d ≤ 24
+  0 ≤ 7*a - 10*c ≤ 9
+  11*a + 20*b - 20*c ≤ -1
+  27*a - 50*c + 50*d ≤ -1
+where
+ a := p
+ b := p * 15 / 100
+ c := p * 70 / 100
+ d := p * 16 / 100
+error: LawsLean/F1/Props.lean:31:70: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a - b - c - d ≥ 4
+  a + 100*b - 100*d ≤ -1
+  0 ≤ 3*a - 20*b ≤ 19
+  0 ≤ 4*a - 25*d ≤ 24
+  0 ≤ 7*a - 10*c ≤ 9
+  11*a + 20*b - 20*c ≤ -1
+  27*a - 50*c + 50*d ≥ 1
+where
+ a := p
+ b := p * 15 / 100
+ c := p * 70 / 100
+ d := p * 16 / 100
+error: LawsLean/F1/Props.lean:31:0: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: LawsLean/F1/Props.lean:43:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a ≥ 0
+  a - b - c - d ≤ -1
+  a + 100*b - 100*d ≥ 1
+  0 ≤ 3*a - 20*b ≤ 19
+  0 ≤ 4*a - 25*d ≤ 24
+  0 ≤ 7*a - 10*c ≤ 9
+  11*a + 20*b - 20*c ≤ -1
+  27*a - 50*c + 50*d ≤ -1
+where
+ a := p
+ b := p * 15 / 100
+ c := p * 70 / 100
+ d := p * 16 / 100
+error: LawsLean/F1/Props.lean:43:99: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a ≥ 0
+  a - b - c - d ≤ -1
+  a + 100*b - 100*d ≤ -1
+  0 ≤ 3*a - 20*b ≤ 19
+  0 ≤ 4*a - 25*d ≤ 24
+  0 ≤ 7*a - 10*c ≤ 9
+  11*a + 20*b - 20*c ≤ -1
+  27*a - 50*c + 50*d ≤ -1
+where
+ a := p
+ b := p * 15 / 100
+ c := p * 70 / 100
+ d := p * 16 / 100
+error: LawsLean/F1/Props.lean:43:0: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: LawsLean/F1/Props.lean:63:0: (deterministic) timeout at `whnf`, maximum number of heartbeats (4000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: LawsLean/F1/Props.lean:91:100: Tactic `decide` proved that the proposition
+  (divide Round.holderKeeps 19 s6_2).getD 0 0 = 15 ∧ (divide Round.holderKeeps 20 s6_2).getD 0 0 = 14
+is false
+error: LawsLean/F1/Props.lean:92:93: Tactic `decide` proved that the proposition
+  admissible 19 s6_2 (divide Round.holderKeeps 19 s6_2) = false
+is false
+Some required targets logged failures:
+- LawsLean.F1.Props
+error: build failed

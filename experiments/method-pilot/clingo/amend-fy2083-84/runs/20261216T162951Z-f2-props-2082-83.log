@@ -1,0 +1,58 @@
+2026-12-16T16:29:51Z  log: <repo>/experiments/method-pilot/clingo/amend-fy2083-84/runs/20261216T162951Z-f2-props-2082-83.log
+2026-12-16T16:29:53Z  F2 props FY 2082-83 readings=default statuses=['individual-other'] atoms=619779 ground=0.882s solve=0.488s
+2026-12-16T16:29:54Z  F2 props FY 2082-83 readings=default statuses=['woman-remuneration'] atoms=619782 ground=0.812s solve=0.486s
+2026-12-16T16:29:55Z  F2 props FY 2082-83 readings=default statuses=['woman-mixed'] atoms=619780 ground=0.79s solve=0.486s
+2026-12-16T16:29:57Z  F2 props FY 2082-83 readings=default statuses=['couple-one-exempt'] atoms=779822 ground=1.089s solve=0.606s
+2026-12-16T16:29:59Z  F2 props FY 2082-83 readings=default statuses=['individual-employment', 'individual-exempt'] atoms=839837 ground=1.076s solve=0.639s
+2026-12-16T16:30:01Z  F2 props FY 2082-83 readings=default statuses=['couple-employment', 'couple-exempt'] atoms=839837 ground=1.134s solve=0.644s
+2026-12-16T16:30:01Z  adopted (first-band-scope=all-income): ambiguous=0, f2a_fail=0, f2a_premise=8, f2b_fail=0, f2b_premise=12, f2c_fail=0, f2c_premise=8, f2d_fail=0, f2e_fail=0, f2e_premise=2, rebate_not_exact=0, top_rate=8
+2026-12-16T16:30:03Z  F2 props FY 2082-83 readings={'F2-first-band-scope': 'employment-only'} statuses=['individual-other'] atoms=769791 ground=1.362s solve=0.83s
+2026-12-16T16:30:05Z  F2 props FY 2082-83 readings={'F2-first-band-scope': 'employment-only'} statuses=['woman-remuneration'] atoms=749801 ground=1.113s solve=0.631s
+2026-12-16T16:30:06Z  F2 props FY 2082-83 readings={'F2-first-band-scope': 'employment-only'} statuses=['woman-mixed'] atoms=769792 ground=1.057s solve=0.612s
+2026-12-16T16:30:08Z  F2 props FY 2082-83 readings={'F2-first-band-scope': 'employment-only'} statuses=['couple-one-exempt'] atoms=909841 ground=1.274s solve=0.785s
+2026-12-16T16:30:11Z  F2 props FY 2082-83 readings={'F2-first-band-scope': 'employment-only'} statuses=['individual-employment', 'individual-exempt'] atoms=969856 ground=1.416s solve=0.772s
+2026-12-16T16:30:13Z  F2 props FY 2082-83 readings={'F2-first-band-scope': 'employment-only'} statuses=['couple-employment', 'couple-exempt'] atoms=969856 ground=1.513s solve=0.776s
+2026-12-16T16:30:13Z  first-band-scope=employment-only: ambiguous=0, f2a_fail=0, f2a_premise=8, f2b_fail=0, f2b_premise=12, f2c_fail=0, f2c_premise=8, f2d_fail=2, f2e_fail=0, f2e_premise=2, rebate_not_exact=0, top_rate=8
+2026-12-16T16:30:14Z  F2 props FY 2082-83 readings={'F2-first-band-scope': 'literal-cliff'} statuses=['individual-other'] atoms=619780 ground=0.839s solve=0.501s
+2026-12-16T16:30:16Z  F2 props FY 2082-83 readings={'F2-first-band-scope': 'literal-cliff'} statuses=['woman-remuneration'] atoms=619782 ground=0.875s solve=0.49s
+2026-12-16T16:30:17Z  F2 props FY 2082-83 readings={'F2-first-band-scope': 'literal-cliff'} statuses=['woman-mixed'] atoms=619781 ground=0.832s solve=0.493s
+2026-12-16T16:30:19Z  F2 props FY 2082-83 readings={'F2-first-band-scope': 'literal-cliff'} statuses=['couple-one-exempt'] atoms=779822 ground=1.026s solve=0.612s
+2026-12-16T16:30:20Z  F2 props FY 2082-83 readings={'F2-first-band-scope': 'literal-cliff'} statuses=['individual-employment', 'individual-exempt'] atoms=839837 ground=1.092s solve=0.636s
+2026-12-16T16:30:22Z  F2 props FY 2082-83 readings={'F2-first-band-scope': 'literal-cliff'} statuses=['couple-employment', 'couple-exempt'] atoms=839837 ground=1.099s solve=0.627s
+2026-12-16T16:30:22Z  first-band-scope=literal-cliff: ambiguous=0, f2a_fail=0, f2a_premise=8, f2b_fail=0, f2b_premise=12, f2c_fail=0, f2c_premise=8, f2d_fail=2, f2e_fail=0, f2e_premise=2, rebate_not_exact=0, top_rate=8
+2026-12-16T16:30:23Z  F2 props FY 2082-83 readings={'F2-womens-rebate': 'exclude-1pct'} statuses=['individual-other'] atoms=619779 ground=0.806s solve=0.474s
+2026-12-16T16:30:25Z  F2 props FY 2082-83 readings={'F2-womens-rebate': 'exclude-1pct'} statuses=['woman-remuneration'] atoms=619782 ground=0.803s solve=0.476s
+2026-12-16T16:30:26Z  F2 props FY 2082-83 readings={'F2-womens-rebate': 'exclude-1pct'} statuses=['woman-mixed'] atoms=619780 ground=0.794s solve=0.476s
+2026-12-16T16:30:28Z  F2 props FY 2082-83 readings={'F2-womens-rebate': 'exclude-1pct'} statuses=['couple-one-exempt'] atoms=779822 ground=1.026s solve=0.92s
+2026-12-16T16:30:30Z  F2 props FY 2082-83 readings={'F2-womens-rebate': 'exclude-1pct'} statuses=['individual-employment', 'individual-exempt'] atoms=839837 ground=1.269s solve=0.646s
+2026-12-16T16:30:32Z  F2 props FY 2082-83 readings={'F2-womens-rebate': 'exclude-1pct'} statuses=['couple-employment', 'couple-exempt'] atoms=839837 ground=1.133s solve=0.665s
+2026-12-16T16:30:32Z  womens-rebate=exclude-1pct: ambiguous=0, f2a_fail=0, f2a_premise=8, f2b_fail=0, f2b_premise=12, f2c_fail=0, f2c_premise=8, f2d_fail=0, f2e_fail=0, f2e_premise=2, rebate_not_exact=0, top_rate=8
+2026-12-16T16:30:33Z  F2 props FY 2082-83 readings={'F2-surcharge': 'percentage-points'} statuses=['individual-other'] atoms=619779 ground=0.901s solve=0.514s
+2026-12-16T16:30:35Z  F2 props FY 2082-83 readings={'F2-surcharge': 'percentage-points'} statuses=['woman-remuneration'] atoms=619782 ground=0.9s solve=0.492s
+2026-12-16T16:30:36Z  F2 props FY 2082-83 readings={'F2-surcharge': 'percentage-points'} statuses=['woman-mixed'] atoms=619780 ground=0.853s solve=0.49s
+2026-12-16T16:30:38Z  F2 props FY 2082-83 readings={'F2-surcharge': 'percentage-points'} statuses=['couple-one-exempt'] atoms=779822 ground=1.053s solve=0.608s
+2026-12-16T16:30:39Z  F2 props FY 2082-83 readings={'F2-surcharge': 'percentage-points'} statuses=['individual-employment', 'individual-exempt'] atoms=839837 ground=1.132s solve=0.625s
+2026-12-16T16:30:41Z  F2 props FY 2082-83 readings={'F2-surcharge': 'percentage-points'} statuses=['couple-employment', 'couple-exempt'] atoms=839837 ground=1.088s solve=0.606s
+2026-12-16T16:30:41Z  observation: surcharge=percentage-points: ambiguous=0, f2a_fail=0, f2a_premise=8, f2b_fail=0, f2b_premise=12, f2c_fail=0, f2c_premise=8, f2d_fail=0, f2e_fail=0, f2e_premise=2, rebate_not_exact=0, top_rate=8
+2026-12-16T16:30:42Z  F2 props FY 2082-83 readings={'F2-surcharge-base': 'whole-d-band'} statuses=['individual-other'] atoms=619780 ground=0.792s solve=0.46s
+2026-12-16T16:30:44Z  F2 props FY 2082-83 readings={'F2-surcharge-base': 'whole-d-band'} statuses=['woman-remuneration'] atoms=619783 ground=0.772s solve=0.471s
+2026-12-16T16:30:45Z  F2 props FY 2082-83 readings={'F2-surcharge-base': 'whole-d-band'} statuses=['woman-mixed'] atoms=619781 ground=0.774s solve=0.46s
+2026-12-16T16:30:46Z  F2 props FY 2082-83 readings={'F2-surcharge-base': 'whole-d-band'} statuses=['couple-one-exempt'] atoms=779824 ground=0.975s solve=0.576s
+2026-12-16T16:30:48Z  F2 props FY 2082-83 readings={'F2-surcharge-base': 'whole-d-band'} statuses=['individual-employment', 'individual-exempt'] atoms=839839 ground=1.105s solve=0.632s
+2026-12-16T16:30:50Z  F2 props FY 2082-83 readings={'F2-surcharge-base': 'whole-d-band'} statuses=['couple-employment', 'couple-exempt'] atoms=839839 ground=1.144s solve=0.657s
+2026-12-16T16:30:50Z  observation: surcharge-base=whole-d-band: ambiguous=0, f2a_fail=0, f2a_premise=8, f2b_fail=0, f2b_premise=12, f2c_fail=0, f2c_premise=8, f2d_fail=9, f2e_fail=0, f2e_premise=2, rebate_not_exact=0, top_rate=8
+2026-12-16T16:30:51Z  F2 props FY 2082-83 readings={'F2-surcharge-base': 'tiers-exclusive'} statuses=['individual-other'] atoms=619782 ground=0.883s solve=0.488s
+2026-12-16T16:30:53Z  F2 props FY 2082-83 readings={'F2-surcharge-base': 'tiers-exclusive'} statuses=['woman-remuneration'] atoms=619785 ground=0.849s solve=0.488s
+2026-12-16T16:30:54Z  F2 props FY 2082-83 readings={'F2-surcharge-base': 'tiers-exclusive'} statuses=['woman-mixed'] atoms=619783 ground=0.833s solve=0.487s
+2026-12-16T16:30:56Z  F2 props FY 2082-83 readings={'F2-surcharge-base': 'tiers-exclusive'} statuses=['couple-one-exempt'] atoms=779826 ground=1.037s solve=0.591s
+2026-12-16T16:30:58Z  F2 props FY 2082-83 readings={'F2-surcharge-base': 'tiers-exclusive'} statuses=['individual-employment', 'individual-exempt'] atoms=839841 ground=1.102s solve=0.622s
+2026-12-16T16:30:59Z  F2 props FY 2082-83 readings={'F2-surcharge-base': 'tiers-exclusive'} statuses=['couple-employment', 'couple-exempt'] atoms=839841 ground=1.075s solve=0.624s
+2026-12-16T16:30:59Z  observation: surcharge-base=tiers-exclusive: ambiguous=0, f2a_fail=0, f2a_premise=8, f2b_fail=0, f2b_premise=12, f2c_fail=9, f2c_premise=8, f2d_fail=0, f2e_fail=0, f2e_premise=2, rebate_not_exact=0, top_rate=8
+2026-12-16T16:31:00Z  F2 props FY 2082-83 readings={'F2-1pct': 'only-within-band-a'} statuses=['individual-other'] atoms=619779 ground=0.778s solve=0.459s
+2026-12-16T16:31:02Z  F2 props FY 2082-83 readings={'F2-1pct': 'only-within-band-a'} statuses=['woman-remuneration'] atoms=619782 ground=0.759s solve=0.46s
+2026-12-16T16:31:03Z  F2 props FY 2082-83 readings={'F2-1pct': 'only-within-band-a'} statuses=['woman-mixed'] atoms=619780 ground=0.758s solve=0.462s
+2026-12-16T16:31:04Z  F2 props FY 2082-83 readings={'F2-1pct': 'only-within-band-a'} statuses=['couple-one-exempt'] atoms=759833 ground=0.948s solve=0.573s
+2026-12-16T16:31:06Z  F2 props FY 2082-83 readings={'F2-1pct': 'only-within-band-a'} statuses=['individual-employment', 'individual-exempt'] atoms=859830 ground=1.075s solve=0.628s
+2026-12-16T16:31:08Z  F2 props FY 2082-83 readings={'F2-1pct': 'only-within-band-a'} statuses=['couple-employment', 'couple-exempt'] atoms=859828 ground=1.057s solve=0.633s
+2026-12-16T16:31:08Z  observation: 1pct=only-within-band-a: ambiguous=0, f2a_fail=0, f2a_premise=8, f2b_fail=0, f2b_premise=12, f2c_fail=0, f2c_premise=8, f2d_fail=3, f2e_fail=39982, f2e_premise=2, rebate_not_exact=0, top_rate=8
+2026-12-16T16:31:08Z  F2f premise models=1 counterexample models=0 atoms=415/415

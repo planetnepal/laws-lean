@@ -1,0 +1,11 @@
+--- src/c_model.py
++++ faults/C-fault-4/src/c_model.py
+@@ -126,7 +126,7 @@
+         self.r = {**DEFAULT_READINGS, **(readings or {})}
+         self.ont = ontology or load_ontology()
+         self.drop = set(drop_rules or ())
+-        self.edits = edits or {}
++        self.edits = edits or {"add_edges": [{"id": "fault4", "kind": "overlaps", "from": "sch5.25", "to": "sch6.21"}]}  # FAULT: added ontology edge
+         nodes = self.ont["nodes"]
+         self.items = [n["id"] for n in nodes] + ["UNLISTED"]
+         self.node = {n["id"]: n for n in nodes}

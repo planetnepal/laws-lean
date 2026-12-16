@@ -1,0 +1,31 @@
+{
+ "fault": "F1-fault-1",
+ "lib_build_rc": 1,
+ "property_errors": [
+  "error: LawsLean/F1/Props.lean:25:77: Tactic `decide` proved that the proposition",
+  "error: LawsLean/F1/Props.lean:31:70: omega could not prove the goal:",
+  "error: LawsLean/F1/Props.lean:31:70: omega could not prove the goal:",
+  "error: LawsLean/F1/Props.lean:31:70: omega could not prove the goal:",
+  "error: LawsLean/F1/Props.lean:31:70: omega could not prove the goal:",
+  "error: LawsLean/F1/Props.lean:31:70: omega could not prove the goal:",
+  "error: LawsLean/F1/Props.lean:31:0: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached",
+  "error: LawsLean/F1/Props.lean:43:99: omega could not prove the goal:",
+  "error: LawsLean/F1/Props.lean:43:99: omega could not prove the goal:",
+  "error: LawsLean/F1/Props.lean:43:0: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached",
+  "error: LawsLean/F1/Props.lean:63:0: (deterministic) timeout at `whnf`, maximum number of heartbeats (4000000) has been reached",
+  "error: LawsLean/F1/Props.lean:91:100: Tactic `decide` proved that the proposition",
+  "error: LawsLean/F1/Props.lean:92:93: Tactic `decide` proved that the proposition"
+ ],
+ "exe_build_rc": 0,
+ "exe_build_tail": "",
+ "cases": {
+  "match": 951,
+  "mismatch": [
+   "F1-s6.2-19",
+   "F1-s6.2-1000003",
+   "F1-s6.2-1000003",
+   "F1-s6.2-100000000000000",
+   "F1-s6.2-100000000000001"
+  ]
+ }
+}

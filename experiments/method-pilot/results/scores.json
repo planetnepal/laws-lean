@@ -1,0 +1,584 @@
+{
+ "phase1": {
+  "lean": {
+   "entries": 956,
+   "correct": 956,
+   "correct_unsettled": 52,
+   "wording_only": 1,
+   "incorrect": 0,
+   "unsupported": 0,
+   "missing": 0,
+   "incorrect_ids": []
+  },
+  "z3": {
+   "entries": 956,
+   "correct": 956,
+   "correct_unsettled": 52,
+   "wording_only": 0,
+   "incorrect": 0,
+   "unsupported": 0,
+   "missing": 0,
+   "incorrect_ids": []
+  },
+  "z3-c2": {
+   "entries": 675,
+   "correct": 673,
+   "correct_unsettled": 0,
+   "wording_only": 0,
+   "incorrect": 2,
+   "unsupported": 0,
+   "missing": 0,
+   "incorrect_ids": [
+    "C-s11.2.h.19",
+    "C-s11.4.k.3"
+   ]
+  },
+  "clingo": {
+   "entries": 956,
+   "correct": 956,
+   "correct_unsettled": 52,
+   "wording_only": 0,
+   "incorrect": 0,
+   "unsupported": 0,
+   "missing": 0,
+   "incorrect_ids": []
+  },
+  "catala": {
+   "entries": 281,
+   "correct": 281,
+   "correct_unsettled": 52,
+   "wording_only": 1,
+   "incorrect": 0,
+   "unsupported": 0,
+   "missing": 0,
+   "incorrect_ids": []
+  }
+ },
+ "amendment": {
+  "lean": {
+   "fy2083-84": {
+    "entries": 194,
+    "correct": 194,
+    "correct_unsettled": 38,
+    "wording_only": 0,
+    "incorrect": 0,
+    "unsupported": 0,
+    "missing": 0,
+    "incorrect_ids": []
+   },
+   "fy2082-83 rerun": {
+    "entries": 230,
+    "correct": 230,
+    "correct_unsettled": 51,
+    "wording_only": 0,
+    "incorrect": 0,
+    "unsupported": 0,
+    "missing": 0,
+    "incorrect_ids": []
+   },
+   "cost": {
+    "hours": 0.13,
+    "lines_added": 317,
+    "lines_removed": 53,
+    "files_changed": 6,
+    "proofs_broken": 30,
+    "proofs_repaired": 30,
+    "manual_proofs_new": 2
+   }
+  },
+  "z3": {
+   "fy2083-84": {
+    "entries": 194,
+    "correct": 194,
+    "correct_unsettled": 38,
+    "wording_only": 0,
+    "incorrect": 0,
+    "unsupported": 0,
+    "missing": 0,
+    "incorrect_ids": []
+   },
+   "fy2082-83 rerun": {
+    "entries": 230,
+    "correct": 230,
+    "correct_unsettled": 51,
+    "wording_only": 0,
+    "incorrect": 0,
+    "unsupported": 0,
+    "missing": 0,
+    "incorrect_ids": []
+   },
+   "cost": {
+    "hours": 0.18,
+    "lines_added": 293,
+    "lines_removed": 69,
+    "files_changed": 7,
+    "counting": "diff -ru between the frozen sources with their C/F1 parts removed (scope only) and the amended copy; non-blank, non-comment lines"
+   }
+  },
+  "clingo": {
+   "fy2083-84": {
+    "entries": 194,
+    "correct": 194,
+    "correct_unsettled": 38,
+    "wording_only": 0,
+    "incorrect": 0,
+    "unsupported": 0,
+    "missing": 0,
+    "incorrect_ids": []
+   },
+   "fy2082-83 rerun": {
+    "entries": 230,
+    "correct": 230,
+    "correct_unsettled": 51,
+    "wording_only": 0,
+    "incorrect": 0,
+    "unsupported": 0,
+    "missing": 0,
+    "incorrect_ids": []
+   },
+   "cost": {
+    "hours": 0.18,
+    "lines_added": 261,
+    "lines_removed": 60,
+    "files_changed": 9
+   }
+  },
+  "catala": {
+   "fy2083-84": {
+    "entries": 194,
+    "correct": 194,
+    "correct_unsettled": 38,
+    "wording_only": 0,
+    "incorrect": 0,
+    "unsupported": 0,
+    "missing": 0,
+    "incorrect_ids": []
+   },
+   "fy2082-83 rerun": {
+    "entries": 230,
+    "correct": 230,
+    "correct_unsettled": 51,
+    "wording_only": 0,
+    "incorrect": 0,
+    "unsupported": 0,
+    "missing": 0,
+    "incorrect_ids": []
+   },
+   "cost": {
+    "hours": 0.41,
+    "lines_added": 390,
+    "lines_removed": 230,
+    "files_changed": 8,
+    "machine_time_hours": 0.21
+   }
+  }
+ },
+ "faults": {
+  "lean": {
+   "C-fault-1": [
+    true,
+    []
+   ],
+   "C-fault-2": [
+    true,
+    [
+     "C1"
+    ]
+   ],
+   "C-fault-3": [
+    true,
+    [
+     "C4"
+    ]
+   ],
+   "C-fault-4": [
+    true,
+    [
+     "C2"
+    ]
+   ],
+   "F1-fault-1": [
+    true,
+    [
+     "F1c",
+     "F1a"
+    ]
+   ],
+   "F1-fault-2": [
+    true,
+    []
+   ],
+   "F1-fault-3": [
+    true,
+    [
+     "F1a",
+     "F1c"
+    ]
+   ],
+   "F2-fault-1": [
+    true,
+    [
+     "F2b",
+     "F2d",
+     "F2e"
+    ]
+   ],
+   "F2-fault-2": [
+    true,
+    [
+     "F2b",
+     "F2d"
+    ]
+   ],
+   "F2-fault-3": [
+    true,
+    [
+     "F2b",
+     "F2c",
+     "F2d"
+    ]
+   ],
+   "F2-fault-4": [
+    true,
+    [
+     "F2e"
+    ]
+   ]
+  },
+  "z3": {
+   "C-fault-1": [
+    true,
+    []
+   ],
+   "C-fault-2": [
+    true,
+    [
+     "C1"
+    ]
+   ],
+   "C-fault-3": [
+    true,
+    [
+     "C4"
+    ]
+   ],
+   "C-fault-4": [
+    true,
+    [
+     "C2",
+     "C4"
+    ]
+   ],
+   "F1-fault-1": [
+    true,
+    []
+   ],
+   "F1-fault-2": [
+    true,
+    []
+   ],
+   "F1-fault-3": [
+    true,
+    [
+     "F1a",
+     "F1b",
+     "F1c"
+    ]
+   ],
+   "F2-fault-1": [
+    true,
+    [
+     "F2b",
+     "F2c",
+     "F2d"
+    ]
+   ],
+   "F2-fault-2": [
+    true,
+    [
+     "F2b",
+     "F2d"
+    ]
+   ],
+   "F2-fault-3": [
+    true,
+    [
+     "F2b",
+     "F2c",
+     "F2d"
+    ]
+   ],
+   "F2-fault-4": [
+    true,
+    [
+     "F2e"
+    ]
+   ]
+  },
+  "z3-c2": {
+   "C-fault-1": [
+    true,
+    []
+   ],
+   "C-fault-2": [
+    true,
+    [
+     "C1"
+    ]
+   ],
+   "C-fault-3": [
+    true,
+    [
+     "C4"
+    ]
+   ],
+   "C-fault-4": [
+    true,
+    [
+     "C2",
+     "C4"
+    ]
+   ]
+  },
+  "clingo": {
+   "C-fault-1": [
+    true,
+    []
+   ],
+   "C-fault-2": [
+    true,
+    [
+     "C1"
+    ]
+   ],
+   "C-fault-3": [
+    true,
+    [
+     "C4"
+    ]
+   ],
+   "C-fault-4": [
+    true,
+    [
+     "C2"
+    ]
+   ],
+   "F1-fault-1": [
+    true,
+    [
+     "F1a",
+     "F1c"
+    ]
+   ],
+   "F1-fault-2": [
+    true,
+    [
+     "F1a",
+     "premise check"
+    ]
+   ],
+   "F1-fault-3": [
+    true,
+    [
+     "F1a",
+     "F1c"
+    ]
+   ],
+   "F2-fault-1": [
+    true,
+    [
+     "F2b",
+     "F2c",
+     "F2d",
+     "F2e",
+     "well-defined check"
+    ]
+   ],
+   "F2-fault-2": [
+    true,
+    [
+     "F2b",
+     "F2d"
+    ]
+   ],
+   "F2-fault-3": [
+    true,
+    [
+     "F2b",
+     "F2c",
+     "F2d"
+    ]
+   ],
+   "F2-fault-4": [
+    true,
+    [
+     "F2e"
+    ]
+   ]
+  },
+  "catala": {
+   "F1-fault-1": [
+    true,
+    [
+     "F1a",
+     "F1c"
+    ]
+   ],
+   "F1-fault-2": [
+    true,
+    [
+     "F1c"
+    ]
+   ],
+   "F1-fault-3": [
+    true,
+    [
+     "F1a"
+    ]
+   ],
+   "F2-fault-1": [
+    true,
+    [
+     "F2b"
+    ]
+   ],
+   "F2-fault-2": [
+    true,
+    [
+     "F2b",
+     "F2d"
+    ]
+   ],
+   "F2-fault-3": [
+    true,
+    [
+     "F2b",
+     "F2c",
+     "F2d"
+    ]
+   ],
+   "F2-fault-4": [
+    true,
+    [
+     "F2e"
+    ]
+   ]
+  }
+ },
+ "size": {
+  "lean": {
+   "law": 443,
+   "properties": 222,
+   "generated": 462,
+   "glue": 565
+  },
+  "z3": {
+   "law": 773,
+   "properties": 460,
+   "generated": 0,
+   "glue": 290
+  },
+  "z3-c2": {
+   "law": 439,
+   "properties": 294,
+   "generated": 0,
+   "glue": 188
+  },
+  "clingo": {
+   "law": 357,
+   "properties": 339,
+   "generated": 1176,
+   "glue": 488
+  },
+  "catala": {
+   "law": 624,
+   "properties": 412,
+   "generated": 0,
+   "glue": 566
+  }
+ },
+ "time": {
+  "lean": {
+   "start": "2026-12-16T15:07:22Z",
+   "frozen": "2026-12-16T15:26:16Z",
+   "hours_to_freeze": 0.32
+  },
+  "z3": {
+   "start": "2026-12-16T10:44:26Z",
+   "frozen": "2026-12-16T11:03:16Z",
+   "hours_to_freeze": 0.31
+  },
+  "z3-c2": {
+   "start": "2026-12-16T10:44:24Z",
+   "frozen": "2026-12-16T11:14:46Z",
+   "hours_to_freeze": 0.51
+  },
+  "clingo": {
+   "start": "2026-12-16T10:44:25Z",
+   "frozen": "2026-12-16T11:17:11Z",
+   "hours_to_freeze": 0.55
+  },
+  "catala": {
+   "start": "2026-12-16T15:07:23Z",
+   "frozen": "2026-12-16T15:30:16Z",
+   "hours_to_freeze": 0.38
+  }
+ },
+ "random": {
+  "fy2082-83": {
+   "lean vs z3": {
+    "rows": 80000,
+    "differ": 0
+   },
+   "lean vs clingo": {
+    "rows": 80000,
+    "differ": 0
+   },
+   "lean vs catala": {
+    "rows": 80000,
+    "differ": 0
+   },
+   "z3 vs clingo": {
+    "rows": 80000,
+    "differ": 0
+   },
+   "z3 vs catala": {
+    "rows": 80000,
+    "differ": 0
+   },
+   "clingo vs catala": {
+    "rows": 80000,
+    "differ": 0
+   }
+  },
+  "fy2083-84": {
+   "lean vs z3": {
+    "rows": 80000,
+    "differ": 0
+   },
+   "lean vs clingo": {
+    "rows": 80000,
+    "differ": 0
+   },
+   "lean vs catala": {
+    "rows": 80000,
+    "differ": 0
+   },
+   "z3 vs clingo": {
+    "rows": 80000,
+    "differ": 0
+   },
+   "z3 vs catala": {
+    "rows": 80000,
+    "differ": 0
+   },
+   "clingo vs catala": {
+    "rows": 80000,
+    "differ": 0
+   }
+  }
+ },
+ "deployment": {
+  "lean_executable_bytes": 2774208
+ }
+}

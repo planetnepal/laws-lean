@@ -1,0 +1,7 @@
+2026-12-16T11:01:57Z  log: <repo>/experiments/method-pilot/clingo/runs/20261216T110157Z-c-props.log
+2026-12-16T11:01:57Z  C props readings=default atoms=6650 ground=0.007s solve=0.004s
+2026-12-16T11:01:57Z  C props readings={'C3-breadth': 'broad'} atoms=6771 ground=0.006s solve=0.004s
+2026-12-16T11:01:57Z  C1 fail=[] art58-alone=['association_registration', 'unnamed_subject']
+2026-12-16T11:01:57Z  C2 witnesses=67 edges=95
+2026-12-16T11:01:57Z  C3 narrow=31 broad=23
+2026-12-16T11:01:57Z  C4 fail=[] holder pairs=70 excl-excl no-rule=67

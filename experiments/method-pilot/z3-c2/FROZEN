@@ -1,0 +1,25 @@
+FROZEN 2026-12-16T11:14:46Z (phase 1, slice C only). The encoding is fixed from here on; phase 2 works on copies in faults/. EFFORT.md keeps growing after this point, so its hash covers the log as it stood at freeze.
+
+97a70eae0a8648ca29329578b061e6e2b5ddb8b213028bed28716c204f87b25b  ./EFFORT.md
+c61cdfd60512e0c8ab050c7631e1f31a70dbdf612e04e2af552dae4e2b667aba  ./results/answers_not_adopted.jsonl
+e74f247861d48271e06a307614fc4b491224a018212897a3981cf2537a34ef57  ./results/answers.jsonl
+db3d1a85a767bcde07cb452d31992278c3c21a75affb81e3627fd59bb87159c2  ./results/compare.json
+307f450de1c0271a33d285b8f8e4788fcfe8eb99cad86df03b9d8f4fb31bf22c  ./results/mismatches.md
+66f7523a1fc9f8119d24db85d46b8fc4ddcad93939abfaaa39d49f66df9c3f76  ./results/properties.json
+8791d8ecf12338030c3db8a6c4303abd5cb47e4a464a0efb36535e9c86accb3a  ./results/properties.toml
+35eab95fb5ce76285566c4b41142d885dc86135306f39ba4c99abddadee06efb  ./run.sh
+64d581872cde4ef02403e1956ada1f1165a1f8c1f5443e144aedc74cefa0e291  ./runs/answer-20261216T105053Z.log
+ef8fea9d8ec6a3ee54e40eceb30aab720b4075cfea2b1c2d4146666451820af9  ./runs/answer-20261216T110118Z.log
+c42a4da85fc32bfbc97f93b2649aa573664329f0d37ab18af830fbd24c8c36a7  ./runs/props-20261216T110711Z.log
+15450f6124a8e4478e0cb9f9784dd1cf6f6f38e535c8104e44e08ac20c8c5c88  ./src/answer.py
+0ceaddd9b0213a433ea3168b1b07fcfae92419ed0e3e18ab34b94fcbda765f14  ./src/cmodel.py
+9c75ec647bfb73e3404acf7b1723ae807aa81fe866016e16a09d58693ee7fb82  ./src/data.py
+be76cf8feef80090cdb412b7277a8ffbdb8ea79b0cb58aa5fe655a31fd6303b7  ./src/props.py
+7de570f11b8149745152ba21a9112bcee2e2657e82c9e5b9e2febb0481aea502  ./src/queries.py
+c87c26d895b65fee0beda8fea5e2384164b6be59409467f8f0fa765bd5116d60  ./src/report.py
+3094a973fa92d7c01add2f3417dbf9ac343ccc4b9f0e5a5f7900bdca1d6edc19  ./witnesses/C2.json
+8f64a3330756a117f17a53fdb4a6d845b6f7406dad86d28dcdfd2c4c39b0ae4f  ./witnesses/C3-broad.json
+b796c5f4eaa9a0b168a709f73e4b6bf84d9dc5936b4e8e8ee78f854b9d54334c  ./witnesses/C3-narrow.json
+7f3c01ad06715bf239d27117247b96fd3def8ba57b4e603847923d432970740a  ./witnesses/C4b-gap.json
+4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945  ./witnesses/C4b-general-paramountcy.json
+438ad43a235640eb1a4f4fb2118ff5371e0710d4f909cdebda1d38fae0834565  ./witnesses/C4b-scale-partition.json
