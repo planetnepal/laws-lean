@@ -70,6 +70,9 @@ def f1_totality(T: dict, cases: list[dict]) -> list[dict]:
     provisions = [p for p in T if p != "s7.2"] + ["s5.1.a.proviso1"]
     units = {json.dumps({k: c["input"][k] for k in ("affected_provinces", "affected_locals", "dcc_weight") if k in c["input"]},
                         sort_keys=True) for c in cases if c["input"].get("provision") == "s7.2"}
+    # each column empty in turn, whether or not a signed case has that shape
+    units |= {json.dumps({"affected_provinces": {}, "affected_locals": {"L1": 1}}, sort_keys=True),
+              json.dumps({"affected_provinces": {"P1": 1}, "affected_locals": {}}, sort_keys=True)}
     jobs = [({"provision": p}, {}) for p in provisions] + [({"provision": "s7.2", **json.loads(u)}, {}) for u in sorted(units)]
     jobs += [({"provision": "s7.2", **json.loads(u)}, {"F1-dcc": "co-recipient"}) for u in sorted(units) if '"dcc_weight"' in u]
     jobs += [({"provision": "s5.1.a.proviso1"}, {"F1-vehicle-proviso": "shared-via-s6a"})]

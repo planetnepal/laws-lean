@@ -19,6 +19,9 @@ The priority rules in force (art57.6, art57.7) are `app/rulesolve/asp/priority.l
 The seeded-fault suite (`python -m app.rulesolve faults`, `app/rulesolve/faults.py`) plants each fault of
 `tests/seeded-faults/np/faults.toml` in a scratch copy of these files and the encodings, and runs every
 checker on the copy; the results are in `tests/seeded-faults/np/results.md`.
+The gold set (`python -m app.rulesolve gold`, `app/rulesolve/gold.py`) labels every finding the checkers
+report on these files from the existing sign-offs and gives each checker's precision:
+`tests/gold/np-phase0/precision.md`.
 
 ## `c/`: competence (Constitution Schedules 5–9, LGOA s11)
 

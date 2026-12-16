@@ -1,0 +1,2645 @@
+{
+ "findings": [
+  {
+   "class": "C2",
+   "finding": "e001",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.4": "formal",
+     "np.constitution.sch6.1": "formal",
+     "np.ontology.e001": "llm-suggested"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.4 (federation) and sch6.1 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e002",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.1": "formal",
+     "np.constitution.sch6.1": "formal",
+     "np.ontology.e002": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.1 (federation) and sch6.1 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e003",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.5": "formal",
+     "np.constitution.sch6.2": "formal",
+     "np.ontology.e003": "llm-suggested"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.5 (federation) and sch6.2 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e004",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.5": "formal",
+     "np.constitution.sch6.2": "formal",
+     "np.ontology.e004": "llm-suggested"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.5 (federation) and sch6.2 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e005",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.5": "formal",
+     "np.constitution.sch6.2": "formal",
+     "np.ontology.e005": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.5 (federation) and sch6.2 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e006",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.5": "formal",
+     "np.constitution.sch6.2": "formal",
+     "np.ontology.e006": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.5 (federation) and sch6.2 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e007",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.8": "formal",
+     "np.constitution.sch6.3": "formal",
+     "np.ontology.e007": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.8 (federation) and sch6.3 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e008",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.8": "formal",
+     "np.constitution.sch6.3": "formal",
+     "np.ontology.e008": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.8 (federation) and sch6.3 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e009",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.8": "formal",
+     "np.constitution.sch6.3": "formal",
+     "np.ontology.e009": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.8 (federation) and sch6.3 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e010",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.9": "formal",
+     "np.constitution.sch6.4": "formal",
+     "np.ontology.e010": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.9 (federation) and sch6.4 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e011",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.9": "formal",
+     "np.constitution.sch6.4": "formal",
+     "np.ontology.e011": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.9 (federation) and sch6.4 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e012",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.9": "formal",
+     "np.constitution.sch6.4": "formal",
+     "np.ontology.e012": "llm-suggested"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.9 (federation) and sch6.4 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e013",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.9": "formal",
+     "np.constitution.sch6.4": "formal",
+     "np.ontology.e013": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.9 (federation) and sch6.4 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e014",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.10": "formal",
+     "np.constitution.sch6.5": "formal",
+     "np.ontology.e014": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.10 (federation) and sch6.5 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e015",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.11": "formal",
+     "np.constitution.sch6.19": "formal",
+     "np.ontology.e015": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.11 (federation) and sch6.19 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e016",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.11": "formal",
+     "np.constitution.sch6.7": "formal",
+     "np.ontology.e016": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.11 (federation) and sch6.7 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e017",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.13": "formal",
+     "np.constitution.sch6.6": "formal",
+     "np.ontology.e017": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.13 (federation) and sch6.6 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e018",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.14": "formal",
+     "np.constitution.sch6.7": "formal",
+     "np.ontology.e018": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.14 (federation) and sch6.7 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e019",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.15": "formal",
+     "np.constitution.sch6.8": "formal",
+     "np.ontology.e019": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.15 (federation) and sch6.8 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e020",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.15": "formal",
+     "np.constitution.sch6.8": "formal",
+     "np.ontology.e020": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.15 (federation) and sch6.8 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e021",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.16": "formal",
+     "np.constitution.sch6.9": "formal",
+     "np.ontology.e021": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.16 (federation) and sch6.9 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e022",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.16": "formal",
+     "np.constitution.sch6.9": "formal",
+     "np.ontology.e022": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.16 (federation) and sch6.9 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e023",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.18": "formal",
+     "np.constitution.sch6.20": "formal",
+     "np.ontology.e023": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.18 (federation) and sch6.20 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e024",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.20": "formal",
+     "np.constitution.sch6.20": "formal",
+     "np.ontology.e024": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.20 (federation) and sch6.20 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e025",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.20": "formal",
+     "np.constitution.sch6.7": "formal",
+     "np.ontology.e025": "llm-suggested"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.20 (federation) and sch6.7 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e026",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.20": "formal",
+     "np.constitution.sch6.20": "formal",
+     "np.ontology.e026": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.20 (federation) and sch6.20 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e027",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.26": "formal",
+     "np.constitution.sch6.17": "formal",
+     "np.ontology.e027": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.26 (federation) and sch6.17 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e028",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.27": "formal",
+     "np.constitution.sch6.19": "formal",
+     "np.ontology.e028": "llm-suggested"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.27 (federation) and sch6.19 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e029",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.27": "formal",
+     "np.constitution.sch6.19": "formal",
+     "np.ontology.e029": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.27 (federation) and sch6.19 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e030",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.27": "formal",
+     "np.constitution.sch6.19": "formal",
+     "np.ontology.e030": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.27 (federation) and sch6.19 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e031",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.28": "formal",
+     "np.constitution.sch6.2": "formal",
+     "np.ontology.e031": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.28 (federation) and sch6.2 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e032",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.29": "formal",
+     "np.constitution.sch6.16": "formal",
+     "np.ontology.e032": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.29 (federation) and sch6.16 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e033",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.29": "formal",
+     "np.constitution.sch6.19": "formal",
+     "np.ontology.e033": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.29 (federation) and sch6.19 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e034",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.34": "formal",
+     "np.constitution.sch6.18": "formal",
+     "np.ontology.e034": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.34 (federation) and sch6.18 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e035",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.7": "formal",
+     "np.constitution.sch6.19": "formal",
+     "np.ontology.e035": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.7 (federation) and sch6.19 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e036",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.4": "formal",
+     "np.constitution.sch8.1": "formal",
+     "np.ontology.e036": "llm-suggested"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.4 (federation) and sch8.1 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e037",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.8": "formal",
+     "np.constitution.sch8.3": "formal",
+     "np.ontology.e037": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.8 (federation) and sch8.3 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e038",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.9": "formal",
+     "np.constitution.sch8.4": "formal",
+     "np.ontology.e038": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.9 (federation) and sch8.4 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e039",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.9": "formal",
+     "np.constitution.sch8.4": "formal",
+     "np.ontology.e039": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.9 (federation) and sch8.4 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e040",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.9": "formal",
+     "np.constitution.sch8.4": "formal",
+     "np.ontology.e040": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.9 (federation) and sch8.4 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e041",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.10": "formal",
+     "np.constitution.sch8.5": "formal",
+     "np.ontology.e041": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.10 (federation) and sch8.5 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e042",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.11": "formal",
+     "np.constitution.sch8.21": "formal",
+     "np.ontology.e042": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.11 (federation) and sch8.21 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e043",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.11": "formal",
+     "np.constitution.sch8.19": "formal",
+     "np.ontology.e043": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.11 (federation) and sch8.19 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e044",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.13": "formal",
+     "np.constitution.sch8.6": "formal",
+     "np.ontology.e044": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.13 (federation) and sch8.6 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e045",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.14": "formal",
+     "np.constitution.sch8.11": "formal",
+     "np.ontology.e045": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.14 (federation) and sch8.11 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e046",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.16": "formal",
+     "np.constitution.sch8.9": "formal",
+     "np.ontology.e046": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.16 (federation) and sch8.9 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e047",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.16": "formal",
+     "np.constitution.sch8.9": "formal",
+     "np.ontology.e047": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.16 (federation) and sch8.9 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e048",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.17": "formal",
+     "np.constitution.sch8.12": "formal",
+     "np.ontology.e048": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.17 (federation) and sch8.12 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e049",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.17": "formal",
+     "np.constitution.sch8.5": "formal",
+     "np.ontology.e049": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.17 (federation) and sch8.5 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e050",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.21": "formal",
+     "np.constitution.sch8.12": "formal",
+     "np.ontology.e050": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.21 (federation) and sch8.12 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e051",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.21": "formal",
+     "np.constitution.sch8.12": "formal",
+     "np.ontology.e051": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.21 (federation) and sch8.12 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e052",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.26": "formal",
+     "np.constitution.sch8.21": "formal",
+     "np.ontology.e052": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.26 (federation) and sch8.21 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e053",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.27": "formal",
+     "np.constitution.sch8.10": "formal",
+     "np.ontology.e053": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.27 (federation) and sch8.10 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e054",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.27": "formal",
+     "np.constitution.sch8.21": "formal",
+     "np.ontology.e054": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.27 (federation) and sch8.21 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e055",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.28": "formal",
+     "np.constitution.sch8.2": "formal",
+     "np.ontology.e055": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.28 (federation) and sch8.2 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e056",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.28": "formal",
+     "np.constitution.sch8.15": "formal",
+     "np.ontology.e056": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.28 (federation) and sch8.15 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e057",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.29": "formal",
+     "np.constitution.sch8.7": "formal",
+     "np.ontology.e057": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.29 (federation) and sch8.7 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e058",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.29": "formal",
+     "np.constitution.sch8.10": "formal",
+     "np.ontology.e058": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.29 (federation) and sch8.10 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e059",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.32": "formal",
+     "np.constitution.sch8.16": "formal",
+     "np.ontology.e059": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.32 (federation) and sch8.16 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e060",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.34": "formal",
+     "np.constitution.sch8.22": "formal",
+     "np.ontology.e060": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.34 (federation) and sch8.22 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e061",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.20": "formal",
+     "np.constitution.sch8.11": "formal",
+     "np.ontology.e061": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.20 (federation) and sch8.11 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e062",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.18": "formal",
+     "np.constitution.sch8.15": "formal",
+     "np.ontology.e062": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.18 (federation) and sch8.15 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e063",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.1": "formal",
+     "np.constitution.sch8.1": "formal",
+     "np.ontology.e063": "llm-suggested"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.1 (province) and sch8.1 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e064",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.2": "formal",
+     "np.constitution.sch8.2": "formal",
+     "np.ontology.e064": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.2 (province) and sch8.2 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e065",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.2": "formal",
+     "np.constitution.sch8.15": "formal",
+     "np.ontology.e065": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.2 (province) and sch8.15 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e066",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.3": "formal",
+     "np.constitution.sch8.3": "formal",
+     "np.ontology.e066": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.3 (province) and sch8.3 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e067",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.4": "formal",
+     "np.constitution.sch8.4": "formal",
+     "np.ontology.e067": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.4 (province) and sch8.4 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e068",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.4": "formal",
+     "np.constitution.sch8.4": "formal",
+     "np.ontology.e068": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.4 (province) and sch8.4 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e069",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.4": "formal",
+     "np.constitution.sch8.4": "formal",
+     "np.ontology.e069": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.4 (province) and sch8.4 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e070",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.4": "formal",
+     "np.constitution.sch8.4": "formal",
+     "np.ontology.e070": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.4 (province) and sch8.4 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e071",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.4": "formal",
+     "np.constitution.sch8.4": "formal",
+     "np.ontology.e071": "llm-suggested"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.4 (province) and sch8.4 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e072",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.4": "formal",
+     "np.constitution.sch8.4": "formal",
+     "np.ontology.e072": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.4 (province) and sch8.4 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e073",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.4": "formal",
+     "np.constitution.sch8.4": "formal",
+     "np.ontology.e073": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.4 (province) and sch8.4 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e074",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.5": "formal",
+     "np.constitution.sch8.5": "formal",
+     "np.ontology.e074": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.5 (province) and sch8.5 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e075",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.6": "formal",
+     "np.constitution.sch8.6": "formal",
+     "np.ontology.e075": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.6 (province) and sch8.6 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e076",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.7": "formal",
+     "np.constitution.sch8.19": "formal",
+     "np.ontology.e076": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.7 (province) and sch8.19 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e077",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.7": "formal",
+     "np.constitution.sch8.11": "formal",
+     "np.ontology.e077": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.7 (province) and sch8.11 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e078",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.7": "formal",
+     "np.constitution.sch8.19": "formal",
+     "np.ontology.e078": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.7 (province) and sch8.19 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e079",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.7": "formal",
+     "np.constitution.sch8.19": "formal",
+     "np.ontology.e079": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.7 (province) and sch8.19 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e080",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.9": "formal",
+     "np.constitution.sch8.9": "formal",
+     "np.ontology.e080": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.9 (province) and sch8.9 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e081",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.11": "formal",
+     "np.constitution.sch8.10": "formal",
+     "np.ontology.e081": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.11 (province) and sch8.10 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e082",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.16": "formal",
+     "np.constitution.sch8.14": "formal",
+     "np.ontology.e082": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.16 (province) and sch8.14 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e083",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.16": "formal",
+     "np.constitution.sch8.13": "formal",
+     "np.ontology.e083": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.16 (province) and sch8.13 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e084",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.16": "formal",
+     "np.constitution.sch8.4": "formal",
+     "np.ontology.e084": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.16 (province) and sch8.4 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e085",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.17": "formal",
+     "np.constitution.sch8.21": "formal",
+     "np.ontology.e085": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.17 (province) and sch8.21 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e086",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.18": "formal",
+     "np.constitution.sch8.22": "formal",
+     "np.ontology.e086": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.18 (province) and sch8.22 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e087",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.19": "formal",
+     "np.constitution.sch8.10": "formal",
+     "np.ontology.e087": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.19 (province) and sch8.10 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e088",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.19": "formal",
+     "np.constitution.sch8.21": "formal",
+     "np.ontology.e088": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.19 (province) and sch8.21 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e089",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.19": "formal",
+     "np.constitution.sch8.21": "formal",
+     "np.ontology.e089": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.19 (province) and sch8.21 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e090",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.20": "formal",
+     "np.constitution.sch8.15": "formal",
+     "np.ontology.e090": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.20 (province) and sch8.15 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e091",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.20": "formal",
+     "np.constitution.sch8.15": "formal",
+     "np.ontology.e091": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.20 (province) and sch8.15 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e092",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.20": "formal",
+     "np.constitution.sch8.18": "formal",
+     "np.ontology.e092": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.20 (province) and sch8.18 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e093",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.20": "formal",
+     "np.constitution.sch8.10": "formal",
+     "np.ontology.e093": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.20 (province) and sch8.10 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e094",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.20": "formal",
+     "np.constitution.sch8.11": "formal",
+     "np.ontology.e094": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.20 (province) and sch8.11 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C2",
+   "finding": "e095",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.20": "formal",
+     "np.constitution.sch8.15": "formal",
+     "np.ontology.e095": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.20 (province) and sch8.15 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.d.4",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.d": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.g.10",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.g": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.g.5",
+   "document": "LGOA s11",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.g": "formal",
+     "np.lgoa.s11.2.g.c3-breadth": "llm-suggested"
+    },
+    "readings": {
+     "C3-breadth": "pending"
+    }
+   },
+   "note": "uncovered under the narrow reading only",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.g.6",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.g": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.g.9",
+   "document": "LGOA s11",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.g": "formal",
+     "np.lgoa.s11.2.g.c3-breadth": "llm-suggested"
+    },
+    "readings": {
+     "C3-breadth": "pending"
+    }
+   },
+   "note": "uncovered under the narrow reading only",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.h.19",
+   "document": "LGOA s11",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.h": "formal",
+     "np.lgoa.s11.2.h.c3-breadth": "llm-suggested"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.j.10",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.j": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.j.3",
+   "document": "LGOA s11",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.j": "formal",
+     "np.lgoa.s11.2.j.c3-breadth": "llm-suggested"
+    },
+    "readings": {
+     "C3-breadth": "pending"
+    }
+   },
+   "note": "uncovered under the narrow reading only",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.j.5",
+   "document": "LGOA s11",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.j": "formal",
+     "np.lgoa.s11.2.j.c3-breadth": "llm-suggested"
+    },
+    "readings": {
+     "C3-breadth": "pending"
+    }
+   },
+   "note": "uncovered under the narrow reading only",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.j.6",
+   "document": "LGOA s11",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.j": "formal",
+     "np.lgoa.s11.2.j.c3-breadth": "llm-suggested"
+    },
+    "readings": {
+     "C3-breadth": "pending"
+    }
+   },
+   "note": "uncovered under the narrow reading only",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.k.4",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.k": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.n.1",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.n": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.n.3",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.n": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.q.5",
+   "document": "LGOA s11",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.q": "formal",
+     "np.lgoa.s11.2.q.c3-breadth": "llm-suggested"
+    },
+    "readings": {
+     "C3-breadth": "pending"
+    }
+   },
+   "note": "uncovered under the narrow reading only",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.q.6",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.q": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.q.7",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.q": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.q.8",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.q": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.u.8",
+   "document": "LGOA s11",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.u": "formal",
+     "np.lgoa.s11.2.u.c3-breadth": "llm-suggested"
+    },
+    "readings": {
+     "C3-breadth": "pending"
+    }
+   },
+   "note": "uncovered under the narrow reading only",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.4.k.1",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.4.k": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.4.k.3",
+   "document": "LGOA s11",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.4.k": "formal",
+     "np.lgoa.s11.4.k.c3-breadth": "llm-suggested"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.4.l.1",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.4.l": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.4.l.2",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.4.l": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.5.a.1",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.5.a": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.5.a.2",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.5.a": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.5.a.3",
+   "document": "LGOA s11",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.5.a": "formal",
+     "np.lgoa.s11.5.a.c3-breadth": "llm-suggested"
+    },
+    "readings": {
+     "C3-breadth": "pending"
+    }
+   },
+   "note": "uncovered under the narrow reading only",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.5.b.1",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.5.b": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.5.b.2",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.5.b": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.5.c.1",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.5.c": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.5.c.2",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.5.c": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.5.d.1",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.5.d": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "C3",
+   "finding": "s11.5.d.2",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.5.d": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ]
+  },
+  {
+   "class": "F1",
+   "finding": "s7.2 empty local column",
+   "document": "IGFA s7 and Schedule 4",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.igfa.s7.2": "formal"
+    },
+    "readings": {
+     "F1-affected": "signed"
+    }
+   },
+   "note": "IGFA Schedule 4 explanation 1 names no recipient when no unit is affected",
+   "reported_by": [
+    "lean",
+    "z3"
+   ]
+  },
+  {
+   "class": "F1",
+   "finding": "s7.2 empty province column",
+   "document": "IGFA s7 and Schedule 4",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.igfa.s7.2": "formal"
+    },
+    "readings": {
+     "F1-affected": "signed"
+    }
+   },
+   "note": "IGFA Schedule 4 explanation 1 names no recipient when no unit is affected",
+   "reported_by": [
+    "lean",
+    "z3"
+   ]
+  }
+ ],
+ "precision": {
+  "lean": {
+   "reported": 128,
+   "genuine": 109,
+   "false": 0,
+   "not_yet_labelled": 19,
+   "precision": 1.0,
+   "genuine_missed": [],
+   "by_class": {
+    "C2": {
+     "not yet labelled": 9,
+     "genuine": 86
+    },
+    "C3": {
+     "genuine": 21,
+     "not yet labelled": 10
+    },
+    "F1": {
+     "genuine": 2
+    }
+   }
+  },
+  "z3": {
+   "reported": 2,
+   "genuine": 2,
+   "false": 0,
+   "not_yet_labelled": 0,
+   "precision": 1.0,
+   "genuine_missed": [],
+   "by_class": {
+    "F1": {
+     "genuine": 2
+    }
+   }
+  },
+  "clingo": {
+   "reported": 126,
+   "genuine": 107,
+   "false": 0,
+   "not_yet_labelled": 19,
+   "precision": 1.0,
+   "genuine_missed": [],
+   "by_class": {
+    "C2": {
+     "not yet labelled": 9,
+     "genuine": 86
+    },
+    "C3": {
+     "genuine": 21,
+     "not yet labelled": 10
+    }
+   }
+  }
+ },
+ "sensitivity_queries": 83
+}
