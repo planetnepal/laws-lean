@@ -149,6 +149,7 @@ def encode(ts: TrackedSolver, tp: Taxpayer, S: dict, schedule: str, exempt_kind:
     in_c = z3.And(yR > Bh, yR <= Ch)
     in_e = yR > El
     in_d = z3.And(yR > Ch, yR <= Dh) if Dh is not None else z3.And(yR > Ch, z3.Not(in_e))
+    tp.guards = {"a": in_a, "b": in_b, "c": in_c, "d": in_d, "e": in_e}    # for property F2-wf
     ts.rule(f"{c}.a", z3.Implies(in_a, tp.sched == tp.a_part))
     ts.rule(f"{c}.b", z3.Implies(in_b, tp.sched == fb - carry + rb * (yR - E)))
     ts.rule(f"{c}.c", z3.Implies(in_c, tp.sched == fc - carry + rc * (yR - Bh)))

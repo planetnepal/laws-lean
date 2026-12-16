@@ -12,6 +12,10 @@ Three checks (design: docs/decisions/2026-12-16-method-pilot-decision.md, Z3 che
    affected units for every unit configuration in the signed cases. A failing check names an input.
 2. cases: every signed fiscal entry (or the given cases) answered by Z3 and compared with `expected`.
 3. agreement: the same entries answered by the Lean backend; Z3 and Lean must give the same outcome.
+4. properties (z3_props.py): the pilot's fiscal properties on these models; for every F1 and F2
+   theorem of the Lean backend, the Z3 queries that state the same thing must reach the same verdict
+   (proved, or refuted, with Lean's counterexample values); every Z3 counterexample, answered as a
+   case by Z3 and by Lean, must get the same answer.
 Exit code: 0 when everything holds, 1 when a check fails, 2 on bad input.
 """
 
@@ -25,7 +29,7 @@ import time
 
 import z3
 
-from app.rulesolve import z3_common, z3_f1, z3_f2
+from app.rulesolve import z3_common, z3_f1, z3_f2, z3_props
 from app.rulesolve.lean_gen import ROOT
 from app.rulesolve.z3_common import TrackedSolver, log, totality
 
@@ -121,6 +125,8 @@ def run(argv: list[str]) -> int:
     ap.add_argument("--no-lean", action="store_true", help="skip the agreement check with the Lean backend")
     ap.add_argument("--no-build", action="store_true", help="use the Lean executable as last built")
     ap.add_argument("--no-totality", action="store_true", help="skip the totality check")
+    ap.add_argument("--no-properties", action="store_true", help="skip the properties and their cross-check with Lean")
+    ap.add_argument("--properties-out", type=Path, help="write every property query's record here (JSON)")
     ap.add_argument("--log", type=Path, default=LOG, help=f"timestamped log file (default: {LOG.relative_to(ROOT)})")
     a = ap.parse_args(argv)
     t0 = time.perf_counter()
@@ -161,6 +167,21 @@ def run(argv: list[str]) -> int:
             if not _same(x.outcome, z["outcome"]):
                 disagree.append({"id": z["id"], "readings": z["readings"], "lean": x.outcome, "z3": z["outcome"]})
 
+    props = None
+    if not a.no_properties and T1 is not None and T2 is not None:
+        P = z3_props.Props(T1, T2)
+        records = P.sweep()
+        cc = z3_props.cross_check(P, lean.theorems()) if a.rules.resolve() == RULES.resolve() else None
+        rp = z3_props.replay(P, None if a.no_lean else (lambda cs: lean.answer(cases=cs)))
+        unknown = [r["key"] for r in P.records.values() if r.get("result") == "unknown"]
+        props = {"queries": len(P.records), "by_property": z3_props.summary(list(P.records.values())),
+                 "unknown": unknown, "lean_cross_check": cc, "counterexamples": rp}
+        log(f"properties: {len(P.records)} queries; cross-check "
+            + (f"{cc['agree']}/{cc['checks']} agree over {cc['claims']} Lean theorems" if cc else "skipped (other rules)")
+            + f"; counterexample inputs {rp['inputs']}, answered by Lean {rp['lean_compared']}, differ {len(rp['differ'])}")
+        if a.properties_out:
+            a.properties_out.write_text(json.dumps(list(P.records.values()), indent=1, default=str) + "\n", encoding="utf-8")
+
     if a.answers:
         with a.answers.open("w", encoding="utf-8") as fh:
             for z in answers:
@@ -177,6 +198,7 @@ def run(argv: list[str]) -> int:
         "cases": {"answered": len(answers), "compared": sum("correct" in z for z in answers),
                   "correct": sum(z.get("correct") is True for z in answers), "wrong": wrong},
         "lean": None if a.no_lean else {"compared": lean_compared, "disagree": disagree},
+        "properties": props,
         "time_s": round(time.perf_counter() - t0, 1),
     }
     text = json.dumps(summary, indent=1, ensure_ascii=False)
@@ -185,7 +207,11 @@ def run(argv: list[str]) -> int:
     print(text)
     log(f"done in {summary['time_s']}s: totality {len(total) - len(failing)}/{len(total)}, cases "
         f"{summary['cases']['correct']}/{summary['cases']['compared']}, lean disagreements {len(disagree)}")
-    return 0 if not failing and not wrong and not disagree else 1
+    props_bad = props is not None and bool(
+        props["unknown"] or props["counterexamples"]["differ"]
+        or (props["lean_cross_check"] and (props["lean_cross_check"]["disagree"] or props["lean_cross_check"]["no_claim"]
+                                           or props["lean_cross_check"]["no_theorem"])))
+    return 0 if not failing and not wrong and not disagree and not props_bad else 1
 
 
 def _by_provision(recs: list[dict]) -> dict:

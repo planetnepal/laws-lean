@@ -10,6 +10,8 @@ conversion to paisa is a switchable convention:
                      fractional parts, ties in listed order; where the Act divides again (s7 units),
                      round at each division.
   holder-keeps       floor every share paid out; the holder keeps the remainder.
+  D-act-silent       (properties only) any allocation that conserves the pool with every share less
+                     than one paisa from its exact value; not a function.
 """
 
 from __future__ import annotations
@@ -92,6 +94,13 @@ def allocate(ts: TrackedSolver, clause: str, pool, shares: dict, holder: str | N
         if holder in names:
             ts.rule(conv, out[holder] == pool - z3.Sum([out[k] for k in names if k != holder]))
             ts.cand.append((out[holder], pool - z3.Sum([out[k] for k in names if k != holder])))
+    elif rounding == "D-act-silent":
+        # the admissible class (properties only; not a function): conserve the pool, every share >= 0
+        # and less than one paisa from its exact value
+        conv = f"F1-round=D@{clause}"
+        ts.rule(conv, z3.Sum([out[k] for k in names]) == pool)
+        for k in names:
+            ts.rule(conv, z3.And(out[k] >= 0, d * out[k] - n[k] * pool < d, n[k] * pool - d * out[k] < d))
     else:
         raise ValueError(rounding)
     return out, helpers

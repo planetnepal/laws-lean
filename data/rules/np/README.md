@@ -6,7 +6,9 @@ hand-written in Lean.
 
 The Z3 checker for the fiscal slices (`python -m app.rulesolve z3`, `app/rulesolve/z3_check.py`) reads
 `f1/` and `f2/` directly. It checks that every input has exactly one answer (totality), answers every
-signed fiscal case, and compares its answers with Lean's. `--rules DIR` checks another directory laid
+signed fiscal case, and compares its answers with Lean's. It also runs the pilot's fiscal properties and
+checks every F1 and F2 Lean theorem against the Z3 queries that state the same thing
+(`app/rulesolve/z3_props.py`). `--rules DIR` checks another directory laid
 out like this one, for example an edited copy before it replaces these files.
 
 ## `c/`: competence (Constitution Schedules 5–9, LGOA s11)
