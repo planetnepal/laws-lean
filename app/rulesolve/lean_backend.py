@@ -49,6 +49,7 @@ class AxiomReport:
     axiom_free: int
     disallowed: dict[str, set[str]]
     sorry: bool
+    used: dict[str, list[str]] | None = None    # theorem -> the axioms it uses
 
 
 def axioms(timeout: int = 900) -> AxiomReport:
@@ -57,14 +58,16 @@ def axioms(timeout: int = 900) -> AxiomReport:
     if p.returncode:
         raise RuntimeError(f"axiom check failed:\n{p.stdout[-4000:]}{p.stderr[-2000:]}")
     out = p.stdout
-    bad, n, free = {}, 0, 0
+    bad, per = {}, {}
     for m in re.finditer(r"'([^']+)' depends on axioms: \[([^\]]*)\]", out):
-        n += 1
         used = {a.strip() for a in m.group(2).split(",") if a.strip()}
+        per[m.group(1)] = sorted(used)
         if used - ALLOWED_AXIOMS:
             bad[m.group(1)] = used - ALLOWED_AXIOMS
-    free = len(re.findall(r"does not depend on any axioms", out))
-    return AxiomReport(n + free, free, bad, "sorryAx" in out)
+    for m in re.finditer(r"'([^']+)' does not depend on any axioms", out):
+        per[m.group(1)] = []
+    free = sum(1 for v in per.values() if not v)
+    return AxiomReport(len(per), free, bad, "sorryAx" in out, per)
 
 
 def _readings(r: dict) -> str:
@@ -83,7 +86,18 @@ def _other_law(text: str) -> str:
     return f"{level}|{m.group(1) if m else '-'}|{'0' if 'does not conflict' in t else '1'}"
 
 
-def case_line(file: str, case: dict, entry: dict) -> str:
+def kind(case: dict) -> str:
+    """Which question a case asks, from its input fields (the signed case format)."""
+    i = case["input"]
+    for key, k in (("matter", "c-matters.jsonl"), ("function", "c-functions.jsonl"), ("enacted_by", "c-laws.jsonl"),
+                   ("provision", "f1.jsonl"), ("schedule", "f2.jsonl")):
+        if key in i:
+            return k
+    raise ValueError(f"{case.get('id')}: input names no matter, function, law, provision or schedule")
+
+
+def case_line(file: str | None, case: dict, entry: dict) -> str:
+    file = file if file in CASE_FILES[:5] else kind(case)
     i, rs = case["input"], _readings(entry["readings"])
     if file == "c-matters.jsonl":
         f = ["CM", case["id"], rs, i["matter"], i["level"]]
@@ -113,20 +127,27 @@ class Answer:
     note: str
 
     @property
-    def correct(self) -> bool:
+    def correct(self) -> bool | None:
+        if "outcome" not in self.entry:
+            return None          # a new case: nothing to compare with
         want, got = self.entry["outcome"], self.outcome
         if set(want) == {"unsettled"} == set(got) and isinstance(want["unsettled"], str):
             return True          # both say the text settles nothing; the explanation may differ
         return json.dumps(want, sort_keys=True) == json.dumps(got, sort_keys=True)
 
 
-def answer(files: list[str] = CASE_FILES, timeout: int = 300) -> list[Answer]:
-    """Run every expected entry of the given case files through the executable."""
+def load_cases(files: list[str] = CASE_FILES) -> list[tuple[str, dict]]:
+    return [(f, json.loads(raw)) for f in files
+            for raw in (CASES / f).read_text(encoding="utf-8").splitlines() if raw.strip()]
+
+
+def answer(files: list[str] = CASE_FILES, timeout: int = 300, cases: list[tuple[str, dict]] | None = None) -> list[Answer]:
+    """Run every expected entry of the given cases through the executable. A case without `expected`
+    is answered under each of its `readings` (default: the adopted readings)."""
     rows = []
-    for f in files:
-        for raw in (CASES / f).read_text(encoding="utf-8").splitlines():
-            case = json.loads(raw)
-            rows += [(f, case, e) for e in case["expected"]]
+    for f, case in (load_cases(files) if cases is None else cases):
+        entries = case.get("expected") or [{"readings": r} for r in case.get("readings", [{}])]
+        rows += [(f, case, e) for e in entries]
     lines = "\n".join(case_line(*r) for r in rows) + "\n"
     log(f"answering {len(rows)} entries")
     p = subprocess.run([str(EXE)], input=lines, capture_output=True, text=True, timeout=timeout)
@@ -141,7 +162,8 @@ def answer(files: list[str] = CASE_FILES, timeout: int = 300) -> list[Answer]:
         if oid != case["id"]:
             raise RuntimeError(f"answer for {oid} where {case['id']} was asked")
         answers.append(Answer(f, case, e, json.loads(oj), note))
-    log(f"answered {len(answers)}; {sum(a.correct for a in answers)} correct")
+    log(f"answered {len(answers)}; {sum(a.correct is True for a in answers)} correct, "
+        f"{sum(a.correct is False for a in answers)} wrong")
     return answers
 
 

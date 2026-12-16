@@ -104,3 +104,7 @@ proofs are written over the generated code.
   uses. Provisions that live only in hand-written logic (the provisos, the women's rebate, the
   default calculus) have no `.rule` files yet and so cite none; they get them from the Phase 1
   translation loop, and from then on the same check covers them.
+- **Interface (step 4, 2026-12-16).** `python -m app.rulesolve lean` takes and gives JSON lines as
+  section 3.4 says, but the Lean executable itself still reads tab-separated lines: the Python side
+  converts. The C-law cases state the other law in prose, and that keyword translation is simpler and
+  easier to test in Python than in Lean.

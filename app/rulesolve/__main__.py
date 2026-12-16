@@ -1,4 +1,6 @@
-"""Run the Art. 57 / Schedule 5 fixture and publish its static report."""
+"""Run the Art. 57 / Schedule 5 fixture and publish its static report.
+
+`python -m app.rulesolve lean ...` runs the Lean 4 backend instead (see app/rulesolve/lean_cli.py)."""
 
 import argparse
 from pathlib import Path
@@ -34,4 +36,7 @@ def main() -> int:
 
 
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["lean"]:
+        from app.rulesolve.lean_cli import run
+        sys.exit(run(sys.argv[2:]))
     sys.exit(main())

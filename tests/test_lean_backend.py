@@ -82,3 +82,32 @@ def test_status_propagates(deps, monkeypatch):
     assert hit and all(report.status[t][0] == "draft" for t in hit)
     assert all(report.status[t][0] == "formal" for t in report.status if t.startswith("LawsLean.F2.") and t not in hit)
     assert any(t.startswith("LawsLean.F2.") for t in set(report.status) - hit)
+
+
+NEW_CASE = {"id": "new-1", "fiscal_year": "2083-84", "input": {
+    "status": "individual-employment", "schedule": "individual", "taxable_income": 120000000,
+    "employment_income": 120000000, "other_income": 0, "first_band_exempt": "none", "womens_rebate": False}}
+
+
+@needs_lean
+def test_cli_answers_a_new_case(built, tmp_path, capsys):
+    """FY 2083/84, Rs 12 lakh employment income: 1% of 10 lakh + 10% of 2 lakh = Rs 30,000 (in paisa)."""
+    import json
+    from app.rulesolve.lean_cli import run
+    cases, answers, summary = tmp_path / "c.jsonl", tmp_path / "a.jsonl", tmp_path / "s.json"
+    cases.write_text(json.dumps(NEW_CASE) + "\n")
+    assert run(["--no-build", "--cases", str(cases), "--answers", str(answers), "--summary", str(summary)]) == 0
+    got = [json.loads(x) for x in answers.read_text().splitlines()]
+    assert got == [{"id": "new-1", "readings": {}, "outcome": {"tax": 3000000}, "note": ""}]
+    s = json.loads(summary.read_text())
+    assert s["cases"] == {"answered": 1, "compared": 0, "correct": 0, "wrong": []}
+    assert len(s["properties"]) == len(lean.theorems())
+
+
+@needs_lean
+def test_cli_rejects_a_case_it_cannot_read(built, tmp_path):
+    import json
+    from app.rulesolve.lean_cli import run
+    cases = tmp_path / "c.jsonl"
+    cases.write_text(json.dumps({"id": "x", "input": {"colour": "red"}}) + "\n")
+    assert run(["--no-build", "--cases", str(cases)]) == 2
