@@ -20,8 +20,8 @@ TIMEOUT_MS = 60_000
 LOG_FILE: Path | None = None
 
 
-def log(msg: str) -> None:
-    line = f"{dt.datetime.now(dt.UTC):%FT%TZ} z3: {msg}"
+def log(msg: str, tag: str = "z3") -> None:
+    line = f"{dt.datetime.now(dt.UTC):%FT%TZ} {tag}: {msg}"
     print(line, file=sys.stderr, flush=True)
     if LOG_FILE is not None:
         with LOG_FILE.open("a", encoding="utf-8") as fh:

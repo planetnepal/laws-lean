@@ -11,6 +11,11 @@ checks every F1 and F2 Lean theorem against the Z3 queries that state the same t
 (`app/rulesolve/z3_props.py`). `--rules DIR` checks another directory laid
 out like this one, for example an edited copy before it replaces these files.
 
+The clingo checker for slice C (`python -m app.rulesolve clingo`, `app/rulesolve/clingo_c.py`) reads
+`c/` directly; every fact keeps its rule id. It answers every signed C case, compares the answers and
+C1-C4 with Lean, and reports every conflict no priority rule resolves with the rules on both sides.
+The priority rules in force (art57.6, art57.7) are `app/rulesolve/asp/priority.lp`.
+
 ## `c/`: competence (Constitution Schedules 5–9, LGOA s11)
 
 - `c/schedules/`: one file per schedule item, `listed(item(S, N), Level)`. The title carries the working

@@ -3,7 +3,7 @@ name = "laws-lean"
 version = "0.0.0"
 description = "A public, evolving webapp for LEAN-verifying legal regulations."
 requires-python = ">=3.11"
-dependencies = ["z3-solver>=4.13"]   # app/rulesolve/z3_*.py
+dependencies = ["z3-solver>=4.13", "clingo>=5.7"]   # app/rulesolve/z3_*.py, clingo_c.py
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
