@@ -319,7 +319,11 @@ def run(argv: list[str]) -> int:
 
     from app.rulesolve import lean_backend as lean
     from app.rulesolve.z3_check import _same
-    data = Data(a.rules)
+    try:
+        data = Data(a.rules)
+    except ValueError as exc:
+        print(f"bad rules: {exc}", file=sys.stderr)
+        return 2
     official = a.rules.resolve() == RULES_C.resolve() and a.priority.resolve() == PRIORITY.resolve()
     try:
         cases = lean.load_cases(C_FILES) if not a.cases else [

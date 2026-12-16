@@ -2,7 +2,8 @@
 
 `python -m app.rulesolve lean ...` runs the Lean 4 backend instead (see app/rulesolve/lean_cli.py), and
 `python -m app.rulesolve z3 ...` the Z3 checker for the fiscal slices (app/rulesolve/z3_check.py), and
-`python -m app.rulesolve clingo ...` the clingo checker for slice C (app/rulesolve/clingo_c.py)."""
+`python -m app.rulesolve clingo ...` the clingo checker for slice C (app/rulesolve/clingo_c.py), and
+`python -m app.rulesolve faults ...` the seeded-fault suite (app/rulesolve/faults.py)."""
 
 import argparse
 from pathlib import Path
@@ -40,6 +41,9 @@ def main() -> int:
 if __name__ == "__main__":
     if sys.argv[1:2] == ["lean"]:
         from app.rulesolve.lean_cli import run
+        sys.exit(run(sys.argv[2:]))
+    if sys.argv[1:2] == ["faults"]:
+        from app.rulesolve.faults import run
         sys.exit(run(sys.argv[2:]))
     if sys.argv[1:2] == ["clingo"]:
         from app.rulesolve.clingo_c import run

@@ -278,9 +278,9 @@ class Props:
                     ts = TrackedSolver()
                     old, _, diff = self._yoy(ts, st, rd, gap)
                     ts.fact(old.y == y)
-                    assert ts.check() == z3.sat
-                    vals[y] = z3_to_fraction(ts.s.model().eval(diff, model_completion=True))
-                out["worked_values"] = {str(y): frac_out(v) for y, v in vals.items()}
+                    # unsat: the rules have no answer at this income (they contradict there)
+                    vals[y] = z3_to_fraction(ts.s.model().eval(diff, model_completion=True)) if ts.check() == z3.sat else None
+                out["worked_values"] = {str(y): None if v is None else frac_out(v) for y, v in vals.items()}
             return out
         return self._rec(key("F2g", None, st, rd, gap=gap), run, id="F2g", fy=f"{FY1} minus {FY0}", subject=st,
                          readings=rd, gap=gap)
@@ -620,7 +620,11 @@ def cross_check(P: Props, lean_theorems: list[str]) -> dict:
     out["no_claim"] = sorted(set(fiscal) - named)
     out["no_theorem"] = sorted(named - set(fiscal))
     for c in claims:
-        for what, ok in c.check(P):
+        try:
+            results = c.check(P)
+        except (KeyError, ValueError, AssertionError, RuntimeError) as exc:   # the data no longer has what Lean states
+            results = [(f"could not be checked: {type(exc).__name__} {exc}", False)]
+        for what, ok in results:
             out["checks"] += 1
             if ok:
                 out["agree"] += 1

@@ -109,7 +109,11 @@ conflict_on(W, M, O, none) :- other_law(W, O, none, conflicts), regulates(W, M).
 % Outcome of one conflict, under C-excl = A (the matter is within the enactor's power).
 % (1) concurrent power, the other level prevails under art57.6/57.7 on that list -> void pro tanto.
 void_pro_tanto(W, M, R) :- conflict_on(W, M, O, N), law_power(W, M), enacted_by(W, L),
-                           eff_kind(W, M, concurrent), grant(L, M, concurrent, S), prevails(O, L, S, R).
+                           eff_kind(W, M, concurrent), grant(L, M, concurrent, S), prevails(O, L, S, R),
+                           not prevails(L, O, S, _).
+% a circular priority between the two levels on that list: no rule settles the conflict
+no_rule(W, M) :- conflict_on(W, M, O, N), law_power(W, M), enacted_by(W, L), eff_kind(W, M, concurrent),
+                 grant(L, M, concurrent, S), prevails(O, L, S, _), prevails(L, O, S, _).
 % dual matter treated as concurrent: the sch9 listing carries the priority rule.
 void_pro_tanto(W, M, R) :- conflict_on(W, M, O, N), dual(W, M), eff_kind(W, M, concurrent), enacted_by(W, L),
                            dual_pair(M, I9, _, _), grant(L, I9, concurrent, S), prevails(O, L, S, R).
@@ -178,8 +182,10 @@ c3_fail(F) :- uncovered(F).
 % A pair of holders (L1, L2) of a concurrent item needs a rule that makes one prevail.
 c4_premise :- grant(_, _, concurrent, _).
 holders(I, L1, L2) :- grant(L1, I, concurrent, S), grant(L2, I, concurrent, S), L1 != L2.
-settled(I, L1, L2) :- holders(I, L1, L2), item(I, S), prevails(L1, L2, S, _).
-settled(I, L1, L2) :- holders(I, L1, L2), item(I, S), prevails(L2, L1, S, _).
+% settled only when the rules in force point one way: two rules pointing opposite ways settle nothing
+% (a circular priority), as two exceptions with different results do in the Lean model.
+settled(I, L1, L2) :- holders(I, L1, L2), item(I, S), prevails(L1, L2, S, _), not prevails(L2, L1, S, _).
+settled(I, L1, L2) :- holders(I, L1, L2), item(I, S), prevails(L2, L1, S, _), not prevails(L1, L2, S, _).
 c4_fail(I, L1, L2) :- holders(I, L1, L2), L1 < L2, not settled(I, L1, L2).
 % Report (not a C4 failure on the concurrent lists): matters in two exclusive lists have no
 % priority rule at all (C-excl-excl = gap); C4 must say so rather than apply 57(6)/(7).

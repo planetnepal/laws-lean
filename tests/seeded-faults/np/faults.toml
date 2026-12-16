@@ -1,0 +1,363 @@
+# Seeded faults for the Phase 0 chapter (laws-lean-dh0.6): Constitution art57-58 and Schedules 5-9
+# with LGOA s11 (slice C), IGFA s5-s7 and Schedule 4 (F1), Income Tax Act Schedule 1 in FY 2082/83
+# and 2083/84 (F2).
+#
+# `python -m app.rulesolve faults` copies the repo's inputs into a scratch workspace, applies one
+# fault's edits there, and runs every checker on the copy: the rule validator, Lean (data regenerated
+# from the edited .rule files, every theorem rebuilt, every signed case answered), Z3 (F1, F2) and
+# clingo (C). A checker detects a fault when any of its checks that pass on the unedited repo fails.
+# The checkers never read this file.
+#
+# The first eleven are the method pilot's signed faults (experiments/method-pilot/cases/faults.toml,
+# signed 2026-12-16), carried over to the repo's rules. The rest cover the classes the task names:
+# contradiction, removed exception, swapped priority, circular reference, plus a swapped value.
+#
+# An edit names a repo path and replaces `find` (which must occur exactly once) with `replace`, or
+# `delete`s the file, or creates it with `text`. Most of the law is in data/rules/np/*.rule, which
+# every checker reads, so one edit there reaches all of them. The priority rules (art57.6, art57.7),
+# art58, the two provisos, the women's rebate and the rounding conventions are still written into each
+# encoding (they are not .rule files yet), so a fault in those is seeded once per encoding:
+# app/rulesolve/lean/ (Lean), app/rulesolve/asp/ (clingo) and app/rulesolve/z3_*.py (Z3).
+#
+# `planted`: the properties or cases the fault was designed to trip (for the report only).
+
+# ---------------------------------------------------------------- the pilot's eleven
+[[fault]]
+id = "C-fault-1"
+pilot = "C-fault-1"
+class = "moved item"
+slice = "C"
+what = "Move Schedule 5 item 22 (citizenship, passport, visa, immigration) into Schedule 6 as item 22."
+planted = ["expected cases"]
+[[fault.edit]]
+path = "data/rules/np/c/schedules/sch5-22.rule"
+find = "then listed(item(5, 22), federation)"
+replace = "then listed(item(6, 22), province)"
+
+[[fault]]
+id = "C-fault-2"
+pilot = "C-fault-2"
+class = "removed rule"
+slice = "C"
+what = "Delete Article 58 and Schedule 5 item 35, which states the same rule (the residual power)."
+planted = ["C1", "expected cases"]
+[[fault.edit]]
+path = "data/rules/np/c/schedules/sch5-35.rule"
+delete = true
+[[fault.edit]]
+path = "app/rulesolve/lean/LawsLean/C/Model.lean"
+find = '''| .unlisted => .exc (.leaf []) (.leaf [⟨"art58", l == .fed, true⟩])'''
+replace = '''| .unlisted => .exc (.leaf []) (.leaf [⟨"art58", false, true⟩])'''
+[[fault.edit]]
+path = "app/rulesolve/asp/c.lp"
+find = "in_force(art58)."
+replace = "% in_force(art58).   (seeded fault: art58 deleted)"
+
+[[fault]]
+id = "C-fault-3"
+pilot = "C-fault-3"
+class = "removed exception"
+slice = "C"
+what = "Delete Article 57(6) and 57(7): no priority between levels on the concurrent lists."
+planted = ["C4", "expected cases"]
+[[fault.edit]]
+path = "app/rulesolve/lean/LawsLean/C/Model.lean"
+find = '''⟨"art57.6", isConc i &&'''
+replace = '''⟨"art57.6", false && isConc i &&'''
+[[fault.edit]]
+path = "app/rulesolve/lean/LawsLean/C/Model.lean"
+find = '''⟨"art57.7", isConc i &&'''
+replace = '''⟨"art57.7", false && isConc i &&'''
+[[fault.edit]]
+path = "app/rulesolve/lean/LawsLean/C/Model.lean"
+find = "kind == .conc && sharedConc && o.level != l, higher⟩])"
+replace = "false && kind == .conc && sharedConc && o.level != l, higher⟩])"
+[[fault.edit]]
+path = "app/rulesolve/asp/priority.lp"
+find = "rule_in_force(art57_6)."
+replace = "% rule_in_force(art57_6).   (seeded fault)"
+[[fault.edit]]
+path = "app/rulesolve/asp/priority.lp"
+find = "rule_in_force(art57_7)."
+replace = "% rule_in_force(art57_7).   (seeded fault)"
+
+[[fault]]
+id = "C-fault-4"
+pilot = "C-fault-4"
+class = "extra edge"
+slice = "C"
+what = "Add to the matter ontology an `overlaps` edge between sch5.25 (measurement) and sch6.21 (management of trusts)."
+planted = ["C2"]
+[[fault.edit]]
+path = "data/rules/np/c/ontology/e999.rule"
+text = '''+++
+schema = "laws-lean/rule@0"
+id = "np.ontology.e999"
+title = "Seeded fault: matter ontology edge e999: sch5.25 overlaps sch6.21"
+encoding = "deontic"
+status = "llm-suggested"
+priority = 100
+kind = "definition"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "sch5.25"
+span = [0, 6]
+text = "नापतौल"
+language = "ne"
+verified = false
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
++++
+
+rule e999_overlaps
+  then overlaps(item(5, 25), item(6, 21), medium)
+'''
+
+[[fault]]
+id = "F1-fault-1"
+pilot = "F1-fault-1"
+class = "wrong value"
+slice = "F1"
+what = "IGFA s6(2): fifteen percent to the local level becomes sixteen percent."
+planted = ["F1a", "F1c"]
+[[fault.edit]]
+path = "data/rules/np/f1/s6-2.rule"
+find = "then share(s6_2, local, 15)"
+replace = "then share(s6_2, local, 16)"
+
+[[fault]]
+id = "F1-fault-2"
+pilot = "F1-fault-2"
+class = "removed rule"
+slice = "F1"
+what = "Delete IGFA section 6A (vehicle tax sharing)."
+planted = ["F1c", "expected cases"]
+[[fault.edit]]
+path = "data/rules/np/f1/s6a-2.rule"
+delete = true
+
+[[fault]]
+id = "F1-fault-3"
+pilot = "F1-fault-3"
+class = "wrong convention"
+slice = "F1"
+what = "Largest-remainder rounding rounds every share down and gives the leftover paisa to nobody (the Act is silent; this edits the reference interpretation)."
+planted = ["F1a"]
+[[fault.edit]]
+path = "app/rulesolve/lean/LawsLean/F1/Model.lean"
+find = "  | _ => largestRemainder pool sp.num sp.den\n"
+replace = "  | _ => floorAll pool sp.num sp.den\n"
+[[fault.edit]]
+path = "app/rulesolve/z3_f1.py"
+find = "ts.rule(conv, z3.Sum([b[k] for k in names]) == pool - z3.Sum([fl[k] for k in names]))"
+replace = "ts.rule(conv, z3.Sum([b[k] for k in names]) == 0)   # seeded fault: floor-all"
+[[fault.edit]]
+path = "app/rulesolve/z3_f1.py"
+find = "ts.cand += [(b[ki], z3.If(rank < left, 1, 0)), (out[ki], fl[ki] + b[ki])]"
+replace = "ts.cand += [(b[ki], z3.IntVal(0)), (out[ki], fl[ki] + b[ki])]"
+
+[[fault]]
+id = "F2-fault-1"
+pilot = "F2-fault-1"
+class = "wrong value"
+slice = "F2"
+what = "FY 2082/83 Schedule 1 1(1)(a): up to five lakh rupees becomes up to fifty lakh rupees."
+planted = ["F2b", "F2c", "F2d"]
+[[fault.edit]]
+path = "data/rules/np/f2/fy2082-83/sch1-1-1-a.rule"
+find = "then band_to(fy2082_83, individual, a, 500000)"
+replace = "then band_to(fy2082_83, individual, a, 5000000)"
+
+[[fault]]
+id = "F2-fault-2"
+pilot = "F2-fault-2"
+class = "wrong value"
+slice = "F2"
+what = "FY 2082/83 Schedule 1 1(1)(b): ten percent becomes one percent."
+planted = ["F2b", "F2d"]
+[[fault.edit]]
+path = "data/rules/np/f2/fy2082-83/sch1-1-1-b.rule"
+find = "then rate(fy2082_83, individual, b, 10)"
+replace = "then rate(fy2082_83, individual, b, 1)"
+
+[[fault]]
+id = "F2-fault-3"
+pilot = "F2-fault-3"
+class = "wrong value"
+slice = "F2"
+what = "FY 2082/83 Schedule 1 1(1)(c): Rs 25,000 on the first seven lakh becomes Rs 35,000."
+planted = ["F2b", "F2d"]
+[[fault.edit]]
+path = "data/rules/np/f2/fy2082-83/sch1-1-1-c.rule"
+find = "then fixed(fy2082_83, individual, c, 25000)"
+replace = "then fixed(fy2082_83, individual, c, 35000)"
+
+[[fault]]
+id = "F2-fault-4"
+pilot = "F2-fault-4"
+class = "removed exception"
+slice = "F2"
+what = "Delete the first-band proviso, so that exempt taxpayers also pay the 1% (both years: the proviso is written into each encoding)."
+planted = ["F2e", "expected cases"]
+[[fault.edit]]
+path = "app/rulesolve/lean/LawsLean/F2/Model.lean"
+find = '''.exc (.leaf [⟨s.fy ++ ":sch1.1.1.a.proviso1", exempt, provisoVal⟩])'''
+replace = '''.exc (.leaf [⟨s.fy ++ ":sch1.1.1.a.proviso1", false && exempt, provisoVal⟩])'''
+[[fault.edit]]
+path = "app/rulesolve/z3_f2.py"
+find = '''ts.rule(prov, tp.exempt == {"none": z3.RealVal(0), "all": z3.RealVal(1), "one spouse": tp.theta}[exempt_kind])'''
+replace = '''ts.rule(prov, tp.exempt == 0)   # seeded fault: proviso deleted'''
+
+# ---------------------------------------------------------------- contradictions
+[[fault]]
+id = "contradiction-C"
+class = "contradiction"
+slice = "C"
+what = "Schedule 5 item 5 (central bank) is also listed for the provinces: an exclusive federal item with a second level."
+planted = ["data checks", "C4", "expected cases"]
+[[fault.edit]]
+path = "data/rules/np/c/schedules/sch5-5.rule"
+find = "then listed(item(5, 5), federation)"
+replace = "then listed(item(5, 5), federation)\n\nrule sch5_5_province\n  then listed(item(5, 5), province)"
+
+[[fault]]
+id = "contradiction-F1"
+class = "contradiction"
+slice = "F1"
+what = "IGFA s6(2) gives the local level two shares: fifteen and twenty percent."
+planted = ["F1a", "F1c", "totality"]
+[[fault.edit]]
+path = "data/rules/np/f1/s6-2.rule"
+find = "then share(s6_2, local, 15)"
+replace = "then share(s6_2, local, 15)\n\nrule s6_2_share_local_again\n  then share(s6_2, local, 20)"
+
+[[fault]]
+id = "contradiction-F2"
+class = "contradiction"
+slice = "F2"
+what = "FY 2082/83 Schedule 1 1(1)(b) states two rates for the band: ten and fifteen percent."
+planted = ["totality", "F2b", "expected cases"]
+[[fault.edit]]
+path = "data/rules/np/f2/fy2082-83/sch1-1-1-b.rule"
+find = "then rate(fy2082_83, individual, b, 10)"
+replace = "then rate(fy2082_83, individual, b, 10)\n\nrule fy2082_83_individual_rate_b_again\n  then rate(fy2082_83, individual, b, 15)"
+
+# ---------------------------------------------------------------- removed exceptions
+[[fault]]
+id = "removed-art57-7"
+class = "removed exception"
+slice = "C"
+what = "Delete Article 57(7) only: local law no longer yields to provincial law on Schedule 9."
+planted = ["C4", "expected cases"]
+[[fault.edit]]
+path = "app/rulesolve/lean/LawsLean/C/Model.lean"
+find = '''⟨"art57.7", isConc i &&'''
+replace = '''⟨"art57.7", false && isConc i &&'''
+[[fault.edit]]
+path = "app/rulesolve/lean/LawsLean/C/Model.lean"
+find = "kind == .conc && sharedConc && o.level != l, higher⟩])"
+replace = "kind == .conc && sharedConc && o.level != l && (o.level == .fed || l == .fed), higher⟩])"
+[[fault.edit]]
+path = "app/rulesolve/asp/priority.lp"
+find = "rule_in_force(art57_7)."
+replace = "% rule_in_force(art57_7).   (seeded fault)"
+
+[[fault]]
+id = "removed-womens-rebate"
+class = "removed exception"
+slice = "F2"
+what = "Delete the women's rebate, Schedule 1 1(11) (both years: it is written into each encoding)."
+planted = ["F2f", "expected cases"]
+[[fault.edit]]
+path = "app/rulesolve/lean/LawsLean/F2/Model.lean"
+find = "let eligible := p.womanRemunerationOnly && !p.isCouple"
+replace = "let eligible := false && p.womanRemunerationOnly && !p.isCouple"
+[[fault.edit]]
+path = "app/rulesolve/z3_f2.py"
+find = '''eligible = z3.And(tp.female, tp.resident, oth == 0, z3.BoolVal(schedule == "individual"))'''
+replace = '''eligible = z3.BoolVal(False)   # seeded fault: rebate deleted'''
+
+# ---------------------------------------------------------------- swapped priorities
+[[fault]]
+id = "swapped-art57-7"
+class = "swapped priority"
+slice = "C"
+what = "Article 57(7) reversed: provincial law yields to local law on Schedule 9."
+planted = ["expected cases"]
+[[fault.edit]]
+path = "app/rulesolve/lean/LawsLean/C/Model.lean"
+find = "((a == .prov && b == .loc) || (a == .loc && b == .prov)), .prov⟩ ]"
+replace = "((a == .prov && b == .loc) || (a == .loc && b == .prov)), .loc⟩ ]"
+[[fault.edit]]
+path = "app/rulesolve/lean/LawsLean/C/Model.lean"
+find = "kind == .conc && sharedConc && o.level != l, higher⟩])"
+replace = "kind == .conc && sharedConc && o.level != l, (if o.level == .fed || l == .fed then higher else if higher == Side.theirs then Side.ours else Side.theirs)⟩])"
+[[fault.edit]]
+path = "app/rulesolve/asp/c.lp"
+find = "prevails(province,   local,    sch9, art57_7) :- rule_in_force(art57_7)."
+replace = "prevails(local,   province,    sch9, art57_7) :- rule_in_force(art57_7)."
+
+[[fault]]
+id = "swapped-art57-6"
+class = "swapped priority"
+slice = "C"
+what = "Article 57(6) reversed: federal law yields to provincial and local law on the concurrent lists."
+planted = ["expected cases"]
+[[fault.edit]]
+path = "app/rulesolve/lean/LawsLean/C/Model.lean"
+find = "(a == .fed || b == .fed) && a != b, .fed⟩,"
+replace = "(a == .fed || b == .fed) && a != b, (if a == .fed then b else a)⟩,"
+[[fault.edit]]
+path = "app/rulesolve/lean/LawsLean/C/Model.lean"
+find = "kind == .conc && sharedConc && o.level != l, higher⟩])"
+replace = "kind == .conc && sharedConc && o.level != l, (if o.level == .fed || l == .fed then (if higher == Side.theirs then Side.ours else Side.theirs) else higher)⟩])"
+[[fault.edit]]
+path = "app/rulesolve/asp/c.lp"
+find = '''prevails(federation, province, sch7, art57_6) :- rule_in_force(art57_6).
+prevails(federation, province, sch9, art57_6) :- rule_in_force(art57_6).
+prevails(federation, local,    sch9, art57_6) :- rule_in_force(art57_6).'''
+replace = '''prevails(province, federation, sch7, art57_6) :- rule_in_force(art57_6).
+prevails(province, federation, sch9, art57_6) :- rule_in_force(art57_6).
+prevails(local, federation,    sch9, art57_6) :- rule_in_force(art57_6).'''
+
+# ---------------------------------------------------------------- circular reference
+[[fault]]
+id = "circular-art57-7"
+class = "circular reference"
+slice = "C"
+what = "A second rule makes provincial law yield to local law on Schedule 9 while art57(7) still makes local law yield to provincial law: each prevails over the other."
+planted = ["C4", "expected cases"]
+[[fault.edit]]
+path = "app/rulesolve/lean/LawsLean/C/Model.lean"
+find = "((a == .prov && b == .loc) || (a == .loc && b == .prov)), .prov⟩ ]"
+replace = "((a == .prov && b == .loc) || (a == .loc && b == .prov)), .prov⟩,\n    ⟨\"art57.7-reversed\", isConc i && powerOn a i && powerOn b i && ((a == .prov && b == .loc) || (a == .loc && b == .prov)), .loc⟩ ]"
+[[fault.edit]]
+path = "app/rulesolve/lean/LawsLean/C/Model.lean"
+find = "kind == .conc && sharedConc && o.level != l, higher⟩])"
+replace = "kind == .conc && sharedConc && o.level != l, higher⟩,\n                 ⟨\"art57.7-reversed\", kind == .conc && sharedConc && o.level != l && o.level != .fed && l != .fed, (if higher == Side.theirs then Side.ours else Side.theirs)⟩])"
+[[fault.edit]]
+path = "app/rulesolve/asp/c.lp"
+find = "prevails(province,   local,    sch9, art57_7) :- rule_in_force(art57_7)."
+replace = "prevails(province,   local,    sch9, art57_7) :- rule_in_force(art57_7).\nprevails(local,   province,    sch9, art57_7_reversed)."
+
+# ---------------------------------------------------------------- swapped value
+[[fault]]
+id = "swapped-shares-F1"
+class = "swapped value"
+slice = "F1"
+what = "IGFA s6(2) with the federation's and the provinces' shares swapped: 15% federation, 70% provinces."
+planted = ["expected cases"]
+[[fault.edit]]
+path = "data/rules/np/f1/s6-2.rule"
+find = "then share(s6_2, federation, 70)"
+replace = "then share(s6_2, federation, 15)"
+[[fault.edit]]
+path = "data/rules/np/f1/s6-2.rule"
+find = "then share(s6_2, province, 15)"
+replace = "then share(s6_2, province, 70)"

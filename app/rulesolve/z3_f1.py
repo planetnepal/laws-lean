@@ -109,11 +109,11 @@ def allocate(ts: TrackedSolver, clause: str, pool, shares: dict, holder: str | N
 def split(ts: TrackedSolver, provision: str, pool, readings: dict, table: dict, tag: str = "p"):
     r = {**DEFAULT_READINGS, **readings}
     if provision == "s5.1.a.proviso1":
-        spec = VEHICLE_PROVISO if r["F1-vehicle-proviso"] == "local-keeps-all" else table["s6a.2"]
-    elif provision in table:
-        spec = table[provision]
+        spec = VEHICLE_PROVISO if r["F1-vehicle-proviso"] == "local-keeps-all" else \
+            table.get("s6a.2") or {"shares": {}, "holder": None, "clause": "s6a.2"}
     else:
-        raise KeyError(f"no sharing rule for provision {provision}")
+        # a provision with no sharing rule: no recipient, so the rules require an empty pool
+        spec = table.get(provision) or {"shares": {}, "holder": None, "clause": provision}
     return allocate(ts, spec["clause"], pool, spec["shares"], spec["holder"], r["F1-round"], tag)
 
 
@@ -179,6 +179,8 @@ def outcome(inp: dict, readings: dict, table: dict) -> tuple[dict, str]:
     if all("unsat" in r for _, r in results):
         core = results[0][1]["unsat"]
         note = f"no allocation satisfies the rules (core {core})"
+        if any(c.endswith(":conserve") and not c.startswith("sch4") for c in core):
+            return {"unsupported": f"no rule shares this money (core {core})"}, note
         if "sch4.explanation1:conserve" in core:
             return ({"unsettled": "The Act does not say who takes the 25% local column when no local level is affected."}
                     if not inp.get("affected_locals") else

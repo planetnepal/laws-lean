@@ -16,6 +16,10 @@ The clingo checker for slice C (`python -m app.rulesolve clingo`, `app/rulesolve
 C1-C4 with Lean, and reports every conflict no priority rule resolves with the rules on both sides.
 The priority rules in force (art57.6, art57.7) are `app/rulesolve/asp/priority.lp`.
 
+The seeded-fault suite (`python -m app.rulesolve faults`, `app/rulesolve/faults.py`) plants each fault of
+`tests/seeded-faults/np/faults.toml` in a scratch copy of these files and the encodings, and runs every
+checker on the copy; the results are in `tests/seeded-faults/np/results.md`.
+
 ## `c/`: competence (Constitution Schedules 5–9, LGOA s11)
 
 - `c/schedules/`: one file per schedule item, `listed(item(S, N), Level)`. The title carries the working

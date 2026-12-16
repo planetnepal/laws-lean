@@ -154,7 +154,7 @@ def totality(ts: TrackedSolver, outs: list, answers: list, inputs: list, timeout
     if r == z3.unknown:
         s = z3.Solver()
         s.set("timeout", timeout_ms)
-        s.add(*ts.facts, z3.ForAll(outs, z3.Not(rules)))
+        s.add(*ts.facts, z3.ForAll(outs, z3.Not(rules)) if outs else z3.Not(rules))   # no outputs: the rules alone
         r, method = s.check(), "exists-forall"
     witness = {str(i): str(s.model().eval(i, model_completion=True)) for i in inputs} if r == z3.sat else None
 
