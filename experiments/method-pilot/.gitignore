@@ -7,3 +7,7 @@ _targets/
 **/faults/**/random*.tsv
 **/faults/**/witnesses/
 **/faults/**/runs/
+# Clause text of the pinned provisions: built locally by arms/build_packet.py from the corpus.
+# Full clause-level text is not published (docs/decisions/2026-12-15-raw-corpus-hosting.md).
+arms/packet/clauses/
+arms/packet-fy2083-84/clauses/

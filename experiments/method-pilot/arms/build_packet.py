@@ -6,6 +6,9 @@
 The packet holds FY 2082/83 material only. The FY 2083/84 text, cases and reading are released
 after every arm has frozen its FY 2082/83 encoding (the amendment test), so nothing here may
 name them. The build fails if any FY 2083/84 trace is left.
+
+The `clauses/` folders hold full clause text from the local corpus. They are built here and not
+committed (docs/decisions/2026-12-15-raw-corpus-hosting.md); building them needs the corpus.
 """
 import json
 import re
