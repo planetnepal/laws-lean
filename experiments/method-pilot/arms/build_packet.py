@@ -1,6 +1,6 @@
 """Build the packet every pilot arm is encoded from (protocol section 7).
 
-    python3 build_packet.py            # write arms/packet/
+    python3 build_packet.py            # write arms/packet/ and arms/packet-fy2083-84/
     python3 build_packet.py --check    # say whether arms/packet/ is current
 
 The packet holds FY 2082/83 material only. The FY 2083/84 text, cases and reading are released
@@ -114,6 +114,27 @@ def build(dest: Path):
         sys.exit("FY 2083/84 traces left in the packet:\n  " + "\n  ".join(leaks))
 
 
+AMEND_OUT = HERE / "packet-fy2083-84"
+
+
+def build_amendment(dest: Path):
+    """The FY 2083/84 release, given to each arm after it froze its FY 2082/83 encoding."""
+    if dest.exists():
+        shutil.rmtree(dest)
+    (dest / "clauses").mkdir(parents=True)
+    (dest / "cases").mkdir()
+    rx = re.compile(r"^sch1\.1(\.|$)")
+    src = CORPUS / "acts/np-income-tax-act-2058/ne.fy2083-84.jsonl"
+    rows = [l for l in src.read_text(encoding="utf-8").splitlines() if rx.search(json.loads(l)["id"])]
+    (dest / "clauses/F2-ita-sch1.fy2083-84.ne.jsonl").write_text("\n".join(rows) + "\n", encoding="utf-8")
+    shutil.copyfile(PILOT / "cases/f2.fy2083-84.jsonl", dest / "cases/f2.fy2083-84.jsonl")
+    shutil.copyfile(PILOT / "reference/interpretation.md", dest / "interpretation.md")
+    shutil.copyfile(HERE / "AMENDMENT.md", dest / "AMENDMENT.md")
+    s = (ROOT / "docs/decisions/2026-12-15-method-pilot-protocol.md").read_text(encoding="utf-8")
+    s = re.sub(r"## Prior from outside research\n.*?\n(?=## )", "", s, flags=re.S)  # not given to the arms
+    (dest / "protocol.md").write_text(s, encoding="utf-8")
+
+
 def same(a: Path, b: Path):
     fa = sorted(p.relative_to(a) for p in a.rglob("*") if p.is_file())
     fb = sorted(p.relative_to(b) for p in b.rglob("*") if p.is_file()) if b.exists() else []
@@ -124,9 +145,11 @@ if __name__ == "__main__":
     if "--check" in sys.argv:
         with tempfile.TemporaryDirectory() as t:
             build(Path(t) / "p")
-            ok = same(Path(t) / "p", OUT)
+            build_amendment(Path(t) / "a")
+            ok = same(Path(t) / "p", OUT) and same(Path(t) / "a", AMEND_OUT)
         print("up to date" if ok else "out of date: run build_packet.py")
         sys.exit(0 if ok else 1)
     build(OUT)
+    build_amendment(AMEND_OUT)
     n = sum(1 for p in OUT.rglob("*") if p.is_file())
     print(f"wrote {OUT} ({n} files)")
