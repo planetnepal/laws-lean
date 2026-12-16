@@ -237,4 +237,10 @@ Runs log to `runs/<run-id>/`.
 
 ## Amendments
 
-None yet.
+1. **2026-12-16, reference correction (C3-breadth, narrow reading).** The reference said the narrow
+   reading has 29 witnesses (reader C2-A's). The signed cases use 31: those 29 plus s11.2.h.19 and
+   s11.4.k.3, which reader C2-B found uncovered under the broad reading, since a narrow reading cannot
+   cover what the broad one leaves uncovered. The second Z3 encoder for slice C followed the reference
+   as written and reported both functions as depending on the dispute. The reference now states the 31.
+   No arm reruns; the scoring counts those two answers as a reference error, not an encoding error.
+   Arms that start after this date get the corrected packet.

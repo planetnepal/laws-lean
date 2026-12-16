@@ -178,7 +178,7 @@ Consultation: bead `laws-lean-dh0.7.9.6`, brief `consult/laws-lean-dh0.7.9.6.md`
 
 <a id="dispute-c3-breadth"></a>How broadly a Schedule 8 or 9 item is read for property C3. Clauses: s11.
 
-- **narrow** ← recommended: An item covers what its words name. Where another list names the matter specifically (price control sch7.2, intellectual property sch5.24, land records sch6.16), that list governs and the LGOA function is uncovered. Witnesses: 29 leaves (reader C2-A).
+- **narrow** ← recommended: An item covers what its words name. Where another list names the matter specifically (price control sch7.2, intellectual property sch5.24, land records sch6.16), that list governs and the LGOA function is uncovered. Witnesses: 31 leaves: reader C2-A's 29 plus s11.2.h.19 and s11.4.k.3, because a narrow reading cannot cover what the broad one leaves uncovered (amendment 1, 2026-12-16).
 - **broad**: Items are fields of activity. A function under the matching heading is covered unless another level's exclusive list plainly names it. Witnesses: 23 leaves (reader C2-B).
 
 Reader positions: C2A = narrow, C2B = broad.

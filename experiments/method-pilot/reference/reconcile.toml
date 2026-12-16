@@ -167,7 +167,7 @@ reader_positions = { C2A = "narrow", C2B = "broad" }
 recommended = "narrow"
 needs_decision = true
 alternatives = [
-  { name = "narrow", reading = "An item covers what its words name. Where another list names the matter specifically (price control sch7.2, intellectual property sch5.24, land records sch6.16), that list governs and the LGOA function is uncovered. Witnesses: 29 leaves (reader C2-A)." },
+  { name = "narrow", reading = "An item covers what its words name. Where another list names the matter specifically (price control sch7.2, intellectual property sch5.24, land records sch6.16), that list governs and the LGOA function is uncovered. Witnesses: 31 leaves: reader C2-A's 29 plus s11.2.h.19 and s11.4.k.3, because a narrow reading cannot cover what the broad one leaves uncovered (amendment 1, 2026-12-16)." },
   { name = "broad", reading = "Items are fields of activity. A function under the matching heading is covered unless another level's exclusive list plainly names it. Witnesses: 23 leaves (reader C2-B)." },
 ]
 model_note = "Witnesses agreed by both readers (21): s11.2.d.4, g.6, g.10, j.10, k.4, n.1, n.3, q.6, q.7, q.8; s11.4.k.1, l.1, l.2; s11.5.a.1, a.2, b.1, b.2, c.1, c.2, d.1, d.2. Only A: s11.2.g.5, g.9, j.3, j.5, j.6, q.5, u.8, s11.5.a.3. Only B: s11.2.h.19, s11.4.k.3. The ontology's lgoa_uncovered list is a third, independent view. C3 is reported per witness, and each witness goes to the reviewer."
