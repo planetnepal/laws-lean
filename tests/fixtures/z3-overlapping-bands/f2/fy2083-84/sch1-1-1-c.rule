@@ -1,0 +1,38 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.ita.fy2083-84.sch1.1.1.c"
+title = "Income Tax Act Schedule 1, sch1.1.1.c, FY 2083/84"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "definition"
+
+[source]
+corpus = "np"
+document = "np-income-tax-act-2058"
+version = "2026-07-17"
+clause = "sch1.1.1.c"
+span = [0, 191]
+text = "पन्त्र लाि रुपैयााँभन्त्दा बढी िर पखच्चस लाि रुपैयााँसम्म करयोग्य आय भएमा िण्ड (ि) बमोखजम पन्त्र लाि रुपैयााँसम्म साठी हजार रुपैयााँ र पन्त्र लाि रुपैयााँभन्त्दा बढी करयोग्य आयमा मबस प्रमिशि,"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "claude-opus-5-5"
+date = "2026-12-16"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-15"
+note = "signoffs.toml F2:fy2083-84:sch1.1.1.c"
++++
+
+rule fy2083_84_individual_band_to_c
+  then band_to(fy2083_84, individual, c, 1200000)
+
+rule fy2083_84_individual_rate_c
+  then rate(fy2083_84, individual, c, 20)
+
+rule fy2083_84_individual_fixed_c
+  then fixed(fy2083_84, individual, c, 60000)

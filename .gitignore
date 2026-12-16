@@ -22,3 +22,4 @@ data/corpus/np/acts/
 
 # Lean build cache (rebuilt by `lake build`)
 app/rulesolve/lean/.lake/
+app/rulesolve/.runs/

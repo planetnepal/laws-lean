@@ -4,6 +4,11 @@
 (design: `docs/decisions/2026-12-16-lean-backend-design.md`). The logic and the proofs stay
 hand-written in Lean.
 
+The Z3 checker for the fiscal slices (`python -m app.rulesolve z3`, `app/rulesolve/z3_check.py`) reads
+`f1/` and `f2/` directly. It checks that every input has exactly one answer (totality), answers every
+signed fiscal case, and compares its answers with Lean's. `--rules DIR` checks another directory laid
+out like this one, for example an edited copy before it replaces these files.
+
 ## `c/`: competence (Constitution Schedules 5–9, LGOA s11)
 
 - `c/schedules/`: one file per schedule item, `listed(item(S, N), Level)`. The title carries the working
