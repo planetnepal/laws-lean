@@ -256,3 +256,11 @@ This section is not given to the arms.
    as written and reported both functions as depending on the dispute. The reference now states the 31.
    No arm reruns; the scoring counts those two answers as a reference error, not an encoding error.
    Arms that start after this date get the corrected packet.
+2. **2026-12-16, reading of the Lean "amendment breaks more than half the proofs" criterion (§9).**
+   Chosen after the result was known. The FY 2083/84 amendment broke 30 of the 43 FY 2082/83 F2
+   theorems (30 of 90 Lean theorems overall). No FY 2082/83 rule changed: the proof tactic could not
+   see through the new per-year table lookup, and one added line in its unfold list repaired all 30.
+   The criterion is read by **repair cost**, not by count, because its purpose is the cost of keeping
+   proofs alive through amendments; read this way it is not triggered. The raw counts are reported
+   beside the reading so that the count reading can be applied by anyone who prefers it. Decided by
+   the reviewer: the alternative (count, triggered for F2) was considered and not taken.

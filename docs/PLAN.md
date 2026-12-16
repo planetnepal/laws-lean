@@ -100,16 +100,22 @@ rule, the witness, and the strongest counter-argument without reading the code.
 - **Defeasible rules** with explicit priorities, each with a source span.
 - Everything the LLM produced is marked `llm-suggested` and must pass a human sign-off to become `formal`.
 
-### 4.2 `rulesolve` — the solver, three backends
+### 4.2 `rulesolve` — Lean primary, with checkers (decided by the method pilot)
 
-| Backend | What it answers | Why |
+Decision: `docs/decisions/2026-12-16-method-pilot-decision.md`. The pilot encoded the same signed
+slices in four tools; all four answered every case identically, so the roles rest on proofs, cost and
+readability.
+
+| Tool | Role | Why |
 |---|---|---|
-| **SAT/SMT** (Z3 via `z3-solver`, or `cvc5`) | consistency, unsat cores, "can both fire at once?" | mature, fast, gives minimal cores |
-| **ASP** (`clingo`) | defeasible rules with defaults and exceptions, stable models | the natural semantics for "rule applies unless an exception" |
-| **Proof assistant** (Lean 4, later) | the encoder itself, not the law | Lean is the place to prove the *encoder* correct, the way Catala's compiler is proved in F*. It cannot certify a constitution. |
+| **Lean 4** | **primary** for competence (C) and fiscal rules (F1, F2) | proved nearly every property for every input, cheapest amendment, small native calculator, smallest trusted base |
+| **Catala** | readable twin for fiscal rules | the version a lawyer reads, with each Nepali clause beside its code; must agree with Lean on every case and every random income |
+| **Z3** (`z3-solver`) | checker for fiscal rules | fast decisions with replayable counterexamples; a per-input totality check is standard, so no property holds vacuously |
+| **clingo** | checker for competence rules | states defaults, residual powers and overlaps most directly, with explanations |
 
-The webapp runs the first two locally (Python/Node with a `rulesolve` CLI and a WASM build of the solver
-for the browser, so the published report works without a server). Lean runs in CI for the encoder proofs.
+Dropped: Z3 for competence (closure axioms; two encoders diverged), clingo for fiscal rules (32-bit
+arithmetic). Lean's own default calculus represents exceptions and gaps. Browser builds and the
+readability check are follow-ups.
 
 ### 4.3 Translation: LLM drafting → solver check → human review, never zero-shot
 
@@ -142,7 +148,7 @@ for the browser, so the published report works without a server). Lean runs in C
 
 | Phase | Scope | Exit gate |
 |---|---|---|
-| **0. Foundations** | `rulespec` schema, `rulesolve` CLI with Z3 + clingo backends, `laws` CLI, static report generator, seeded-fault suite for one chapter | One chapter encoded, run and reported end-to-end; seeded-fault recall ≥ 90% |
+| **0. Foundations** | `rulespec` schema, `rulesolve` CLI with Lean 4 primary and Catala, Z3 and clingo checkers (§4.2), `laws` CLI, static report generator, seeded-fault suite for one chapter | One chapter encoded, run and reported end-to-end; seeded-fault recall ≥ 90% |
 | **1. Translation loop** | LLM translation plugin (local models first), source-span re-check, gold set, human sign-off flow | Extraction precision/recall measured; every `llm-suggested` rule promoted or dismissed |
 | **2. Argument mapping** | counter-argument generation, attack/defense pairs, divergence view | A reader can trace any finding to the verbatim clause, the rule, the witness, and the counter-argument |
 | **3. Corpus scale** | the whole Constitution + subordinate acts, versioning, `corpus.lock`, amendment tracking | Full corpus encoded; two independent formalisations compared |
@@ -157,6 +163,6 @@ in order.
 
 ## 9. Open decisions
 
-1. **Solver backend order** — Z3 first, clingo second, Lean later (encoder proofs only).
+1. ~~**Solver backend order**~~ — decided 2026-12-16 by the method pilot: Lean 4 primary, checkers per §4.2.
 2. **LLM translation** — local models first (which one?).
 3. **Public repo layout** — `data/ docs/ app/ reports/ runs/` as above.
