@@ -98,3 +98,9 @@ proofs are written over the generated code.
   the `.rule` side.
 - **Toolchain pin.** Lean 4.37.0 is installed on the three work machines by dotsetup. A version
   change is a dotsetup change first.
+- **What the status covers (step 3, 2026-12-16).** The link check reads the `rules:` lines that
+  `lean_gen.py` writes into each generated definition's doc comment, and `Deps.lean` lists the
+  definitions each theorem rests on. So a theorem's status is the weakest status of the *data* it
+  uses. Provisions that live only in hand-written logic (the provisos, the women's rebate, the
+  default calculus) have no `.rule` files yet and so cite none; they get them from the Phase 1
+  translation loop, and from then on the same check covers them.

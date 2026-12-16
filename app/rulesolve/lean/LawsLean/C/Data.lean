@@ -3,7 +3,37 @@ import LawsLean.C.Base
 
 namespace LawsLean.C
 
-/-- schedule items: (item, levels, label) -/
+/-- schedule items: (item, levels, label)
+    rules: np.constitution.sch5.1 np.constitution.sch5.10 np.constitution.sch5.11 np.constitution.sch5.12
+      np.constitution.sch5.13 np.constitution.sch5.14 np.constitution.sch5.15 np.constitution.sch5.16
+      np.constitution.sch5.17 np.constitution.sch5.18 np.constitution.sch5.19 np.constitution.sch5.2
+      np.constitution.sch5.20 np.constitution.sch5.21 np.constitution.sch5.22 np.constitution.sch5.23
+      np.constitution.sch5.24 np.constitution.sch5.25 np.constitution.sch5.26 np.constitution.sch5.27
+      np.constitution.sch5.28 np.constitution.sch5.29 np.constitution.sch5.3 np.constitution.sch5.30
+      np.constitution.sch5.31 np.constitution.sch5.32 np.constitution.sch5.33 np.constitution.sch5.34
+      np.constitution.sch5.35 np.constitution.sch5.4 np.constitution.sch5.5 np.constitution.sch5.6
+      np.constitution.sch5.7 np.constitution.sch5.8 np.constitution.sch5.9 np.constitution.sch6.1
+      np.constitution.sch6.10 np.constitution.sch6.11 np.constitution.sch6.12 np.constitution.sch6.13
+      np.constitution.sch6.14 np.constitution.sch6.15 np.constitution.sch6.16 np.constitution.sch6.17
+      np.constitution.sch6.18 np.constitution.sch6.19 np.constitution.sch6.2 np.constitution.sch6.20
+      np.constitution.sch6.21 np.constitution.sch6.3 np.constitution.sch6.4 np.constitution.sch6.5
+      np.constitution.sch6.6 np.constitution.sch6.7 np.constitution.sch6.8 np.constitution.sch6.9
+      np.constitution.sch7.1 np.constitution.sch7.10 np.constitution.sch7.11 np.constitution.sch7.12
+      np.constitution.sch7.13 np.constitution.sch7.14 np.constitution.sch7.15 np.constitution.sch7.16
+      np.constitution.sch7.17 np.constitution.sch7.18 np.constitution.sch7.19 np.constitution.sch7.2
+      np.constitution.sch7.20 np.constitution.sch7.21 np.constitution.sch7.22 np.constitution.sch7.23
+      np.constitution.sch7.24 np.constitution.sch7.25 np.constitution.sch7.3 np.constitution.sch7.4
+      np.constitution.sch7.5 np.constitution.sch7.6 np.constitution.sch7.7 np.constitution.sch7.8
+      np.constitution.sch7.9 np.constitution.sch8.1 np.constitution.sch8.10 np.constitution.sch8.11
+      np.constitution.sch8.12 np.constitution.sch8.13 np.constitution.sch8.14 np.constitution.sch8.15
+      np.constitution.sch8.16 np.constitution.sch8.17 np.constitution.sch8.18 np.constitution.sch8.19
+      np.constitution.sch8.2 np.constitution.sch8.20 np.constitution.sch8.21 np.constitution.sch8.22
+      np.constitution.sch8.3 np.constitution.sch8.4 np.constitution.sch8.5 np.constitution.sch8.6
+      np.constitution.sch8.7 np.constitution.sch8.8 np.constitution.sch8.9 np.constitution.sch9.1
+      np.constitution.sch9.10 np.constitution.sch9.11 np.constitution.sch9.12 np.constitution.sch9.13
+      np.constitution.sch9.14 np.constitution.sch9.15 np.constitution.sch9.2 np.constitution.sch9.3
+      np.constitution.sch9.4 np.constitution.sch9.5 np.constitution.sch9.6 np.constitution.sch9.7
+      np.constitution.sch9.8 np.constitution.sch9.9 -/
 def nodes : List Node := [
   { id := ⟨5, 1⟩, levels := [.fed], label := "Defence and army (incl. national unity, territorial integrity, national security)" },
   { id := ⟨5, 2⟩, levels := [.fed], label := "War and defence" },
@@ -125,7 +155,47 @@ def nodes : List Node := [
   { id := ⟨9, 15⟩, levels := [.fed, .prov, .loc], label := "Vehicle permits" }
 ]
 
-/-- matter ontology edges: kind, endpoints (atom index dropped), confidence -/
+/-- matter ontology edges: kind, endpoints (atom index dropped), confidence
+    rules: np.ontology.e001 np.ontology.e002 np.ontology.e003 np.ontology.e004 np.ontology.e005
+      np.ontology.e006 np.ontology.e007 np.ontology.e008 np.ontology.e009 np.ontology.e010 np.ontology.e011
+      np.ontology.e012 np.ontology.e013 np.ontology.e014 np.ontology.e015 np.ontology.e016 np.ontology.e017
+      np.ontology.e018 np.ontology.e019 np.ontology.e020 np.ontology.e021 np.ontology.e022 np.ontology.e023
+      np.ontology.e024 np.ontology.e025 np.ontology.e026 np.ontology.e027 np.ontology.e028 np.ontology.e029
+      np.ontology.e030 np.ontology.e031 np.ontology.e032 np.ontology.e033 np.ontology.e034 np.ontology.e035
+      np.ontology.e036 np.ontology.e037 np.ontology.e038 np.ontology.e039 np.ontology.e040 np.ontology.e041
+      np.ontology.e042 np.ontology.e043 np.ontology.e044 np.ontology.e045 np.ontology.e046 np.ontology.e047
+      np.ontology.e048 np.ontology.e049 np.ontology.e050 np.ontology.e051 np.ontology.e052 np.ontology.e053
+      np.ontology.e054 np.ontology.e055 np.ontology.e056 np.ontology.e057 np.ontology.e058 np.ontology.e059
+      np.ontology.e060 np.ontology.e061 np.ontology.e062 np.ontology.e063 np.ontology.e064 np.ontology.e065
+      np.ontology.e066 np.ontology.e067 np.ontology.e068 np.ontology.e069 np.ontology.e070 np.ontology.e071
+      np.ontology.e072 np.ontology.e073 np.ontology.e074 np.ontology.e075 np.ontology.e076 np.ontology.e077
+      np.ontology.e078 np.ontology.e079 np.ontology.e080 np.ontology.e081 np.ontology.e082 np.ontology.e083
+      np.ontology.e084 np.ontology.e085 np.ontology.e086 np.ontology.e087 np.ontology.e088 np.ontology.e089
+      np.ontology.e090 np.ontology.e091 np.ontology.e092 np.ontology.e093 np.ontology.e094 np.ontology.e095
+      np.ontology.e096 np.ontology.e097 np.ontology.e098 np.ontology.e099 np.ontology.e100 np.ontology.e101
+      np.ontology.e102 np.ontology.e103 np.ontology.e104 np.ontology.e105 np.ontology.e106 np.ontology.e107
+      np.ontology.e108 np.ontology.e109 np.ontology.e110 np.ontology.e111 np.ontology.e112 np.ontology.e113
+      np.ontology.e114 np.ontology.e115 np.ontology.e116 np.ontology.e117 np.ontology.e118 np.ontology.e119
+      np.ontology.e120 np.ontology.e121 np.ontology.e122 np.ontology.e123 np.ontology.e124 np.ontology.e125
+      np.ontology.e126 np.ontology.e127 np.ontology.e128 np.ontology.e129 np.ontology.e130 np.ontology.e131
+      np.ontology.e132 np.ontology.e133 np.ontology.e134 np.ontology.e135 np.ontology.e136 np.ontology.e137
+      np.ontology.e138 np.ontology.e139 np.ontology.e140 np.ontology.e141 np.ontology.e142 np.ontology.e143
+      np.ontology.e144 np.ontology.e145 np.ontology.e146 np.ontology.e147 np.ontology.e148 np.ontology.e149
+      np.ontology.e150 np.ontology.e151 np.ontology.e152 np.ontology.e153 np.ontology.e154 np.ontology.e155
+      np.ontology.e156 np.ontology.e157 np.ontology.e158 np.ontology.e159 np.ontology.e160 np.ontology.e161
+      np.ontology.e162 np.ontology.e163 np.ontology.e164 np.ontology.e165 np.ontology.e166 np.ontology.e167
+      np.ontology.e168 np.ontology.e169 np.ontology.e170 np.ontology.e171 np.ontology.e172 np.ontology.e173
+      np.ontology.e174 np.ontology.e175 np.ontology.e176 np.ontology.e177 np.ontology.e178 np.ontology.e179
+      np.ontology.e180 np.ontology.e181 np.ontology.e182 np.ontology.e183 np.ontology.e184 np.ontology.e185
+      np.ontology.e186 np.ontology.e187 np.ontology.e188 np.ontology.e189 np.ontology.e190 np.ontology.e191
+      np.ontology.e192 np.ontology.e193 np.ontology.e194 np.ontology.e195 np.ontology.e196 np.ontology.e197
+      np.ontology.e198 np.ontology.e199 np.ontology.e200 np.ontology.e201 np.ontology.e202 np.ontology.e203
+      np.ontology.e204 np.ontology.e205 np.ontology.e206 np.ontology.e207 np.ontology.e208 np.ontology.e209
+      np.ontology.e210 np.ontology.e211 np.ontology.e212 np.ontology.e213 np.ontology.e214 np.ontology.e215
+      np.ontology.e216 np.ontology.e217 np.ontology.e218 np.ontology.e219 np.ontology.e220 np.ontology.e221
+      np.ontology.e222 np.ontology.e223 np.ontology.e224 np.ontology.e225 np.ontology.e226 np.ontology.e227
+      np.ontology.e228 np.ontology.e229 np.ontology.e230 np.ontology.e231 np.ontology.e232 np.ontology.e233
+      np.ontology.e234 np.ontology.e235 np.ontology.e236 np.ontology.e237 np.ontology.e238 np.ontology.e239 -/
 def edges : List Edge := [
   { n := 1, kind := .overlaps, src := ⟨5, 4⟩, dst := ⟨6, 1⟩, conf := .high },
   { n := 2, kind := .overlaps, src := ⟨5, 1⟩, dst := ⟨6, 1⟩, conf := .low },
@@ -368,17 +438,63 @@ def edges : List Edge := [
   { n := 239, kind := .same, src := ⟨5, 2⟩, dst := ⟨5, 1⟩, conf := .medium }
 ]
 
-/-- LGOA s11(2), s11(4), s11(5) function leaves, with their heading -/
+/-- LGOA s11(2), s11(4), s11(5) function leaves
+    rules: np.lgoa.s11.2.a np.lgoa.s11.2.b np.lgoa.s11.2.c np.lgoa.s11.2.d np.lgoa.s11.2.e np.lgoa.s11.2.f
+      np.lgoa.s11.2.g np.lgoa.s11.2.h np.lgoa.s11.2.i np.lgoa.s11.2.j np.lgoa.s11.2.k np.lgoa.s11.2.l
+      np.lgoa.s11.2.m np.lgoa.s11.2.n np.lgoa.s11.2.o np.lgoa.s11.2.p np.lgoa.s11.2.q np.lgoa.s11.2.r
+      np.lgoa.s11.2.s np.lgoa.s11.2.t np.lgoa.s11.2.u np.lgoa.s11.2.v np.lgoa.s11.4.a np.lgoa.s11.4.b
+      np.lgoa.s11.4.c np.lgoa.s11.4.d np.lgoa.s11.4.e np.lgoa.s11.4.f np.lgoa.s11.4.g np.lgoa.s11.4.h
+      np.lgoa.s11.4.i np.lgoa.s11.4.j np.lgoa.s11.4.k np.lgoa.s11.4.l np.lgoa.s11.5.a np.lgoa.s11.5.b
+      np.lgoa.s11.5.c np.lgoa.s11.5.d -/
 def leafNames : Array String := #["s11.2.a.1", "s11.2.a.2.a", "s11.2.a.2.b", "s11.2.a.2.c", "s11.2.a.2.d", "s11.2.a.2.e", "s11.2.a.2.f", "s11.2.a.2.g", "s11.2.a.2.h", "s11.2.a.2.i", "s11.2.a.2.j", "s11.2.a.2.k", "s11.2.a.2.l", "s11.2.b.1", "s11.2.b.2", "s11.2.b.3", "s11.2.b.4", "s11.2.b.5", "s11.2.b.6", "s11.2.b.7", "s11.2.c.1", "s11.2.c.2", "s11.2.d.1", "s11.2.d.2", "s11.2.d.3", "s11.2.d.4", "s11.2.d.5", "s11.2.d.6", "s11.2.d.7", "s11.2.d.8", "s11.2.d.9", "s11.2.d.10", "s11.2.d.11", "s11.2.d.12", "s11.2.d.13", "s11.2.e.1", "s11.2.e.2", "s11.2.e.3", "s11.2.e.4", "s11.2.e.5", "s11.2.e.6", "s11.2.e.7", "s11.2.f.1", "s11.2.f.2", "s11.2.f.3", "s11.2.f.4", "s11.2.f.5", "s11.2.g.1", "s11.2.g.2", "s11.2.g.3", "s11.2.g.4", "s11.2.g.5", "s11.2.g.6", "s11.2.g.7", "s11.2.g.8", "s11.2.g.9", "s11.2.g.10", "s11.2.g.11", "s11.2.g.12", "s11.2.g.13", "s11.2.h.1", "s11.2.h.2", "s11.2.h.3", "s11.2.h.4", "s11.2.h.5", "s11.2.h.6", "s11.2.h.7", "s11.2.h.8", "s11.2.h.9", "s11.2.h.10", "s11.2.h.11", "s11.2.h.12", "s11.2.h.13", "s11.2.h.14", "s11.2.h.15", "s11.2.h.16", "s11.2.h.17", "s11.2.h.18", "s11.2.h.19", "s11.2.h.20", "s11.2.h.21", "s11.2.h.22", "s11.2.h.23", "s11.2.i.1", "s11.2.i.2", "s11.2.i.3", "s11.2.i.4", "s11.2.i.5", "s11.2.i.6", "s11.2.i.7", "s11.2.i.8", "s11.2.i.9", "s11.2.i.10", "s11.2.i.11", "s11.2.i.12", "s11.2.j.1", "s11.2.j.2", "s11.2.j.3", "s11.2.j.4", "s11.2.j.5", "s11.2.j.6", "s11.2.j.7", "s11.2.j.8", "s11.2.j.9", "s11.2.j.10", "s11.2.j.11", "s11.2.j.12", "s11.2.j.13", "s11.2.j.14", "s11.2.j.15", "s11.2.j.16", "s11.2.j.17", "s11.2.j.18", "s11.2.j.19", "s11.2.k.1", "s11.2.k.2", "s11.2.k.3", "s11.2.k.4", "s11.2.k.5", "s11.2.l.1", "s11.2.l.2", "s11.2.l.3", "s11.2.l.4", "s11.2.l.5", "s11.2.l.6", "s11.2.l.7", "s11.2.l.8", "s11.2.l.9", "s11.2.m.1", "s11.2.m.2", "s11.2.m.3", "s11.2.m.4", "s11.2.m.5", "s11.2.m.6", "s11.2.m.7", "s11.2.n.1", "s11.2.n.2", "s11.2.n.3", "s11.2.n.4", "s11.2.n.5", "s11.2.n.6", "s11.2.o.1", "s11.2.o.2", "s11.2.o.3", "s11.2.o.4", "s11.2.o.5", "s11.2.o.6", "s11.2.o.7", "s11.2.o.8", "s11.2.o.9", "s11.2.o.10", "s11.2.o.11", "s11.2.o.12", "s11.2.o.13", "s11.2.p.1", "s11.2.p.2", "s11.2.p.3", "s11.2.p.4", "s11.2.p.5", "s11.2.p.6", "s11.2.q.1", "s11.2.q.2", "s11.2.q.3", "s11.2.q.4", "s11.2.q.5", "s11.2.q.6", "s11.2.q.7", "s11.2.q.8", "s11.2.q.9", "s11.2.r.1", "s11.2.r.2", "s11.2.r.3", "s11.2.r.4", "s11.2.r.5", "s11.2.r.6", "s11.2.r.7", "s11.2.r.8", "s11.2.r.9", "s11.2.r.10", "s11.2.s.1", "s11.2.s.2", "s11.2.s.3", "s11.2.s.4", "s11.2.s.5", "s11.2.s.6", "s11.2.s.7", "s11.2.t.1", "s11.2.t.2", "s11.2.t.3", "s11.2.t.4", "s11.2.t.5", "s11.2.t.6", "s11.2.t.7", "s11.2.t.8", "s11.2.t.9", "s11.2.t.10", "s11.2.t.11", "s11.2.t.11a", "s11.2.t.12", "s11.2.u.1", "s11.2.u.2", "s11.2.u.3", "s11.2.u.4", "s11.2.u.5", "s11.2.u.6", "s11.2.u.7", "s11.2.u.8", "s11.2.v.1", "s11.2.v.2", "s11.2.v.3", "s11.2.v.4", "s11.2.v.5", "s11.4.a.1", "s11.4.a.2", "s11.4.a.3", "s11.4.a.4", "s11.4.a.5", "s11.4.a.6", "s11.4.b.1", "s11.4.b.2", "s11.4.b.3", "s11.4.b.4", "s11.4.b.5", "s11.4.b.6", "s11.4.b.7", "s11.4.b.8", "s11.4.b.9", "s11.4.b.10", "s11.4.b.11", "s11.4.b.12", "s11.4.b.13", "s11.4.b.14", "s11.4.b.15", "s11.4.b.16", "s11.4.b.17", "s11.4.c.1", "s11.4.c.2", "s11.4.c.3", "s11.4.d.1", "s11.4.d.2", "s11.4.d.3", "s11.4.d.4", "s11.4.d.5", "s11.4.e.1", "s11.4.e.2", "s11.4.e.3", "s11.4.e.4", "s11.4.e.5", "s11.4.e.6", "s11.4.e.7", "s11.4.e.8", "s11.4.e.9", "s11.4.e.10", "s11.4.e.11", "s11.4.e.12", "s11.4.e.13", "s11.4.e.14", "s11.4.e.15", "s11.4.e.16", "s11.4.e.17", "s11.4.e.18", "s11.4.e.19", "s11.4.e.20", "s11.4.e.21", "s11.4.e.22", "s11.4.e.23", "s11.4.e.24", "s11.4.e.25", "s11.4.e.26", "s11.4.f.1", "s11.4.f.2", "s11.4.f.3", "s11.4.f.4", "s11.4.f.5", "s11.4.f.6", "s11.4.g.1", "s11.4.g.2", "s11.4.g.3", "s11.4.h", "s11.4.i.1", "s11.4.i.2", "s11.4.j.1", "s11.4.j.2", "s11.4.k.1", "s11.4.k.2", "s11.4.k.3", "s11.4.l.1", "s11.4.l.2", "s11.5.a.1", "s11.5.a.2", "s11.5.a.3", "s11.5.b.1", "s11.5.b.2", "s11.5.c.1", "s11.5.c.2", "s11.5.d.1", "s11.5.d.2"]
+/-- the heading of each leaf (index into headingNames)
+    rules: np.lgoa.s11.2.a np.lgoa.s11.2.b np.lgoa.s11.2.c np.lgoa.s11.2.d np.lgoa.s11.2.e np.lgoa.s11.2.f
+      np.lgoa.s11.2.g np.lgoa.s11.2.h np.lgoa.s11.2.i np.lgoa.s11.2.j np.lgoa.s11.2.k np.lgoa.s11.2.l
+      np.lgoa.s11.2.m np.lgoa.s11.2.n np.lgoa.s11.2.o np.lgoa.s11.2.p np.lgoa.s11.2.q np.lgoa.s11.2.r
+      np.lgoa.s11.2.s np.lgoa.s11.2.t np.lgoa.s11.2.u np.lgoa.s11.2.v np.lgoa.s11.4.a np.lgoa.s11.4.b
+      np.lgoa.s11.4.c np.lgoa.s11.4.d np.lgoa.s11.4.e np.lgoa.s11.4.f np.lgoa.s11.4.g np.lgoa.s11.4.h
+      np.lgoa.s11.4.i np.lgoa.s11.4.j np.lgoa.s11.4.k np.lgoa.s11.4.l np.lgoa.s11.5.a np.lgoa.s11.5.b
+      np.lgoa.s11.5.c np.lgoa.s11.5.d -/
 def leafHeading : Array Nat := #[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 10, 10, 10, 10, 10, 11, 11, 11, 11, 11, 11, 11, 11, 11, 12, 12, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 15, 15, 15, 15, 15, 15, 16, 16, 16, 16, 16, 16, 16, 16, 16, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 18, 18, 18, 18, 18, 18, 18, 19, 19, 19, 19, 19, 19, 19, 19, 19, 19, 19, 19, 19, 20, 20, 20, 20, 20, 20, 20, 20, 21, 21, 21, 21, 21, 22, 22, 22, 22, 22, 22, 23, 23, 23, 23, 23, 23, 23, 23, 23, 23, 23, 23, 23, 23, 23, 23, 23, 24, 24, 24, 25, 25, 25, 25, 25, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 27, 27, 27, 27, 27, 27, 28, 28, 28, 29, 30, 30, 31, 31, 32, 32, 32, 33, 33, 34, 34, 34, 35, 35, 36, 36, 37, 37]
+/-- LGOA s11 headings
+    rules: np.lgoa.s11.2.a np.lgoa.s11.2.b np.lgoa.s11.2.c np.lgoa.s11.2.d np.lgoa.s11.2.e np.lgoa.s11.2.f
+      np.lgoa.s11.2.g np.lgoa.s11.2.h np.lgoa.s11.2.i np.lgoa.s11.2.j np.lgoa.s11.2.k np.lgoa.s11.2.l
+      np.lgoa.s11.2.m np.lgoa.s11.2.n np.lgoa.s11.2.o np.lgoa.s11.2.p np.lgoa.s11.2.q np.lgoa.s11.2.r
+      np.lgoa.s11.2.s np.lgoa.s11.2.t np.lgoa.s11.2.u np.lgoa.s11.2.v np.lgoa.s11.4.a np.lgoa.s11.4.b
+      np.lgoa.s11.4.c np.lgoa.s11.4.d np.lgoa.s11.4.e np.lgoa.s11.4.f np.lgoa.s11.4.g np.lgoa.s11.4.h
+      np.lgoa.s11.4.i np.lgoa.s11.4.j np.lgoa.s11.4.k np.lgoa.s11.4.l np.lgoa.s11.5.a np.lgoa.s11.5.b
+      np.lgoa.s11.5.c np.lgoa.s11.5.d -/
 def headingNames : Array String := #["s11.2.a", "s11.2.b", "s11.2.c", "s11.2.d", "s11.2.e", "s11.2.f", "s11.2.g", "s11.2.h", "s11.2.i", "s11.2.j", "s11.2.k", "s11.2.l", "s11.2.m", "s11.2.n", "s11.2.o", "s11.2.p", "s11.2.q", "s11.2.r", "s11.2.s", "s11.2.t", "s11.2.u", "s11.2.v", "s11.4.a", "s11.4.b", "s11.4.c", "s11.4.d", "s11.4.e", "s11.4.f", "s11.4.g", "s11.4.h", "s11.4.i", "s11.4.j", "s11.4.k", "s11.4.l", "s11.5.a", "s11.5.b", "s11.5.c", "s11.5.d"]
-/-- schedule items each heading names: reader A (narrow reading of C3-breadth) -/
+/-- schedule items each heading names: reader A (narrow reading of C3-breadth)
+    rules: np.lgoa.s11.2.a np.lgoa.s11.2.b np.lgoa.s11.2.c np.lgoa.s11.2.d np.lgoa.s11.2.e np.lgoa.s11.2.f
+      np.lgoa.s11.2.g np.lgoa.s11.2.h np.lgoa.s11.2.i np.lgoa.s11.2.j np.lgoa.s11.2.k np.lgoa.s11.2.l
+      np.lgoa.s11.2.m np.lgoa.s11.2.n np.lgoa.s11.2.o np.lgoa.s11.2.p np.lgoa.s11.2.q np.lgoa.s11.2.r
+      np.lgoa.s11.2.s np.lgoa.s11.2.t np.lgoa.s11.2.u np.lgoa.s11.2.v np.lgoa.s11.4.a np.lgoa.s11.4.b
+      np.lgoa.s11.4.c np.lgoa.s11.4.d np.lgoa.s11.4.e np.lgoa.s11.4.f np.lgoa.s11.4.g np.lgoa.s11.4.h
+      np.lgoa.s11.4.i np.lgoa.s11.4.j np.lgoa.s11.4.k -/
 def headingItemsA : Array (List It) := #[[⟨8, 1⟩], [⟨8, 2⟩, ⟨9, 1⟩], [⟨8, 3⟩], [⟨8, 4⟩, ⟨9, 6⟩], [⟨8, 5⟩], [⟨8, 6⟩, ⟨9, 11⟩], [⟨8, 7⟩], [⟨8, 8⟩, ⟨9, 2⟩], [⟨8, 9⟩, ⟨9, 3⟩], [⟨8, 10⟩], [⟨8, 11⟩], [⟨8, 12⟩], [⟨8, 13⟩, ⟨8, 6⟩], [⟨8, 14⟩], [⟨8, 15⟩, ⟨9, 4⟩], [⟨8, 16⟩, ⟨9, 10⟩], [⟨8, 17⟩], [⟨8, 18⟩, ⟨9, 4⟩], [⟨8, 19⟩, ⟨9, 5⟩], [⟨8, 20⟩, ⟨9, 9⟩], [⟨8, 21⟩, ⟨9, 8⟩], [⟨8, 22⟩, ⟨9, 12⟩], [⟨9, 2⟩], [⟨9, 3⟩], [⟨9, 5⟩], [⟨9, 6⟩], [⟨9, 7⟩], [⟨9, 10⟩], [⟨9, 11⟩], [⟨9, 12⟩], [⟨9, 13⟩], [⟨9, 14⟩], [⟨9, 15⟩], [], [], [], [], []]
-/-- reader B (broad reading of C3-breadth) -/
+/-- reader B (broad reading of C3-breadth)
+    rules: np.lgoa.s11.2.a np.lgoa.s11.2.a.c3-breadth np.lgoa.s11.2.b np.lgoa.s11.2.c np.lgoa.s11.2.d
+      np.lgoa.s11.2.e np.lgoa.s11.2.f np.lgoa.s11.2.g np.lgoa.s11.2.h np.lgoa.s11.2.i
+      np.lgoa.s11.2.i.c3-breadth np.lgoa.s11.2.j np.lgoa.s11.2.j.c3-breadth np.lgoa.s11.2.k
+      np.lgoa.s11.2.k.c3-breadth np.lgoa.s11.2.l np.lgoa.s11.2.m np.lgoa.s11.2.n np.lgoa.s11.2.o
+      np.lgoa.s11.2.o.c3-breadth np.lgoa.s11.2.p np.lgoa.s11.2.q np.lgoa.s11.2.r np.lgoa.s11.2.r.c3-breadth
+      np.lgoa.s11.2.s np.lgoa.s11.2.t np.lgoa.s11.2.t.c3-breadth np.lgoa.s11.2.u np.lgoa.s11.2.v
+      np.lgoa.s11.4.a np.lgoa.s11.4.b np.lgoa.s11.4.b.c3-breadth np.lgoa.s11.4.c np.lgoa.s11.4.d
+      np.lgoa.s11.4.d.c3-breadth np.lgoa.s11.4.e np.lgoa.s11.4.e.c3-breadth np.lgoa.s11.4.f np.lgoa.s11.4.g
+      np.lgoa.s11.4.h np.lgoa.s11.4.i np.lgoa.s11.4.j np.lgoa.s11.4.k np.lgoa.s11.5.a.c3-breadth
+      np.lgoa.s11.5.c.c3-breadth -/
 def headingItemsB : Array (List It) := #[[⟨8, 1⟩, ⟨8, 20⟩], [⟨8, 2⟩, ⟨9, 1⟩], [⟨8, 3⟩], [⟨8, 4⟩, ⟨9, 6⟩], [⟨8, 5⟩], [⟨8, 6⟩, ⟨9, 11⟩], [⟨8, 7⟩], [⟨8, 8⟩, ⟨9, 2⟩], [⟨8, 9⟩, ⟨9, 3⟩, ⟨8, 10⟩, ⟨9, 7⟩], [⟨8, 10⟩, ⟨9, 7⟩], [⟨8, 11⟩, ⟨9, 5⟩], [⟨8, 12⟩], [⟨8, 13⟩, ⟨8, 6⟩], [⟨8, 14⟩], [⟨8, 15⟩, ⟨9, 4⟩, ⟨8, 11⟩], [⟨8, 16⟩, ⟨9, 10⟩], [⟨8, 17⟩], [⟨8, 18⟩, ⟨9, 4⟩, ⟨9, 1⟩], [⟨8, 19⟩, ⟨9, 5⟩], [⟨8, 20⟩, ⟨9, 9⟩, ⟨9, 3⟩], [⟨8, 21⟩, ⟨9, 8⟩], [⟨8, 22⟩, ⟨9, 12⟩], [⟨9, 2⟩], [⟨9, 3⟩, ⟨9, 10⟩], [⟨9, 5⟩], [⟨9, 6⟩, ⟨9, 14⟩, ⟨9, 8⟩], [⟨9, 7⟩, ⟨9, 12⟩, ⟨9, 9⟩], [⟨9, 10⟩], [⟨9, 11⟩], [⟨9, 12⟩], [⟨9, 13⟩], [⟨9, 14⟩], [⟨9, 15⟩], [], [⟨9, 13⟩], [], [⟨9, 15⟩], []]
-/-- leaves reader A found uncovered (29) -/
+/-- leaves reader A found uncovered (29)
+    rules: np.lgoa.s11.2.d np.lgoa.s11.2.g np.lgoa.s11.2.g.c3-breadth np.lgoa.s11.2.j
+      np.lgoa.s11.2.j.c3-breadth np.lgoa.s11.2.k np.lgoa.s11.2.n np.lgoa.s11.2.q np.lgoa.s11.2.q.c3-breadth
+      np.lgoa.s11.2.u.c3-breadth np.lgoa.s11.4.k np.lgoa.s11.4.l np.lgoa.s11.5.a np.lgoa.s11.5.a.c3-breadth
+      np.lgoa.s11.5.b np.lgoa.s11.5.c np.lgoa.s11.5.d -/
 def uncoveredA : List Nat := [25, 51, 52, 55, 56, 97, 99, 100, 104, 117, 135, 137, 164, 165, 166, 167, 206, 283, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296]
-/-- leaves reader B found uncovered (23) -/
+/-- leaves reader B found uncovered (23)
+    rules: np.lgoa.s11.2.d np.lgoa.s11.2.g np.lgoa.s11.2.h.c3-breadth np.lgoa.s11.2.j np.lgoa.s11.2.k
+      np.lgoa.s11.2.n np.lgoa.s11.2.q np.lgoa.s11.4.k np.lgoa.s11.4.k.c3-breadth np.lgoa.s11.4.l
+      np.lgoa.s11.5.a np.lgoa.s11.5.b np.lgoa.s11.5.c np.lgoa.s11.5.d -/
 def uncoveredB : List Nat := [25, 52, 56, 78, 104, 117, 135, 137, 165, 166, 167, 283, 285, 286, 287, 288, 289, 291, 292, 293, 294, 295, 296]
 
 end LawsLean.C

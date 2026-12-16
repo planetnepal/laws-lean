@@ -3,19 +3,25 @@ import LawsLean.F2.Base
 
 namespace LawsLean.F2
 
-/-- fy2082-83: individual table -/
+/-- fy2082-83: individual table
+    rules: np.ita.fy2082-83.sch1.1.1.a np.ita.fy2082-83.sch1.1.1.b np.ita.fy2082-83.sch1.1.1.c
+      np.ita.fy2082-83.sch1.1.1.d np.ita.fy2082-83.sch1.1.1.e -/
 def indiv : Sched :=
   { E := 50000000, B := 70000000, C := 100000000, D := 200000000, G := 500000000
     rA := 10, rB := 100, rC := 200, rD := 300
     fixB := 500000, fixC := 2500000, fixD := 8500000, aPart := 500000
     tier2 := true, e1Pct := 360, e1Pp := 500, e2Pct := 390, e2Pp := 600, fy := "fy2082-83" }
-/-- fy2082-83: couple table -/
+/-- fy2082-83: couple table
+    rules: np.ita.fy2082-83.sch1.1.2.a np.ita.fy2082-83.sch1.1.2.b np.ita.fy2082-83.sch1.1.2.c
+      np.ita.fy2082-83.sch1.1.2.d np.ita.fy2082-83.sch1.1.2.e -/
 def couple : Sched :=
   { E := 60000000, B := 80000000, C := 110000000, D := 200000000, G := 500000000
     rA := 10, rB := 100, rC := 200, rD := 300
     fixB := 600000, fixC := 2600000, fixD := 8600000, aPart := 600000
     tier2 := true, e1Pct := 360, e1Pp := 500, e2Pct := 390, e2Pp := 600, fy := "fy2082-83" }
-/-- fy2083-84: individual table -/
+/-- fy2083-84: individual table
+    rules: np.ita.fy2083-84.sch1.1.1.a np.ita.fy2083-84.sch1.1.1.b np.ita.fy2083-84.sch1.1.1.c
+      np.ita.fy2083-84.sch1.1.1.d np.ita.fy2083-84.sch1.1.1.e -/
 def sched8384 : Sched :=
   { E := 100000000, B := 150000000, C := 250000000, D := 400000000, G := 400000000
     rA := 10, rB := 100, rC := 200, rD := 270

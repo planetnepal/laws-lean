@@ -3,13 +3,17 @@ import LawsLean.F1.Base
 
 namespace LawsLean.F1
 
-/-- IGFA s5(2): the collecting municipality deposits 60% locally and 40% to the province (holder: local) -/
+/-- IGFA s5(2): the collecting municipality deposits 60% locally and 40% to the province (holder: local)
+    rules: np.igfa.s5.2 -/
 def s5_2 : Split := { names := ["province", "local"], num := [40, 60], den := 100, holder := 1 }
-/-- IGFA s6(2): federal divisible fund, 70% federation, 15% provinces, 15% local levels (holder: federation) -/
+/-- IGFA s6(2): federal divisible fund, 70% federation, 15% provinces, 15% local levels (holder: federation)
+    rules: np.igfa.s6.2 -/
 def s6_2 : Split := { names := ["federation", "province", "local"], num := [70, 15, 15], den := 100, holder := 0 }
-/-- IGFA s6A(2): provincial divisible fund (vehicle tax), 60% province, 40% local levels (holder: province) -/
+/-- IGFA s6A(2): provincial divisible fund (vehicle tax), 60% province, 40% local levels (holder: province)
+    rules: np.igfa.s6a.2 -/
 def s6a_2 : Split := { names := ["province", "local"], num := [60, 40], den := 100, holder := 0 }
-/-- IGFA s7(2) with Schedule 4 rows 1-5: royalties, 50% federation, 25% province, 25% local (holder: federation) -/
+/-- IGFA s7(2) with Schedule 4 rows 1-5: royalties, 50% federation, 25% province, 25% local (holder: federation)
+    rules: np.igfa.s7.2 -/
 def s7_2 : Split := { names := ["federation", "province", "local"], num := [50, 25, 25], den := 100, holder := 0 }
 
 end LawsLean.F1

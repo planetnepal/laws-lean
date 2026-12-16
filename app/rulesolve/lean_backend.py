@@ -143,3 +143,73 @@ def answer(files: list[str] = CASE_FILES, timeout: int = 300) -> list[Answer]:
         answers.append(Answer(f, case, e, json.loads(oj), note))
     log(f"answered {len(answers)}; {sum(a.correct for a in answers)} correct")
     return answers
+
+
+# --- links between `.rule` files and Lean, and the status of each theorem ---------------------------
+
+RULES = ROOT / "data/rules/np"
+STATUS_ORDER = ["dismissed", "llm-suggested", "draft", "formal"]   # weakest first
+_DOC_DEF = re.compile(r"/--(?P<doc>(?:(?!-/).)*?)-/\s*(?:@\[[^\]]*\]\s*)?(?:(?:private|protected|noncomputable)\s+)*"
+                      r"(?:def|abbrev|theorem)\s+(?P<name>[^\s:(]+)", re.S)
+
+
+def theorems() -> list[str]:
+    """The protocol properties: every theorem `Axioms.lean` checks."""
+    return re.findall(r"^#print axioms (\S+)", (LEAN / "Axioms.lean").read_text(encoding="utf-8"), re.M)
+
+
+def citations() -> dict[str, set[str]]:
+    """Lean definition (full name) -> the `.rule` ids its doc comment cites after `rules:`."""
+    out = {}
+    for path in sorted((LEAN / "LawsLean").rglob("*.lean")):
+        text = path.read_text(encoding="utf-8")
+        ns = re.search(r"^namespace (\S+)", text, re.M)
+        for m in _DOC_DEF.finditer(text):
+            doc = m.group("doc")
+            if "rules:" in doc:
+                ids = set(doc.split("rules:", 1)[1].split())
+                out[f"{ns.group(1)}.{m.group('name')}" if ns else m.group("name")] = ids
+    return out
+
+
+def rule_status(directory: Path = RULES) -> dict[str, str]:
+    from app.rulespec.validate import has_errors, load_corpus
+    files, issues = load_corpus(directory)
+    if has_errors(issues):
+        raise ValueError("invalid .rule files")
+    return {f.header["id"]: f.header["status"] for f in files}
+
+
+def dependencies(timeout: int = 900) -> dict[str, set[str]]:
+    """Every LawsLean theorem and definition -> the LawsLean constants it rests on (Deps.lean)."""
+    p = lake("env", "lean", "Deps.lean", timeout=timeout)
+    if p.returncode:
+        raise RuntimeError(f"dependency walk failed:\n{p.stdout[-4000:]}{p.stderr[-2000:]}")
+    out = {}
+    for line in p.stdout.splitlines():
+        kind, name, deps = (line.split("\t") + [""])[:3]
+        out[name] = set(filter(None, deps.split(",")))
+    return out
+
+
+@dataclass
+class LinkReport:
+    unknown: dict[str, set[str]]      # Lean definition -> cited ids with no `.rule` file
+    uncited: set[str]                 # formal rules no Lean definition cites
+    status: dict[str, tuple[str, set[str]]]   # theorem -> (weakest status, rules it rests on)
+
+
+def links(deps: dict[str, set[str]] | None = None) -> LinkReport:
+    """The link check (design section 3, step 3) and status propagation: a theorem is `formal` only when
+    every rule its definitions cite is `formal`; otherwise it carries the weakest status among them."""
+    cites, statuses = citations(), rule_status()
+    deps = dependencies() if deps is None else deps
+    unknown = {d: ids - statuses.keys() for d, ids in cites.items() if ids - statuses.keys()}
+    cited = set().union(*cites.values()) if cites else set()
+    uncited = {r for r, s in statuses.items() if s == "formal" and r not in cited}
+    status = {}
+    for t in theorems():
+        rests = set().union(*(cites.get(d, set()) for d in deps.get(t, set()) | {t}))
+        weakest = min((statuses[r] for r in rests if r in statuses), key=STATUS_ORDER.index, default="formal")
+        status[t] = (weakest, rests)
+    return LinkReport(unknown, uncited, status)

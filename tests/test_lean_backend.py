@@ -46,3 +46,39 @@ def test_generated_data_is_current(slice_):
     from app.rulesolve import lean_gen
     gen, path = lean_gen.TARGETS[slice_]
     assert path.read_text(encoding="utf-8") == gen()
+
+
+@pytest.fixture(scope="module")
+def deps(built):
+    return lean.dependencies()
+
+
+@needs_lean
+def test_links(deps):
+    """Every Lean citation names an existing rule, and every formal rule is cited by some Lean definition."""
+    report = lean.links(deps)
+    assert report.unknown == {}
+    assert report.uncited == set()
+    assert set(report.status) == set(lean.theorems())
+
+
+@needs_lean
+def test_held_points_keep_theorems_from_formal(deps):
+    """Theorems resting on a held edge or a C3-breadth point are not formal; F1 and F2 rest on signed facts."""
+    status = {t: s for t, (s, _) in lean.links(deps).status.items()}
+    assert status["LawsLean.C.edges_between_items"] == "llm-suggested"
+    assert status["LawsLean.C.c1_listed"] == "formal"
+    assert all(s == "formal" for t, s in status.items() if t.startswith(("LawsLean.F1.", "LawsLean.F2.")))
+
+
+@needs_lean
+def test_status_propagates(deps, monkeypatch):
+    """Demoting one rule demotes exactly the theorems that rest on it."""
+    real = lean.rule_status()
+    demoted = "np.ita.fy2083-84.sch1.1.1.e"
+    monkeypatch.setattr(lean, "rule_status", lambda directory=lean.RULES: {**real, demoted: "draft"})
+    report = lean.links(deps)
+    hit = {t for t, (s, rs) in report.status.items() if demoted in rs}
+    assert hit and all(report.status[t][0] == "draft" for t in hit)
+    assert all(report.status[t][0] == "formal" for t in report.status if t.startswith("LawsLean.F2.") and t not in hit)
+    assert any(t.startswith("LawsLean.F2.") for t in set(report.status) - hit)
