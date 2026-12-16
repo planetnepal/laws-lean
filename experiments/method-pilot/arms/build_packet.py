@@ -75,6 +75,7 @@ def faults():
 
 def protocol():
     s = (ROOT / "docs/decisions/2026-12-15-method-pilot-protocol.md").read_text(encoding="utf-8")
+    s = re.sub(r"## Prior from outside research\n.*?\n(?=## )", "", s, flags=re.S)  # not given to the arms
     keep = []
     for line in s.splitlines():
         if LEAK.search(line):

@@ -235,6 +235,18 @@ experiments/method-pilot/
 
 Runs log to `runs/<run-id>/`.
 
+## Prior from outside research
+
+Recorded on 2026-12-16, after the Z3, second Z3 (slice C) and clingo arms had frozen and before the
+Lean 4 and Catala arms reported. It is a reading of outside research, not a hypothesis of this pilot,
+and it does not change the decision rule in section 9. The decision record says whether the pilot's
+evidence agrees with it.
+
+- For business and legal logic, Catala as the readable source with Z3 as its checker fits best.
+- For algorithms and systems, Lean 4 fits best.
+
+This section is not given to the arms.
+
 ## Amendments
 
 1. **2026-12-16, reference correction (C3-breadth, narrow reading).** The reference said the narrow
