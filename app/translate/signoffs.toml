@@ -26,3 +26,11 @@ by = "Sandeep Puri"
 on = 2026-12-17
 decision = "within-and-lasts"
 note = "deadline_days and deadline_months are replaced by within(CLAUSE, ACTION, AMOUNT, UNIT), a time limit to act (Art 274(10) the President shall authenticate within fifteen days, पन्ध्र दिनभित्र), and lasts(CLAUSE, THING, AMOUNT, UNIT), how long something stays in force (Art 273(4) the proclamation shall continue in force for three months; Art 273(6) another period not exceeding three months). UNIT is days or months as written, never converted. Recommendation: two facts, so a time limit and a period in force are checked separately. Alternative: keep deadline_days and deadline_months (no change, but the two ideas stay mixed). English cited is the Law Commission text."
+
+[[signoff]]
+id = "vocab:constitution/art273-274:start"
+status = "changed"
+by = "Sandeep Puri"
+on = 2026-12-17
+decision = "start-argument"
+note = "within and lasts gain a fifth argument START, the event the period runs from, from the fixed list issuance (Art 273(3), 273(4)), introduction (274(3), 274(4)), receipt (274(10)), termination (273(12)) and not_stated (274(5), 'within three months' with no start given), so gaps are shown rather than guessed. Recommendation: add the start, so periods can be lined up (e.g. a 273(6) extension must come before the 273(4) period ends). Alternative: leave it out (simpler facts, but the three months in 273(4) and 273(12) count from different events). English cited is the Law Commission text."
