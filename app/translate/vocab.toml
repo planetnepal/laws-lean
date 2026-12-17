@@ -1,0 +1,57 @@
+# Slices the drafting step can draft for: where their signed rules live, which corpus file holds the
+# clause text, and the fact vocabulary the model must use. Descriptions are the meanings the signed
+# rules use (app/rulesolve/lean_gen.py reads the same facts).
+
+[slice.f1]
+rules = "data/rules/np/f1"
+corpus = "acts/np-igfa-2074/ne.jsonl"
+id_prefix = "np.igfa"
+kind = "definition"
+hint = "SPLIT is the clause id written with underscores, e.g. s5_2."
+vocab = [
+  "share(SPLIT, LEVEL, PERCENT): of the revenue named in clause SPLIT, LEVEL (federation, province or local) receives PERCENT percent.",
+  "holder(SPLIT, LEVEL): the level that collects the revenue and deposits the shares.",
+]
+
+[slice."f2/fy2082-83"]
+rules = "data/rules/np/f2/fy2082-83"
+corpus = "acts/np-income-tax-act-2058/ne.fy2082-83.jsonl"
+id_prefix = "np.ita.fy2082-83"
+kind = "definition"
+hint = "FY is fy2082_83. STATUS is individual for sch1.1.1 and couple for sch1.1.2."
+vocab = [
+  "band_to(FY, STATUS, BAND, RUPEES): income tax band BAND (a, b, c, ...) for taxpayer STATUS runs up to RUPEES of taxable income.",
+  "rate(FY, STATUS, BAND, PERCENT): the tax rate on that band.",
+  "fixed(FY, STATUS, BAND, RUPEES): the lump sum the clause states as the tax on all income below band BAND.",
+  "from_band_a(FY, STATUS, RUPEES): the tax on the first band (a) that the clause states it adds.",
+  "surcharge_above(FY, STATUS, TIER, RUPEES): an additional tax applies to income above RUPEES; TIER is tier1 for the lower threshold, tier2 for the higher.",
+  "surcharge_rate(FY, STATUS, TIER, KIND, PERCENT): the resulting rate above that threshold, written under both readings of the additional tax: KIND pct_of_rate (the addition is a percentage of the rate, e.g. 30 plus 20 percent of 30 = 36) and KIND percentage_points (the addition is added to the rate, e.g. 30 + 20 = 50).",
+]
+
+[slice."f2/fy2083-84"]
+rules = "data/rules/np/f2/fy2083-84"
+corpus = "acts/np-income-tax-act-2058/ne.fy2083-84.jsonl"
+id_prefix = "np.ita.fy2083-84"
+kind = "definition"
+hint = "FY is fy2083_84. STATUS is individual for sch1.1.1 and couple for sch1.1.2."
+vocab = [
+  "band_to(FY, STATUS, BAND, RUPEES): income tax band BAND (a, b, c, ...) for taxpayer STATUS runs up to RUPEES of taxable income.",
+  "rate(FY, STATUS, BAND, PERCENT): the tax rate on that band.",
+  "fixed(FY, STATUS, BAND, RUPEES): the lump sum the clause states as the tax on all income below band BAND.",
+  "from_band_a(FY, STATUS, RUPEES): the tax on the first band (a) that the clause states it adds.",
+  "surcharge_above(FY, STATUS, TIER, RUPEES): an additional tax applies to income above RUPEES; TIER is tier1 for the lower threshold, tier2 for the higher.",
+  "surcharge_rate(FY, STATUS, TIER, KIND, PERCENT): the resulting rate above that threshold, written under both readings of the additional tax: KIND pct_of_rate (the addition is a percentage of the rate, e.g. 30 plus 20 percent of 30 = 36) and KIND percentage_points (the addition is added to the rate, e.g. 30 + 20 = 50).",
+]
+
+[slice."c/lgoa"]
+rules = "data/rules/np/c/lgoa"
+corpus = "acts/local-government-operation-act-2074/ne.jsonl"
+id_prefix = "np.lgoa"
+kind = "competence"
+schedules = [8, 9]
+hint = "HEADING is the heading's clause id with underscores (e.g. s11_2_b); LEAF is one of its items the same way (e.g. s11_2_b_3)."
+vocab = [
+  "function(LEAF, HEADING): LEAF is one of the functions listed under HEADING.",
+  "names(HEADING, item(S, N)): the heading's functions fall under item N of Schedule S (8 or 9).",
+  "uncovered(LEAF): the function LEAF falls under no Schedule 8 or 9 item.",
+]

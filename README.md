@@ -41,7 +41,7 @@ laws-lean/
 ├── app/
 │   ├── rulespec/               # the rule representation (schema, parser, validator)
 │   ├── rulesolve/              # the solver backends (Z3, clingo, later Lean)
-│   ├── translate/              # LLM translation plugin (local models first)
+│   ├── translate/              # LLM drafting step (quality first; Claude Opus via Claude Code)
 │   ├── classify/               # provision classification
 │   └── report/                 # static report generator (HTML + JSON)
 ├── reports/
@@ -113,6 +113,17 @@ Nepali clause beside its English gloss and code. `python -m app.rulesolve catala
 Catala give the same answer on every signed fiscal case and on 10,000 random incomes × 8 statuses in both
 fiscal years (`tests/test_catala_agreement.py` fails on any difference). It needs Catala 1.3 (opam switch
 `catala`); clerk builds inside `app/rulesolve/catala/`.
+
+## Drafting rules with an LLM
+
+`python -m app.translate draft --slice f1 --clause s7.2` asks Claude Opus (through the Claude Code
+CLI, no tools) to draft the clause as facts in the slice's vocabulary (`app/translate/vocab.toml`), with
+signed rules of the same slice as examples and the clauses it refers to as context. Every fact must quote
+the clause verbatim; facts whose quote is not in the text, or that fall outside the vocabulary, are
+rejected and listed. The draft is a `.rule` file with status `llm-suggested` that passes the validator;
+it becomes `formal` only when a person signs it off. `python -m app.translate eval` redrafts every
+signed clause (never showing it as an example) and reports precision and recall against the signed
+facts. Output goes to `runs/translate-*/`, which is gitignored because drafts quote clause text.
 
 ## Three kinds of report
 

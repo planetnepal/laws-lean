@@ -40,3 +40,21 @@ surcharge facts with the wrong arity.
 Public evidence (Warnan, arXiv 2612.23864; tokenizer study, arXiv 2610.33016): Gemma 4 31B has the strongest
 published Nepali results and the most efficient Devanagari tokenizer; none of the models above has a
 published Nepali score.
+
+## Claude Opus through the drafting step (2026-12-17)
+
+`python -m app.translate eval` (laws-lean-a8h.2): Claude Opus 5.5 through the Claude Code CLI redrafted
+every signed clause in the four slices, with the clauses each one refers to as context and its own
+signed rule never shown. Facts whose quote was not in the text were rejected (1 of all facts).
+
+| Slice | Precision | Recall | Clauses exact |
+|---|---|---|---|
+| F1 revenue shares | 100% | 100% | 4/4 |
+| F2 income tax, FY 2082/83 | 100% | 100% | 10/10 |
+| F2 income tax, FY 2083/84 | 100% | 86% | 4/5 (missed the two surcharge rates) |
+| LGOA s11 headings (functions, schedule items, uncovered functions) | 99% | 91% | 20/38 |
+
+Read with care: the signed rules were themselves drafted by the same model before sign-off, so agreement
+here is partly consistency, not independent accuracy; and the F2 examples are neighbouring bands of the
+same table. The LGOA misses are mostly `uncovered` functions and single Schedule 9 items, the area held
+for counsel (C3-breadth).
