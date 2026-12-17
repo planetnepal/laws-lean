@@ -255,7 +255,7 @@ def test_signed_off_action_list_is_enforced():
     sl = D.slices()["constitution/art273-274"]
     fixed = D.fixed_constants(sl)
     actions, units = set(sl["constants"]["ACTION"]), {"days", "months"}
-    assert set(fixed) == {"may", "must", "within", "lasts"}
+    assert set(fixed) == {"may", "must", "within", "lasts", "threshold"}
     starts = set(sl["constants"]["START"])
     assert fixed["may"] == {2: actions} and fixed["within"] == {1: actions, 3: units, 4: starts} and fixed["lasts"] == {3: units, 4: starts}
     assert D.check_fact({"fact": "within(art274_10, authenticate_bill, 15, weeks, receipt)", "quote": "घोषणा"},

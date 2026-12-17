@@ -34,3 +34,11 @@ by = "Sandeep Puri"
 on = 2026-12-17
 decision = "start-argument"
 note = "within and lasts gain a fifth argument START, the event the period runs from, from the fixed list issuance (Art 273(3), 273(4)), introduction (274(3), 274(4)), receipt (274(10)), termination (273(12)) and not_stated (274(5), 'within three months' with no start given), so gaps are shown rather than guessed. Recommendation: add the start, so periods can be lined up (e.g. a 273(6) extension must come before the 273(4) period ends). Alternative: leave it out (simpler facts, but the three months in 273(4) and 273(12) count from different events). English cited is the Law Commission text."
+
+[[signoff]]
+id = "vocab:constitution/art273-274:threshold-base"
+status = "changed"
+by = "Sandeep Puri"
+on = 2026-12-17
+decision = "fraction-and-base"
+note = "threshold gains BASE: threshold(CLAUSE, BODY, FRACTION, BASE), FRACTION majority or two_thirds, BASE total_members (तत्काल कायम रहेका सम्पूर्ण सदस्य, 'total number of the then members') or present_and_voting. Art 273(4), 273(7), 274(8) (two-thirds) and 274(5) (majority) all state total_members; the readers' 'simple_majority' understated the bar. This records what the text states and interprets nothing. Whether two-thirds 'of both Houses' (दुवै सदनमा) is counted in each House or across both together is a reading question sent to counsel: laws-lean-uks.5. Recommendation: add the base. Alternative: keep threshold(CLAUSE, BODY, FRACTION) (no change, but drafts understate the bar for an amendment). English cited is the Law Commission text."

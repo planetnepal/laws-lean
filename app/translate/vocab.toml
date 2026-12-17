@@ -72,6 +72,8 @@ clauses = [
   "art274.8", "art274.9", "art274.10",
 ]
 constants.UNIT = ["days", "months"]
+constants.FRACTION = ["majority", "two_thirds"]
+constants.BASE = ["total_members", "present_and_voting"]
 constants.START = ["issuance", "introduction", "receipt", "termination", "not_stated"]
 constants.ACTION = [
   "declare_emergency", "request_declaration", "lay_before_parliament", "approve_emergency",
@@ -79,13 +81,13 @@ constants.ACTION = [
   "introduce_bill", "publish_for_public_notice", "send_to_provincial_assemblies",
   "approve_or_reject_bill", "pass_bill", "submit_for_authentication", "authenticate_bill",
 ]
-hint = "CLAUSE is the clause id with underscores (e.g. art274_3). ACTOR and BODY are lowercase snake_case constants (president, federal_parliament, house_of_representatives, provincial_assembly, government_of_nepal, cabinet, citizen). ACTION is one of the signed-off actions listed below. AMOUNT is an integer as written and UNIT is days or months as the text says (never convert). START is the event the period runs from; use not_stated when the clause does not say. THING is a lowercase constant for what stays in force (e.g. emergency). FRACTION is a lowercase constant such as two_thirds or simple_majority."
+hint = "CLAUSE is the clause id with underscores (e.g. art274_3). ACTOR and BODY are lowercase snake_case constants (president, federal_parliament, house_of_representatives, provincial_assembly, government_of_nepal, cabinet, citizen). ACTION is one of the signed-off actions listed below. AMOUNT is an integer as written and UNIT is days or months as the text says (never convert). START is the event the period runs from; use not_stated when the clause does not say. THING is a lowercase constant for what stays in force (e.g. emergency). FRACTION and BASE are from the lists below; write the base the clause states."
 vocab = [
   "may(CLAUSE, ACTOR, ACTION): clause CLAUSE gives ACTOR the power to perform ACTION (Nepali सक्नेछ; Law Commission English 'may').",
   "must(CLAUSE, ACTOR, ACTION): clause CLAUSE obliges ACTOR to perform ACTION (Nepali गर्नु पर्नेछ, गरिनेछ and similar; Law Commission English 'shall'). For a passive duty ('shall be laid before'), ACTOR is the one the clause makes responsible, or the body named if none is.",
   "within(CLAUSE, ACTION, AMOUNT, UNIT, START): clause CLAUSE requires ACTION within AMOUNT days or months of the event START (a time limit to act, e.g. 'within fifteen days from the date of its receipt', पन्ध्र दिनभित्र).",
   "lasts(CLAUSE, THING, AMOUNT, UNIT, START): under clause CLAUSE, THING stays in force for AMOUNT days or months from the event START, or for at most that long (e.g. 'shall continue in force for a period of three months from the date of its issuance').",
-  "threshold(CLAUSE, BODY, FRACTION): clause CLAUSE requires a FRACTION vote in BODY.",
+  "threshold(CLAUSE, BODY, FRACTION, BASE): clause CLAUSE requires a vote of at least FRACTION of BASE in BODY; BASE total_members is the total number of the then members (तत्काल कायम रहेका सम्पूर्ण सदस्य), present_and_voting is those present and voting.",
   "protected(CLAUSE, TARGET, SCOPE): clause CLAUSE protects TARGET from amendment or suspension within SCOPE (non_amendable or non_suspendable).",
 ]
 
