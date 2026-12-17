@@ -1,0 +1,5309 @@
+{
+ "disclaimer": "Every finding here is a hypothesis for legal review, not a legal conclusion. A checker reports what follows from the rules as encoded and the readings adopted; whether the law means that is for a lawyer and, in the end, a court.",
+ "run": {
+  "run_id": "20261217T012704Z-49da419",
+  "commit": "49da419",
+  "commit_full": "49da419c1a6f19f7071c7cf3af75c96673efb852",
+  "dirty": false,
+  "started": "2026-12-17T01:27:04Z",
+  "steps": [
+   {
+    "name": "corpus",
+    "result": "raw files, clause text and reference graph match corpus.lock",
+    "rc": 0,
+    "seconds": 1.1
+   },
+   {
+    "name": "encode",
+    "result": ".rule files valid; Lean data current",
+    "rc": 0,
+    "seconds": 0.2
+   },
+   {
+    "name": "lean",
+    "result": "all checks pass",
+    "rc": 0,
+    "seconds": 2.5
+   },
+   {
+    "name": "z3",
+    "result": "all checks pass",
+    "rc": 0,
+    "seconds": 8.6
+   },
+   {
+    "name": "clingo",
+    "result": "all checks pass",
+    "rc": 0,
+    "seconds": 1.0
+   },
+   {
+    "name": "findings",
+    "result": "128 findings: 109 genuine, 19 not yet labelled, 0 dismissed",
+    "rc": 0,
+    "seconds": 6.7
+   },
+   {
+    "name": "report",
+    "result": "reports/published/20261217T012704Z-49da419/index.html",
+    "rc": 0,
+    "seconds": 0.1
+   }
+  ]
+ },
+ "findings": [
+  {
+   "class": "C2",
+   "finding": "e001",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.4": "formal",
+     "np.constitution.sch6.1": "formal",
+     "np.ontology.e001": "llm-suggested"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.4 (federation) and sch6.1 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e001",
+    "edge_confidence": "high",
+    "item": "sch5.4",
+    "level": "federation",
+    "rule": "np.constitution.sch5.4#sch5_4_federation",
+    "other_item": "sch6.1",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.1#sch6_1_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "llm-suggested",
+   "confidence": "medium",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e001"
+  },
+  {
+   "class": "C2",
+   "finding": "e002",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.1": "formal",
+     "np.constitution.sch6.1": "formal",
+     "np.ontology.e002": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.1 (federation) and sch6.1 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e002",
+    "edge_confidence": "low",
+    "item": "sch5.1",
+    "level": "federation",
+    "rule": "np.constitution.sch5.1#sch5_1_federation",
+    "other_item": "sch6.1",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.1#sch6_1_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e002"
+  },
+  {
+   "class": "C2",
+   "finding": "e003",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.5": "formal",
+     "np.constitution.sch6.2": "formal",
+     "np.ontology.e003": "llm-suggested"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.5 (federation) and sch6.2 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e003",
+    "edge_confidence": "high",
+    "item": "sch5.5",
+    "level": "federation",
+    "rule": "np.constitution.sch5.5#sch5_5_federation",
+    "other_item": "sch6.2",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.2#sch6_2_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "llm-suggested",
+   "confidence": "medium",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e003"
+  },
+  {
+   "class": "C2",
+   "finding": "e004",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.5": "formal",
+     "np.constitution.sch6.2": "formal",
+     "np.ontology.e004": "llm-suggested"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.5 (federation) and sch6.2 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e004",
+    "edge_confidence": "medium",
+    "item": "sch5.5",
+    "level": "federation",
+    "rule": "np.constitution.sch5.5#sch5_5_federation",
+    "other_item": "sch6.2",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.2#sch6_2_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "llm-suggested",
+   "confidence": "medium",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e004"
+  },
+  {
+   "class": "C2",
+   "finding": "e005",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.5": "formal",
+     "np.constitution.sch6.2": "formal",
+     "np.ontology.e005": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.5 (federation) and sch6.2 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e005",
+    "edge_confidence": "high",
+    "item": "sch5.5",
+    "level": "federation",
+    "rule": "np.constitution.sch5.5#sch5_5_federation",
+    "other_item": "sch6.2",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.2#sch6_2_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e005"
+  },
+  {
+   "class": "C2",
+   "finding": "e006",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.5": "formal",
+     "np.constitution.sch6.2": "formal",
+     "np.ontology.e006": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.5 (federation) and sch6.2 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e006",
+    "edge_confidence": "high",
+    "item": "sch5.5",
+    "level": "federation",
+    "rule": "np.constitution.sch5.5#sch5_5_federation",
+    "other_item": "sch6.2",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.2#sch6_2_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e006"
+  },
+  {
+   "class": "C2",
+   "finding": "e007",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.8": "formal",
+     "np.constitution.sch6.3": "formal",
+     "np.ontology.e007": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.8 (federation) and sch6.3 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e007",
+    "edge_confidence": "high",
+    "item": "sch5.8",
+    "level": "federation",
+    "rule": "np.constitution.sch5.8#sch5_8_federation",
+    "other_item": "sch6.3",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.3#sch6_3_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e007"
+  },
+  {
+   "class": "C2",
+   "finding": "e008",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.8": "formal",
+     "np.constitution.sch6.3": "formal",
+     "np.ontology.e008": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.8 (federation) and sch6.3 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e008",
+    "edge_confidence": "high",
+    "item": "sch5.8",
+    "level": "federation",
+    "rule": "np.constitution.sch5.8#sch5_8_federation",
+    "other_item": "sch6.3",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.3#sch6_3_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e008"
+  },
+  {
+   "class": "C2",
+   "finding": "e009",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.8": "formal",
+     "np.constitution.sch6.3": "formal",
+     "np.ontology.e009": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.8 (federation) and sch6.3 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e009",
+    "edge_confidence": "high",
+    "item": "sch5.8",
+    "level": "federation",
+    "rule": "np.constitution.sch5.8#sch5_8_federation",
+    "other_item": "sch6.3",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.3#sch6_3_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e009"
+  },
+  {
+   "class": "C2",
+   "finding": "e010",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.9": "formal",
+     "np.constitution.sch6.4": "formal",
+     "np.ontology.e010": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.9 (federation) and sch6.4 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e010",
+    "edge_confidence": "high",
+    "item": "sch5.9",
+    "level": "federation",
+    "rule": "np.constitution.sch5.9#sch5_9_federation",
+    "other_item": "sch6.4",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.4#sch6_4_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e010"
+  },
+  {
+   "class": "C2",
+   "finding": "e011",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.9": "formal",
+     "np.constitution.sch6.4": "formal",
+     "np.ontology.e011": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.9 (federation) and sch6.4 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e011",
+    "edge_confidence": "high",
+    "item": "sch5.9",
+    "level": "federation",
+    "rule": "np.constitution.sch5.9#sch5_9_federation",
+    "other_item": "sch6.4",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.4#sch6_4_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e011"
+  },
+  {
+   "class": "C2",
+   "finding": "e012",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.9": "formal",
+     "np.constitution.sch6.4": "formal",
+     "np.ontology.e012": "llm-suggested"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.9 (federation) and sch6.4 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e012",
+    "edge_confidence": "high",
+    "item": "sch5.9",
+    "level": "federation",
+    "rule": "np.constitution.sch5.9#sch5_9_federation",
+    "other_item": "sch6.4",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.4#sch6_4_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "llm-suggested",
+   "confidence": "medium",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e012"
+  },
+  {
+   "class": "C2",
+   "finding": "e013",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.9": "formal",
+     "np.constitution.sch6.4": "formal",
+     "np.ontology.e013": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.9 (federation) and sch6.4 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e013",
+    "edge_confidence": "medium",
+    "item": "sch5.9",
+    "level": "federation",
+    "rule": "np.constitution.sch5.9#sch5_9_federation",
+    "other_item": "sch6.4",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.4#sch6_4_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e013"
+  },
+  {
+   "class": "C2",
+   "finding": "e014",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.10": "formal",
+     "np.constitution.sch6.5": "formal",
+     "np.ontology.e014": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.10 (federation) and sch6.5 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e014",
+    "edge_confidence": "medium",
+    "item": "sch5.10",
+    "level": "federation",
+    "rule": "np.constitution.sch5.10#sch5_10_federation",
+    "other_item": "sch6.5",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.5#sch6_5_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e014"
+  },
+  {
+   "class": "C2",
+   "finding": "e015",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.11": "formal",
+     "np.constitution.sch6.19": "formal",
+     "np.ontology.e015": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.11 (federation) and sch6.19 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e015",
+    "edge_confidence": "high",
+    "item": "sch5.11",
+    "level": "federation",
+    "rule": "np.constitution.sch5.11#sch5_11_federation",
+    "other_item": "sch6.19",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.19#sch6_19_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e015"
+  },
+  {
+   "class": "C2",
+   "finding": "e016",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.11": "formal",
+     "np.constitution.sch6.7": "formal",
+     "np.ontology.e016": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.11 (federation) and sch6.7 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e016",
+    "edge_confidence": "low",
+    "item": "sch5.11",
+    "level": "federation",
+    "rule": "np.constitution.sch5.11#sch5_11_federation",
+    "other_item": "sch6.7",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.7#sch6_7_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e016"
+  },
+  {
+   "class": "C2",
+   "finding": "e017",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.13": "formal",
+     "np.constitution.sch6.6": "formal",
+     "np.ontology.e017": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.13 (federation) and sch6.6 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e017",
+    "edge_confidence": "low",
+    "item": "sch5.13",
+    "level": "federation",
+    "rule": "np.constitution.sch5.13#sch5_13_federation",
+    "other_item": "sch6.6",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.6#sch6_6_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e017"
+  },
+  {
+   "class": "C2",
+   "finding": "e018",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.14": "formal",
+     "np.constitution.sch6.7": "formal",
+     "np.ontology.e018": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.14 (federation) and sch6.7 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e018",
+    "edge_confidence": "low",
+    "item": "sch5.14",
+    "level": "federation",
+    "rule": "np.constitution.sch5.14#sch5_14_federation",
+    "other_item": "sch6.7",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.7#sch6_7_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e018"
+  },
+  {
+   "class": "C2",
+   "finding": "e019",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.15": "formal",
+     "np.constitution.sch6.8": "formal",
+     "np.ontology.e019": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.15 (federation) and sch6.8 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e019",
+    "edge_confidence": "high",
+    "item": "sch5.15",
+    "level": "federation",
+    "rule": "np.constitution.sch5.15#sch5_15_federation",
+    "other_item": "sch6.8",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.8#sch6_8_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e019"
+  },
+  {
+   "class": "C2",
+   "finding": "e020",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.15": "formal",
+     "np.constitution.sch6.8": "formal",
+     "np.ontology.e020": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.15 (federation) and sch6.8 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e020",
+    "edge_confidence": "high",
+    "item": "sch5.15",
+    "level": "federation",
+    "rule": "np.constitution.sch5.15#sch5_15_federation",
+    "other_item": "sch6.8",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.8#sch6_8_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e020"
+  },
+  {
+   "class": "C2",
+   "finding": "e021",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.16": "formal",
+     "np.constitution.sch6.9": "formal",
+     "np.ontology.e021": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.16 (federation) and sch6.9 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e021",
+    "edge_confidence": "high",
+    "item": "sch5.16",
+    "level": "federation",
+    "rule": "np.constitution.sch5.16#sch5_16_federation",
+    "other_item": "sch6.9",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.9#sch6_9_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e021"
+  },
+  {
+   "class": "C2",
+   "finding": "e022",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.16": "formal",
+     "np.constitution.sch6.9": "formal",
+     "np.ontology.e022": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.16 (federation) and sch6.9 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e022",
+    "edge_confidence": "medium",
+    "item": "sch5.16",
+    "level": "federation",
+    "rule": "np.constitution.sch5.16#sch5_16_federation",
+    "other_item": "sch6.9",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.9#sch6_9_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e022"
+  },
+  {
+   "class": "C2",
+   "finding": "e023",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.18": "formal",
+     "np.constitution.sch6.20": "formal",
+     "np.ontology.e023": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.18 (federation) and sch6.20 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e023",
+    "edge_confidence": "medium",
+    "item": "sch5.18",
+    "level": "federation",
+    "rule": "np.constitution.sch5.18#sch5_18_federation",
+    "other_item": "sch6.20",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.20#sch6_20_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e023"
+  },
+  {
+   "class": "C2",
+   "finding": "e024",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.20": "formal",
+     "np.constitution.sch6.20": "formal",
+     "np.ontology.e024": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.20 (federation) and sch6.20 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e024",
+    "edge_confidence": "high",
+    "item": "sch5.20",
+    "level": "federation",
+    "rule": "np.constitution.sch5.20#sch5_20_federation",
+    "other_item": "sch6.20",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.20#sch6_20_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e024"
+  },
+  {
+   "class": "C2",
+   "finding": "e025",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.20": "formal",
+     "np.constitution.sch6.7": "formal",
+     "np.ontology.e025": "llm-suggested"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.20 (federation) and sch6.7 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e025",
+    "edge_confidence": "medium",
+    "item": "sch5.20",
+    "level": "federation",
+    "rule": "np.constitution.sch5.20#sch5_20_federation",
+    "other_item": "sch6.7",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.7#sch6_7_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "llm-suggested",
+   "confidence": "medium",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e025"
+  },
+  {
+   "class": "C2",
+   "finding": "e026",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.20": "formal",
+     "np.constitution.sch6.20": "formal",
+     "np.ontology.e026": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.20 (federation) and sch6.20 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e026",
+    "edge_confidence": "medium",
+    "item": "sch5.20",
+    "level": "federation",
+    "rule": "np.constitution.sch5.20#sch5_20_federation",
+    "other_item": "sch6.20",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.20#sch6_20_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e026"
+  },
+  {
+   "class": "C2",
+   "finding": "e027",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.26": "formal",
+     "np.constitution.sch6.17": "formal",
+     "np.ontology.e027": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.26 (federation) and sch6.17 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e027",
+    "edge_confidence": "high",
+    "item": "sch5.26",
+    "level": "federation",
+    "rule": "np.constitution.sch5.26#sch5_26_federation",
+    "other_item": "sch6.17",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.17#sch6_17_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e027"
+  },
+  {
+   "class": "C2",
+   "finding": "e028",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.27": "formal",
+     "np.constitution.sch6.19": "formal",
+     "np.ontology.e028": "llm-suggested"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.27 (federation) and sch6.19 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e028",
+    "edge_confidence": "high",
+    "item": "sch5.27",
+    "level": "federation",
+    "rule": "np.constitution.sch5.27#sch5_27_federation",
+    "other_item": "sch6.19",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.19#sch6_19_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "llm-suggested",
+   "confidence": "medium",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e028"
+  },
+  {
+   "class": "C2",
+   "finding": "e029",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.27": "formal",
+     "np.constitution.sch6.19": "formal",
+     "np.ontology.e029": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.27 (federation) and sch6.19 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e029",
+    "edge_confidence": "medium",
+    "item": "sch5.27",
+    "level": "federation",
+    "rule": "np.constitution.sch5.27#sch5_27_federation",
+    "other_item": "sch6.19",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.19#sch6_19_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e029"
+  },
+  {
+   "class": "C2",
+   "finding": "e030",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.27": "formal",
+     "np.constitution.sch6.19": "formal",
+     "np.ontology.e030": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.27 (federation) and sch6.19 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e030",
+    "edge_confidence": "low",
+    "item": "sch5.27",
+    "level": "federation",
+    "rule": "np.constitution.sch5.27#sch5_27_federation",
+    "other_item": "sch6.19",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.19#sch6_19_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e030"
+  },
+  {
+   "class": "C2",
+   "finding": "e031",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.28": "formal",
+     "np.constitution.sch6.2": "formal",
+     "np.ontology.e031": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.28 (federation) and sch6.2 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e031",
+    "edge_confidence": "high",
+    "item": "sch5.28",
+    "level": "federation",
+    "rule": "np.constitution.sch5.28#sch5_28_federation",
+    "other_item": "sch6.2",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.2#sch6_2_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e031"
+  },
+  {
+   "class": "C2",
+   "finding": "e032",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.29": "formal",
+     "np.constitution.sch6.16": "formal",
+     "np.ontology.e032": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.29 (federation) and sch6.16 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e032",
+    "edge_confidence": "medium",
+    "item": "sch5.29",
+    "level": "federation",
+    "rule": "np.constitution.sch5.29#sch5_29_federation",
+    "other_item": "sch6.16",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.16#sch6_16_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e032"
+  },
+  {
+   "class": "C2",
+   "finding": "e033",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.29": "formal",
+     "np.constitution.sch6.19": "formal",
+     "np.ontology.e033": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.29 (federation) and sch6.19 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e033",
+    "edge_confidence": "medium",
+    "item": "sch5.29",
+    "level": "federation",
+    "rule": "np.constitution.sch5.29#sch5_29_federation",
+    "other_item": "sch6.19",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.19#sch6_19_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e033"
+  },
+  {
+   "class": "C2",
+   "finding": "e034",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.34": "formal",
+     "np.constitution.sch6.18": "formal",
+     "np.ontology.e034": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.34 (federation) and sch6.18 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e034",
+    "edge_confidence": "low",
+    "item": "sch5.34",
+    "level": "federation",
+    "rule": "np.constitution.sch5.34#sch5_34_federation",
+    "other_item": "sch6.18",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.18#sch6_18_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e034"
+  },
+  {
+   "class": "C2",
+   "finding": "e035",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.7": "formal",
+     "np.constitution.sch6.19": "formal",
+     "np.ontology.e035": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.7 (federation) and sch6.19 (province)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e035",
+    "edge_confidence": "low",
+    "item": "sch5.7",
+    "level": "federation",
+    "rule": "np.constitution.sch5.7#sch5_7_federation",
+    "other_item": "sch6.19",
+    "other_level": "province",
+    "other_rule": "np.constitution.sch6.19#sch6_19_province",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e035"
+  },
+  {
+   "class": "C2",
+   "finding": "e036",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.4": "formal",
+     "np.constitution.sch8.1": "formal",
+     "np.ontology.e036": "llm-suggested"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.4 (federation) and sch8.1 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e036",
+    "edge_confidence": "medium",
+    "item": "sch5.4",
+    "level": "federation",
+    "rule": "np.constitution.sch5.4#sch5_4_federation",
+    "other_item": "sch8.1",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.1#sch8_1_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "llm-suggested",
+   "confidence": "medium",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e036"
+  },
+  {
+   "class": "C2",
+   "finding": "e037",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.8": "formal",
+     "np.constitution.sch8.3": "formal",
+     "np.ontology.e037": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.8 (federation) and sch8.3 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e037",
+    "edge_confidence": "high",
+    "item": "sch5.8",
+    "level": "federation",
+    "rule": "np.constitution.sch5.8#sch5_8_federation",
+    "other_item": "sch8.3",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.3#sch8_3_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e037"
+  },
+  {
+   "class": "C2",
+   "finding": "e038",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.9": "formal",
+     "np.constitution.sch8.4": "formal",
+     "np.ontology.e038": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.9 (federation) and sch8.4 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e038",
+    "edge_confidence": "high",
+    "item": "sch5.9",
+    "level": "federation",
+    "rule": "np.constitution.sch5.9#sch5_9_federation",
+    "other_item": "sch8.4",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.4#sch8_4_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e038"
+  },
+  {
+   "class": "C2",
+   "finding": "e039",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.9": "formal",
+     "np.constitution.sch8.4": "formal",
+     "np.ontology.e039": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.9 (federation) and sch8.4 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e039",
+    "edge_confidence": "high",
+    "item": "sch5.9",
+    "level": "federation",
+    "rule": "np.constitution.sch5.9#sch5_9_federation",
+    "other_item": "sch8.4",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.4#sch8_4_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e039"
+  },
+  {
+   "class": "C2",
+   "finding": "e040",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.9": "formal",
+     "np.constitution.sch8.4": "formal",
+     "np.ontology.e040": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.9 (federation) and sch8.4 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e040",
+    "edge_confidence": "high",
+    "item": "sch5.9",
+    "level": "federation",
+    "rule": "np.constitution.sch5.9#sch5_9_federation",
+    "other_item": "sch8.4",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.4#sch8_4_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e040"
+  },
+  {
+   "class": "C2",
+   "finding": "e041",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.10": "formal",
+     "np.constitution.sch8.5": "formal",
+     "np.ontology.e041": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.10 (federation) and sch8.5 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e041",
+    "edge_confidence": "low",
+    "item": "sch5.10",
+    "level": "federation",
+    "rule": "np.constitution.sch5.10#sch5_10_federation",
+    "other_item": "sch8.5",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.5#sch8_5_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e041"
+  },
+  {
+   "class": "C2",
+   "finding": "e042",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.11": "formal",
+     "np.constitution.sch8.21": "formal",
+     "np.ontology.e042": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.11 (federation) and sch8.21 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e042",
+    "edge_confidence": "medium",
+    "item": "sch5.11",
+    "level": "federation",
+    "rule": "np.constitution.sch5.11#sch5_11_federation",
+    "other_item": "sch8.21",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.21#sch8_21_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e042"
+  },
+  {
+   "class": "C2",
+   "finding": "e043",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.11": "formal",
+     "np.constitution.sch8.19": "formal",
+     "np.ontology.e043": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.11 (federation) and sch8.19 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e043",
+    "edge_confidence": "low",
+    "item": "sch5.11",
+    "level": "federation",
+    "rule": "np.constitution.sch5.11#sch5_11_federation",
+    "other_item": "sch8.19",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.19#sch8_19_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e043"
+  },
+  {
+   "class": "C2",
+   "finding": "e044",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.13": "formal",
+     "np.constitution.sch8.6": "formal",
+     "np.ontology.e044": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.13 (federation) and sch8.6 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e044",
+    "edge_confidence": "low",
+    "item": "sch5.13",
+    "level": "federation",
+    "rule": "np.constitution.sch5.13#sch5_13_federation",
+    "other_item": "sch8.6",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.6#sch8_6_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e044"
+  },
+  {
+   "class": "C2",
+   "finding": "e045",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.14": "formal",
+     "np.constitution.sch8.11": "formal",
+     "np.ontology.e045": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.14 (federation) and sch8.11 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e045",
+    "edge_confidence": "low",
+    "item": "sch5.14",
+    "level": "federation",
+    "rule": "np.constitution.sch5.14#sch5_14_federation",
+    "other_item": "sch8.11",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.11#sch8_11_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e045"
+  },
+  {
+   "class": "C2",
+   "finding": "e046",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.16": "formal",
+     "np.constitution.sch8.9": "formal",
+     "np.ontology.e046": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.16 (federation) and sch8.9 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e046",
+    "edge_confidence": "high",
+    "item": "sch5.16",
+    "level": "federation",
+    "rule": "np.constitution.sch5.16#sch5_16_federation",
+    "other_item": "sch8.9",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.9#sch8_9_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e046"
+  },
+  {
+   "class": "C2",
+   "finding": "e047",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.16": "formal",
+     "np.constitution.sch8.9": "formal",
+     "np.ontology.e047": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.16 (federation) and sch8.9 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e047",
+    "edge_confidence": "medium",
+    "item": "sch5.16",
+    "level": "federation",
+    "rule": "np.constitution.sch5.16#sch5_16_federation",
+    "other_item": "sch8.9",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.9#sch8_9_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e047"
+  },
+  {
+   "class": "C2",
+   "finding": "e048",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.17": "formal",
+     "np.constitution.sch8.12": "formal",
+     "np.ontology.e048": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.17 (federation) and sch8.12 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e048",
+    "edge_confidence": "high",
+    "item": "sch5.17",
+    "level": "federation",
+    "rule": "np.constitution.sch5.17#sch5_17_federation",
+    "other_item": "sch8.12",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.12#sch8_12_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e048"
+  },
+  {
+   "class": "C2",
+   "finding": "e049",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.17": "formal",
+     "np.constitution.sch8.5": "formal",
+     "np.ontology.e049": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.17 (federation) and sch8.5 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e049",
+    "edge_confidence": "medium",
+    "item": "sch5.17",
+    "level": "federation",
+    "rule": "np.constitution.sch5.17#sch5_17_federation",
+    "other_item": "sch8.5",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.5#sch8_5_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e049"
+  },
+  {
+   "class": "C2",
+   "finding": "e050",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.21": "formal",
+     "np.constitution.sch8.12": "formal",
+     "np.ontology.e050": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.21 (federation) and sch8.12 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e050",
+    "edge_confidence": "medium",
+    "item": "sch5.21",
+    "level": "federation",
+    "rule": "np.constitution.sch5.21#sch5_21_federation",
+    "other_item": "sch8.12",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.12#sch8_12_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e050"
+  },
+  {
+   "class": "C2",
+   "finding": "e051",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.21": "formal",
+     "np.constitution.sch8.12": "formal",
+     "np.ontology.e051": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.21 (federation) and sch8.12 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e051",
+    "edge_confidence": "medium",
+    "item": "sch5.21",
+    "level": "federation",
+    "rule": "np.constitution.sch5.21#sch5_21_federation",
+    "other_item": "sch8.12",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.12#sch8_12_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e051"
+  },
+  {
+   "class": "C2",
+   "finding": "e052",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.26": "formal",
+     "np.constitution.sch8.21": "formal",
+     "np.ontology.e052": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.26 (federation) and sch8.21 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e052",
+    "edge_confidence": "medium",
+    "item": "sch5.26",
+    "level": "federation",
+    "rule": "np.constitution.sch5.26#sch5_26_federation",
+    "other_item": "sch8.21",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.21#sch8_21_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e052"
+  },
+  {
+   "class": "C2",
+   "finding": "e053",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.27": "formal",
+     "np.constitution.sch8.10": "formal",
+     "np.ontology.e053": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.27 (federation) and sch8.10 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e053",
+    "edge_confidence": "medium",
+    "item": "sch5.27",
+    "level": "federation",
+    "rule": "np.constitution.sch5.27#sch5_27_federation",
+    "other_item": "sch8.10",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.10#sch8_10_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e053"
+  },
+  {
+   "class": "C2",
+   "finding": "e054",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.27": "formal",
+     "np.constitution.sch8.21": "formal",
+     "np.ontology.e054": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.27 (federation) and sch8.21 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e054",
+    "edge_confidence": "medium",
+    "item": "sch5.27",
+    "level": "federation",
+    "rule": "np.constitution.sch5.27#sch5_27_federation",
+    "other_item": "sch8.21",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.21#sch8_21_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e054"
+  },
+  {
+   "class": "C2",
+   "finding": "e055",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.28": "formal",
+     "np.constitution.sch8.2": "formal",
+     "np.ontology.e055": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.28 (federation) and sch8.2 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e055",
+    "edge_confidence": "high",
+    "item": "sch5.28",
+    "level": "federation",
+    "rule": "np.constitution.sch5.28#sch5_28_federation",
+    "other_item": "sch8.2",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.2#sch8_2_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e055"
+  },
+  {
+   "class": "C2",
+   "finding": "e056",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.28": "formal",
+     "np.constitution.sch8.15": "formal",
+     "np.ontology.e056": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.28 (federation) and sch8.15 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e056",
+    "edge_confidence": "high",
+    "item": "sch5.28",
+    "level": "federation",
+    "rule": "np.constitution.sch5.28#sch5_28_federation",
+    "other_item": "sch8.15",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.15#sch8_15_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e056"
+  },
+  {
+   "class": "C2",
+   "finding": "e057",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.29": "formal",
+     "np.constitution.sch8.7": "formal",
+     "np.ontology.e057": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.29 (federation) and sch8.7 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e057",
+    "edge_confidence": "low",
+    "item": "sch5.29",
+    "level": "federation",
+    "rule": "np.constitution.sch5.29#sch5_29_federation",
+    "other_item": "sch8.7",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.7#sch8_7_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e057"
+  },
+  {
+   "class": "C2",
+   "finding": "e058",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.29": "formal",
+     "np.constitution.sch8.10": "formal",
+     "np.ontology.e058": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.29 (federation) and sch8.10 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e058",
+    "edge_confidence": "medium",
+    "item": "sch5.29",
+    "level": "federation",
+    "rule": "np.constitution.sch5.29#sch5_29_federation",
+    "other_item": "sch8.10",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.10#sch8_10_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e058"
+  },
+  {
+   "class": "C2",
+   "finding": "e059",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.32": "formal",
+     "np.constitution.sch8.16": "formal",
+     "np.ontology.e059": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.32 (federation) and sch8.16 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e059",
+    "edge_confidence": "medium",
+    "item": "sch5.32",
+    "level": "federation",
+    "rule": "np.constitution.sch5.32#sch5_32_federation",
+    "other_item": "sch8.16",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.16#sch8_16_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e059"
+  },
+  {
+   "class": "C2",
+   "finding": "e060",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.34": "formal",
+     "np.constitution.sch8.22": "formal",
+     "np.ontology.e060": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.34 (federation) and sch8.22 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e060",
+    "edge_confidence": "low",
+    "item": "sch5.34",
+    "level": "federation",
+    "rule": "np.constitution.sch5.34#sch5_34_federation",
+    "other_item": "sch8.22",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.22#sch8_22_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e060"
+  },
+  {
+   "class": "C2",
+   "finding": "e061",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.20": "formal",
+     "np.constitution.sch8.11": "formal",
+     "np.ontology.e061": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.20 (federation) and sch8.11 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e061",
+    "edge_confidence": "low",
+    "item": "sch5.20",
+    "level": "federation",
+    "rule": "np.constitution.sch5.20#sch5_20_federation",
+    "other_item": "sch8.11",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.11#sch8_11_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e061"
+  },
+  {
+   "class": "C2",
+   "finding": "e062",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch5.18": "formal",
+     "np.constitution.sch8.15": "formal",
+     "np.ontology.e062": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch5.18 (federation) and sch8.15 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e062",
+    "edge_confidence": "low",
+    "item": "sch5.18",
+    "level": "federation",
+    "rule": "np.constitution.sch5.18#sch5_18_federation",
+    "other_item": "sch8.15",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.15#sch8_15_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e062"
+  },
+  {
+   "class": "C2",
+   "finding": "e063",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.1": "formal",
+     "np.constitution.sch8.1": "formal",
+     "np.ontology.e063": "llm-suggested"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.1 (province) and sch8.1 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e063",
+    "edge_confidence": "medium",
+    "item": "sch6.1",
+    "level": "province",
+    "rule": "np.constitution.sch6.1#sch6_1_province",
+    "other_item": "sch8.1",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.1#sch8_1_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "llm-suggested",
+   "confidence": "medium",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e063"
+  },
+  {
+   "class": "C2",
+   "finding": "e064",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.2": "formal",
+     "np.constitution.sch8.2": "formal",
+     "np.ontology.e064": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.2 (province) and sch8.2 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e064",
+    "edge_confidence": "high",
+    "item": "sch6.2",
+    "level": "province",
+    "rule": "np.constitution.sch6.2#sch6_2_province",
+    "other_item": "sch8.2",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.2#sch8_2_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e064"
+  },
+  {
+   "class": "C2",
+   "finding": "e065",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.2": "formal",
+     "np.constitution.sch8.15": "formal",
+     "np.ontology.e065": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.2 (province) and sch8.15 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e065",
+    "edge_confidence": "high",
+    "item": "sch6.2",
+    "level": "province",
+    "rule": "np.constitution.sch6.2#sch6_2_province",
+    "other_item": "sch8.15",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.15#sch8_15_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e065"
+  },
+  {
+   "class": "C2",
+   "finding": "e066",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.3": "formal",
+     "np.constitution.sch8.3": "formal",
+     "np.ontology.e066": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.3 (province) and sch8.3 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e066",
+    "edge_confidence": "high",
+    "item": "sch6.3",
+    "level": "province",
+    "rule": "np.constitution.sch6.3#sch6_3_province",
+    "other_item": "sch8.3",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.3#sch8_3_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e066"
+  },
+  {
+   "class": "C2",
+   "finding": "e067",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.4": "formal",
+     "np.constitution.sch8.4": "formal",
+     "np.ontology.e067": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.4 (province) and sch8.4 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e067",
+    "edge_confidence": "high",
+    "item": "sch6.4",
+    "level": "province",
+    "rule": "np.constitution.sch6.4#sch6_4_province",
+    "other_item": "sch8.4",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.4#sch8_4_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e067"
+  },
+  {
+   "class": "C2",
+   "finding": "e068",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.4": "formal",
+     "np.constitution.sch8.4": "formal",
+     "np.ontology.e068": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.4 (province) and sch8.4 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e068",
+    "edge_confidence": "high",
+    "item": "sch6.4",
+    "level": "province",
+    "rule": "np.constitution.sch6.4#sch6_4_province",
+    "other_item": "sch8.4",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.4#sch8_4_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e068"
+  },
+  {
+   "class": "C2",
+   "finding": "e069",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.4": "formal",
+     "np.constitution.sch8.4": "formal",
+     "np.ontology.e069": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.4 (province) and sch8.4 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e069",
+    "edge_confidence": "high",
+    "item": "sch6.4",
+    "level": "province",
+    "rule": "np.constitution.sch6.4#sch6_4_province",
+    "other_item": "sch8.4",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.4#sch8_4_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e069"
+  },
+  {
+   "class": "C2",
+   "finding": "e070",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.4": "formal",
+     "np.constitution.sch8.4": "formal",
+     "np.ontology.e070": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.4 (province) and sch8.4 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e070",
+    "edge_confidence": "high",
+    "item": "sch6.4",
+    "level": "province",
+    "rule": "np.constitution.sch6.4#sch6_4_province",
+    "other_item": "sch8.4",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.4#sch8_4_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e070"
+  },
+  {
+   "class": "C2",
+   "finding": "e071",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.4": "formal",
+     "np.constitution.sch8.4": "formal",
+     "np.ontology.e071": "llm-suggested"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.4 (province) and sch8.4 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e071",
+    "edge_confidence": "high",
+    "item": "sch6.4",
+    "level": "province",
+    "rule": "np.constitution.sch6.4#sch6_4_province",
+    "other_item": "sch8.4",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.4#sch8_4_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "llm-suggested",
+   "confidence": "medium",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e071"
+  },
+  {
+   "class": "C2",
+   "finding": "e072",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.4": "formal",
+     "np.constitution.sch8.4": "formal",
+     "np.ontology.e072": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.4 (province) and sch8.4 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e072",
+    "edge_confidence": "high",
+    "item": "sch6.4",
+    "level": "province",
+    "rule": "np.constitution.sch6.4#sch6_4_province",
+    "other_item": "sch8.4",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.4#sch8_4_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e072"
+  },
+  {
+   "class": "C2",
+   "finding": "e073",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.4": "formal",
+     "np.constitution.sch8.4": "formal",
+     "np.ontology.e073": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.4 (province) and sch8.4 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e073",
+    "edge_confidence": "high",
+    "item": "sch6.4",
+    "level": "province",
+    "rule": "np.constitution.sch6.4#sch6_4_province",
+    "other_item": "sch8.4",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.4#sch8_4_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e073"
+  },
+  {
+   "class": "C2",
+   "finding": "e074",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.5": "formal",
+     "np.constitution.sch8.5": "formal",
+     "np.ontology.e074": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.5 (province) and sch8.5 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e074",
+    "edge_confidence": "low",
+    "item": "sch6.5",
+    "level": "province",
+    "rule": "np.constitution.sch6.5#sch6_5_province",
+    "other_item": "sch8.5",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.5#sch8_5_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e074"
+  },
+  {
+   "class": "C2",
+   "finding": "e075",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.6": "formal",
+     "np.constitution.sch8.6": "formal",
+     "np.ontology.e075": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.6 (province) and sch8.6 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e075",
+    "edge_confidence": "low",
+    "item": "sch6.6",
+    "level": "province",
+    "rule": "np.constitution.sch6.6#sch6_6_province",
+    "other_item": "sch8.6",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.6#sch8_6_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e075"
+  },
+  {
+   "class": "C2",
+   "finding": "e076",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.7": "formal",
+     "np.constitution.sch8.19": "formal",
+     "np.ontology.e076": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.7 (province) and sch8.19 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e076",
+    "edge_confidence": "medium",
+    "item": "sch6.7",
+    "level": "province",
+    "rule": "np.constitution.sch6.7#sch6_7_province",
+    "other_item": "sch8.19",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.19#sch8_19_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e076"
+  },
+  {
+   "class": "C2",
+   "finding": "e077",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.7": "formal",
+     "np.constitution.sch8.11": "formal",
+     "np.ontology.e077": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.7 (province) and sch8.11 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e077",
+    "edge_confidence": "medium",
+    "item": "sch6.7",
+    "level": "province",
+    "rule": "np.constitution.sch6.7#sch6_7_province",
+    "other_item": "sch8.11",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.11#sch8_11_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e077"
+  },
+  {
+   "class": "C2",
+   "finding": "e078",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.7": "formal",
+     "np.constitution.sch8.19": "formal",
+     "np.ontology.e078": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.7 (province) and sch8.19 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e078",
+    "edge_confidence": "medium",
+    "item": "sch6.7",
+    "level": "province",
+    "rule": "np.constitution.sch6.7#sch6_7_province",
+    "other_item": "sch8.19",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.19#sch8_19_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e078"
+  },
+  {
+   "class": "C2",
+   "finding": "e079",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.7": "formal",
+     "np.constitution.sch8.19": "formal",
+     "np.ontology.e079": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.7 (province) and sch8.19 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e079",
+    "edge_confidence": "low",
+    "item": "sch6.7",
+    "level": "province",
+    "rule": "np.constitution.sch6.7#sch6_7_province",
+    "other_item": "sch8.19",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.19#sch8_19_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e079"
+  },
+  {
+   "class": "C2",
+   "finding": "e080",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.9": "formal",
+     "np.constitution.sch8.9": "formal",
+     "np.ontology.e080": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.9 (province) and sch8.9 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e080",
+    "edge_confidence": "high",
+    "item": "sch6.9",
+    "level": "province",
+    "rule": "np.constitution.sch6.9#sch6_9_province",
+    "other_item": "sch8.9",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.9#sch8_9_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e080"
+  },
+  {
+   "class": "C2",
+   "finding": "e081",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.11": "formal",
+     "np.constitution.sch8.10": "formal",
+     "np.ontology.e081": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.11 (province) and sch8.10 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e081",
+    "edge_confidence": "medium",
+    "item": "sch6.11",
+    "level": "province",
+    "rule": "np.constitution.sch6.11#sch6_11_province",
+    "other_item": "sch8.10",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.10#sch8_10_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e081"
+  },
+  {
+   "class": "C2",
+   "finding": "e082",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.16": "formal",
+     "np.constitution.sch8.14": "formal",
+     "np.ontology.e082": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.16 (province) and sch8.14 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e082",
+    "edge_confidence": "high",
+    "item": "sch6.16",
+    "level": "province",
+    "rule": "np.constitution.sch6.16#sch6_16_province",
+    "other_item": "sch8.14",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.14#sch8_14_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e082"
+  },
+  {
+   "class": "C2",
+   "finding": "e083",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.16": "formal",
+     "np.constitution.sch8.13": "formal",
+     "np.ontology.e083": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.16 (province) and sch8.13 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e083",
+    "edge_confidence": "low",
+    "item": "sch6.16",
+    "level": "province",
+    "rule": "np.constitution.sch6.16#sch6_16_province",
+    "other_item": "sch8.13",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.13#sch8_13_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e083"
+  },
+  {
+   "class": "C2",
+   "finding": "e084",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.16": "formal",
+     "np.constitution.sch8.4": "formal",
+     "np.ontology.e084": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.16 (province) and sch8.4 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e084",
+    "edge_confidence": "low",
+    "item": "sch6.16",
+    "level": "province",
+    "rule": "np.constitution.sch6.16#sch6_16_province",
+    "other_item": "sch8.4",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.4#sch8_4_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e084"
+  },
+  {
+   "class": "C2",
+   "finding": "e085",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.17": "formal",
+     "np.constitution.sch8.21": "formal",
+     "np.ontology.e085": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.17 (province) and sch8.21 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e085",
+    "edge_confidence": "medium",
+    "item": "sch6.17",
+    "level": "province",
+    "rule": "np.constitution.sch6.17#sch6_17_province",
+    "other_item": "sch8.21",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.21#sch8_21_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e085"
+  },
+  {
+   "class": "C2",
+   "finding": "e086",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.18": "formal",
+     "np.constitution.sch8.22": "formal",
+     "np.ontology.e086": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.18 (province) and sch8.22 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e086",
+    "edge_confidence": "high",
+    "item": "sch6.18",
+    "level": "province",
+    "rule": "np.constitution.sch6.18#sch6_18_province",
+    "other_item": "sch8.22",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.22#sch8_22_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e086"
+  },
+  {
+   "class": "C2",
+   "finding": "e087",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.19": "formal",
+     "np.constitution.sch8.10": "formal",
+     "np.ontology.e087": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.19 (province) and sch8.10 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e087",
+    "edge_confidence": "medium",
+    "item": "sch6.19",
+    "level": "province",
+    "rule": "np.constitution.sch6.19#sch6_19_province",
+    "other_item": "sch8.10",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.10#sch8_10_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e087"
+  },
+  {
+   "class": "C2",
+   "finding": "e088",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.19": "formal",
+     "np.constitution.sch8.21": "formal",
+     "np.ontology.e088": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.19 (province) and sch8.21 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e088",
+    "edge_confidence": "medium",
+    "item": "sch6.19",
+    "level": "province",
+    "rule": "np.constitution.sch6.19#sch6_19_province",
+    "other_item": "sch8.21",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.21#sch8_21_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e088"
+  },
+  {
+   "class": "C2",
+   "finding": "e089",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.19": "formal",
+     "np.constitution.sch8.21": "formal",
+     "np.ontology.e089": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.19 (province) and sch8.21 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e089",
+    "edge_confidence": "low",
+    "item": "sch6.19",
+    "level": "province",
+    "rule": "np.constitution.sch6.19#sch6_19_province",
+    "other_item": "sch8.21",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.21#sch8_21_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e089"
+  },
+  {
+   "class": "C2",
+   "finding": "e090",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.20": "formal",
+     "np.constitution.sch8.15": "formal",
+     "np.ontology.e090": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.20 (province) and sch8.15 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e090",
+    "edge_confidence": "high",
+    "item": "sch6.20",
+    "level": "province",
+    "rule": "np.constitution.sch6.20#sch6_20_province",
+    "other_item": "sch8.15",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.15#sch8_15_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e090"
+  },
+  {
+   "class": "C2",
+   "finding": "e091",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.20": "formal",
+     "np.constitution.sch8.15": "formal",
+     "np.ontology.e091": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.20 (province) and sch8.15 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e091",
+    "edge_confidence": "high",
+    "item": "sch6.20",
+    "level": "province",
+    "rule": "np.constitution.sch6.20#sch6_20_province",
+    "other_item": "sch8.15",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.15#sch8_15_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e091"
+  },
+  {
+   "class": "C2",
+   "finding": "e092",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.20": "formal",
+     "np.constitution.sch8.18": "formal",
+     "np.ontology.e092": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.20 (province) and sch8.18 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e092",
+    "edge_confidence": "medium",
+    "item": "sch6.20",
+    "level": "province",
+    "rule": "np.constitution.sch6.20#sch6_20_province",
+    "other_item": "sch8.18",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.18#sch8_18_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e092"
+  },
+  {
+   "class": "C2",
+   "finding": "e093",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.20": "formal",
+     "np.constitution.sch8.10": "formal",
+     "np.ontology.e093": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.20 (province) and sch8.10 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e093",
+    "edge_confidence": "medium",
+    "item": "sch6.20",
+    "level": "province",
+    "rule": "np.constitution.sch6.20#sch6_20_province",
+    "other_item": "sch8.10",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.10#sch8_10_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e093"
+  },
+  {
+   "class": "C2",
+   "finding": "e094",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.20": "formal",
+     "np.constitution.sch8.11": "formal",
+     "np.ontology.e094": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.20 (province) and sch8.11 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e094",
+    "edge_confidence": "low",
+    "item": "sch6.20",
+    "level": "province",
+    "rule": "np.constitution.sch6.20#sch6_20_province",
+    "other_item": "sch8.11",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.11#sch8_11_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e094"
+  },
+  {
+   "class": "C2",
+   "finding": "e095",
+   "document": "Constitution (Schedules 5-9)",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.constitution.sch6.20": "formal",
+     "np.constitution.sch8.15": "formal",
+     "np.ontology.e095": "formal"
+    },
+    "readings": {
+     "C-excl-excl": "signed"
+    }
+   },
+   "note": "sch6.20 (province) and sch8.15 (local)",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "conflict",
+    "edge_rule": "np.ontology.e095",
+    "edge_confidence": "low",
+    "item": "sch6.20",
+    "level": "province",
+    "rule": "np.constitution.sch6.20#sch6_20_province",
+    "other_item": "sch8.15",
+    "other_level": "local",
+    "other_rule": "np.constitution.sch8.15#sch8_15_local",
+    "why": "two exclusive listings joined by an ontology edge; no rule between them (C-excl-excl = gap)"
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C2-e095"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.d.4",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.d": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.2.d.4",
+    "uncovered_under": [
+     "narrow",
+     "broad"
+    ],
+    "found_by_reading_of": [
+     "np.lgoa.s11.2.d"
+    ]
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.2.d.4"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.g.10",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.g": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.2.g.10",
+    "uncovered_under": [
+     "narrow",
+     "broad"
+    ],
+    "found_by_reading_of": [
+     "np.lgoa.s11.2.g"
+    ]
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.2.g.10"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.g.5",
+   "document": "LGOA s11",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.g": "formal",
+     "np.lgoa.s11.2.g.c3-breadth": "llm-suggested"
+    },
+    "readings": {
+     "C3-breadth": "pending"
+    }
+   },
+   "note": "uncovered under the narrow reading only",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.2.g.5",
+    "uncovered_under": [
+     "narrow"
+    ],
+    "found_by_reading_of": [
+     "np.lgoa.s11.2.g.c3-breadth"
+    ]
+   },
+   "status": "llm-suggested",
+   "confidence": "medium",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.2.g.5"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.g.6",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.g": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.2.g.6",
+    "uncovered_under": [
+     "narrow",
+     "broad"
+    ],
+    "found_by_reading_of": [
+     "np.lgoa.s11.2.g"
+    ]
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.2.g.6"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.g.9",
+   "document": "LGOA s11",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.g": "formal",
+     "np.lgoa.s11.2.g.c3-breadth": "llm-suggested"
+    },
+    "readings": {
+     "C3-breadth": "pending"
+    }
+   },
+   "note": "uncovered under the narrow reading only",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.2.g.9",
+    "uncovered_under": [
+     "narrow"
+    ],
+    "found_by_reading_of": [
+     "np.lgoa.s11.2.g.c3-breadth"
+    ]
+   },
+   "status": "llm-suggested",
+   "confidence": "medium",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.2.g.9"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.h.19",
+   "document": "LGOA s11",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.h": "formal",
+     "np.lgoa.s11.2.h.c3-breadth": "llm-suggested"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.2.h.19",
+    "uncovered_under": [
+     "narrow",
+     "broad"
+    ],
+    "found_by_reading_of": [
+     "np.lgoa.s11.2.h.c3-breadth"
+    ]
+   },
+   "status": "llm-suggested",
+   "confidence": "medium",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.2.h.19"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.j.10",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.j": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.2.j.10",
+    "uncovered_under": [
+     "narrow",
+     "broad"
+    ],
+    "found_by_reading_of": [
+     "np.lgoa.s11.2.j"
+    ]
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.2.j.10"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.j.3",
+   "document": "LGOA s11",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.j": "formal",
+     "np.lgoa.s11.2.j.c3-breadth": "llm-suggested"
+    },
+    "readings": {
+     "C3-breadth": "pending"
+    }
+   },
+   "note": "uncovered under the narrow reading only",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.2.j.3",
+    "uncovered_under": [
+     "narrow"
+    ],
+    "found_by_reading_of": [
+     "np.lgoa.s11.2.j.c3-breadth"
+    ]
+   },
+   "status": "llm-suggested",
+   "confidence": "medium",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.2.j.3"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.j.5",
+   "document": "LGOA s11",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.j": "formal",
+     "np.lgoa.s11.2.j.c3-breadth": "llm-suggested"
+    },
+    "readings": {
+     "C3-breadth": "pending"
+    }
+   },
+   "note": "uncovered under the narrow reading only",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.2.j.5",
+    "uncovered_under": [
+     "narrow"
+    ],
+    "found_by_reading_of": [
+     "np.lgoa.s11.2.j.c3-breadth"
+    ]
+   },
+   "status": "llm-suggested",
+   "confidence": "medium",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.2.j.5"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.j.6",
+   "document": "LGOA s11",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.j": "formal",
+     "np.lgoa.s11.2.j.c3-breadth": "llm-suggested"
+    },
+    "readings": {
+     "C3-breadth": "pending"
+    }
+   },
+   "note": "uncovered under the narrow reading only",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.2.j.6",
+    "uncovered_under": [
+     "narrow"
+    ],
+    "found_by_reading_of": [
+     "np.lgoa.s11.2.j.c3-breadth"
+    ]
+   },
+   "status": "llm-suggested",
+   "confidence": "medium",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.2.j.6"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.k.4",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.k": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.2.k.4",
+    "uncovered_under": [
+     "narrow",
+     "broad"
+    ],
+    "found_by_reading_of": [
+     "np.lgoa.s11.2.k"
+    ]
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.2.k.4"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.n.1",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.n": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.2.n.1",
+    "uncovered_under": [
+     "narrow",
+     "broad"
+    ],
+    "found_by_reading_of": [
+     "np.lgoa.s11.2.n"
+    ]
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.2.n.1"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.n.3",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.n": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.2.n.3",
+    "uncovered_under": [
+     "narrow",
+     "broad"
+    ],
+    "found_by_reading_of": [
+     "np.lgoa.s11.2.n"
+    ]
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.2.n.3"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.q.5",
+   "document": "LGOA s11",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.q": "formal",
+     "np.lgoa.s11.2.q.c3-breadth": "llm-suggested"
+    },
+    "readings": {
+     "C3-breadth": "pending"
+    }
+   },
+   "note": "uncovered under the narrow reading only",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.2.q.5",
+    "uncovered_under": [
+     "narrow"
+    ],
+    "found_by_reading_of": [
+     "np.lgoa.s11.2.q.c3-breadth"
+    ]
+   },
+   "status": "llm-suggested",
+   "confidence": "medium",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.2.q.5"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.q.6",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.q": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.2.q.6",
+    "uncovered_under": [
+     "narrow",
+     "broad"
+    ],
+    "found_by_reading_of": [
+     "np.lgoa.s11.2.q"
+    ]
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.2.q.6"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.q.7",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.q": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.2.q.7",
+    "uncovered_under": [
+     "narrow",
+     "broad"
+    ],
+    "found_by_reading_of": [
+     "np.lgoa.s11.2.q"
+    ]
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.2.q.7"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.q.8",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.q": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.2.q.8",
+    "uncovered_under": [
+     "narrow",
+     "broad"
+    ],
+    "found_by_reading_of": [
+     "np.lgoa.s11.2.q"
+    ]
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.2.q.8"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.2.u.8",
+   "document": "LGOA s11",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.2.u": "formal",
+     "np.lgoa.s11.2.u.c3-breadth": "llm-suggested"
+    },
+    "readings": {
+     "C3-breadth": "pending"
+    }
+   },
+   "note": "uncovered under the narrow reading only",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.2.u.8",
+    "uncovered_under": [
+     "narrow"
+    ],
+    "found_by_reading_of": [
+     "np.lgoa.s11.2.u.c3-breadth"
+    ]
+   },
+   "status": "llm-suggested",
+   "confidence": "medium",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.2.u.8"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.4.k.1",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.4.k": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.4.k.1",
+    "uncovered_under": [
+     "narrow",
+     "broad"
+    ],
+    "found_by_reading_of": [
+     "np.lgoa.s11.4.k"
+    ]
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.4.k.1"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.4.k.3",
+   "document": "LGOA s11",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.4.k": "formal",
+     "np.lgoa.s11.4.k.c3-breadth": "llm-suggested"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.4.k.3",
+    "uncovered_under": [
+     "narrow",
+     "broad"
+    ],
+    "found_by_reading_of": [
+     "np.lgoa.s11.4.k.c3-breadth"
+    ]
+   },
+   "status": "llm-suggested",
+   "confidence": "medium",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.4.k.3"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.4.l.1",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.4.l": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.4.l.1",
+    "uncovered_under": [
+     "narrow",
+     "broad"
+    ],
+    "found_by_reading_of": [
+     "no_sch8_or_sch9_item_for_heading",
+     "np.lgoa.s11.4.l"
+    ]
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.4.l.1"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.4.l.2",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.4.l": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.4.l.2",
+    "uncovered_under": [
+     "narrow",
+     "broad"
+    ],
+    "found_by_reading_of": [
+     "no_sch8_or_sch9_item_for_heading",
+     "np.lgoa.s11.4.l"
+    ]
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.4.l.2"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.5.a.1",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.5.a": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.5.a.1",
+    "uncovered_under": [
+     "narrow",
+     "broad"
+    ],
+    "found_by_reading_of": [
+     "no_sch8_or_sch9_item_for_heading",
+     "np.lgoa.s11.5.a"
+    ]
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.5.a.1"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.5.a.2",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.5.a": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.5.a.2",
+    "uncovered_under": [
+     "narrow",
+     "broad"
+    ],
+    "found_by_reading_of": [
+     "no_sch8_or_sch9_item_for_heading",
+     "np.lgoa.s11.5.a"
+    ]
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.5.a.2"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.5.a.3",
+   "document": "LGOA s11",
+   "label": "not yet labelled",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.5.a": "formal",
+     "np.lgoa.s11.5.a.c3-breadth": "llm-suggested"
+    },
+    "readings": {
+     "C3-breadth": "pending"
+    }
+   },
+   "note": "uncovered under the narrow reading only",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.5.a.3",
+    "uncovered_under": [
+     "narrow"
+    ],
+    "found_by_reading_of": [
+     "no_sch8_or_sch9_item_for_heading",
+     "np.lgoa.s11.5.a.c3-breadth"
+    ]
+   },
+   "status": "llm-suggested",
+   "confidence": "medium",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.5.a.3"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.5.b.1",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.5.b": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.5.b.1",
+    "uncovered_under": [
+     "narrow",
+     "broad"
+    ],
+    "found_by_reading_of": [
+     "no_sch8_or_sch9_item_for_heading",
+     "np.lgoa.s11.5.b"
+    ]
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.5.b.1"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.5.b.2",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.5.b": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.5.b.2",
+    "uncovered_under": [
+     "narrow",
+     "broad"
+    ],
+    "found_by_reading_of": [
+     "no_sch8_or_sch9_item_for_heading",
+     "np.lgoa.s11.5.b"
+    ]
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.5.b.2"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.5.c.1",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.5.c": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.5.c.1",
+    "uncovered_under": [
+     "narrow",
+     "broad"
+    ],
+    "found_by_reading_of": [
+     "no_sch8_or_sch9_item_for_heading",
+     "np.lgoa.s11.5.c"
+    ]
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.5.c.1"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.5.c.2",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.5.c": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.5.c.2",
+    "uncovered_under": [
+     "narrow",
+     "broad"
+    ],
+    "found_by_reading_of": [
+     "no_sch8_or_sch9_item_for_heading",
+     "np.lgoa.s11.5.c"
+    ]
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.5.c.2"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.5.d.1",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.5.d": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.5.d.1",
+    "uncovered_under": [
+     "narrow",
+     "broad"
+    ],
+    "found_by_reading_of": [
+     "no_sch8_or_sch9_item_for_heading",
+     "np.lgoa.s11.5.d"
+    ]
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.5.d.1"
+  },
+  {
+   "class": "C3",
+   "finding": "s11.5.d.2",
+   "document": "LGOA s11",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.lgoa.s11.5.d": "formal"
+    },
+    "readings": {}
+   },
+   "note": "uncovered under both breadth readings",
+   "reported_by": [
+    "clingo",
+    "lean"
+   ],
+   "witness": {
+    "kind": "uncovered",
+    "function": "s11.5.d.2",
+    "uncovered_under": [
+     "narrow",
+     "broad"
+    ],
+    "found_by_reading_of": [
+     "no_sch8_or_sch9_item_for_heading",
+     "np.lgoa.s11.5.d"
+    ]
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "clingo"
+   ],
+   "id": "C3-s11.5.d.2"
+  },
+  {
+   "class": "F1",
+   "finding": "s7.2 empty local column",
+   "document": "IGFA s7 and Schedule 4",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.igfa.s7.2": "formal"
+    },
+    "readings": {
+     "F1-affected": "signed"
+    }
+   },
+   "note": "IGFA Schedule 4 explanation 1 names no recipient when no unit is affected",
+   "reported_by": [
+    "lean",
+    "z3"
+   ],
+   "witness": {
+    "kind": "no answer",
+    "inputs": [
+     {
+      "input": {
+       "provision": "s7.2",
+       "affected_locals": {},
+       "affected_provinces": {
+        "P1": 1
+       }
+      },
+      "readings": {
+       "F1-round": "largest-remainder"
+      },
+      "no_answer_for": {
+       "pool": "6"
+      }
+     },
+     {
+      "input": {
+       "provision": "s7.2",
+       "affected_locals": {},
+       "affected_provinces": {
+        "P1": 1
+       }
+      },
+      "readings": {
+       "F1-round": "holder-keeps"
+      },
+      "no_answer_for": {
+       "pool": "4"
+      }
+     }
+    ]
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "z3"
+   ],
+   "id": "F1-s7.2-empty-local-column"
+  },
+  {
+   "class": "F1",
+   "finding": "s7.2 empty province column",
+   "document": "IGFA s7 and Schedule 4",
+   "label": "genuine",
+   "rests_on": {
+    "rules": {
+     "np.igfa.s7.2": "formal"
+    },
+    "readings": {
+     "F1-affected": "signed"
+    }
+   },
+   "note": "IGFA Schedule 4 explanation 1 names no recipient when no unit is affected",
+   "reported_by": [
+    "lean",
+    "z3"
+   ],
+   "witness": {
+    "kind": "no answer",
+    "inputs": [
+     {
+      "input": {
+       "provision": "s7.2",
+       "affected_locals": {
+        "L1": 1
+       },
+       "affected_provinces": {}
+      },
+      "readings": {
+       "F1-round": "largest-remainder"
+      },
+      "no_answer_for": {
+       "pool": "5"
+      }
+     },
+     {
+      "input": {
+       "provision": "s7.2",
+       "affected_locals": {
+        "L1": 1
+       },
+       "affected_provinces": {}
+      },
+      "readings": {
+       "F1-round": "holder-keeps"
+      },
+      "no_answer_for": {
+       "pool": "4"
+      }
+     }
+    ]
+   },
+   "status": "formal",
+   "confidence": "high",
+   "checkers_covering": [
+    "lean",
+    "z3"
+   ],
+   "id": "F1-s7.2-empty-province-column"
+  }
+ ],
+ "precision": {
+  "lean": {
+   "reported": 128,
+   "genuine": 109,
+   "false": 0,
+   "not_yet_labelled": 19,
+   "precision": 1.0,
+   "genuine_missed": [],
+   "by_class": {
+    "C2": {
+     "not yet labelled": 9,
+     "genuine": 86
+    },
+    "C3": {
+     "genuine": 21,
+     "not yet labelled": 10
+    },
+    "F1": {
+     "genuine": 2
+    }
+   }
+  },
+  "z3": {
+   "reported": 2,
+   "genuine": 2,
+   "false": 0,
+   "not_yet_labelled": 0,
+   "precision": 1.0,
+   "genuine_missed": [],
+   "by_class": {
+    "F1": {
+     "genuine": 2
+    }
+   }
+  },
+  "clingo": {
+   "reported": 126,
+   "genuine": 107,
+   "false": 0,
+   "not_yet_labelled": 19,
+   "precision": 1.0,
+   "genuine_missed": [],
+   "by_class": {
+    "C2": {
+     "not yet labelled": 9,
+     "genuine": 86
+    },
+    "C3": {
+     "genuine": 21,
+     "not yet labelled": 10
+    }
+   }
+  }
+ },
+ "sensitivity_queries": 83,
+ "readings": {
+  "C-excl": {
+   "id": "C-excl",
+   "title": "Does an exclusive listing disable the other levels?",
+   "question": "If a province legislates on a Schedule 5 matter, is its law invalid, and if so by what rule?",
+   "status": "signed",
+   "decision": "A",
+   "note": "Recommendation (A): a law outside the legislature's own lists is invalid even if no other law conflicts with it. Alternative (B): it stands until it conflicts with a higher law; B-general-paramountcy is a variant that adds a general hierarchy under Art 133(1). During clean-up we went with the recommendation. Not referred to a lawyer."
+  },
+  "C-excl-conc": {
+   "id": "C-excl-conc",
+   "title": "One matter in an exclusive and a concurrent list",
+   "question": "Social security is in sch5.32 (federal) and sch9.10 (all levels) in identical words. Which listing controls?",
+   "status": "signed",
+   "decision": "concurrent-operates",
+   "note": "Recommendation (concurrent-operates): when a subject is in an exclusive list and also in a concurrent list, the concurrent listing counts; every level it names may legislate, and conflicts follow Articles 57(6) and 57(7). Alternatives: (exclusive-prevails) the exclusive listing wins; (split-by-aspect) the two listings cover different aspects, curated subject by subject. During clean-up we went with the recommendation. Scope: overlaps between the local exclusive list (Schedule 8) and the concurrent list in Schedule 9 stay open until the lawyer answers laws-lean-dh0.7.9.5 (C2-dup)."
+  },
+  "C-excl-excl": {
+   "id": "C-excl-excl",
+   "title": "One matter in two exclusive lists",
+   "question": "When the same words appear in two exclusive lists (e.g. health services in 5.16 and 6.9), who prevails if their laws conflict?",
+   "status": "signed",
+   "decision": "gap",
+   "note": "Recommendation (gap): when one subject is in two exclusive lists, both levels hold the power and the Constitution gives no rule for which law wins; Articles 57(6) and 57(7) cover only the concurrent lists, and the conflict is left to the Constitutional Bench (Art 137(2)(a)). Alternatives: (scale-partition) the subject is split by level, curated subject by subject; (general-paramountcy) Art 133(1) implies that federal law prevails over provincial, and provincial over local, on every list. During clean-up we went with the recommendation. Not referred to a lawyer."
+  },
+  "C-residual": {
+   "id": "C-residual",
+   "title": "Article 58 and Schedule 5 item 35",
+   "question": "Are Article 58 and sch5.35 the same residual rule? Does either reach matters that are listed but left unassigned?",
+   "status": "signed",
+   "decision": "R1",
+   "note": "Recommendation (R1): Article 58 and Schedule 5 item 35 are one rule stated twice, giving the federation any subject that is in no list and that the Constitution gives to no level. Alternatives: (R2) item 35 is narrower and applies only if federal law does not mention the subject either; (R3) Article 58 is wider and also covers listed subjects whose exercise the Constitution does not specify. During clean-up we went with the recommendation. Not referred to a lawyer."
+  },
+  "C2-additional": {
+   "id": "C2-additional",
+   "title": "Validity of the s11(5) 'additional' functions",
+   "question": "",
+   "status": "signed",
+   "decision": "valid-within-federal-competence",
+   "note": "Working reading until counsel answers laws-lean-dh0.7.9.7. Recommendation (valid-within-federal-competence): the additional functions in LGOA s11(5) are valid where the federation holds the subject and fail where only the provinces hold it; they give work to carry out, not law-making power. Alternatives: (invalid) all fail, because local power is limited to Schedules 8 and 9; (valid-in-full) a federal Act may assign any function; (covered-by-schedules) each fits a Schedule 8 or 9 item read broadly. During clean-up we went with the recommendation."
+  },
+  "C2-dup": {
+   "id": "C2-dup",
+   "title": "An LGOA function listed under both s11(2) (exclusive) and s11(4) (concurrent)",
+   "question": "Is a duplicated function exclusive (no paramountcy) or concurrent (federal and provincial law prevail)?",
+   "status": "pending",
+   "decision": null,
+   "note": ""
+  },
+  "C2-s11.4-subject-to": {
+   "id": "C2-s11.4-subject-to",
+   "title": "'Subject to federal and provincial law' in s11(4)",
+   "question": "",
+   "status": "signed",
+   "decision": "paramountcy",
+   "note": "Recommendation (paramountcy): 'subject to federal and provincial law' in LGOA s11(4) works like Articles 57(6) and 57(7). A municipality may act on a shared subject without waiting for another law, and gives way where there is a conflict. Alternative (enabling-law-required): it may act only once a federal or provincial law provides for it. During clean-up we went with the recommendation. Not referred to a lawyer."
+  },
+  "C2-s11.7": {
+   "id": "C2-s11.7",
+   "title": "Scope of local law-making under s11(7)",
+   "question": "",
+   "status": "pending",
+   "decision": null,
+   "note": ""
+  },
+  "C2-sch8-qualifier": {
+   "id": "C2-sch8-qualifier",
+   "title": "Federal or provincial qualifiers on exclusive s11(2) functions",
+   "question": "",
+   "status": "signed",
+   "decision": "tracks-overlap",
+   "note": "Working reading until counsel answers laws-lean-dh0.7.9.8. Recommendation (tracks-overlap): where LGOA s11(2) makes an exclusive local function subject to federal or provincial law, the limit counts only for subjects that another level's list also covers. Alternatives: (ineffective) an Act cannot cut down an exclusive power, so the limit has no effect; (harmonisation) it is a duty to stay in line, not a priority rule. During clean-up we went with the recommendation. Where both lists are exclusive, the Constitution still gives no priority rule (C-excl-excl = gap); the rule comes only from the Act."
+  },
+  "C3-breadth": {
+   "id": "C3-breadth",
+   "title": "How broadly a Schedule 8 or 9 item is read for property C3",
+   "question": "",
+   "status": "pending",
+   "decision": null,
+   "note": ""
+  },
+  "F1-affected": {
+   "id": "F1-affected",
+   "title": "What 'affected' (प्रभावित) means, and how a royalty column splits",
+   "question": "",
+   "status": "signed",
+   "decision": "proportional-by-commission-measure",
+   "note": "Recommendation (proportional-by-commission-measure): each 25% royalty column is split among the affected provinces or local levels in proportion to how far each is affected, using the Commission's figures, which the tools take as given. Alternatives: (equal-split) an equal share each; (host-only) all to the place where the resource lies. During clean-up we went with the recommendation. Not referred to a lawyer."
+  },
+  "F1-dcc": {
+   "id": "F1-dcc",
+   "title": "Is the District Coordination Committee a royalty recipient?",
+   "question": "",
+   "status": "pending",
+   "decision": null,
+   "note": ""
+  },
+  "F1-fund-identity": {
+   "id": "F1-fund-identity",
+   "title": "The same fund names reused across sections",
+   "question": "",
+   "status": "signed",
+   "decision": "distinct",
+   "note": "Recommendation (distinct): funds with the same name in sections 6, 6A and 7 are separate funds, so each section shares only its own money. Alternative (one-fund-per-name): one fund per name. During clean-up we went with the recommendation. Approved under the general instruction of 2026-12-15 to go with the recommendations, not reviewed one by one."
+  },
+  "F1-round": {
+   "id": "F1-round",
+   "title": "Rounding a share of a pool to the paisa",
+   "question": "",
+   "status": "pending",
+   "decision": null,
+   "note": ""
+  },
+  "F1-vehicle-proviso": {
+   "id": "F1-vehicle-proviso",
+   "title": "Vehicle tax that municipalities collect on tangas and rickshaws",
+   "question": "",
+   "status": "signed",
+   "decision": "local-keeps-all",
+   "note": "Recommendation (local-keeps-all): the municipality keeps all the vehicle tax it collects on tangas and rickshaws, because s6A(1) pools only tax levied and collected by the province. Alternative (shared-via-s6a): it is shared 60/40. During clean-up we went with the recommendation. Approved under the general instruction of 2026-12-15 to go with the recommendations, not reviewed one by one."
+  },
+  "F2-1pct": {
+   "id": "F2-1pct",
+   "title": "The first-band 1% proviso",
+   "question": "",
+   "status": "signed",
+   "decision": "rate-only",
+   "note": "Working reading; the open points are with counsel as laws-lean-dh0.7.9.10. Recommendation (rate-only): the proviso removes the 1% and leaves the bands unchanged, and one qualifying head or fund is enough. Not settled: a couple with one qualifying spouse, and part-pension income. Alternatives: (band-removed) 10% from the first rupee; (only-within-band-a) the exemption is lost above the first band; (conjunctive-funds) both funds are needed; (per-couple-any) one qualifying spouse exempts the whole band. During clean-up we went with the recommendation. Approved under the general instruction of 2026-12-15 to go with the recommendations, not reviewed one by one."
+  },
+  "F2-first-band-scope": {
+   "id": "F2-first-band-scope",
+   "title": "Band (a): 'रोजगारीको करयोग्य आय' (taxable income from employment)",
+   "question": "",
+   "status": "pending",
+   "decision": null,
+   "note": ""
+  },
+  "F2-surcharge": {
+   "id": "F2-surcharge",
+   "title": "FY 2082/83 additional 20/30 percent",
+   "question": "",
+   "status": "signed",
+   "decision": "pct-of-rate",
+   "note": "Recommendation (pct-of-rate): the FY 2082/83 additional 20 and 30 percent are percentages of the 30% rate, giving 36% and 39%. Alternative (percentage-points): they are added to it, giving 50% and 60%. During clean-up we went with the recommendation. Approved under the general instruction of 2026-12-15 to go with the recommendations, not reviewed one by one."
+  },
+  "F2-surcharge-base": {
+   "id": "F2-surcharge-base",
+   "title": "Which income each FY 2082/83 surcharge tier applies to",
+   "question": "",
+   "status": "signed",
+   "decision": "slice-wise",
+   "note": "Recommendation (slice-wise): 36% applies only to income from Rs 20 lakh to Rs 50 lakh, and 39% only to income above Rs 50 lakh. Alternatives: (whole-d-band) passing Rs 20 lakh also raises the rate on the band below; (tiers-exclusive) the first tier stops applying above Rs 50 lakh. During clean-up we went with the recommendation. Approved under the general instruction of 2026-12-15 to go with the recommendations, not reviewed one by one."
+  },
+  "F2-womens-rebate": {
+   "id": "F2-womens-rebate",
+   "title": "The women's rebate §1(11)",
+   "question": "",
+   "status": "signed",
+   "decision": "whole-tax",
+   "note": "Working reading; the open points are with counsel as laws-lean-dh0.7.9.11. Recommendation (whole-tax): a 10% rebate on the whole tax, applied last, for a woman whose only income is remuneration, and not for an electing couple. Not settled: widows treated as a couple, and income under final withholding. Alternatives: (exclude-1pct) the 1% is left out; (couple-prorata) it applies to the wife’s share. During clean-up we went with the recommendation. Approved under the general instruction of 2026-12-15 to go with the recommendations, not reviewed one by one."
+  }
+ }
+}
