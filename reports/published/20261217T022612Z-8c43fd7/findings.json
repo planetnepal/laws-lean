@@ -1,11 +1,11 @@
 {
  "disclaimer": "Every finding here is a hypothesis for legal review, not a legal conclusion. A checker reports what follows from the rules as encoded and the readings adopted; whether the law means that is for a lawyer and, in the end, a court.",
  "run": {
-  "run_id": "20261217T012704Z-49da419",
-  "commit": "49da419",
-  "commit_full": "49da419c1a6f19f7071c7cf3af75c96673efb852",
+  "run_id": "20261217T022612Z-8c43fd7",
+  "commit": "8c43fd7",
+  "commit_full": "8c43fd70450b7799bd348c619d40364a1912cbe4",
   "dirty": false,
-  "started": "2026-12-17T01:27:04Z",
+  "started": "2026-12-17T02:26:12Z",
   "steps": [
    {
     "name": "corpus",
@@ -29,13 +29,19 @@
     "name": "z3",
     "result": "all checks pass",
     "rc": 0,
-    "seconds": 8.6
+    "seconds": 8.7
    },
    {
     "name": "clingo",
     "result": "all checks pass",
     "rc": 0,
     "seconds": 1.0
+   },
+   {
+    "name": "catala",
+    "result": "all checks pass",
+    "rc": 0,
+    "seconds": 40.6
    },
    {
     "name": "findings",
@@ -45,7 +51,7 @@
    },
    {
     "name": "report",
-    "result": "reports/published/20261217T012704Z-49da419/index.html",
+    "result": "reports/published/20261217T022612Z-8c43fd7/index.html",
     "rc": 0,
     "seconds": 0.1
    }
@@ -4981,6 +4987,7 @@
    },
    "note": "IGFA Schedule 4 explanation 1 names no recipient when no unit is affected",
    "reported_by": [
+    "catala",
     "lean",
     "z3"
    ],
@@ -5023,7 +5030,8 @@
    "confidence": "high",
    "checkers_covering": [
     "lean",
-    "z3"
+    "z3",
+    "catala"
    ],
    "id": "F1-s7.2-empty-local-column"
   },
@@ -5042,6 +5050,7 @@
    },
    "note": "IGFA Schedule 4 explanation 1 names no recipient when no unit is affected",
    "reported_by": [
+    "catala",
     "lean",
     "z3"
    ],
@@ -5084,7 +5093,8 @@
    "confidence": "high",
    "checkers_covering": [
     "lean",
-    "z3"
+    "z3",
+    "catala"
    ],
    "id": "F1-s7.2-empty-province-column"
   }
@@ -5139,6 +5149,19 @@
     "C3": {
      "genuine": 21,
      "not yet labelled": 10
+    }
+   }
+  },
+  "catala": {
+   "reported": 2,
+   "genuine": 2,
+   "false": 0,
+   "not_yet_labelled": 0,
+   "precision": 1.0,
+   "genuine_missed": [],
+   "by_class": {
+    "F1": {
+     "genuine": 2
     }
    }
   }
