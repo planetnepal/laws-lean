@@ -1,0 +1,12 @@
+# Human sign-offs for drafting vocabularies (app/translate/vocab.toml), one [[signoff]] per decision.
+# id: vocab:<slice>:<item>. Fields: id, status (signed | changed | rejected), by, on, decision, note.
+# The agent never adds an entry without the reviewer's explicit decision; each note records the
+# recommendation and the alternative.
+
+[[signoff]]
+id = "vocab:constitution/art273-274:may-must"
+status = "changed"
+by = "Sandeep Puri"
+on = 2026-12-17
+decision = "split"
+note = "The agent-written authority(CLAUSE, ACTOR, ACTION), 'authority or duty', is split into may(...) for a power (सक्नेछ, 'may', e.g. Art 273(1) the President may declare an emergency) and must(...) for a duty (गर्नु पर्नेछ / गरिनेछ, 'shall', e.g. Art 273(3) the proclamation shall be laid before both Houses within one month). Recommendation: split, so the checkers can test powers and duties separately. Alternative: keep one authority fact (simpler, readers agree more often, but loses the power/duty difference). English cited is the Law Commission text."
