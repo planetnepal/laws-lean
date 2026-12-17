@@ -42,3 +42,11 @@ by = "Sandeep Puri"
 on = 2026-12-17
 decision = "fraction-and-base"
 note = "threshold gains BASE: threshold(CLAUSE, BODY, FRACTION, BASE), FRACTION majority or two_thirds, BASE total_members (तत्काल कायम रहेका सम्पूर्ण सदस्य, 'total number of the then members') or present_and_voting. Art 273(4), 273(7), 274(8) (two-thirds) and 274(5) (majority) all state total_members; the readers' 'simple_majority' understated the bar. This records what the text states and interprets nothing. Whether two-thirds 'of both Houses' (दुवै सदनमा) is counted in each House or across both together is a reading question sent to counsel: laws-lean-uks.5. Recommendation: add the base. Alternative: keep threshold(CLAUSE, BODY, FRACTION) (no change, but drafts understate the bar for an amendment). English cited is the Law Commission text."
+
+[[signoff]]
+id = "vocab:constitution/art273-274:of-bodies"
+status = "changed"
+by = "Sandeep Puri"
+on = 2026-12-17
+decision = "add-of-bodies"
+note = "Adds of_bodies(CLAUSE, BODY, FRACTION): at least FRACTION of all the BODY bodies, counting bodies, not votes within one. Art 274(7) 'a majority of the Provincial Assemblies gives a notice of rejection' (बहुसंख्यक प्रदेश सभाले) and 274(8) 'a Bill accepted by a majority of the Provincial Assemblies'. A reader had drafted 274(7) as a vote within an assembly (threshold(..., simple_majority)), which is wrong. Recommendation: add the fact. Alternative: leave it out (no change, but 274(7) and 274(8) lose the rule on amendments touching provincial borders). English cited is the Law Commission text."

@@ -88,6 +88,7 @@ vocab = [
   "within(CLAUSE, ACTION, AMOUNT, UNIT, START): clause CLAUSE requires ACTION within AMOUNT days or months of the event START (a time limit to act, e.g. 'within fifteen days from the date of its receipt', पन्ध्र दिनभित्र).",
   "lasts(CLAUSE, THING, AMOUNT, UNIT, START): under clause CLAUSE, THING stays in force for AMOUNT days or months from the event START, or for at most that long (e.g. 'shall continue in force for a period of three months from the date of its issuance').",
   "threshold(CLAUSE, BODY, FRACTION, BASE): clause CLAUSE requires a vote of at least FRACTION of BASE in BODY; BASE total_members is the total number of the then members (तत्काल कायम रहेका सम्पूर्ण सदस्य), present_and_voting is those present and voting.",
+  "of_bodies(CLAUSE, BODY, FRACTION): clause CLAUSE requires at least FRACTION of all the BODY bodies (e.g. 'a majority of the Provincial Assemblies', बहुसंख्यक प्रदेश सभा), counting bodies, not votes within one.",
   "protected(CLAUSE, TARGET, SCOPE): clause CLAUSE protects TARGET from amendment or suspension within SCOPE (non_amendable or non_suspendable).",
 ]
 
