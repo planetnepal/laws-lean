@@ -50,3 +50,11 @@ by = "Sandeep Puri"
 on = 2026-12-17
 decision = "add-of-bodies"
 note = "Adds of_bodies(CLAUSE, BODY, FRACTION): at least FRACTION of all the BODY bodies, counting bodies, not votes within one. Art 274(7) 'a majority of the Provincial Assemblies gives a notice of rejection' (बहुसंख्यक प्रदेश सभाले) and 274(8) 'a Bill accepted by a majority of the Provincial Assemblies'. A reader had drafted 274(7) as a vote within an assembly (threshold(..., simple_majority)), which is wrong. Recommendation: add the fact. Alternative: leave it out (no change, but 274(7) and 274(8) lose the rule on amendments touching provincial borders). English cited is the Law Commission text."
+
+[[signoff]]
+id = "vocab:constitution/art273-274:protections"
+status = "changed"
+by = "Sandeep Puri"
+on = 2026-12-17
+decision = "split-protected"
+note = "protected(CLAUSE, TARGET, SCOPE) is replaced by no_amendment_against(CLAUSE, VALUE), VALUE one of sovereignty, territorial_integrity, independence, popular_sovereignty (Art 274(1): no amendment 'in manner to be prejudicial to' them, प्रतिकूल हुने गरी; a limit on content, not an unamendable list), and not_suspended(CLAUSE, PROVISION) for the rights Art 273(10)'s proviso says may not be suspended (provision ids, plus habeas_corpus). Recommendation: two facts that follow the wording; 'non_amendable' overstated 274(1). Alternative: keep protected (no change, but a content limit reads as unamendable). What 'prejudicial to' covers is a question of interpretation, left uncoded and not sent to counsel for now: nothing in the encoding depends on it; open a consult when real amendments are tested against 274(1)."
