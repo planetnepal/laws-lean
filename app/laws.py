@@ -302,6 +302,11 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--out", type=Path, help="output directory for --draft")
     p = sub.add_parser("run", help="run every checker and collect the findings")
     p.add_argument("--id", help="run id (default: UTC time and commit)")
+    p = sub.add_parser("argue", help="build Phase 2 argument map and encoding/reading divergence analysis")
+    p.add_argument("--run", help="run id under runs/ (default: latest with findings.json)")
+    p.add_argument("--out", type=Path, help="write arguments JSON to this file")
+    p.add_argument("--draft-counter", metavar="FINDING_ID", help="draft an llm-suggested counter-argument for one finding")
+    p.add_argument("--reader", help="reader spec for --draft-counter (default agy:gemini-4-neon-low)")
     p = sub.add_parser("report", help="write the static report for a run")
     p.add_argument("--run", help="run id under runs/ (default: the latest with findings)")
     p.add_argument("--out", type=Path, help="output folder (default: reports/published/<run id>/)")
@@ -318,6 +323,19 @@ def main(argv: list[str] | None = None) -> int:
         return classify(a)
     if a.cmd == "encode":
         return 0 if encode(a) else 1
+    if a.cmd == "argue":
+        from app.argue import __main__ as argue_cli
+
+        aargv = []
+        if a.run:
+            aargv += ["--run", a.run]
+        if a.out:
+            aargv += ["--out", str(a.out)]
+        if a.draft_counter:
+            aargv += ["--draft-counter", a.draft_counter]
+        if a.reader:
+            aargv += ["--reader", a.reader]
+        return argue_cli.main(aargv)
     if a.cmd == "report":
         d = RUNS / a.run if a.run else latest_run()
         if not d or not (d / "findings.json").exists():

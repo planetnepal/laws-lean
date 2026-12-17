@@ -58,7 +58,7 @@ def test_labels():
 
 def test_pages_and_links(report):
     pages = {p.name: p.read_text(encoding="utf-8") for p in report.glob("*.html")}
-    assert set(pages) == {"index.html", "rules.html", "corpus.html", "run.html"}
+    assert set(pages) == {"index.html", "arguments.html", "rules.html", "corpus.html", "run.html"}
     ids = {n: set(re.findall(r'\bid="([^"]+)"', t)) for n, t in pages.items()}
     for name, text in pages.items():
         assert static.DISCLAIMER in text.replace("&#x27;", "'"), name
@@ -72,6 +72,7 @@ def test_finding_links_its_rules_readings_and_witness(report):
     for r in ("np.constitution.sch5.1", "np.constitution.sch6.1", "np.ontology.e002"):
         assert f'href="rules.html#rule-{r}"' in art
     assert 'href="index.html#reading-C-excl-excl"' in art and "Conflict witness" in art and "counter-argument" in art
+    assert 'href="arguments.html#arg-C2-e002"' in art
     assert 'id="F1-s7.2-empty-local-column"' in idx and "Counterexample" in idx
     dismissed = re.search(r'<section id="dismissed">.*?</section>', idx, re.S).group(0)
     assert 'href="#F1-s7.2-empty-local-column"' in dismissed

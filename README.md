@@ -98,15 +98,18 @@ fixture). Exit 0 means consistent and exit 1 indicates an error.
 
 ```sh
 tools/laws all          # verify the corpus, check the encodings, run Lean, Z3 and clingo, write the report
-tools/laws corpus --verify | provisions | classify | encode | run | report
+tools/laws corpus --verify | provisions | classify | encode [--draft SLICE] | run | argue | report
 ```
 
 `run` and `all` log to `runs/<run-id>/laws.log` (not committed). `report` writes a static site to
 `reports/published/<run-id>/`: `index.html` lists every finding with its witness, the rules and readings
-it rests on (each linked), its label, status (`formal` / `heuristic` / `llm-suggested`), confidence and
-which checkers report it; `rules.html` shows every rule beside the clause extract it quotes, linked to
-the `.rule` file and the official source; `corpus.html` the documents and the reference graph;
-`run.html` what each checker did. Every finding is a hypothesis for legal review, not a legal conclusion.
+it rests on (each linked), its strongest counter-argument, label, status (`formal` / `heuristic` /
+`llm-suggested`), confidence and which checkers report it; `arguments.html` maps attack/defense pairs
+for every finding, open-textured rights argument nodes (never verified), and `deontic` vs `dyadic`
+encoding and reading divergences (`arguments.json`); `rules.html` shows every rule beside the clause
+extract it quotes, linked to the `.rule` file and the official source; `corpus.html` the documents and
+the reference graph; `run.html` what each checker did. Every finding is a hypothesis for legal review,
+not a legal conclusion.
 
 Catala is the readable twin of the fiscal rules (F1 and F2): `app/rulesolve/catala/` holds each pinned
 Nepali clause beside its English gloss and code. `python -m app.rulesolve catala` checks that Lean and

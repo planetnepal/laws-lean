@@ -46,7 +46,13 @@ blockquote{border-left:3px solid #708782;margin:.3rem 0;padding-left:.8rem}
 .heuristic,.medium,.not-yet-labelled,.pending{border-color:#936928;color:#7a5520}
 :target{outline:2px solid #936928;outline-offset:3px} dl{display:grid;grid-template-columns:max-content 1fr;gap:.15rem 1rem} dt{font-weight:600}
 """
-PAGES = [("index.html", "Report"), ("rules.html", "Classify and encode"), ("corpus.html", "Corpus and provisions"), ("run.html", "Run")]
+PAGES = [
+    ("index.html", "Report"),
+    ("arguments.html", "Arguments and divergence"),
+    ("rules.html", "Classify and encode"),
+    ("corpus.html", "Corpus and provisions"),
+    ("run.html", "Run"),
+]
 
 
 def _page(name: str, title: str, meta: dict, body: list[str]) -> str:
@@ -140,14 +146,21 @@ def _catala_note(f: dict) -> str:
     return " " + _tag("Catala: not run", "pending")
 
 
-def _finding(f: dict, files: dict, rd: dict) -> str:
+def _finding(f: dict, files: dict, rd: dict, arg_node: dict | None = None) -> str:
     agree = " ".join(_tag(f"{NAMES[c]}: {'reports' if c in f['reported_by'] else 'silent'}", "yes" if c in f["reported_by"] else "no")
                      for c in f["checkers_covering"])
     rules = "".join(f"<li>{_rule_link(r, files)} {_tag(s)}</li>" for r, s in f["rests_on"]["rules"].items())
     reads = "".join(f"<li>{_reading_link(r)} {escape(rd.get(r, {}).get('title', ''))} {_tag(s)}</li>"
                     for r, s in f["rests_on"]["readings"].items()) or "<li>none</li>"
-    counter = [rd[r] for r in f["rests_on"]["readings"] if r in rd and rd[r].get("note")]
-    ca = "".join(f"<p><strong>Strongest counter-argument ({escape(r['id'])}).</strong> {escape(r['note'])}</p>" for r in counter)
+    if arg_node and arg_node.get("strongest_counter"):
+        ca = (
+            f"<p><strong>Strongest counter-argument.</strong> {escape(arg_node['strongest_counter'])} "
+            f'<a href="arguments.html#{escape(arg_node["id"])}">Attack/defense map ({len(arg_node["attacks"])} attacks, '
+            f'{len(arg_node["defenses"])} defenses)</a></p>'
+        )
+    else:
+        counter = [rd[r] for r in f["rests_on"]["readings"] if r in rd and rd[r].get("note")]
+        ca = "".join(f"<p><strong>Strongest counter-argument ({escape(r['id'])}).</strong> {escape(r['note'])}</p>" for r in counter)
     return (f'<article id="{escape(f["id"])}"><h3>{escape(f["class"])} {escape(f["finding"])}: {escape(f["note"])}</h3>'
             f"<p>{_tag(f['label'])} {_tag('status: ' + f['status'], f['status'])} {_tag('confidence: ' + f['confidence'], f['confidence'])}"
             f" · {agree}{_catala_note(f)}</p>"
@@ -155,8 +168,9 @@ def _finding(f: dict, files: dict, rd: dict) -> str:
             f"<p><strong>And these readings:</strong></p><ul>{reads}</ul>{ca}</article>")
 
 
-def index_page(meta: dict, F: dict, files: dict) -> str:
+def index_page(meta: dict, F: dict, files: dict, arg_map: dict | None = None) -> str:
     findings, rd = F["findings"], F["readings"]
+    by_finding = (arg_map or {}).get("by_finding", {})
     labels = Counter(f["label"] for f in findings)
     B = [f"<p>{len(findings)} findings on the Phase 0 chapter: {labels['genuine']} genuine (every rule and reading they rest on is "
          f"signed), {labels['not yet labelled']} not yet labelled (they rest on an unsigned rule or a pending reading), "
@@ -189,7 +203,7 @@ def index_page(meta: dict, F: dict, files: dict) -> str:
         if c not in by:
             continue
         B.append(f'<section id="class-{c}"><h2>{c}: {escape(CLASS[c])}</h2>')
-        B += [_finding(f, files, rd) for f in sorted(by[c], key=lambda f: (f["label"] != "genuine", f["finding"]))]
+        B += [_finding(f, files, rd, by_finding.get(f["id"])) for f in sorted(by[c], key=lambda f: (f["label"] != "genuine", f["finding"]))]
         B.append("</section>")
     dismissed_f = [f for f in findings if f["label"] == "false"]
     dismissed_r = sorted(i for i, rf in files.items() if rf.status == "dismissed")
@@ -337,16 +351,122 @@ def run_page(meta: dict, S: dict) -> str:
     return _page("run.html", "Run", meta, B)
 
 
+def arguments_page(meta: dict, arg_map: dict, files: dict) -> str:
+    div = arg_map["divergence"]
+    enc = div["encoding"]
+    c3 = div["c3_breadth_divergence"]
+    s = arg_map["summary"]
+
+    B = [
+        f"<p>Phase 2 argument map and divergence view: <strong>{s['finding_nodes']}</strong> finding argument nodes "
+        f"({s['findings_with_counter_argument']} with a strongest counter-argument), "
+        f"<strong>{s['rights_nodes']}</strong> open-textured rights nodes (argument-only, never verified), "
+        f"<strong>{s['substantive_encoding_divergences']}</strong> substantive deontic/dyadic encoding divergence(s), "
+        f"and <strong>{s['reading_disputes']}</strong> recorded legal reading dispute(s).</p>",
+        '<section id="divergence"><h2>Encoding and reading divergence</h2>',
+        "<h3>Deontic vs. dyadic encodings</h3>",
+        f"<p>{escape(enc['note'])}</p>",
+        "<dl>"
+        f"<dt>Provisions</dt><dd>{enc['total_ids']} total ({enc['paired']} paired, {enc['deontic_only']} deontic-only, {enc['dyadic_only']} dyadic-only)</dd>"
+        f"<dt>Rule heads</dt><dd>{enc['fact_rules']} ground facts, {enc['norm_rules']} norms</dd>"
+        f"<dt>Substantive divergences</dt><dd>{len(enc['substantive_divergences'])}</dd>"
+        "</dl>",
+    ]
+    if enc["substantive_divergences"]:
+        B.append("<table><tr><th>Provision</th><th>Rule</th><th>Kind</th><th>Deontic</th><th>Dyadic</th></tr>")
+        for d in enc["substantive_divergences"]:
+            B.append(
+                f"<tr><td>{escape(d['id'])}</td><td><code>{escape(d.get('label') or '—')}</code></td>"
+                f"<td>{_tag(d['kind'], 'heuristic')}</td><td><code>{escape(str(d.get('deontic') or '—'))}</code></td>"
+                f"<td><code>{escape(str(d.get('dyadic') or '—'))}</code></td></tr>"
+            )
+        B.append("</table>")
+
+    B += [
+        "<h3>Reading-level divergences</h3>",
+        f"<p>Competence C3 breadth split: <strong>{c3['narrow_only_count']}</strong> finding(s) appear only under the narrow "
+        f"reading of Schedules 8–9 (disappearing under broad) and <strong>{c3['both_readings_count']}</strong> persist under both. "
+        f"Fiscal Z3 sensitivity: <strong>{div.get('sensitivity_queries', 0)}</strong> property queries flip under alternative readings.</p>",
+        "<table><tr><th>Reading</th><th>Status</th><th>Adopted</th><th>Dependent findings</th><th>Question</th></tr>",
+    ]
+    for r in div["readings"]:
+        B.append(
+            f"<tr><td>{_reading_link(r['id'])} {escape(r['title'])}</td><td>{_tag(r['status'])}</td>"
+            f"<td><code>{escape(str(r.get('decision') or '—'))}</code></td>"
+            f"<td class=n>{r['dependent_findings']}</td><td>{escape(r['question'])}</td></tr>"
+        )
+    B.append("</table></section>")
+
+    B.append(
+        '<section id="rights"><h2>Open-textured rights (argument nodes — never verified)</h2>'
+        "<p>Constitutional rights clauses are open-textured standards subject to proportionality and reasonable-restriction "
+        "provisos. They are mapped here as competing arguments, never mechanically certified.</p>"
+    )
+    for node in arg_map.get("rights_nodes", []):
+        B.append(_render_arg_node(node, files))
+    if not arg_map.get("rights_nodes"):
+        B.append("<p>No open-textured rights nodes in this corpus slice.</p>")
+    B.append("</section>")
+
+    B.append('<section id="finding-arguments"><h2>Finding attack and defense map</h2>')
+    for node in arg_map.get("nodes", []):
+        B.append(_render_arg_node(node, files))
+    B.append("</section>")
+    return _page("arguments.html", "Arguments and divergence", meta, B)
+
+
+def _render_arg_node(node: dict, files: dict) -> str:
+    fid = node.get("finding_id")
+    back = f' · <a href="index.html#{escape(fid)}">View finding in report</a>' if fid else ""
+    verify_tag = _tag("argument-only · never verified", "pending") if not node.get("verifiable", True) else _tag("status: " + node["status"], node["status"])
+    quotes = "".join(
+        f"<li>{(_rule_link(r['rule_id'], files) if r['rule_id'] in files else '<code>' + escape(r['rule_id']) + '</code>')} "
+        f"({escape(r.get('document', ''))} <code>{escape(r.get('clause', ''))}</code>)"
+        + (f'<blockquote lang="{escape(r.get("language", ""))}">{escape(r["quote"])}</blockquote>' if r.get("quote") else "")
+        + "</li>"
+        for r in node.get("clause_refs", [])
+    )
+    attacks = "".join(
+        f"<li>{_tag('attack', 'llm-suggested')} {_tag(e['ground'], 'kind')} {_tag(e['strength'], e['strength'])} "
+        f"{escape(e['summary'])}</li>"
+        for e in node.get("attacks", [])
+    )
+    defenses = "".join(
+        f"<li>{_tag('defense', 'formal')} {_tag(e['ground'], 'kind')} {_tag(e['strength'], e['strength'])} "
+        f"{escape(e['summary'])}</li>"
+        for e in node.get("defenses", [])
+    )
+    return (
+        f'<article id="{escape(node["id"])}"><h3>{escape(node["title"])}</h3>'
+        f"<p>{verify_tag}{back}</p>"
+        f"<p><strong>Claim.</strong> {escape(node['claim'])}</p>"
+        f"<p><strong>Witness.</strong> {escape(node['witness_summary'])}</p>"
+        f"<p><strong>Strongest counter-argument.</strong> {escape(node['strongest_counter'])}</p>"
+        f"<p><strong>Attacks ({len(node.get('attacks', []))}):</strong></p><ul>{attacks}</ul>"
+        f"<p><strong>Defenses ({len(node.get('defenses', []))}):</strong></p><ul>{defenses}</ul>"
+        + (f"<p><strong>Cited clauses:</strong></p><ul>{quotes}</ul>" if quotes else "")
+        + "</article>"
+    )
+
+
 def write(run_dir: Path, out_dir: Path, repo_url: str | None) -> list[Path]:
+    from app.argue.map import build_argument_map
     from app.report.findings import rule_files
     meta = json.loads((run_dir / "meta.json").read_text(encoding="utf-8"))
     F = json.loads((run_dir / "findings.json").read_text(encoding="utf-8"))
     S = {n: json.loads((run_dir / f"{n}.json").read_text(encoding="utf-8")) for n in ("lean", "z3", "clingo", "catala") if (run_dir / f"{n}.json").exists()}
     files = rule_files()
+    arg_map = build_argument_map(F, files)
     out_dir.mkdir(parents=True, exist_ok=True)
-    pages = {"index.html": index_page(meta, F, files), "rules.html": rules_page(meta, files, repo_url),
-             "corpus.html": corpus_page(meta), "run.html": run_page(meta, S),
-             "findings.json": json.dumps({"disclaimer": DISCLAIMER, "run": meta, **F}, indent=1, ensure_ascii=False) + "\n"}
+    pages = {
+        "index.html": index_page(meta, F, files, arg_map),
+        "arguments.html": arguments_page(meta, arg_map, files),
+        "rules.html": rules_page(meta, files, repo_url),
+        "corpus.html": corpus_page(meta),
+        "run.html": run_page(meta, S),
+        "findings.json": json.dumps({"disclaimer": DISCLAIMER, "run": meta, **F}, indent=1, ensure_ascii=False) + "\n",
+        "arguments.json": json.dumps({"disclaimer": DISCLAIMER, "run": meta, **arg_map}, indent=1, ensure_ascii=False) + "\n",
+    }
     written = []
     for name, text in pages.items():
         (out_dir / name).write_text(text, encoding="utf-8")
