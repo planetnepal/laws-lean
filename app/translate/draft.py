@@ -309,7 +309,30 @@ def parse_answer(answer: str) -> list[dict]:
     return facts
 
 
-def check_fact(item: dict, preds: dict[str, int], source: str) -> tuple[Atom | None, str]:
+def _match_quote(quote: str, source: str, shown_lines: list[tuple[str, str]] | None = None) -> str | None:
+    """Return the cleaned verbatim quote if it occurs in source, or None if not grounded.
+
+    Prompts render each line as `<cid>: <text>`, so a model copying a shown line verbatim may
+    include the synthetic `<cid>: ` prefix. Strip that prefix only when `<cid>` is one of the
+    shown clause IDs and the remaining non-empty text occurs verbatim in that clause's text.
+    """
+    q = squash(quote)
+    if not q:
+        return None
+    if q in squash(source):
+        return q
+    if shown_lines:
+        for cid, text in shown_lines:
+            prefix = f"{cid}:"
+            if q.startswith(prefix):
+                rest = squash(q[len(prefix):])
+                if rest and rest in squash(text):
+                    return rest
+    return None
+
+
+def check_fact(item: dict, preds: dict[str, int], source: str,
+               shown_lines: list[tuple[str, str]] | None = None) -> tuple[Atom | None, str]:
     fact, quote = str(item.get("fact", "")).strip(), str(item.get("quote", "")).strip()
     try:
         head = parse_head(fact)
@@ -323,7 +346,7 @@ def check_fact(item: dict, preds: dict[str, int], source: str) -> tuple[Atom | N
         return None, f"{head.predicate} takes {preds[head.predicate]} arguments, got {len(head.args)}"
     if not quote:
         return None, "has no quote"
-    if squash(quote) not in squash(source):
+    if _match_quote(quote, source, shown_lines) is None:
         return None, "quote is not in the clause text"
     return head, ""
 
@@ -367,17 +390,19 @@ def draft(slice_name: str, cid: str, ask=call_model, exclude_examples: set[str] 
     sha = hashlib.sha256(prompt.encode()).hexdigest()
     answer, model = ask(prompt)
     d = Draft(slice_name, cid, model, prompt_sha=sha)
-    source = "\n".join(t for _, t in subtree(clauses, cid) + referenced(clauses, cid))
+    shown_lines = subtree(clauses, cid) + referenced(clauses, cid)
+    source = "\n".join(t for _, t in shown_lines)
     preds = predicates(sl)
     accepted, seen = [], set()
     for item in parse_answer(answer):
-        head, why = check_fact(item, preds, source)
+        head, why = check_fact(item, preds, source, shown_lines=shown_lines)
         if head is None:
             d.rejected.append({"fact": item.get("fact"), "quote": item.get("quote"), "why": why})
         elif str(head) not in seen:
             seen.add(str(head))
-            accepted.append((head, str(item["quote"])))
-            d.accepted.append({"fact": str(head), "quote": squash(str(item["quote"]))})
+            cleaned = _match_quote(str(item["quote"]), source, shown_lines) or squash(str(item["quote"]))
+            accepted.append((head, cleaned))
+            d.accepted.append({"fact": str(head), "quote": cleaned})
     if accepted:
         like = signed[0] if signed else None
         if like is None:

@@ -127,3 +127,96 @@ def test_eval_workers_and_resume(monkeypatch, tmp_path):
     rc2 = M.main(["eval", "--slice", "f1", "--limit", "2", "--workers", "2", "--resume",
                   "--backend", "codex", "--model", "fake", "--effort", "low", "--out", str(tmp_path)])
     assert rc2 == 0 and len(calls) == 2
+
+
+def test_quote_prefix_normalization():
+    shown = [("s11.2.i", "आधारभूत स्वास्थ्य र सरसफाई")]
+    src = "आधारभूत स्वास्थ्य र सरसफाई"
+    preds = {"names": 2}
+    # Copying the shown prompt line `<cid>: <text>` verbatim is accepted and cleaned
+    head, why = D.check_fact(
+        {"fact": "names(s11_2_i, item(8, 9))", "quote": "s11.2.i: आधारभूत स्वास्थ्य र सरसफाई"},
+        preds, src, shown_lines=shown,
+    )
+    assert head is not None and why == ""
+    assert D._match_quote("s11.2.i: आधारभूत स्वास्थ्य र सरसफाई", src, shown) == "आधारभूत स्वास्थ्य र सरसफाई"
+
+    # Bare clause ID or fabricated text after `<cid>:` is still rejected
+    for bad in ("s11.2.i", "s11.2.i:", "s11.2.i: fabricated text"):
+        head, why = D.check_fact({"fact": "names(s11_2_i, item(8, 9))", "quote": bad}, preds, src, shown_lines=shown)
+        assert head is None and why == "quote is not in the clause text"
+
+
+def test_parse_reader():
+    from app.translate.review import parse_reader
+
+    assert parse_reader("claude") == ("claude", None, None)
+    assert parse_reader("agy:gemini-4-neon-low") == ("agy", "gemini-4-neon-low", None)
+    assert parse_reader("codex:gpt-6.2-sol:low") == ("codex", "gpt-6.2-sol", "low")
+    assert parse_reader("pi:openrouter/google/gemma-4-31b-it:free:high") == (
+        "pi", "openrouter/google/gemma-4-31b-it:free", "high"
+    )
+    with pytest.raises(ValueError):
+        parse_reader("unknown:foo")
+
+
+@needs_corpus
+def test_dual_draft_and_signoff_flow(tmp_path):
+    from app.translate import __main__ as M
+    from app.translate.review import ReviewError, dismiss_rule, dual_draft, promote_rule, render_queue_markdown, scan_queue
+
+    def p_ask(_prompt):
+        return json.dumps({"facts": [
+            {"fact": "share(s7_2, federation, 50)", "quote": "s7.2: ..."},  # rejected (wrong quote)
+            {"fact": "share(s7_2, province, 25)", "quote": "पत्तारोहण ५० २५ २५"},
+            {"fact": "share(s7_2, local, 25)", "quote": "पत्तारोहण ५० २५ २५"},
+        ]}, ensure_ascii=False), "primary-m"
+
+    def s_ask(_prompt):
+        return json.dumps({"facts": [
+            {"fact": "share(s7_2, province, 25)", "quote": "पत्तारोहण ५० २५ २५"},
+            {"fact": "holder(s7_2, federation)", "quote": "नेपाल सरकार"},
+        ]}, ensure_ascii=False), "secondary-m"
+
+    dd = dual_draft("f1", "s7.2", p_ask, s_ask, parallel=False)
+    assert dd.needs_review is True
+    assert [f["fact"] for f in dd.agreed] == ["share(s7_2, province, 25)"]
+    assert [f["fact"] for f in dd.primary_only] == ["share(s7_2, local, 25)"]
+    assert [f["fact"] for f in dd.secondary_only] == ["holder(s7_2, federation)"]
+    assert "# [primary-only: primary-m]" in dd.text
+    assert "# [secondary-only: secondary-m]" in dd.text
+
+    # Queue markdown puts disagreements first
+    md = render_queue_markdown([dd.to_record()])
+    assert "## Disagreements requiring review" in md and "share(s7_2, local, 25)" in md
+
+    # Save draft and test queue -> promote -> queue
+    draft_path = tmp_path / "s7-2.rule"
+    draft_path.write_text(dd.text, encoding="utf-8")
+    q1 = scan_queue([tmp_path])
+    assert q1["counts"]["llm-suggested"] == 1 and q1["counts"]["formal"] == 0
+
+    promoted_path = tmp_path / "promoted.rule"
+    promote_rule(draft_path, by="Sandeep Puri", note="verified against IGFA s7(2)", dest=promoted_path, signoff_date="2026-12-17")
+    rf = parse_text(promoted_path.read_text(encoding="utf-8"), promoted_path)
+    assert not has_errors(validate_file(rf))
+    assert rf.header["status"] == "formal"
+    assert rf.header["source"]["verified"] is True
+    assert rf.header["signoff"] == {"by": "Sandeep Puri", "date": "2026-12-17", "note": "verified against IGFA s7(2)"}
+    assert rf.header["provenance"]["model"] == "primary-m + secondary-m"
+    assert "# quote: पत्तारोहण ५० २५ २५" in promoted_path.read_text(encoding="utf-8")
+
+    # Cannot promote an already-formal rule
+    with pytest.raises(ReviewError):
+        promote_rule(promoted_path, by="Sandeep Puri", note="again")
+
+    # Dismiss flow
+    dismissed_path = tmp_path / "dismissed.rule"
+    dismiss_rule(draft_path, by="Sandeep Puri", reason="superseded by manual encoding", dest=dismissed_path, signoff_date="2026-12-17")
+    rf_d = parse_text(dismissed_path.read_text(encoding="utf-8"), dismissed_path)
+    assert not has_errors(validate_file(rf_d))
+    assert rf_d.header["status"] == "dismissed"
+    assert rf_d.header["signoff"]["note"] == "superseded by manual encoding"
+
+    # CLI queue command runs cleanly on data/rules/np
+    assert M.main(["queue", str(tmp_path)]) == 0

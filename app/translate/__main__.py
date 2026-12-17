@@ -1,11 +1,24 @@
 """Drafting step CLI.
 
-  python -m app.translate draft --slice f1 --clause s7.2 [--out DIR]
+  python -m app.translate draft --slice f1 --clause s7.2 [--backend ...] [--out DIR]
       Draft one clause; write <id>.rule (status llm-suggested) and print accepted and rejected facts.
 
-  python -m app.translate eval [--slice NAME ...] [--limit N] [--out DIR]
+  python -m app.translate dual --slice f1 [--clause s7.2 | --limit N] [--primary ...] [--secondary ...] [--out DIR]
+      Draft with two independent readers, write agreed facts + commented disagreements to <id>.rule,
+      and produce a review queue (queue.json and queue.md).
+
+  python -m app.translate eval [--slice NAME ...] [--limit N] [--workers N] [--out DIR]
       The gold-set measurement: redraft every signed rule's clause (that clause never appears as an
       example) and score the accepted facts against the signed ones, per slice and overall.
+
+  python -m app.translate promote RULE.rule --by NAME --note NOTE [--dest PATH]
+      Verify [source] against the extracted corpus and promote an llm-suggested rule to formal.
+
+  python -m app.translate dismiss RULE.rule --by NAME --reason REASON [--dest PATH]
+      Mark an llm-suggested rule as dismissed with a recorded reason.
+
+  python -m app.translate queue [PATH ...]
+      Count rule statuses and list pending llm-suggested/draft rules (default: data/rules/np).
 
 Output goes to runs/translate-<UTC time>/ (gitignored: drafts quote clause text): translate.log,
 drafts/*.rule, results.jsonl and, for eval, scores.json.
@@ -22,6 +35,17 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from app.translate.draft import BACKENDS, ROOT, ModelError, draft, signed_rules, slices
+from app.translate.review import (
+    DEFAULT_PRIMARY,
+    DEFAULT_SECONDARY,
+    ReviewError,
+    dismiss_rule,
+    dual_draft,
+    make_ask,
+    promote_rule,
+    render_queue_markdown,
+    scan_queue,
+)
 
 LOG: Path | None = None
 _LOCK = threading.Lock()
@@ -92,13 +116,155 @@ def main(argv: list[str] | None = None) -> int:
         a.add_argument("--effort", default=None, help="reasoning/thinking effort override (e.g. off, low, medium, high)")
         a.add_argument("--timeout", type=int, default=600, help="per-clause timeout in seconds (default 600)")
         a.add_argument("--out", default=str(ROOT / "runs" / ("translate-" + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ"))))
+
+    a3 = sub.add_parser("dual")
+    a3.add_argument("--slice", required=True)
+    a3.add_argument("--clause", default=None, help="draft one clause; omit to run all signed clauses in the slice")
+    a3.add_argument("--limit", type=int, default=0)
+    a3.add_argument("--workers", type=int, default=1, help="parallel clause workers (default 1)")
+    a3.add_argument("--primary", default=DEFAULT_PRIMARY, help=f"primary reader spec (default {DEFAULT_PRIMARY})")
+    a3.add_argument("--secondary", default=DEFAULT_SECONDARY, help=f"secondary reader spec (default {DEFAULT_SECONDARY})")
+    a3.add_argument("--timeout", type=int, default=600, help="per-clause timeout in seconds (default 600)")
+    a3.add_argument("--out", default=str(ROOT / "runs" / ("translate-dual-" + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ"))))
+
+    a4 = sub.add_parser("promote")
+    a4.add_argument("rule", type=Path)
+    a4.add_argument("--by", required=True, help="human reviewer name")
+    a4.add_argument("--note", required=True, help="sign-off note or reference")
+    a4.add_argument("--dest", type=Path, default=None, help="destination .rule path (default: update in place)")
+    a4.add_argument("--date", default=None, help="sign-off date YYYY-MM-DD (default: today)")
+    a4.add_argument("--skip-corpus-check", action="store_true", help="skip extracted corpus span verification")
+
+    a5 = sub.add_parser("dismiss")
+    a5.add_argument("rule", type=Path)
+    a5.add_argument("--by", required=True, help="human reviewer name")
+    a5.add_argument("--reason", required=True, help="reason for dismissing the draft")
+    a5.add_argument("--dest", type=Path, default=None, help="destination .rule path (default: update in place)")
+    a5.add_argument("--date", default=None, help="sign-off date YYYY-MM-DD (default: today)")
+
+    a6 = sub.add_parser("queue")
+    a6.add_argument("paths", nargs="*", type=Path)
+    a6.add_argument("--json", action="store_true", dest="as_json")
+
     args = ap.parse_args(argv)
+
+    if args.cmd == "promote":
+        try:
+            written = promote_rule(
+                args.rule,
+                by=args.by,
+                note=args.note,
+                dest=args.dest,
+                signoff_date=args.date,
+                check_corpus=not args.skip_corpus_check,
+            )
+        except ReviewError as exc:
+            print(f"ERROR: {exc}", file=sys.stderr)
+            return 1
+        print(f"promoted -> {written}")
+        return 0
+
+    if args.cmd == "dismiss":
+        try:
+            written = dismiss_rule(
+                args.rule,
+                by=args.by,
+                reason=args.reason,
+                dest=args.dest,
+                signoff_date=args.date,
+            )
+        except ReviewError as exc:
+            print(f"ERROR: {exc}", file=sys.stderr)
+            return 1
+        print(f"dismissed -> {written}")
+        return 0
+
+    if args.cmd == "queue":
+        targets = args.paths or [ROOT / "data/rules/np"]
+        report = scan_queue(targets)
+        if args.as_json:
+            print(json.dumps(report, indent=2, ensure_ascii=False))
+        else:
+            c = report["counts"]
+            print(
+                f"total={report['total']} formal={c['formal']} llm-suggested={c['llm-suggested']} "
+                f"draft={c['draft']} dismissed={c['dismissed']}"
+            )
+            for item in report["pending"]:
+                note = f" | {item['notes']}" if item["notes"] else ""
+                print(f"  [{item['status']}] {item['id']} ({item['clause']}) model={item['model']}{note} -> {item['path']}")
+        return 0
+
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
     LOG = out / "translate.log"
     log(f"log: {LOG}")
-    log(f"backend: {args.backend} model={args.model or 'default'} effort={args.effort or 'default'}")
     known = slices()
+
+    if args.cmd == "dual":
+        if args.slice not in known:
+            log(f"unknown slice {args.slice!r}; known: {', '.join(known)}")
+            return 2
+        log(f"dual: primary={args.primary} secondary={args.secondary}")
+        try:
+            p_ask = make_ask(args.primary, timeout=args.timeout, log=log)
+            s_ask = make_ask(args.secondary, timeout=args.timeout, log=log)
+        except ValueError as exc:
+            log(f"FAILED: {exc}")
+            return 2
+
+        if args.clause:
+            clauses = [args.clause]
+        else:
+            gold = {r["header"]["source"]["clause"] for r in signed_rules(known[args.slice])}
+            clauses = sorted(gold)[: args.limit or None]
+
+        records: list[dict] = []
+        failures = 0
+        workers = max(1, args.workers)
+
+        def _dual_one(cid: str) -> dict:
+            t0 = time.time()
+            try:
+                dd = dual_draft(args.slice, cid, p_ask, s_ask, parallel=(workers == 1), log=log)
+            except (ModelError, KeyError, json.JSONDecodeError) as exc:
+                log(f"  {args.slice} {cid}: FAILED {exc}")
+                return {"slice": args.slice, "clause": cid, "error": str(exc), "needs_review": True,
+                        "agreed": [], "primary_only": [], "secondary_only": [],
+                        "primary_model": args.primary, "secondary_model": args.secondary,
+                        "secs": round(time.time() - t0, 1)}
+            if dd.text:
+                path = out / "drafts" / f"{args.slice.replace('/', '_')}_{cid}.rule"
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text(dd.text, encoding="utf-8")
+            rec = dd.to_record()
+            rec["secs"] = round(time.time() - t0, 1)
+            tag = "REVIEW" if dd.needs_review else "AGREED"
+            log(
+                f"  {args.slice} {cid}: {tag} ({len(dd.agreed)} agreed, "
+                f"{len(dd.primary_only)} primary-only, {len(dd.secondary_only)} secondary-only, {rec['secs']:.0f}s)"
+            )
+            return rec
+
+        if workers == 1:
+            records = [_dual_one(cid) for cid in clauses]
+        else:
+            with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
+                by_cid = {}
+                futs = {pool.submit(_dual_one, cid): cid for cid in clauses}
+                for fut in concurrent.futures.as_completed(futs):
+                    r = fut.result()
+                    by_cid[r["clause"]] = r
+                records = [by_cid[cid] for cid in clauses]
+
+        failures = sum("error" in r for r in records)
+        (out / "queue.json").write_text(json.dumps(records, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        (out / "queue.md").write_text(render_queue_markdown(records), encoding="utf-8")
+        flagged = sum(bool(r.get("needs_review")) for r in records)
+        log(f"DONE: {len(records)} clauses, {flagged} flagged for review, {failures} failed calls")
+        return 0 if failures == 0 else 1
+
+    log(f"backend: {args.backend} model={args.model or 'default'} effort={args.effort or 'default'}")
 
     if args.cmd == "draft":
         if args.slice not in known:

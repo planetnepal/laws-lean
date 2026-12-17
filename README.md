@@ -116,14 +116,28 @@ fiscal years (`tests/test_catala_agreement.py` fails on any difference). It need
 
 ## Drafting rules with an LLM
 
-`python -m app.translate draft --slice f1 --clause s7.2` asks Claude Opus (through the Claude Code
-CLI, no tools) to draft the clause as facts in the slice's vocabulary (`app/translate/vocab.toml`), with
-signed rules of the same slice as examples and the clauses it refers to as context. Every fact must quote
-the clause verbatim; facts whose quote is not in the text, or that fall outside the vocabulary, are
-rejected and listed. The draft is a `.rule` file with status `llm-suggested` that passes the validator;
-it becomes `formal` only when a person signs it off. `python -m app.translate eval` redrafts every
-signed clause (never showing it as an example) and reports precision and recall against the signed
-facts. Output goes to `runs/translate-*/`, which is gitignored because drafts quote clause text.
+`python -m app.translate draft --slice f1 --clause s7.2` asks a model (default Claude Opus via the
+Claude Code CLI; also `--backend codex|agy|grok|pi`, `--model`, `--effort`) to draft the clause as
+facts in the slice's vocabulary (`app/translate/vocab.toml`), with signed rules of the same slice as
+examples and the clauses it refers to as context. Every fact must quote the clause verbatim; facts
+whose quote is not in the text, or that fall outside the vocabulary, are rejected and listed. The
+draft is a `.rule` file with status `llm-suggested` that passes the validator; it becomes `formal`
+only when a person signs it off.
+
+`python -m app.translate dual --slice f1 --clause s7.2` drafts with two independent readers
+(default `agy:gemini-4-neon-low` + `agy:claude-sonnet-5-5-low`), writing agreed facts as active
+rules, commenting reader-only facts for review, and emitting `queue.json` and `queue.md`. Human
+sign-off and audit commands:
+
+```sh
+python -m app.translate queue                                        # count statuses and list llm-suggested rules
+python -m app.translate promote DRAFT.rule --by NAME --note NOTE     # verify corpus span -> status = formal
+python -m app.translate dismiss DRAFT.rule --by NAME --reason WHY    # record dismissal -> status = dismissed
+```
+
+`python -m app.translate eval [--workers N] [--resume]` redrafts every signed clause (never showing
+it as an example) and reports precision and recall against the signed facts. Output goes to
+`runs/translate-*/`, which is gitignored because drafts quote clause text.
 
 ## Three kinds of report
 
