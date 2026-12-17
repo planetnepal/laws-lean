@@ -22,6 +22,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import signal
 import subprocess
 import tempfile
@@ -155,42 +156,130 @@ class ModelError(RuntimeError):
     pass
 
 
-def call_model(prompt: str, timeout: int = 600, log=print) -> tuple[str, str]:
-    """Ask Claude Opus through the Claude Code CLI; return (answer text, model id).
-
-    No tools, no settings, MCP servers or session files, run from an empty folder, so the answer
-    rests on the prompt alone."""
-    cmd = ["claude", "-p", "--model", MODEL, "--tools", "", "--setting-sources", "", "--strict-mcp-config",
-           "--no-session-persistence", "--output-format", "json"]
-    with tempfile.TemporaryDirectory() as tmp:
-        p = subprocess.Popen(cmd, cwd=tmp, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
-                             text=True, start_new_session=True)
-        t0 = time.time()
-        try:
-            p.stdin.write(prompt)
-            p.stdin.close()
-            while True:
-                try:
-                    p.wait(timeout=30)
-                    break
-                except subprocess.TimeoutExpired:
-                    if time.time() - t0 > timeout:
-                        os.killpg(p.pid, signal.SIGKILL)
-                        p.wait()
-                        raise ModelError(f"timed out after {timeout}s")
-                    log(f"  waiting on {MODEL} ({time.time() - t0:.0f}s)")
-            out, err = p.stdout.read(), p.stderr.read()
-        finally:
-            if p.poll() is None:
-                os.killpg(p.pid, signal.SIGKILL)
+def _run(cmd: list[str], stdin: str | None, timeout: int, log, label: str, cwd: str) -> str:
+    """Run one CLI call with a timeout that kills its whole process group; log every 30 s while waiting."""
+    p = subprocess.Popen(cmd, cwd=cwd, stdin=subprocess.PIPE if stdin is not None else subprocess.DEVNULL,
+                         stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, start_new_session=True)
+    t0, data = time.time(), stdin
+    try:
+        while True:
+            try:
+                out, err = p.communicate(input=data, timeout=30)
+                break
+            except subprocess.TimeoutExpired:
+                data = None
+                if time.time() - t0 > timeout:
+                    raise ModelError(f"timed out after {timeout}s")
+                log(f"  waiting on {label} ({time.time() - t0:.0f}s)")
+    finally:
+        if p.poll() is None:
+            os.killpg(p.pid, signal.SIGKILL)
+            p.wait()
     if p.returncode != 0:
         raise ModelError(f"exit {p.returncode}: {(err or out)[-300:]}")
+    return out
+
+
+def _bin(name: str) -> str:
+    return shutil.which(name) or str(Path.home() / ".local/bin" / name)
+
+
+def call_claude(prompt: str, timeout: int = 600, log=print, *,
+                model: str | None = None, effort: str | None = None) -> tuple[str, str]:
+    """Claude through the Claude Code CLI: no tools, settings, MCP servers or session files."""
+    m = model or MODEL
+    cmd = [_bin("claude"), "-p", "--model", m, "--tools", "", "--setting-sources", "", "--strict-mcp-config",
+           "--no-session-persistence", "--output-format", "json"]
+    if effort:
+        cmd += ["--effort", effort]
+    label = f"{m}:{effort}" if effort else m
+    with tempfile.TemporaryDirectory() as tmp:
+        out = _run(cmd, prompt, timeout, log, label, tmp)
     events = json.loads(out)
-    model = next((e.get("model") for e in events if e.get("type") == "system"), MODEL)
+    got_model = next((e.get("model") for e in events if e.get("type") == "system"), m)
     result = next((e for e in events if e.get("type") == "result"), None)
     if not result or result.get("is_error"):
         raise ModelError(f"no result: {str(result)[:300]}")
-    return result.get("result") or "", model
+    return result.get("result") or "", f"{got_model}:{effort}" if effort else got_model
+
+
+CODEX_MODEL = "gpt-6.3-astra"
+AGY_MODEL = "gemini-4-neon-high"
+GROK_MODEL = "grok-4.7"
+PI_MODEL = "macstudio/macstudio-local"
+
+
+def call_codex(prompt: str, timeout: int = 600, log=print, *,
+               model: str | None = None, effort: str | None = None) -> tuple[str, str]:
+    """GPT through the Codex CLI: read-only sandbox, ephemeral session, the last message as the answer."""
+    m = model or CODEX_MODEL
+    label = f"{m}:{effort}" if effort else m
+    with tempfile.TemporaryDirectory() as tmp:
+        last = Path(tmp) / "answer.txt"
+        cmd = [_bin("codex"), "exec", "-m", m, "--sandbox", "read-only", "--skip-git-repo-check",
+               "--ephemeral", "-o", str(last)]
+        if effort:
+            cmd += ["-c", f"model_reasoning_effort={effort}"]
+        cmd.append("-")
+        _run(cmd, prompt, timeout, log, label, tmp)
+        if not last.exists():
+            raise ModelError("codex wrote no answer")
+        return last.read_text(encoding="utf-8"), label
+
+
+def call_agy(prompt: str, timeout: int = 600, log=print, *,
+             model: str | None = None, effort: str | None = None) -> tuple[str, str]:
+    """Model through the Antigravity CLI in print mode, with slash commands off."""
+    m = model or AGY_MODEL
+    label = f"{m}:{effort}" if effort else m
+    cmd = [_bin("agy"), "--model", m, "--output-format", "text", "--disable-slash-commands",
+           "--print-timeout", f"{timeout}s"]
+    if effort:
+        cmd += ["--effort", effort]
+    cmd.append(f"-p={prompt}")
+    with tempfile.TemporaryDirectory() as tmp:
+        return _run(cmd, None, timeout + 30, log, label, tmp), label
+
+
+def call_grok(prompt: str, timeout: int = 600, log=print, *,
+              model: str | None = None, effort: str | None = None) -> tuple[str, str]:
+    """Grok through the Grok Build CLI in single-turn mode, with tools and web search off."""
+    m = model or GROK_MODEL
+    label = f"{m}:{effort}" if effort else m
+    with tempfile.TemporaryDirectory() as tmp:
+        pfile = Path(tmp) / "prompt.txt"
+        pfile.write_text(prompt, encoding="utf-8")
+        cmd = [_bin("grok"), "--prompt-file", str(pfile), "-m", m, "--tools", "",
+               "--disable-web-search", "--no-plan", "--no-subagents",
+               "--output-format", "plain", "--verbatim"]
+        if effort:
+            cmd += ["--reasoning-effort", effort]
+        return _run(cmd, None, timeout, log, label, tmp), label
+
+
+def call_pi(prompt: str, timeout: int = 600, log=print, *,
+            model: str | None = None, effort: str | None = None) -> tuple[str, str]:
+    """Model through Pi in ephemeral print mode, with tools, extensions, skills and context files off."""
+    m = model or PI_MODEL
+    label = f"{m}:{effort}" if effort else m
+    cmd = [_bin("pi"), "-p", "--no-session", "--no-tools", "--no-extensions", "--no-skills",
+           "--no-prompt-templates", "--no-context-files", "--no-mcp", "--no-approve",
+           "--mode", "text", "--model", m]
+    if effort:
+        cmd += ["--thinking", effort]
+    cmd += ["--", prompt]
+    with tempfile.TemporaryDirectory() as tmp:
+        return _run(cmd, None, timeout, log, label, tmp), label
+
+
+BACKENDS = {
+    "claude": call_claude,
+    "codex": call_codex,
+    "agy": call_agy,
+    "grok": call_grok,
+    "pi": call_pi,
+}
+call_model = call_claude  # quality first (docs/PLAN.md section 4.3)
 
 
 # --------------------------------------------------------------------------- checking

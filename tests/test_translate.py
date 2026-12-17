@@ -67,3 +67,63 @@ def test_draft_writes_a_valid_llm_suggested_rule():
 def test_nothing_accepted_writes_no_file():
     d = D.draft("f1", "s7.2", ask=lambda p: ('{"facts": []}', "stand-in"))
     assert d.text == "" and d.accepted == []
+
+
+def test_backend_command_builders(monkeypatch):
+    seen = []
+
+    def fake_run(cmd, stdin, timeout, log, label, cwd):
+        seen.append((cmd, stdin, label))
+        if "-o" in cmd:
+            from pathlib import Path
+            Path(cmd[cmd.index("-o") + 1]).write_text('{"facts": []}', encoding="utf-8")
+            return ""
+        if "--output-format" in cmd and "json" in cmd:
+            return json.dumps([
+                {"type": "system", "model": "claude-sonnet-5-5"},
+                {"type": "result", "is_error": False, "result": '{"facts": []}'},
+            ])
+        return '{"facts": []}'
+
+    monkeypatch.setattr(D, "_run", fake_run)
+
+    _, m = D.call_codex("hi", model="gpt-6-luna", effort="low")
+    assert m == "gpt-6-luna:low"
+    assert "-c" in seen[-1][0] and "model_reasoning_effort=low" in seen[-1][0]
+
+    _, m = D.call_agy("hi", model="gemini-4-hydrogen-low", effort="none")
+    assert m == "gemini-4-hydrogen-low:none"
+    assert "--effort" in seen[-1][0] and "none" in seen[-1][0]
+
+    _, m = D.call_grok("hi", model="grok-4.7-build-fast", effort="low")
+    assert m == "grok-4.7-build-fast:low"
+    assert "--reasoning-effort" in seen[-1][0] and "low" in seen[-1][0]
+
+    _, m = D.call_pi("hi", model="macstudio/macstudio-local", effort="off")
+    assert m == "macstudio/macstudio-local:off"
+    assert "--thinking" in seen[-1][0] and "off" in seen[-1][0]
+
+    _, m = D.call_claude("hi", model="claude-sonnet-5-5", effort="low")
+    assert m == "claude-sonnet-5-5:low"
+    assert "--effort" in seen[-1][0] and "low" in seen[-1][0]
+
+
+@needs_corpus
+def test_eval_workers_and_resume(monkeypatch, tmp_path):
+    from app.translate import __main__ as M
+
+    calls = []
+
+    def fake_backend(prompt, timeout=600, log=print, *, model=None, effort=None):
+        calls.append((model, effort))
+        return '{"facts": []}', f"{model}:{effort}"
+
+    monkeypatch.setitem(M.BACKENDS, "codex", fake_backend)
+    rc = M.main(["eval", "--slice", "f1", "--limit", "2", "--workers", "2",
+                 "--backend", "codex", "--model", "fake", "--effort", "low", "--out", str(tmp_path)])
+    assert rc == 0 and len(calls) == 2
+    assert (tmp_path / "scores.json").exists()
+
+    rc2 = M.main(["eval", "--slice", "f1", "--limit", "2", "--workers", "2", "--resume",
+                  "--backend", "codex", "--model", "fake", "--effort", "low", "--out", str(tmp_path)])
+    assert rc2 == 0 and len(calls) == 2
