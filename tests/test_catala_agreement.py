@@ -44,3 +44,11 @@ def test_planted_difference_is_named(built, tmp_path, monkeypatch):
     cases = cc.check_cases(no_build=True)
     assert cases["differ"], "a changed clause (d) rate went unnoticed"
     assert all({"id", "readings", "lean", "catala"} <= set(d) for d in cases["differ"])
+
+
+@pytest.mark.parametrize("src", [cc.F1_SRC, cc.F2_SRC])
+def test_clerk_typechecks_inside_the_folder(built, src):
+    import subprocess
+    p = subprocess.run(["clerk", "typecheck", src], cwd=cc.CATALA, capture_output=True, text=True, timeout=600, env=cc.env())
+    assert p.returncode == 0 and "Typechecking successful" in p.stdout + p.stderr, (p.stdout + p.stderr)[-1500:]
+    assert not (cc.ROOT / "_build").exists() and not (cc.ROOT / "_targets").exists()

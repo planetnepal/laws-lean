@@ -5,6 +5,7 @@ import hashlib
 import http.server
 import importlib.util
 import subprocess
+import sys
 import threading
 from pathlib import Path
 
@@ -12,6 +13,7 @@ import pytest
 
 spec = importlib.util.spec_from_file_location("corpus", Path(__file__).parents[1] / "tools/corpus.py")
 corpus = importlib.util.module_from_spec(spec)
+sys.modules["corpus"] = corpus      # dataclasses look the module up there (required on Python 3.14)
 spec.loader.exec_module(corpus)
 
 

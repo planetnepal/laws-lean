@@ -1,2 +1,2 @@
 [project]
-include_dirs = []
+include_dirs = ["."]
