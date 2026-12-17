@@ -167,12 +167,34 @@ def classify(a) -> int:
 def encode(a) -> bool:
     from app.rulespec.validate import has_errors, load_corpus
     from app.rulesolve import lean_gen
+    from app.translate.review import scan_queue
+
+    if getattr(a, "draft", None):
+        from app.translate import __main__ as translate_cli
+
+        targv = ["dual", "--slice", a.draft]
+        if getattr(a, "clause", None):
+            targv += ["--clause", a.clause]
+        if getattr(a, "limit", 0):
+            targv += ["--limit", str(a.limit)]
+        if getattr(a, "workers", 1) > 1:
+            targv += ["--workers", str(a.workers)]
+        if getattr(a, "primary", None):
+            targv += ["--primary", a.primary]
+        if getattr(a, "secondary", None):
+            targv += ["--secondary", a.secondary]
+        if getattr(a, "out", None):
+            targv += ["--out", str(a.out)]
+        return translate_cli.main(targv) == 0
+
     files, issues = load_corpus(ROOT / "data/rules/np")
     for i in issues:
         log(f"encode: {i}")
     if has_errors(issues) or not files:
         log("encode: FAILED: invalid .rule files")
         return False
+    q = scan_queue([ROOT / "data/rules/np"])
+    c = q["counts"]
     stale = [s for s, (gen, path) in lean_gen.TARGETS.items() if path.read_text(encoding="utf-8") != gen()]
     if stale and getattr(a, "write", False):
         for s in stale:
@@ -180,7 +202,13 @@ def encode(a) -> bool:
             path.write_text(gen(), encoding="utf-8")
             log(f"encode: wrote {rel(path)}")
         stale = []
-    log(f"encode: {len(files)} .rule files valid; Lean data " + ("current" if not stale else f"stale for {', '.join(stale)} (run with --write)"))
+    log(
+        f"encode: {len(files)} .rule files valid (formal={c['formal']}, llm-suggested={c['llm-suggested']}); Lean data "
+        + ("current" if not stale else f"stale for {', '.join(stale)} (run with --write)")
+    )
+    if getattr(a, "queue", False):
+        for item in q["pending"]:
+            print(f"[{item['status']}] {item['id']} ({item['clause']}) model={item['model']} -> {rel(Path(item['path']))}")
     return not stale
 
 
@@ -262,8 +290,16 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--rebuild", action="store_true", help="re-extract the clause text from the raw files, then verify")
     sub.add_parser("provisions", help="the reference graph")
     sub.add_parser("classify", help="each provision's kind and status")
-    p = sub.add_parser("encode", help="validate the .rule files and the Lean data generated from them")
+    p = sub.add_parser("encode", help="validate the .rule files, check Lean data, or run two-reader drafting")
     p.add_argument("--write", action="store_true", help="rewrite stale Lean data")
+    p.add_argument("--queue", action="store_true", help="list pending llm-suggested/draft rules")
+    p.add_argument("--draft", metavar="SLICE", help="draft a slice with two-reader app.translate dual")
+    p.add_argument("--clause", help="single clause ID when using --draft")
+    p.add_argument("--limit", type=int, default=0, help="max clauses when using --draft")
+    p.add_argument("--workers", type=int, default=1, help="parallel workers when using --draft")
+    p.add_argument("--primary", help="primary reader spec for --draft (default agy:gemini-4-neon-low)")
+    p.add_argument("--secondary", help="secondary reader spec for --draft (default agy:claude-sonnet-5-5-low)")
+    p.add_argument("--out", type=Path, help="output directory for --draft")
     p = sub.add_parser("run", help="run every checker and collect the findings")
     p.add_argument("--id", help="run id (default: UTC time and commit)")
     p = sub.add_parser("report", help="write the static report for a run")

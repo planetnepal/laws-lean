@@ -88,8 +88,21 @@ def read_rule(path: Path) -> dict:
 
 
 def signed_rules(sl: dict) -> list[dict]:
-    rules = [read_rule(p) for p in sorted((ROOT / sl["rules"]).glob("*.rule"))]
+    folder = ROOT / sl["rules"]
+    if not folder.is_dir():
+        return []
+    rules = [read_rule(p) for p in sorted(folder.glob("*.rule"))]
     return [r for r in rules if r["header"].get("status") == "formal"]
+
+
+def source_meta(sl: dict, signed: list[dict]) -> dict:
+    """Return {corpus, document, version} from a signed rule or from the slice definition in vocab.toml."""
+    if signed:
+        s = signed[0]["header"]["source"]
+        return {"corpus": s["corpus"], "document": s["document"], "version": s["version"]}
+    if all(k in sl for k in ("corpus_code", "document", "version")):
+        return {"corpus": sl["corpus_code"], "document": sl["document"], "version": sl["version"]}
+    raise KeyError("slice has no signed rule and no corpus_code/document/version in vocab.toml")
 
 
 def predicates(sl: dict) -> dict[str, int]:
@@ -355,14 +368,13 @@ def label_for(cid: str, i: int, head: Atom) -> str:
     return f"d_{re.sub(r'[^a-z0-9]', '_', cid.lower())}_{head.predicate}_{i}"
 
 
-def render(sl: dict, clauses: dict[str, dict], cid: str, like: dict, accepted: list[tuple[Atom, str]],
+def render(sl: dict, clauses: dict[str, dict], cid: str, src: dict, accepted: list[tuple[Atom, str]],
            model: str, prompt_sha: str) -> str:
     raw = clauses[cid]["text"]
-    src = like["header"]["source"]
     header = {
         "schema": SCHEMA_VERSION,
         "id": f"{sl['id_prefix']}.{cid}",
-        "title": f"Draft of {cid} ({like['header']['source']['document']})",
+        "title": f"Draft of {cid} ({src['document']})",
         "encoding": "deontic",
         "status": "llm-suggested",
         "priority": 100,
@@ -404,10 +416,8 @@ def draft(slice_name: str, cid: str, ask=call_model, exclude_examples: set[str] 
             accepted.append((head, cleaned))
             d.accepted.append({"fact": str(head), "quote": cleaned})
     if accepted:
-        like = signed[0] if signed else None
-        if like is None:
-            raise KeyError(f"slice {slice_name} has no signed rule to take the document version from")
-        d.text = render(sl, clauses, cid, like, accepted, model, sha)
+        src = source_meta(sl, signed)
+        d.text = render(sl, clauses, cid, src, accepted, model, sha)
         rf = parse_text(d.text)
         issues = validate_file(rf)
         if has_errors(issues):

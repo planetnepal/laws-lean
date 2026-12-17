@@ -55,3 +55,42 @@ vocab = [
   "names(HEADING, item(S, N)): the heading's functions fall under item N of Schedule S (8 or 9).",
   "uncovered(LEAF): the function LEAF falls under no Schedule 8 or 9 item.",
 ]
+
+[slice."constitution/art273-274"]
+rules = "data/rules/np/constitution/art273-274"
+corpus = "constitution/constitution-of-nepal-2072/ne.jsonl"
+corpus_code = "np"
+document = "constitution"
+version = "2020-06-18"
+id_prefix = "np.constitution"
+kind = "procedure"
+clauses = [
+  "art273.1", "art273.2", "art273.3", "art273.4", "art273.5", "art273.6", "art273.7",
+  "art273.8", "art273.9", "art273.10", "art273.11", "art273.12", "art273.13",
+  "art274.1", "art274.2", "art274.3", "art274.4", "art274.5", "art274.6", "art274.7",
+  "art274.8", "art274.9", "art274.10",
+]
+hint = "CLAUSE is the clause id with underscores (e.g. art274_3). ACTOR and BODY are lowercase snake_case constants (president, federal_parliament, house_of_representatives, provincial_assembly, government_of_nepal, cabinet, citizen). ACTION is a short lowercase snake_case verb phrase (e.g. declare_emergency, publish_for_public_notice, authenticate_bill, approve_bill, revoke_emergency). DAYS is an integer number of days (convert months as 30 days only if the text gives days; otherwise use deadline_months). FRACTION is a lowercase constant such as two_thirds or simple_majority."
+vocab = [
+  "authority(CLAUSE, ACTOR, ACTION): clause CLAUSE vests ACTOR with authority or duty to perform ACTION.",
+  "deadline_days(CLAUSE, ACTION, DAYS): clause CLAUSE sets a deadline of DAYS days for ACTION.",
+  "deadline_months(CLAUSE, ACTION, MONTHS): clause CLAUSE sets a deadline or duration of MONTHS months for ACTION.",
+  "threshold(CLAUSE, BODY, FRACTION): clause CLAUSE requires a FRACTION vote in BODY.",
+  "protected(CLAUSE, TARGET, SCOPE): clause CLAUSE protects TARGET from amendment or suspension within SCOPE (non_amendable or non_suspendable).",
+]
+
+[slice."acts/coordination"]
+rules = "data/rules/np/acts/coordination"
+corpus = "acts/federal-province-local-coordination-act-2077/ne.jsonl"
+corpus_code = "np"
+document = "federal-province-local-coordination-act-2077"
+version = "2025-07-30"
+id_prefix = "np.fplca"
+kind = "competence"
+clauses = ["s3.1", "s4.1", "s5.1", "s6.1", "s7.1", "s8.1", "s9.1", "s16.1", "s22.1", "s24.1", "s28.3"]
+hint = "CLAUSE is the clause id with underscores (e.g. s16_1). LEVEL is federation, province, or local. BODY is a lowercase snake_case council or institution (e.g. national_coordination_council, provincial_coordination_council, inter_provincial_council, thematic_committee). ROLE is a lowercase snake_case office (e.g. prime_minister, chief_minister, minister). TOPIC is a short lowercase snake_case label for a coordination principle or power."
+vocab = [
+  "principle(CLAUSE, TOPIC): clause CLAUSE states TOPIC as a basis or principle of inter-governmental coordination.",
+  "authority(CLAUSE, LEVEL, TOPIC): clause CLAUSE assigns authority or responsibility for TOPIC to LEVEL.",
+  "council_role(CLAUSE, BODY, ROLE): clause CLAUSE places ROLE on coordination body BODY.",
+]

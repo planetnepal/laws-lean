@@ -34,6 +34,7 @@ from app.translate.draft import (
     load_clauses,
     signed_rules,
     slices,
+    source_meta,
     squash,
 )
 
@@ -111,9 +112,8 @@ class DualDraft:
         }
 
 
-def _render_dual(sl: dict, clauses: dict[str, dict], cid: str, like: dict, dd: DualDraft) -> str:
+def _render_dual(sl: dict, clauses: dict[str, dict], cid: str, src: dict, dd: DualDraft) -> str:
     raw = clauses[cid]["text"]
-    src = like["header"]["source"]
     active_items = dd.agreed if dd.agreed else (dd.primary_only or dd.secondary_only)
     if not active_items:
         return ""
@@ -264,8 +264,8 @@ def dual_draft(
     sl = slices()[slice_name]
     clauses = load_clauses(CORPUS / sl["corpus"])
     signed = signed_rules(sl)
-    if signed and (agreed or p_only or s_only):
-        dd.text = _render_dual(sl, clauses, cid, signed[0], dd)
+    if agreed or p_only or s_only:
+        dd.text = _render_dual(sl, clauses, cid, source_meta(sl, signed), dd)
     return dd
 
 

@@ -217,7 +217,8 @@ def main(argv: list[str] | None = None) -> int:
             clauses = [args.clause]
         else:
             gold = {r["header"]["source"]["clause"] for r in signed_rules(known[args.slice])}
-            clauses = sorted(gold)[: args.limit or None]
+            pool = sorted(gold) if gold else list(known[args.slice].get("clauses", []))
+            clauses = pool[: args.limit or None]
 
         records: list[dict] = []
         failures = 0

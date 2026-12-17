@@ -220,3 +220,29 @@ def test_dual_draft_and_signoff_flow(tmp_path):
 
     # CLI queue command runs cleanly on data/rules/np
     assert M.main(["queue", str(tmp_path)]) == 0
+
+
+@needs_corpus
+def test_unsigned_slice_draft_and_laws_encode(monkeypatch, tmp_path):
+    from app import laws
+    from app.translate.review import promote_rule
+
+    def fake_ask(_prompt):
+        return json.dumps({"facts": [
+            {"fact": "deadline_days(art274_3, publish_for_public_notice, 30)",
+             "quote": "तीस दिनभित्र सर्वसाधारण जनताको जानकारीका लागि सार्वजनिक रूपमा प्रकाशन गर्नु पर्नेछ"},
+        ]}, ensure_ascii=False), "stand-in"
+
+    monkeypatch.setitem(D.BACKENDS, "agy", lambda prompt, timeout=600, log=print, *, model=None, effort=None: fake_ask(prompt))
+    rc = laws.main(["encode", "--draft", "constitution/art273-274", "--clause", "art274.3",
+                    "--primary", "agy:m1", "--secondary", "agy:m2", "--out", str(tmp_path)])
+    assert rc == 0
+    draft_file = tmp_path / "drafts" / "constitution_art273-274_art274.3.rule"
+    assert draft_file.exists()
+    rf = parse_text(draft_file.read_text(encoding="utf-8"), draft_file)
+    assert not has_errors(validate_file(rf))
+    assert rf.header["source"]["document"] == "constitution" and rf.header["source"]["clause"] == "art274.3"
+    # Verify corpus span check passes on real Constitution corpus!
+    promoted = tmp_path / "art274-3.rule"
+    promote_rule(draft_file, by="Sandeep Puri", note="verified Art 274(3)", dest=promoted, signoff_date="2026-12-17")
+    assert not has_errors(validate_file(parse_text(promoted.read_text(encoding="utf-8"), promoted)))
