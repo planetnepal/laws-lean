@@ -37,8 +37,6 @@ import subprocess
 import sys
 import time
 
-from app.rulesolve import z3_common
-from app.rulesolve.z3_common import log as _log
 
 ROOT = Path(__file__).resolve().parents[2]
 CATALA = Path(__file__).resolve().parent / "catala"
@@ -49,10 +47,15 @@ F2_FILES = {"2082-83": "f2.fy2082-83.jsonl", "2083-84": "f2.fy2083-84.jsonl"}
 INCOMES = CASES / "f2.random-incomes.txt"
 LOG = ROOT / "app/rulesolve/.runs/catala.log"
 TIMEOUT = 900
+LOG_FILE: Path | None = None
 
 
 def log(msg: str) -> None:
-    _log(msg, tag="catala")
+    line = f"{time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())} catala: {msg}"
+    print(line, file=sys.stderr, flush=True)
+    if LOG_FILE:
+        with LOG_FILE.open("a", encoding="utf-8") as fh:
+            fh.write(line + "\n")
 
 
 # --- the toolchain ---------------------------------------------------------------------------------
@@ -392,7 +395,8 @@ def run(argv: list[str]) -> int:
     a = ap.parse_args(argv)
     t0 = time.monotonic()
     a.log.parent.mkdir(parents=True, exist_ok=True)
-    z3_common.LOG_FILE = a.log
+    global LOG_FILE
+    LOG_FILE = a.log
     log(f"log file: {a.log}")
     if not available():
         print("catala and clerk not found (opam switch `catala`, or on PATH)", file=sys.stderr)
