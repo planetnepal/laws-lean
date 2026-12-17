@@ -1,5 +1,7 @@
 """Phase 3 tests: amendment tracking, corpus coverage, and dyadic scaling (laws-lean-uks)."""
 
+from pathlib import Path
+
 from app import laws
 from app.corpus.amendments import analyze_corpus_scale
 
@@ -31,9 +33,10 @@ def test_laws_corpus_amendments_and_encode_dyadic_cli(tmp_path, capsys):
     assert "np-income-tax-act-2058" in out
     assert "Translation version lag" in out
 
-    # In-memory dyadic derivation & comparison across all 431 rules
+    # In-memory dyadic derivation & comparison across every rule
     assert laws.main(["encode", "--dyadic"]) == 0
     # Disk export of dyadic twins
     dyadic_dir = tmp_path / "dyadic"
     assert laws.main(["encode", "--dyadic", str(dyadic_dir)]) == 0
-    assert len(list(dyadic_dir.rglob("*.rule"))) == 431
+    rules = Path(__file__).resolve().parents[1] / "data/rules"
+    assert len(list(dyadic_dir.rglob("*.rule"))) == len(list(rules.rglob("*.rule")))

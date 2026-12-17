@@ -1,0 +1,35 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.art273.1"
+title = "Draft of art273.1 (constitution)"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "procedure"
+notes = "two-reader: 2 agreed; may(art273_1, president, issue_orders) dropped at sign-off (in 273(1) 'or order a state of emergency' is the second form of declaring it; issue_orders is the 273(9) power)"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "art273.1"
+span = [0, 306]
+text = "नेपालको सार्वभौमसत्ता, भौगोलिक अखण्डता वा कुनै भागको सुरक्षामा युद्ध, बाह्य आक्रमण, सशस्त्र विद्रोह, चरम आर्थिक विश्रृंखलता, प्राकृतिक विपद वा महामारीको कारणले गम्भीर संकट उत्पन्न भएमा राष्ट्रपतिले नेपालभर वा नेपालको कुनै खास क्षेत्रमा लागू हुने गरी संकटकालीन अवस्थाको घोषणा गर्न वा आदेश जारी गर्न सक्नेछ ।"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "gemini-4-neon-low + claude-sonnet-5-5-low"
+prompt = "sha256:aff0beb5b726a1340605d1d0e513a9edd285a803e343d82e50af7a4865cba701"
+date = "2026-12-17"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-17"
+note = "uks.4 draft 1: signed with declare_emergency only. Recommendation: drop issue_orders (273(1) 'declare or order a state of emergency' is one power; issue_orders belongs to 273(9)). Alternative: add an order_emergency action and keep both. English cited is the Law Commission text."
++++
+
+# quote: राष्ट्रपतिले नेपालभर वा नेपालको कुनै खास क्षेत्रमा लागू हुने गरी संकटकालीन अवस्थाको घोषणा गर्न वा आदेश जारी गर्न सक्नेछ
+rule d_art273_1_may_1
+  then may(art273_1, president, declare_emergency)

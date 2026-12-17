@@ -228,7 +228,11 @@ def links(deps: dict[str, set[str]] | None = None) -> LinkReport:
     deps = dependencies() if deps is None else deps
     unknown = {d: ids - statuses.keys() for d, ids in cites.items() if ids - statuses.keys()}
     cited = set().union(*cites.values()) if cites else set()
-    uncited = {r for r, s in statuses.items() if s == "formal" and r not in cited}
+    # Only the slices Lean encodes (lean_gen: C, F1, F2) must be cited; a signed rule in a slice with no
+    # Lean encoding yet (e.g. constitution/art273-274) waits for one and is not a link failure.
+    from app.rulesolve import lean_gen
+    encoded = set().union(*(rule_status(d) for d in (lean_gen.RULES_C, lean_gen.RULES_F1, lean_gen.RULES_F2)))
+    uncited = {r for r, s in statuses.items() if s == "formal" and r in encoded and r not in cited}
     status = {}
     for t in theorems():
         rests = set().union(*(cites.get(d, set()) for d in deps.get(t, set()) | {t}))
