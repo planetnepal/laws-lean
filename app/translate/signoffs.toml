@@ -18,3 +18,11 @@ by = "Sandeep Puri"
 on = 2026-12-17
 decision = "fixed-list"
 note = "ACTION (in may, must, deadline_days, deadline_months) takes only the 16 names in vocab.toml constants.ACTION, each named after the Law Commission English verb: Art 273 declare_emergency, request_declaration, lay_before_parliament, approve_emergency, extend_emergency, issue_orders, claim_compensation, punish_offender, revoke_emergency; Art 274 introduce_bill, publish_for_public_notice, send_to_provincial_assemblies, approve_or_reject_bill, pass_bill, submit_for_authentication, authenticate_bill. Any other name is rejected by the drafting check. Recommendation: fixed list, so the two readers' agreement measures reading, not wording (they agreed on 4 of 30 action facts with free naming). Alternative: free naming (nothing missed for want of a name, but most disagreements stay naming noise)."
+
+[[signoff]]
+id = "vocab:constitution/art273-274:within-lasts"
+status = "changed"
+by = "Sandeep Puri"
+on = 2026-12-17
+decision = "within-and-lasts"
+note = "deadline_days and deadline_months are replaced by within(CLAUSE, ACTION, AMOUNT, UNIT), a time limit to act (Art 274(10) the President shall authenticate within fifteen days, पन्ध्र दिनभित्र), and lasts(CLAUSE, THING, AMOUNT, UNIT), how long something stays in force (Art 273(4) the proclamation shall continue in force for three months; Art 273(6) another period not exceeding three months). UNIT is days or months as written, never converted. Recommendation: two facts, so a time limit and a period in force are checked separately. Alternative: keep deadline_days and deadline_months (no change, but the two ideas stay mixed). English cited is the Law Commission text."

@@ -71,18 +71,19 @@ clauses = [
   "art274.1", "art274.2", "art274.3", "art274.4", "art274.5", "art274.6", "art274.7",
   "art274.8", "art274.9", "art274.10",
 ]
+constants.UNIT = ["days", "months"]
 constants.ACTION = [
   "declare_emergency", "request_declaration", "lay_before_parliament", "approve_emergency",
   "extend_emergency", "issue_orders", "claim_compensation", "punish_offender", "revoke_emergency",
   "introduce_bill", "publish_for_public_notice", "send_to_provincial_assemblies",
   "approve_or_reject_bill", "pass_bill", "submit_for_authentication", "authenticate_bill",
 ]
-hint = "CLAUSE is the clause id with underscores (e.g. art274_3). ACTOR and BODY are lowercase snake_case constants (president, federal_parliament, house_of_representatives, provincial_assembly, government_of_nepal, cabinet, citizen). ACTION is one of the signed-off actions listed below. DAYS is an integer number of days (convert months as 30 days only if the text gives days; otherwise use deadline_months). FRACTION is a lowercase constant such as two_thirds or simple_majority."
+hint = "CLAUSE is the clause id with underscores (e.g. art274_3). ACTOR and BODY are lowercase snake_case constants (president, federal_parliament, house_of_representatives, provincial_assembly, government_of_nepal, cabinet, citizen). ACTION is one of the signed-off actions listed below. AMOUNT is an integer as written and UNIT is days or months as the text says (never convert). THING is a lowercase constant for what stays in force (e.g. emergency). FRACTION is a lowercase constant such as two_thirds or simple_majority."
 vocab = [
   "may(CLAUSE, ACTOR, ACTION): clause CLAUSE gives ACTOR the power to perform ACTION (Nepali सक्नेछ; Law Commission English 'may').",
   "must(CLAUSE, ACTOR, ACTION): clause CLAUSE obliges ACTOR to perform ACTION (Nepali गर्नु पर्नेछ, गरिनेछ and similar; Law Commission English 'shall'). For a passive duty ('shall be laid before'), ACTOR is the one the clause makes responsible, or the body named if none is.",
-  "deadline_days(CLAUSE, ACTION, DAYS): clause CLAUSE sets a deadline of DAYS days for ACTION.",
-  "deadline_months(CLAUSE, ACTION, MONTHS): clause CLAUSE sets a deadline or duration of MONTHS months for ACTION.",
+  "within(CLAUSE, ACTION, AMOUNT, UNIT): clause CLAUSE requires ACTION within AMOUNT days or months (a time limit to act, e.g. 'within fifteen days', पन्ध्र दिनभित्र).",
+  "lasts(CLAUSE, THING, AMOUNT, UNIT): under clause CLAUSE, THING stays in force for AMOUNT days or months, or for at most that long (e.g. 'shall continue in force for a period of three months').",
   "threshold(CLAUSE, BODY, FRACTION): clause CLAUSE requires a FRACTION vote in BODY.",
   "protected(CLAUSE, TARGET, SCOPE): clause CLAUSE protects TARGET from amendment or suspension within SCOPE (non_amendable or non_suspendable).",
 ]

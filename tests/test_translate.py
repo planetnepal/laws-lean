@@ -232,7 +232,7 @@ def test_unsigned_slice_draft_and_laws_encode(monkeypatch, tmp_path):
 
     def fake_ask(_prompt):
         return json.dumps({"facts": [
-            {"fact": "deadline_days(art274_3, publish_for_public_notice, 30)",
+            {"fact": "within(art274_3, publish_for_public_notice, 30, days)",
              "quote": "तीस दिनभित्र सर्वसाधारण जनताको जानकारीका लागि सार्वजनिक रूपमा प्रकाशन गर्नु पर्नेछ"},
         ]}, ensure_ascii=False), "stand-in"
 
@@ -254,8 +254,11 @@ def test_unsigned_slice_draft_and_laws_encode(monkeypatch, tmp_path):
 def test_signed_off_action_list_is_enforced():
     sl = D.slices()["constitution/art273-274"]
     fixed = D.fixed_constants(sl)
-    assert set(fixed) == {"may", "must", "deadline_days", "deadline_months"}
-    assert fixed["may"] == {2: set(sl["constants"]["ACTION"])} and fixed["deadline_days"] == {1: set(sl["constants"]["ACTION"])}
+    actions, units = set(sl["constants"]["ACTION"]), {"days", "months"}
+    assert set(fixed) == {"may", "must", "within", "lasts"}
+    assert fixed["may"] == {2: actions} and fixed["within"] == {1: actions, 3: units} and fixed["lasts"] == {3: units}
+    assert D.check_fact({"fact": "within(art274_10, authenticate_bill, 15, weeks)", "quote": "घोषणा"},
+                        D.predicates(sl), "घोषणा", fixed=fixed)[0] is None
     preds = D.predicates(sl)
     ok, why = D.check_fact({"fact": "may(art273_1, president, declare_emergency)", "quote": "घोषणा"}, preds,
                            "संकटकालीन अवस्थाको घोषणा", fixed=fixed)
