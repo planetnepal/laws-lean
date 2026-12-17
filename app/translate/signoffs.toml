@@ -58,3 +58,11 @@ by = "Sandeep Puri"
 on = 2026-12-17
 decision = "split-protected"
 note = "protected(CLAUSE, TARGET, SCOPE) is replaced by no_amendment_against(CLAUSE, VALUE), VALUE one of sovereignty, territorial_integrity, independence, popular_sovereignty (Art 274(1): no amendment 'in manner to be prejudicial to' them, प्रतिकूल हुने गरी; a limit on content, not an unamendable list), and not_suspended(CLAUSE, PROVISION) for the rights Art 273(10)'s proviso says may not be suspended (provision ids, plus habeas_corpus). Recommendation: two facts that follow the wording; 'non_amendable' overstated 274(1). Alternative: keep protected (no change, but a content limit reads as unamendable). What 'prejudicial to' covers is a question of interpretation, left uncoded and not sent to counsel for now: nothing in the encoding depends on it; open a consult when real amendments are tested against 274(1)."
+
+[[signoff]]
+id = "vocab:constitution/art273-274:actors"
+status = "changed"
+by = "Sandeep Puri"
+on = 2026-12-17
+decision = "fixed-list"
+note = "ACTOR (may, must) and BODY (threshold, of_bodies) take only ten names from the Law Commission English of Arts 273-274: president (273(1), 273(9), 274(10)), federal_parliament (273(3), 274(8)), house_of_representatives and national_assembly (273(8)), provincial_assembly (274(4), 274(5)), provincial_government and government_of_nepal (273(2)), speaker_or_chairperson (274(4)), court (273(11), 273(12)), victim (273(12)). cabinet and citizen, unused, are dropped. Recommendation: fixed list, so readers agree on who acts rather than on wording. Alternative: free naming with a suggested list (nothing missed, but naming noise). This completes the Art 273-274 vocabulary review."
