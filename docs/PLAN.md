@@ -123,9 +123,11 @@ readability check are follow-ups.
   against the source (does the rule entail the clause and is it entailed by it?) → human lawyer validates
   a sample → metrics on the gold set.
 - The pipeline is a **plugin** (`translate/`) so the LLM can be swapped. **Quality first:** drafts come
-  from the model that scores best on the signed rules (`experiments/model-bakeoff/`), which is currently a
-  cloud model; each draft records the model and version. Local models stay pluggable as an optional
-  second reader whose disagreements are flagged for review, and are re-measured as they improve.
+  from the models that score best on the signed rules (`experiments/model-bakeoff/results.md`). By
+  default two independent cloud readers draft each clause (`agy:gemini-4-neon-low` and
+  `agy:claude-sonnet-5-5-low`); facts they agree on become the draft, facts only one found are queued for
+  review. Each draft records the models and versions. Local models stay pluggable and are re-measured as
+  they improve.
 
 ## 5. Corpus and legal scope (Nepal)
 
@@ -166,7 +168,8 @@ in order.
 ## 9. Open decisions
 
 1. ~~**Solver backend order**~~ — decided 2026-12-16 by the method pilot: Lean 4 primary, checkers per §4.2.
-2. ~~**LLM translation**~~ — decided 2026-12-17: quality first, so a cloud model drafts for now; local models
-   scored 6–67% precision on the fiscal facts in the bake-off (`experiments/model-bakeoff/results.md`) and
-   stay an optional second reader. The input is public law, so local-only brings no privacy gain here.
+2. ~~**LLM translation**~~ — decided 2026-12-17: quality first, so cloud models draft; local models scored
+   6–67% precision on the fiscal facts in the bake-off, and 15 of 57 clauses exact against 38–45 for the
+   leading cloud models (`experiments/model-bakeoff/results.md`). Two independent readers by default
+   (laws-lean-a8h.4). The input is public law, so local-only brings no privacy gain here.
 3. **Public repo layout** — `data/ docs/ app/ reports/ runs/` as above.

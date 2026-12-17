@@ -93,8 +93,7 @@ runs marked `*` were sequential (`--workers 1`), others used `--workers 3` or `4
 | `macstudio-local:off` (`pi`/Splash) | Local Qwen4-35B-A3B, off | 82.4% / 68.7% | 15/57 | 61 | 2 | 5.0m* | 1/4 | 2/10 | 1/5 | 11/38 (89%/69%) |
 
 `gemini-4-carbon-high` was also attempted and cancelled after 69–95 s on simple F1 clauses and >540 s
-without returning on `f1 s7.2` (consistent with the RISE Humanities Data Benchmark's note on Carbon
-reasoning-budget failures). `grok` CLI (`grok-4.7` / `grok-4.7-build-fast`) was not signed in.
+without returning on `f1 s7.2`. `grok` CLI (`grok-4.7` / `grok-4.7-build-fast`) was not signed in.
 
 †**Checker mismatch discovered:** `app/translate/draft.py` renders clause lines in the prompt as
 `<cid>: <text>` (e.g. `s11.2.i: आधारभूत स्वास्थ्य र सरसफाई`), while `check_fact` verifies quotes
@@ -105,6 +104,10 @@ during this run so all 22 configurations are strictly comparable; fixing this is
 Phase 1 step.
 
 ### Key findings for Phase 1 drafting
+
+How far to trust the ranking: each configuration ran once on 57 clauses, the leading models differ by
+a few exact clauses, and the signed rules were first drafted by Claude Opus before sign-off, which may
+favour it. The table supports choosing a default, not a strict order among the leaders.
 
 1. **Frontier closed models do not need high thinking here; mid-tier and open-weight models do.**
    - `gemini-4-neon-low` (42/57 exact, 98.3% P / 97.0% R, 0 rejections, 5.5 m) beats Claude Opus 5.5
@@ -118,8 +121,7 @@ Phase 1 step.
      **28/57** (+17.1 pp recall, 3× fewer rejections, far ahead of local Splash `Qwen4-35B-A3B:off` at
      15/57); `gpt-6.1-terra` rises from 33/57 (8 rej) to **36/57** (0 rej); and `gemini-4-hydrogen`
      rises from 36/57 to **38/57** (tying Opus 5.5).
-2. **Gemini 4 Neon & Hydrogen beat Carbon on structured extraction**, reproducing the University of
-   Basel RISE Humanities Data Benchmark ordering (`Hydrogen 98.2 > Neon 98.0 > Carbon 94.2`).
+2. **Gemini 4 Neon & Hydrogen beat Carbon on structured extraction** in this test.
 3. **Nano / ultra-small cloud (`gpt-6-luna:med`, 20/57) and non-thinking local (`Qwen4-35B-A3B`, 15/57)**
    remain too weak on fiscal arithmetic (`f2`). Every tested model still misses the two F2 FY 2083/84
    computed surcharge rates on `sch1.1.1.e`.

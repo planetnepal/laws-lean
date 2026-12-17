@@ -41,7 +41,7 @@ laws-lean/
 ├── app/
 │   ├── rulespec/               # the rule representation (schema, parser, validator)
 │   ├── rulesolve/              # the solver backends (Z3, clingo, later Lean)
-│   ├── translate/              # LLM drafting step (quality first; Claude Opus via Claude Code)
+│   ├── translate/              # LLM drafting: two independent readers, disagreements queued for review
 │   ├── classify/               # provision classification
 │   └── report/                 # static report generator (HTML + JSON)
 ├── reports/
