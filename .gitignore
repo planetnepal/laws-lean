@@ -23,3 +23,6 @@ data/corpus/np/acts/
 # Lean build cache (rebuilt by `lake build`)
 app/rulesolve/lean/.lake/
 app/rulesolve/.runs/
+
+# laws run outputs (logs and checker summaries); the published report goes to reports/published/
+runs/*/

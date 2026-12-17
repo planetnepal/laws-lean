@@ -92,6 +92,22 @@ named assertion, including the Schedule 5 facts that activate the Article 57 nor
 Exit 2 means Z3 found an inconsistent encoding and wrote its core (expected for the seeded
 fixture). Exit 0 means consistent and exit 1 indicates an error.
 
+## The `laws` command
+
+`tools/laws` runs the Phase 0 chapter end to end, one command per view (`app/laws.py`):
+
+```sh
+tools/laws all          # verify the corpus, check the encodings, run Lean, Z3 and clingo, write the report
+tools/laws corpus --verify | provisions | classify | encode | run | report
+```
+
+`run` and `all` log to `runs/<run-id>/laws.log` (not committed). `report` writes a static site to
+`reports/published/<run-id>/`: `index.html` lists every finding with its witness, the rules and readings
+it rests on (each linked), its label, status (`formal` / `heuristic` / `llm-suggested`), confidence and
+which checkers report it; `rules.html` shows every rule beside the clause extract it quotes, linked to
+the `.rule` file and the official source; `corpus.html` the documents and the reference graph;
+`run.html` what each checker did. Every finding is a hypothesis for legal review, not a legal conclusion.
+
 ## Three kinds of report
 
 1. **Paper** — the approach we took, with outcomes and next steps.

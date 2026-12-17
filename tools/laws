@@ -1,0 +1,6 @@
+#!/bin/sh
+# laws: the laws-lean command line (app/laws.py). Uses the repository's .venv when there is one.
+root=$(cd "$(dirname "$0")/.." && pwd)
+py="$root/.venv/bin/python"
+[ -x "$py" ] || py=python3
+PYTHONPATH="$root${PYTHONPATH:+:$PYTHONPATH}" exec "$py" -m app.laws "$@"
