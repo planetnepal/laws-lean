@@ -249,3 +249,18 @@ def test_unsigned_slice_draft_and_laws_encode(monkeypatch, tmp_path):
     promoted = tmp_path / "art274-3.rule"
     promote_rule(draft_file, by="Sandeep Puri", note="verified Art 274(3)", dest=promoted, signoff_date="2026-12-17")
     assert not has_errors(validate_file(parse_text(promoted.read_text(encoding="utf-8"), promoted)))
+
+
+def test_signed_off_action_list_is_enforced():
+    sl = D.slices()["constitution/art273-274"]
+    fixed = D.fixed_constants(sl)
+    assert set(fixed) == {"may", "must", "deadline_days", "deadline_months"}
+    assert fixed["may"] == {2: set(sl["constants"]["ACTION"])} and fixed["deadline_days"] == {1: set(sl["constants"]["ACTION"])}
+    preds = D.predicates(sl)
+    ok, why = D.check_fact({"fact": "may(art273_1, president, declare_emergency)", "quote": "घोषणा"}, preds,
+                           "संकटकालीन अवस्थाको घोषणा", fixed=fixed)
+    assert ok is not None and why == ""
+    bad, why = D.check_fact({"fact": "may(art273_1, president, proclaim_emergency)", "quote": "घोषणा"}, preds,
+                            "संकटकालीन अवस्थाको घोषणा", fixed=fixed)
+    assert bad is None and "signed-off list" in why
+    assert D.fixed_constants(D.slices()["f1"]) == {}

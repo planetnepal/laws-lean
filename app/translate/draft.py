@@ -114,6 +114,21 @@ def predicates(sl: dict) -> dict[str, int]:
     return out
 
 
+def fixed_constants(sl: dict) -> dict[str, dict[int, set[str]]]:
+    """predicate -> {argument position: allowed constants}, from the slice's signed-off `constants`
+    table (e.g. ACTION for Art 273-274): an argument named in the table may only take a listed value."""
+    table = {k: set(v) for k, v in sl.get("constants", {}).items()}
+    out: dict[str, dict[int, set[str]]] = {}
+    if not table:
+        return out
+    for line in sl["vocab"]:
+        m = re.match(r"([a-z_]+)\(([^)]*(?:\([^)]*\))?[^)]*)\)", line)
+        for i, name in enumerate(a.strip() for a in _split_args(m.group(2))):
+            if name in table:
+                out.setdefault(m.group(1), {})[i] = table[name]
+    return out
+
+
 def _split_args(s: str) -> list[str]:
     depth, cur, out = 0, "", []
     for ch in s:
@@ -142,6 +157,8 @@ def build_prompt(sl: dict, clauses: dict[str, dict], cid: str, examples: list[di
     parts = ["You read Nepali law and write facts in a fixed vocabulary. Use only these predicates:"]
     parts += [f"- {v}" for v in sl["vocab"]]
     parts.append(sl["hint"])
+    for name, values in sl.get("constants", {}).items():
+        parts.append(f"{name} must be one of: {', '.join(values)}. Use no other {name}.")
     parts.append("Write numbers as plain integers (no commas, no Nepali digits) and constants in lowercase.")
     if sl.get("schedules"):
         parts.append("\nConstitution schedule items:\n" + schedule_items(sl["schedules"]))
@@ -366,7 +383,8 @@ def _match_quote(quote: str, source: str, shown_lines: list[tuple[str, str]] | N
 
 
 def check_fact(item: dict, preds: dict[str, int], source: str,
-               shown_lines: list[tuple[str, str]] | None = None) -> tuple[Atom | None, str]:
+               shown_lines: list[tuple[str, str]] | None = None,
+               fixed: dict[str, dict[int, set[str]]] | None = None) -> tuple[Atom | None, str]:
     fact, quote = str(item.get("fact", "")).strip(), str(item.get("quote", "")).strip()
     try:
         head = parse_head(fact)
@@ -378,6 +396,9 @@ def check_fact(item: dict, preds: dict[str, int], source: str,
         return None, f"predicate {head.predicate!r} is not in the slice vocabulary"
     if len(head.args) != preds[head.predicate]:
         return None, f"{head.predicate} takes {preds[head.predicate]} arguments, got {len(head.args)}"
+    for i, allowed in (fixed or {}).get(head.predicate, {}).items():
+        if str(head.args[i]) not in allowed:
+            return None, f"{head.args[i]} is not in the signed-off list for argument {i + 1} of {head.predicate}"
     if not quote:
         return None, "has no quote"
     if _match_quote(quote, source, shown_lines) is None:
@@ -425,10 +446,10 @@ def draft(slice_name: str, cid: str, ask=call_model, exclude_examples: set[str] 
     d = Draft(slice_name, cid, model, prompt_sha=sha)
     shown_lines = subtree(clauses, cid) + referenced(clauses, cid)
     source = "\n".join(t for _, t in shown_lines)
-    preds = predicates(sl)
+    preds, fixed = predicates(sl), fixed_constants(sl)
     accepted, seen = [], set()
     for item in parse_answer(answer):
-        head, why = check_fact(item, preds, source, shown_lines=shown_lines)
+        head, why = check_fact(item, preds, source, shown_lines=shown_lines, fixed=fixed)
         if head is None:
             d.rejected.append({"fact": item.get("fact"), "quote": item.get("quote"), "why": why})
         elif str(head) not in seen:

@@ -10,3 +10,11 @@ by = "Sandeep Puri"
 on = 2026-12-17
 decision = "split"
 note = "The agent-written authority(CLAUSE, ACTOR, ACTION), 'authority or duty', is split into may(...) for a power (सक्नेछ, 'may', e.g. Art 273(1) the President may declare an emergency) and must(...) for a duty (गर्नु पर्नेछ / गरिनेछ, 'shall', e.g. Art 273(3) the proclamation shall be laid before both Houses within one month). Recommendation: split, so the checkers can test powers and duties separately. Alternative: keep one authority fact (simpler, readers agree more often, but loses the power/duty difference). English cited is the Law Commission text."
+
+[[signoff]]
+id = "vocab:constitution/art273-274:actions"
+status = "changed"
+by = "Sandeep Puri"
+on = 2026-12-17
+decision = "fixed-list"
+note = "ACTION (in may, must, deadline_days, deadline_months) takes only the 16 names in vocab.toml constants.ACTION, each named after the Law Commission English verb: Art 273 declare_emergency, request_declaration, lay_before_parliament, approve_emergency, extend_emergency, issue_orders, claim_compensation, punish_offender, revoke_emergency; Art 274 introduce_bill, publish_for_public_notice, send_to_provincial_assemblies, approve_or_reject_bill, pass_bill, submit_for_authentication, authenticate_bill. Any other name is rejected by the drafting check. Recommendation: fixed list, so the two readers' agreement measures reading, not wording (they agreed on 4 of 30 action facts with free naming). Alternative: free naming (nothing missed for want of a name, but most disagreements stay naming noise)."
