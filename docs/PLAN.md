@@ -42,7 +42,7 @@ laws-lean/
 ├── app/
 │   ├── rulespec/               # the rule representation (schema, parser, validator)
 │   ├── rulesolve/              # the solver backends (Z3, clingo, later Lean)
-│   ├── translate/              # LLM translation plugin (local models first)
+│   ├── translate/              # LLM translation plugin (quality first)
 │   ├── classify/               # provision classification
 │   └── report/                 # static report generator (HTML + JSON)
 ├── reports/
@@ -122,8 +122,10 @@ readability check are follow-ups.
 - Segment → classify → propose rules → **every rule keeps its source span** → solver re-checks the rule
   against the source (does the rule entail the clause and is it entailed by it?) → human lawyer validates
   a sample → metrics on the gold set.
-- The pipeline is a **plugin** (`translate/`) so the LLM can be swapped: local models first, cloud as an
-  option.
+- The pipeline is a **plugin** (`translate/`) so the LLM can be swapped. **Quality first:** drafts come
+  from the model that scores best on the signed rules (`experiments/model-bakeoff/`), which is currently a
+  cloud model; each draft records the model and version. Local models stay pluggable as an optional
+  second reader whose disagreements are flagged for review, and are re-measured as they improve.
 
 ## 5. Corpus and legal scope (Nepal)
 
@@ -149,7 +151,7 @@ readability check are follow-ups.
 | Phase | Scope | Exit gate |
 |---|---|---|
 | **0. Foundations** | `rulespec` schema, `rulesolve` CLI with Lean 4 primary and Catala, Z3 and clingo checkers (§4.2), `laws` CLI, static report generator, seeded-fault suite for one chapter | One chapter encoded, run and reported end-to-end; seeded-fault recall ≥ 90% |
-| **1. Translation loop** | LLM translation plugin (local models first), source-span re-check, gold set, human sign-off flow | Extraction precision/recall measured; every `llm-suggested` rule promoted or dismissed |
+| **1. Translation loop** | LLM translation plugin (quality first), source-span re-check, gold set, human sign-off flow | Extraction precision/recall measured; every `llm-suggested` rule promoted or dismissed |
 | **2. Argument mapping** | counter-argument generation, attack/defense pairs, divergence view | A reader can trace any finding to the verbatim clause, the rule, the witness, and the counter-argument |
 | **3. Corpus scale** | the whole Constitution + subordinate acts, versioning, `corpus.lock`, amendment tracking | Full corpus encoded; two independent formalisations compared |
 | **4. Public report** | the published dashboard, per-release evaluation trend | A fresh session can read the report without the repo |
@@ -164,5 +166,7 @@ in order.
 ## 9. Open decisions
 
 1. ~~**Solver backend order**~~ — decided 2026-12-16 by the method pilot: Lean 4 primary, checkers per §4.2.
-2. **LLM translation** — local models first (which one?).
+2. ~~**LLM translation**~~ — decided 2026-12-17: quality first, so a cloud model drafts for now; local models
+   scored 6–67% precision on the fiscal facts in the bake-off (`experiments/model-bakeoff/results.md`) and
+   stay an optional second reader. The input is public law, so local-only brings no privacy gain here.
 3. **Public repo layout** — `data/ docs/ app/ reports/ runs/` as above.
