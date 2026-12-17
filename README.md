@@ -108,6 +108,12 @@ which checkers report it; `rules.html` shows every rule beside the clause extrac
 the `.rule` file and the official source; `corpus.html` the documents and the reference graph;
 `run.html` what each checker did. Every finding is a hypothesis for legal review, not a legal conclusion.
 
+Catala is the readable twin of the fiscal rules (F1 and F2): `app/rulesolve/catala/` holds each pinned
+Nepali clause beside its English gloss and code. `python -m app.rulesolve catala` checks that Lean and
+Catala give the same answer on every signed fiscal case and on 10,000 random incomes × 8 statuses in both
+fiscal years (`tests/test_catala_agreement.py` fails on any difference). It needs Catala 1.3 (opam switch
+`catala`); clerk builds inside `app/rulesolve/catala/`.
+
 ## Three kinds of report
 
 1. **Paper** — the approach we took, with outcomes and next steps.

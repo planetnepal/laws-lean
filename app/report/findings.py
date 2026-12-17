@@ -11,7 +11,7 @@ for each finding, what a reader needs to check it:
   confidence  high    genuine, and every checker that covers its class reports it
               medium  genuine with one checker silent, or not yet labelled with the checkers agreeing
               low     otherwise
-  agreement   which checkers report it, of those that cover the class (Catala: not built yet)
+  agreement   which checkers report it, of those that cover the class (Catala covers F1 and F2)
 """
 
 from __future__ import annotations
@@ -19,14 +19,14 @@ from __future__ import annotations
 from pathlib import Path
 import tomllib
 
-from app.rulesolve import clingo_c, gold, z3_f1
+from app.rulesolve import catala_check, clingo_c, gold, z3_f1
 from app.rulespec.validate import load_corpus
 
 ROOT = Path(__file__).resolve().parents[2]
 RULES = ROOT / "data/rules/np"
 RECONCILE = ROOT / "experiments/method-pilot/reference/reconcile.toml"
-COVERS = {"C2": ["lean", "clingo"], "C3": ["lean", "clingo"], "F1": ["lean", "z3"], "F2": ["lean", "z3"]}
-CHECKERS = ["lean", "z3", "clingo"]
+COVERS = {"C2": ["lean", "clingo"], "C3": ["lean", "clingo"], "F1": ["lean", "z3", "catala"], "F2": ["lean", "z3", "catala"]}
+CHECKERS = ["lean", "z3", "clingo", "catala"]
 
 
 def rule_files(rules: Path = RULES) -> dict:
@@ -59,7 +59,7 @@ def status_of(f: dict) -> str:
 
 
 def confidence_of(f: dict) -> str:
-    cover = COVERS[f["class"]]
+    cover = f.get("checkers_covering") or COVERS[f["class"]]
     agree = all(c in f["reported_by"] for c in cover)
     if f["label"] == "genuine":
         return "high" if agree else "medium"
@@ -84,6 +84,8 @@ def collect(found: dict | None = None) -> dict:
     if found is None:
         z3f, sens = gold.z3_findings()
         found = {"lean": gold.lean_findings(), "z3": z3f, "clingo": gold.clingo_findings(data, P)}
+        if catala_check.available():
+            found["catala"] = catala_findings()
     findings = gold.build(data, P, found)
     files = rule_files()
     conf = {c["edge_rule"].split("#")[0].rsplit(".", 1)[1]: c
@@ -110,7 +112,11 @@ def collect(found: dict | None = None) -> dict:
         f["confidence"] = confidence_of(f)
         f["checkers_covering"] = COVERS[cls]
         f["id"] = f"{cls}-{key}".replace(" ", "-")
-    return {"findings": findings, "precision": gold.precision(findings, CHECKERS), "sensitivity_queries": sens,
+    checkers = [c for c in CHECKERS if c in found]
+    for f in findings:
+        f["checkers_covering"] = [c for c in COVERS[f["class"]] if c in found]
+        f["confidence"] = confidence_of(f)
+    return {"findings": findings, "precision": gold.precision(findings, checkers), "sensitivity_queries": sens,
             "readings": readings()}
 
 
@@ -125,4 +131,19 @@ def _f1_gaps() -> dict[str, list]:
             for key, col in (("s7.2 empty local column", "affected_locals"), ("s7.2 empty province column", "affected_provinces")):
                 if not i.get(col):
                     out.setdefault(key, []).append({"input": i, "readings": r["readings"], "no_answer_for": r.get("no_answer_for")})
+    return out
+
+
+def catala_findings() -> dict[str, set]:
+    """F1: Catala's answer when a royalty column has no affected unit (IGFA s7(2), Schedule 4)."""
+    catala_check.ensure_built()
+    out: dict[str, set] = {"F1": set()}
+    for key, inp in (("s7.2 empty local column", {"affected_locals": {}, "affected_provinces": {"P1": 1}}),
+                     ("s7.2 empty province column", {"affected_locals": {"L1": 1}, "affected_provinces": {}})):
+        qs, names = catala_check.f1_queries({"provision": "s7.2", "pool": 100, **inp}, {})
+        res = catala_check.catala(catala_check.F1_SRC, "Batch", {"queries": qs})
+        if "_error" in res:
+            raise RuntimeError(f"Catala F1 failed: {res['_error'][-800:]}")
+        if any("unsettled" in catala_check.f1_outcome(r["answer"], names, "s7.2") for r in res["results"]):
+            out["F1"].add(key)
     return out

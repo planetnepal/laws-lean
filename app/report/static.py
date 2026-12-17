@@ -132,6 +132,14 @@ def _witness(f: dict, files: dict) -> str:
     return ""
 
 
+def _catala_note(f: dict) -> str:
+    if "catala" in f["checkers_covering"]:
+        return ""
+    if f["class"] in ("C2", "C3"):
+        return " " + _tag("Catala: does not encode slice C", "kind")
+    return " " + _tag("Catala: not run", "pending")
+
+
 def _finding(f: dict, files: dict, rd: dict) -> str:
     agree = " ".join(_tag(f"{NAMES[c]}: {'reports' if c in f['reported_by'] else 'silent'}", "yes" if c in f["reported_by"] else "no")
                      for c in f["checkers_covering"])
@@ -142,7 +150,7 @@ def _finding(f: dict, files: dict, rd: dict) -> str:
     ca = "".join(f"<p><strong>Strongest counter-argument ({escape(r['id'])}).</strong> {escape(r['note'])}</p>" for r in counter)
     return (f'<article id="{escape(f["id"])}"><h3>{escape(f["class"])} {escape(f["finding"])}: {escape(f["note"])}</h3>'
             f"<p>{_tag(f['label'])} {_tag('status: ' + f['status'], f['status'])} {_tag('confidence: ' + f['confidence'], f['confidence'])}"
-            f" · {agree} {_tag('Catala: not built yet', 'pending')}</p>"
+            f" · {agree}{_catala_note(f)}</p>"
             f"{_witness(f, files)}<p><strong>Rests on these rules:</strong></p><ul>{rules}</ul>"
             f"<p><strong>And these readings:</strong></p><ul>{reads}</ul>{ca}</article>")
 
@@ -160,7 +168,10 @@ def index_page(meta: dict, F: dict, files: dict) -> str:
         B.append(f"<tr><td>{NAMES[c]}</td><td class=n>{p['reported']}</td><td class=n>{p['genuine']}</td>"
                  f"<td class=n>{p['not_yet_labelled']}</td><td class=n>{p['false']}</td><td class=n>{pr}</td>"
                  f"<td class=n>{len(p['genuine_missed'])}</td></tr>")
-    B.append("<tr><td>Catala</td><td colspan=6>not built yet: the readable twin of the fiscal rules comes next</td></tr></table>")
+    if "catala" not in F["precision"]:
+        B.append("<tr><td>Catala</td><td colspan=6>not run in this report (catala not installed)</td></tr>")
+    B.append("</table><p>Catala, the readable twin, encodes only the fiscal slices (F1, F2); Lean and clingo cover "
+             "slice C, and Lean, Z3 and Catala the fiscal slices.</p>")
     B.append("<p>Confidence is <em>high</em> when a finding is genuine and every checker that covers its class reports it; "
              "<em>medium</em> when one is silent, or when it is not yet labelled but the checkers agree; <em>low</em> otherwise. "
              "Status is <em>formal</em> when every rule and reading it rests on is signed, <em>llm-suggested</em> when it "
@@ -312,7 +323,17 @@ def run_page(meta: dict, S: dict) -> str:
                  f"{len((C.get('lean') or {}).get('disagree', []))} differ; C1–C4 theorems {cc.get('agree', '—')}/{cc.get('claims', '—')} agree</dd>"
                  f"<dt>Unprioritised conflicts</dt><dd>{len(u['exclusive_lists'])} between exclusive lists (the C2 findings), "
                  f"{len(u['concurrent'])} on concurrent lists</dd></dl>")
-    B.append("<p>Catala, the readable twin for the fiscal rules, is not built yet.</p>")
+    K = S.get("catala")
+    if K:
+        rnd = K.get("random") or {"years": {}}
+        B.append("<h2>Catala (fiscal slices, the readable twin)</h2><dl>"
+                 f"<dt>Signed cases</dt><dd>{K['cases']['compared']} entries answered; Lean and Catala differ on "
+                 f"{len(K['cases']['differ'])}; Catala differs from the signed outcome on {len(K['cases']['catala_wrong'])}</dd>"
+                 + "".join(f"<dt>Random incomes, FY {escape(y)}</dt><dd>{r['compared']} answers (incomes × statuses) compared, "
+                           f"{len(r['differ'])} differ</dd>" for y, r in rnd["years"].items())
+                 + f"<dt>Differences in all</dt><dd>{K['differences']}</dd></dl>")
+    else:
+        B.append("<p>Catala was not run (not installed on the machine that made this report).</p>")
     return _page("run.html", "Run", meta, B)
 
 
@@ -320,7 +341,7 @@ def write(run_dir: Path, out_dir: Path, repo_url: str | None) -> list[Path]:
     from app.report.findings import rule_files
     meta = json.loads((run_dir / "meta.json").read_text(encoding="utf-8"))
     F = json.loads((run_dir / "findings.json").read_text(encoding="utf-8"))
-    S = {n: json.loads((run_dir / f"{n}.json").read_text(encoding="utf-8")) for n in ("lean", "z3", "clingo") if (run_dir / f"{n}.json").exists()}
+    S = {n: json.loads((run_dir / f"{n}.json").read_text(encoding="utf-8")) for n in ("lean", "z3", "clingo", "catala") if (run_dir / f"{n}.json").exists()}
     files = rule_files()
     out_dir.mkdir(parents=True, exist_ok=True)
     pages = {"index.html": index_page(meta, F, files), "rules.html": rules_page(meta, files, repo_url),

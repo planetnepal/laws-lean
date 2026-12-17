@@ -4,7 +4,8 @@
 `python -m app.rulesolve z3 ...` the Z3 checker for the fiscal slices (app/rulesolve/z3_check.py), and
 `python -m app.rulesolve clingo ...` the clingo checker for slice C (app/rulesolve/clingo_c.py), and
 `python -m app.rulesolve faults ...` the seeded-fault suite (app/rulesolve/faults.py), and
-`python -m app.rulesolve gold ...` the gold set and precision (app/rulesolve/gold.py)."""
+`python -m app.rulesolve gold ...` the gold set and precision (app/rulesolve/gold.py), and
+`python -m app.rulesolve catala ...` the Catala twin checked against Lean (app/rulesolve/catala_check.py)."""
 
 import argparse
 from pathlib import Path
@@ -51,6 +52,9 @@ if __name__ == "__main__":
         sys.exit(run(sys.argv[2:]))
     if sys.argv[1:2] == ["clingo"]:
         from app.rulesolve.clingo_c import run
+        sys.exit(run(sys.argv[2:]))
+    if sys.argv[1:2] == ["catala"]:
+        from app.rulesolve.catala_check import run
         sys.exit(run(sys.argv[2:]))
     if sys.argv[1:2] == ["z3"]:
         from app.rulesolve.z3_check import run

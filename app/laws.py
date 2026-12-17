@@ -5,7 +5,7 @@
     tools/laws provisions                      Provisions: the reference graph, with dangling references and cycles
     tools/laws classify                        Classify: each provision's kind and status
     tools/laws encode [--write]                Encode: validate every .rule file; check (or rewrite) the Lean data
-    tools/laws run [--id ID]                   Run: Lean, Z3 and clingo on the chapter, then the findings, into runs/<id>/
+    tools/laws run [--id ID]                   Run: Lean, Z3, clingo and Catala on the chapter, then the findings, into runs/<id>/
     tools/laws report [--run ID] [--out DIR]   Report: the static report for a run (default the latest) into
                                                reports/published/<id>/
     tools/laws all [--rebuild]                 corpus --verify, encode, run and report, stopping at the first failure
@@ -31,7 +31,7 @@ RUNS = ROOT / "runs"
 PUBLISHED = ROOT / "reports/published"
 PY = sys.executable
 HEARTBEAT = 30
-TIMEOUTS = {"lean": 3600, "z3": 1800, "clingo": 900, "extract": 1800, "verify": 600, "findings": 1800, "git": 30}
+TIMEOUTS = {"lean": 3600, "z3": 1800, "clingo": 900, "catala": 1800, "extract": 1800, "verify": 600, "findings": 1800, "git": 30}
 LOG: Path | None = None
 
 
@@ -210,18 +210,23 @@ def step(meta: dict, d: Path, name: str, ok: bool, result: str, t0: float, rc: i
 
 def run_checks(d: Path, meta: dict) -> bool:
     for name, args in (("lean", []), ("z3", ["--no-build", "--log", str(d / "z3.log")]),
-                       ("clingo", ["--no-build", "--log", str(d / "clingo.log")])):
+                       ("clingo", ["--no-build", "--log", str(d / "clingo.log")]),
+                       ("catala", ["--no-build", "--log", str(d / "catala.log")])):
         t0 = time.monotonic()
         out = d / f"{name}.json"
         out.unlink(missing_ok=True)
         rc = call(name, [PY, "-m", "app.rulesolve", name, "--summary", str(out), *args], TIMEOUTS[name], d / f"{name}.out")
+        if name == "catala" and rc == 2 and not out.exists():
+            log("catala: skipped: catala and clerk are not installed (opam switch `catala`)")
+            step(meta, d, name, True, "skipped: not installed", t0, rc)
+            continue
         if not out.exists():
             log(f"{name}: FAILED: no summary (exit {rc}); its output is in {rel(d / f'{name}.out')}")
             step(meta, d, name, False, "failed: no summary", t0, rc)
             return False
         step(meta, d, name, True, "all checks pass" if rc == 0 else "ran; reports problems (see below)", t0, rc)
     t0 = time.monotonic()
-    log("findings: start: Lean, Z3 and clingo findings on the chapter, labelled from the sign-offs")
+    log("findings: start: Lean, Z3, clingo and Catala findings on the chapter, labelled from the sign-offs")
     try:
         from app.report.findings import collect
         F = collect()

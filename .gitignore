@@ -26,3 +26,7 @@ app/rulesolve/.runs/
 
 # laws run outputs (logs and checker summaries); the published report goes to reports/published/
 runs/*/
+
+# Catala build cache (rebuilt by `clerk start` in app/rulesolve/catala/)
+app/rulesolve/catala/_build/
+app/rulesolve/catala/_targets/
