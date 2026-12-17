@@ -1,17 +1,17 @@
 {
  "disclaimer": "Every finding here is a hypothesis for legal review, not a legal conclusion. A checker reports what follows from the rules as encoded and the readings adopted; whether the law means that is for a lawyer and, in the end, a court.",
  "run": {
-  "run_id": "20261217T022612Z-8c43fd7",
-  "commit": "8c43fd7",
-  "commit_full": "8c43fd70450b7799bd348c619d40364a1912cbe4",
+  "run_id": "20261217T100059Z-edc55f6",
+  "commit": "edc55f6",
+  "commit_full": "edc55f6bbd2f2528a101cf1fd635c897e24be461",
   "dirty": false,
-  "started": "2026-12-17T02:26:12Z",
+  "started": "2026-12-17T10:00:59Z",
   "steps": [
    {
     "name": "corpus",
     "result": "raw files, clause text and reference graph match corpus.lock",
     "rc": 0,
-    "seconds": 1.1
+    "seconds": 1.0
    },
    {
     "name": "encode",
@@ -23,13 +23,13 @@
     "name": "lean",
     "result": "all checks pass",
     "rc": 0,
-    "seconds": 2.5
+    "seconds": 3.0
    },
    {
     "name": "z3",
     "result": "all checks pass",
     "rc": 0,
-    "seconds": 8.7
+    "seconds": 9.6
    },
    {
     "name": "clingo",
@@ -41,19 +41,19 @@
     "name": "catala",
     "result": "all checks pass",
     "rc": 0,
-    "seconds": 40.6
+    "seconds": 43.6
    },
    {
     "name": "findings",
     "result": "128 findings: 109 genuine, 19 not yet labelled, 0 dismissed",
     "rc": 0,
-    "seconds": 6.7
+    "seconds": 7.3
    },
    {
     "name": "report",
-    "result": "reports/published/20261217T022612Z-8c43fd7/index.html",
+    "result": "reports/published/20261217T100059Z-edc55f6/index.html",
     "rc": 0,
-    "seconds": 0.1
+    "seconds": 0.2
    }
   ]
  },
