@@ -271,7 +271,10 @@ def rules_page(meta: dict, files: dict, repo_url: str | None) -> str:
 
 
 def corpus_page(meta: dict) -> str:
+    from app.corpus.amendments import analyze_corpus_scale
+
     lock, srcs = lock_entries(), sources()
+    scale = analyze_corpus_scale()
     G = json.loads((ROOT / "data/corpus/np/refgraph.json").read_text(encoding="utf-8"))
     B = ['<section id="corpus"><h2>Corpus</h2><p>Each document as extracted, pinned in <code>data/corpus/np/corpus.lock</code> '
          "by the checksum of its clause text and of the source file. Only the Nepali text is authoritative; English "
@@ -285,6 +288,50 @@ def corpus_page(meta: dict) -> str:
         B.append(f"<tr><td>{escape(e['doc'])}</td><td>{escape(e['lang'])}</td><td class=n>{e['clauses']}</td>"
                  f"<td>{escape(e.get('as_of', ''))}</td><td>{src}</td><td><code>{escape(e['sha256'][:16])}…</code></td></tr>")
     B.append("</table></section>")
+
+    B += [
+        '<section id="coverage"><h2>Corpus encoding coverage</h2>'
+        "<p>Encoded clause coverage across the authoritative Nepali documents in <code>corpus.lock</code>.</p>"
+        "<table><tr><th>Document</th><th>Version</th><th>Encoded / total clauses</th><th>Coverage</th>"
+        "<th>Rules (formal / llm-suggested)</th><th>Drafting slices</th></tr>",
+    ]
+    for c in scale["coverage"]:
+        sl = ", ".join(f"<code>{escape(x)}</code>" for x in c["drafting_slices"]) or "—"
+        B.append(
+            f"<tr><td>{escape(c['doc'])}</td><td>{escape(c['as_of'])}</td>"
+            f"<td class=n>{c['encoded_clauses']} / {c['total_clauses']}</td>"
+            f"<td class=n>{c['coverage_pct']:.1f}%</td>"
+            f"<td class=n>{c['rule_files']} ({c['formal']} / {c['llm_suggested']})</td>"
+            f"<td>{sl}</td></tr>"
+        )
+    B.append("</table></section>")
+
+    B.append('<section id="amendments"><h2>Amendments and version tracking</h2>')
+    if scale["version_diffs"]:
+        B.append(
+            "<table><tr><th>Document</th><th>From → To</th><th>Clauses (+ / − / ~)</th><th>Encoded rule diffs</th></tr>"
+        )
+        for d in scale["version_diffs"]:
+            B.append(
+                f"<tr><td>{escape(d['doc'])} ({escape(d['lang'])})</td>"
+                f"<td>{escape(d['from_version'])} → {escape(d['to_version'])}</td>"
+                f"<td class=n>+{len(d['clauses_added'])} / −{len(d['clauses_removed'])} / ~{len(d['clauses_changed'])}</td>"
+                f"<td class=n>{len(d['rule_diffs'])} clauses</td></tr>"
+            )
+        B.append("</table>")
+    else:
+        B.append("<p>No multi-version documents pinned yet.</p>")
+
+    if scale["translation_lags"]:
+        B.append("<h3>Translation version lag</h3><ul>")
+        for lag in scale["translation_lags"]:
+            B.append(
+                f"<li><strong>{escape(lag['doc'])}</strong>: authoritative Nepali is at "
+                f"<code>{escape(lag['ne_as_of'])}</code> while English translation is at "
+                f"<code>{escape(lag['en_as_of'])}</code>.</li>"
+            )
+        B.append("</ul>")
+    B.append("</section>")
     short = lambda x: escape(x.replace("data/corpus/np/", "").replace(".jsonl", ""))
     B += ['<section id="provisions"><h2>Provisions</h2>',
           f"<p>{G['edges']} cross-references between clauses ({G['resolved']} resolved, {len(G['out_of_scope'])} pointing "

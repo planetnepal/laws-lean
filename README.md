@@ -98,7 +98,7 @@ fixture). Exit 0 means consistent and exit 1 indicates an error.
 
 ```sh
 tools/laws all          # verify the corpus, check the encodings, run Lean, Z3 and clingo, write the report
-tools/laws corpus --verify | provisions | classify | encode [--draft SLICE] | run | argue | report
+tools/laws corpus --verify [--amendments] | provisions | classify | encode [--draft SLICE | --dyadic] | run | argue | report
 ```
 
 `run` and `all` log to `runs/<run-id>/laws.log` (not committed). `report` writes a static site to

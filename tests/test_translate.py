@@ -37,6 +37,9 @@ def test_check_fact(item, why):
 
 def test_answer_parsing():
     assert D.parse_answer('```json\n{"facts": [{"fact": "holder(s5_2, local)", "quote": "x"}]}\n```')[0]["fact"]
+    # Multiple JSON objects / trailing braces still decode the object carrying "facts"
+    multi = '{"facts": [{"fact": "holder(s5_2, local)", "quote": "x"}]}\nNote: {extra}'
+    assert D.parse_answer(multi)[0]["fact"] == "holder(s5_2, local)"
     with pytest.raises(D.ModelError):
         D.parse_answer("no json here")
 

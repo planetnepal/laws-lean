@@ -313,10 +313,31 @@ def squash(s: str) -> str:
 
 
 def parse_answer(answer: str) -> list[dict]:
+    decoder = json.JSONDecoder()
+    obj = None
     m = re.search(r"\{.*\}", answer, re.S)
-    if not m:
+    if m:
+        try:
+            obj = json.loads(m.group(0))
+        except json.JSONDecodeError:
+            pass
+    if obj is None:
+        idx = 0
+        while True:
+            pos = answer.find("{", idx)
+            if pos < 0:
+                break
+            try:
+                cand, end = decoder.raw_decode(answer, pos)
+                if isinstance(cand, dict) and "facts" in cand:
+                    obj = cand
+                    break
+                idx = end
+            except json.JSONDecodeError:
+                idx = pos + 1
+    if not isinstance(obj, dict):
         raise ModelError("answer has no JSON object")
-    facts = json.loads(m.group(0)).get("facts", [])
+    facts = obj.get("facts", [])
     if not isinstance(facts, list):
         raise ModelError("answer's facts is not a list")
     return facts

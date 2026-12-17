@@ -107,6 +107,24 @@ def verify_text() -> list[str]:
 def corpus(a) -> int:
     for e in lock():
         print(f"{e['doc']:48} {e['lang']:3} {e['clauses']:5} clauses  as of {e.get('as_of', '?')}")
+    if getattr(a, "amendments", False):
+        from app.corpus.amendments import analyze_corpus_scale
+
+        scale = analyze_corpus_scale()
+        print("\nEncoding coverage (authoritative Nepali corpus):")
+        for c in scale["coverage"]:
+            sl = ", ".join(c["drafting_slices"]) or "—"
+            print(f"  {c['doc']:44} {c['encoded_clauses']:4}/{c['total_clauses']:<4} ({c['coverage_pct']:4.1f}%)  "
+                  f"rules={c['rule_files']} (formal={c['formal']}, llm={c['llm_suggested']})  slices=[{sl}]")
+        print("\nVersion / amendment diffs:")
+        for d in scale["version_diffs"]:
+            print(f"  {d['doc']} ({d['lang']}): {d['from_version']} -> {d['to_version']} | "
+                  f"+{len(d['clauses_added'])} -{len(d['clauses_removed'])} ~{len(d['clauses_changed'])} clauses, "
+                  f"{len(d['rule_diffs'])} encoded clauses changed")
+        if scale["translation_lags"]:
+            print("\nTranslation version lag:")
+            for lag in scale["translation_lags"]:
+                print(f"  {lag['doc']}: ne={lag['ne_as_of']} vs en={lag['en_as_of']}")
     if not (a.verify or a.rebuild):
         return 0
     return 0 if ingest(a.rebuild) else 1
@@ -186,6 +204,29 @@ def encode(a) -> bool:
         if getattr(a, "out", None):
             targv += ["--out", str(a.out)]
         return translate_cli.main(targv) == 0
+
+    if getattr(a, "dyadic", None) is not None:
+        from app.rulespec.encoding import compare_encodings, to_dyadic
+        from app.rulespec.parser import dump
+
+        files, issues = load_corpus(ROOT / "data/rules/np")
+        if has_errors(issues) or not files:
+            log("encode: FAILED: invalid .rule files")
+            return False
+        deontic = [f for f in files if f.encoding == "deontic"]
+        twins = [to_dyadic(f) for f in deontic]
+        if a.dyadic != "-":
+            out_dir = Path(a.dyadic)
+            out_dir.mkdir(parents=True, exist_ok=True)
+            for orig, twin in zip(deontic, twins):
+                rel_p = orig.path.relative_to(ROOT / "data/rules/np") if orig.path else Path(f"{orig.id}.rule")
+                dest = out_dir / rel_p
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                dest.write_text(dump(twin), encoding="utf-8")
+            log(f"encode: wrote {len(twins)} dyadic rule files to {rel(out_dir)}")
+        divs = compare_encodings(deontic + twins)
+        log(f"encode: dyadic check: {len(twins)} deontic/dyadic pairs compared, {len(divs)} divergences")
+        return len(divs) == 0
 
     files, issues = load_corpus(ROOT / "data/rules/np")
     for i in issues:
@@ -288,11 +329,14 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("corpus", help="documents, versions and sources")
     p.add_argument("--verify", action="store_true", help="check raw files and extracted text against corpus.lock")
     p.add_argument("--rebuild", action="store_true", help="re-extract the clause text from the raw files, then verify")
+    p.add_argument("--amendments", action="store_true", help="show encoding coverage, pinned version diffs, and translation lag")
     sub.add_parser("provisions", help="the reference graph")
     sub.add_parser("classify", help="each provision's kind and status")
     p = sub.add_parser("encode", help="validate the .rule files, check Lean data, or run two-reader drafting")
     p.add_argument("--write", action="store_true", help="rewrite stale Lean data")
     p.add_argument("--queue", action="store_true", help="list pending llm-suggested/draft rules")
+    p.add_argument("--dyadic", nargs="?", const="-", metavar="OUTDIR",
+                   help="derive dyadic twins and run compare_encodings (optionally writing to OUTDIR)")
     p.add_argument("--draft", metavar="SLICE", help="draft a slice with two-reader app.translate dual")
     p.add_argument("--clause", help="single clause ID when using --draft")
     p.add_argument("--limit", type=int, default=0, help="max clauses when using --draft")
