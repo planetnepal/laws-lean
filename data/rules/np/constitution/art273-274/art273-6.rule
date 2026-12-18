@@ -1,0 +1,39 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.art273.6"
+title = "Draft of art273.6 (constitution)"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "procedure"
+notes = "two-reader: 1 agreed, 1 primary-only (lasts included at sign-off: 3-month extension cap)"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "art273.6"
+span = [0, 243]
+text = "यस धारामा अन्यत्र जुनसुकै कुरा लेखिएको भए तापनि उपधारा (१) बमोजिमको अवस्था अझै विद्यमान छ भनी उपधारा (४) बमोजिमको अवधि समाप्त नहुँदै अर्को एक पटक तीन महीनामा नबढाई संकटकालीन घोषणा वा आदेशको अवधि थप गर्ने प्रस्ताव संघीय संसदमा पेश गर्न सकिनेछ ।"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "gemini-4-neon-low + claude-sonnet-5-5-low"
+prompt = "sha256:34c9df092097d58a5aaff456fb74a5a229f6bfba855ee87267d25141222f264a"
+date = "2026-12-18"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-18"
+note = "uks.4 draft 4: signed with both may(art273_6, federal_parliament, extend_emergency) and primary-only lasts(art273_6, emergency, 3, months, not_stated). Recommendation: include both (signoffs.toml within-lasts explicitly cites Art 273(6)'s 3-month extension cap and 273(7) does not repeat the number; not_stated fits START since extension runs from expiry of the 273(4) period). Alternative: keep only agreed may(art273_6, federal_parliament, extend_emergency) and drop lasts. English cited is the Law Commission text."
++++
+
+# quote: संकटकालीन घोषणा वा आदेशको अवधि थप गर्ने प्रस्ताव संघीय संसदमा पेश गर्न सकिनेछ
+rule d_art273_6_may_1
+  then may(art273_6, federal_parliament, extend_emergency)
+
+# quote: अर्को एक पटक तीन महीनामा नबढाई संकटकालीन घोषणा वा आदेशको अवधि थप गर्ने
+rule d_art273_6_lasts_2
+  then lasts(art273_6, emergency, 3, months, not_stated)
