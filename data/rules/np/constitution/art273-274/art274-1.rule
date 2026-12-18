@@ -1,0 +1,47 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.art274.1"
+title = "Draft of art274.1 (constitution)"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "procedure"
+notes = "two-reader: 4 agreed, 0 primary-only, 0 secondary-only"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "art274.1"
+span = [0, 132]
+text = "नेपालको सार्वभौमिकता, भौगोलिक अखण्डता, स्वाधीनता र जनतामा निहित सार्वभौमसत्ताको प्रतिकूल हुने गरी यो संविधान संशोधन गर्न सकिने छैन ।"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "gemini-4-neon-low + claude-sonnet-5-5-low"
+prompt = "sha256:a8dc267e89a328d487b4a9b045884b6b90012413b7e89353b1f6ac06e0317a48"
+date = "2026-12-18"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-18"
+note = "uks.4 draft 8: signed as drafted with all 4 no_amendment_against facts (sovereignty, territorial_integrity, independence, popular_sovereignty). Recommendation: sign as drafted per signoffs.toml protections decision (content limit 'prejudicial to', not an unamendable-articles list). Alternative: none material (what 'prejudicial to' covers stays uncoded until concrete amendments are tested). English cited is the Law Commission text."
++++
+
+# quote: नेपालको सार्वभौमिकता
+rule d_art274_1_no_amendment_against_1
+  then no_amendment_against(art274_1, sovereignty)
+
+# quote: भौगोलिक अखण्डता
+rule d_art274_1_no_amendment_against_2
+  then no_amendment_against(art274_1, territorial_integrity)
+
+# quote: स्वाधीनता
+rule d_art274_1_no_amendment_against_3
+  then no_amendment_against(art274_1, independence)
+
+# quote: जनतामा निहित सार्वभौमसत्ता
+rule d_art274_1_no_amendment_against_4
+  then no_amendment_against(art274_1, popular_sovereignty)
