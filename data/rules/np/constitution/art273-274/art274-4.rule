@@ -1,0 +1,39 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.art274.4"
+title = "Draft of art274.4 (constitution)"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "procedure"
+notes = "two-reader: 2 agreed, 0 primary-only, 0 secondary-only"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "art274.4"
+span = [0, 244]
+text = "उपधारा (२) बमोजिम पेश भएको विधेयक कुनै प्रदेशको सीमाना परिवर्तन वा अनुसूची–६ मा उल्लिखित विषयसँग सम्बन्धित भएमा त्यस्तो विधेयक संघीय संसदमा प्रस्तुत भएको तीस दिनभित्र सम्बन्धित सदनको सभामुख वा अध्यक्षले सहमतिका लागि प्रदेश सभामा पठाउनु पर्नेछ ।"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "gemini-4-neon-low + claude-sonnet-5-5-low"
+prompt = "sha256:e53329e49aa50f215aadf369bf6e6221772eab46825cbda2275beebda3a611db"
+date = "2026-12-18"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-18"
+note = "uks.4 draft 11: signed as drafted with must(art274_4, speaker_or_chairperson, send_to_provincial_assemblies) and within(art274_4, send_to_provincial_assemblies, 30, days, introduction). Recommendation: sign as drafted (matches signed-off actor speaker_or_chairperson, action send_to_provincial_assemblies, and 30-day deadline from introduction per signoffs.toml). Alternative: none material (trigger condition for borders/Schedule 6 is uncoded per slice vocabulary). English cited is the Law Commission text."
++++
+
+# quote: सम्बन्धित सदनको सभामुख वा अध्यक्षले सहमतिका लागि प्रदेश सभामा पठाउनु पर्नेछ
+rule d_art274_4_must_1
+  then must(art274_4, speaker_or_chairperson, send_to_provincial_assemblies)
+
+# quote: संघीय संसदमा प्रस्तुत भएको तीस दिनभित्र
+rule d_art274_4_within_2
+  then within(art274_4, send_to_provincial_assemblies, 30, days, introduction)
