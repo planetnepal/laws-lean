@@ -1,0 +1,35 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.art273.2"
+title = "Draft of art273.2 (constitution)"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "procedure"
+notes = "two-reader: 1 agreed, 0 primary-only, 0 secondary-only"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "art273.2"
+span = [0, 276]
+text = "उपधारा (१) मा जुनसुकै कुरा लेखिएको भए तापनि कुनै प्रदेशमा प्राकृतिक विपद वा महामारीको कारणले गम्भीर संकट उत्पन्न भएमा सम्बन्धित प्रदेश सरकारले नेपाल सरकार समक्ष यस धारा बमोजिम प्रदेश वा प्रदेशको कुनै भागमा संकटकालीन अवस्थाको घोषणा वा आदेश जारी गर्नका लागि अनुरोध गर्न सक्नेछ ।"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "gemini-4-neon-low + claude-sonnet-5-5-low"
+prompt = "sha256:d2aa66216ff0b4a5beb0eebcda9b0b62db2b8c727a8ab3c46ead31c37ef972a9"
+date = "2026-12-18"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-18"
+note = "uks.4 draft 2: signed as drafted with may(art273_2, provincial_government, request_declaration). Recommendation: sign as drafted (273(2) grants a power to request; government_of_nepal is only the addressee, not given a power or duty). Alternative: add a recipient argument or separate fact for government_of_nepal. English cited is the Law Commission text."
++++
+
+# quote: सम्बन्धित प्रदेश सरकारले नेपाल सरकार समक्ष यस धारा बमोजिम प्रदेश वा प्रदेशको कुनै भागमा संकटकालीन अवस्थाको घोषणा वा आदेश जारी गर्नका लागि अनुरोध गर्न सक्नेछ
+rule d_art273_2_may_1
+  then may(art273_2, provincial_government, request_declaration)
