@@ -1,0 +1,39 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.art274.3"
+title = "Draft of art274.3 (constitution)"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "procedure"
+notes = "two-reader: 2 agreed, 0 primary-only, 0 secondary-only"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "art274.3"
+span = [0, 148]
+text = "उपधारा (२) बमोजिम पेश भएको विधेयक सम्बन्धित सदनमा प्रस्तुत भएको तीस दिनभित्र सर्वसाधारण जनताको जानकारीका लागि सार्वजनिक रूपमा प्रकाशन गर्नु पर्नेछ ।"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "gemini-4-neon-low + claude-sonnet-5-5-low"
+prompt = "sha256:ea59ee3c8e6878dcc35f3efb08c3a77cf3e920efc49b4bd3333180ff32fe2250"
+date = "2026-12-18"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-18"
+note = "uks.4 draft 10: signed as drafted with must(art274_3, federal_parliament, publish_for_public_notice) and within(art274_3, publish_for_public_notice, 30, days, introduction). Recommendation: sign as drafted (passive duty with no officer named uses federal_parliament per vocab.toml; 30 days from introduction matches signoffs.toml). Alternative: split across house_of_representatives and national_assembly or assign speaker_or_chairperson. English cited is the Law Commission text."
++++
+
+# quote: सर्वसाधारण जनताको जानकारीका लागि सार्वजनिक रूपमा प्रकाशन गर्नु पर्नेछ
+rule d_art274_3_must_1
+  then must(art274_3, federal_parliament, publish_for_public_notice)
+
+# quote: सम्बन्धित सदनमा प्रस्तुत भएको तीस दिनभित्र
+rule d_art274_3_within_2
+  then within(art274_3, publish_for_public_notice, 30, days, introduction)
