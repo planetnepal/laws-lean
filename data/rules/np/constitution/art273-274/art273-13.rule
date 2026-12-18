@@ -1,0 +1,35 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.art273.13"
+title = "Draft of art273.13 (constitution)"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "procedure"
+notes = "two-reader: 1 agreed, 0 primary-only, 0 secondary-only"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "art273.13"
+span = [0, 75]
+text = "यस धारा बमोजिमको घोषणा वा आदेश राष्ट्रपतिले जुनसुकै बखत फिर्ता लिन सक्नेछ ।"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "gemini-4-neon-low + claude-sonnet-5-5-low"
+prompt = "sha256:1cb8e6f7a09aabfb0c0cbc712e1a882411b107fb743d1122cbc7ccf50c7aba64"
+date = "2026-12-18"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-18"
+note = "uks.4 draft 7: signed as drafted with may(art273_13, president, revoke_emergency). Recommendation: sign as drafted (single power on president using signed-off action revoke_emergency; 'at any time' carries no numeric time limit). Alternative: rename action to withdraw_emergency (adds no meaning). English cited is the Law Commission text."
++++
+
+# quote: यस धारा बमोजिमको घोषणा वा आदेश राष्ट्रपतिले जुनसुकै बखत फिर्ता लिन सक्नेछ ।
+rule d_art273_13_may_1
+  then may(art273_13, president, revoke_emergency)
