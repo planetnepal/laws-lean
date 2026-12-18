@@ -1,0 +1,39 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.art273.4"
+title = "Draft of art273.4 (constitution)"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "procedure"
+notes = "two-reader: 2 agreed, 0 primary-only, 0 secondary-only"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "art273.4"
+span = [0, 222]
+text = "उपधारा (३) बमोजिम अनुमोदनका लागि पेश भएको घोषणा वा आदेश संघीय संसदका दुवै सदनमा तत्काल कायम रहेका सम्पूर्ण सदस्य संख्याको कम्तीमा दुई तिहाइ बहुमतले अनुमोदन गरेमा त्यस्तो घोषणा वा आदेश भएको मितिले तीन महीनासम्म कायम रहनेछ ।"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "gemini-4-neon-low + claude-sonnet-5-5-low"
+prompt = "sha256:dd054807cfb930e05aa5e8aaf5bfba4924ab9746977053a5aef0c8d6d09d0252"
+date = "2026-12-18"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-18"
+note = "uks.4 draft 3: signed as drafted with threshold(art273_4, federal_parliament, two_thirds, total_members) and lasts(art273_4, emergency, 3, months, issuance). Recommendation: sign as drafted (threshold follows laws-lean-uks.5 convention leaving each-House vs combined open for counsel; lasts records 3 months from issuance; clause is conditional with no standalone may/must verb). Alternative: also add may(art273_4, federal_parliament, approve_emergency). English cited is the Law Commission text."
++++
+
+# quote: संघीय संसदका दुवै सदनमा तत्काल कायम रहेका सम्पूर्ण सदस्य संख्याको कम्तीमा दुई तिहाइ बहुमतले अनुमोदन गरेमा
+rule d_art273_4_threshold_1
+  then threshold(art273_4, federal_parliament, two_thirds, total_members)
+
+# quote: त्यस्तो घोषणा वा आदेश भएको मितिले तीन महीनासम्म कायम रहनेछ
+rule d_art273_4_lasts_2
+  then lasts(art273_4, emergency, 3, months, issuance)
