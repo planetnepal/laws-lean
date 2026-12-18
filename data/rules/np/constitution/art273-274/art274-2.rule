@@ -1,0 +1,39 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.art274.2"
+title = "Draft of art274.2 (constitution)"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "procedure"
+notes = "two-reader: 0 agreed, 1 primary-only, 2 secondary-only; secondary-reader facts adopted at sign-off (either House -> house_of_representatives + national_assembly)"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "art274.2"
+span = [0, 149]
+text = "उपधारा (१) र यस संविधानको अन्य धाराको अधीनमा रही यस संविधानको कुनै धारालाई संशोधन वा खारेज गर्ने विधेयक संघीय संसदको कुनै पनि सदनमा पेश गर्न सकिनेछ ।"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "gemini-4-neon-low + claude-sonnet-5-5-low"
+prompt = "sha256:369791efe11da33d6a1d30a5e7cb6c0633628e16595e0f4be6130f6cc0d4d085"
+date = "2026-12-18"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-18"
+note = "uks.4 draft 9: signed with the secondary reader's two facts: may(art274_2, house_of_representatives, introduce_bill) and may(art274_2, national_assembly, introduce_bill). Recommendation: encode 'either House' as both Houses individually so the rule distinguishes either-House origination from both-Houses votes (federal_parliament). Alternative: single fact may(art274_2, federal_parliament, introduce_bill). English cited is the Law Commission text."
++++
+
+# quote: संघीय संसदको कुनै पनि सदनमा पेश गर्न सकिनेछ
+rule d_art274_2_may_1
+  then may(art274_2, house_of_representatives, introduce_bill)
+
+# quote: संघीय संसदको कुनै पनि सदनमा पेश गर्न सकिनेछ
+rule d_art274_2_may_2
+  then may(art274_2, national_assembly, introduce_bill)
