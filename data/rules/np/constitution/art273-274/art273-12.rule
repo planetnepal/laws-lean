@@ -1,0 +1,43 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.art273.12"
+title = "Draft of art273.12 (constitution)"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "procedure"
+notes = "two-reader: 3 agreed; secondary-only may(art273_12, court, issue_orders) dropped at sign-off (issue_orders is the President's 273(9) power, not a court compensation award)"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "art273.12"
+span = [0, 350]
+text = "यस धारा बमोजिमको घोषणा वा आदेश बहाल रहेको अवस्थामा कुनै पदाधिकारीले बदनियतसाथ कुनै काम गरेबाट कसैलाई कुनै प्रकारको क्षति भएको रहेछ भने पीडितले त्यस्तो घोषणा वा आदेश समाप्त भएको मितिले तीन महीनाभित्र आफूलाई परेको क्षति बापत क्षतिपूर्तिको दाबी गर्न सक्नेछ । त्यस्तो दाबी परेमा अदालतले संघीय कानून बमोजिम क्षतिपूर्ति भराइदिन र पीडकलाई सजाय गर्न सक्नेछ ।"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "gemini-4-neon-low + claude-sonnet-5-5-low"
+prompt = "sha256:95b9e6a031862f08e9b11a22b0bd02ff622565c173fa38b8bb59493ed4d5f996"
+date = "2026-12-18"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-18"
+note = "uks.4 draft 6: signed with the 3 agreed facts (may victim claim_compensation, within 3 months termination, may court punish_offender); secondary-only may(art273_12, court, issue_orders) dropped. Recommendation: drop issue_orders (belongs to the President under 273(9), not a court awarding compensation). Alternative: add a 17th action award_compensation to vocab.toml. English cited is the Law Commission text."
++++
+
+# quote: पीडितले त्यस्तो घोषणा वा आदेश समाप्त भएको मितिले तीन महीनाभित्र आफूलाई परेको क्षति बापत क्षतिपूर्तिको दाबी गर्न सक्नेछ
+rule d_art273_12_may_1
+  then may(art273_12, victim, claim_compensation)
+
+# quote: त्यस्तो घोषणा वा आदेश समाप्त भएको मितिले तीन महीनाभित्र
+rule d_art273_12_within_2
+  then within(art273_12, claim_compensation, 3, months, termination)
+
+# quote: अदालतले संघीय कानून बमोजिम क्षतिपूर्ति भराइदिन र पीडकलाई सजाय गर्न सक्नेछ
+rule d_art273_12_may_3
+  then may(art273_12, court, punish_offender)
