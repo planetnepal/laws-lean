@@ -1,0 +1,35 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.art273.9"
+title = "Draft of art273.9 (constitution)"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "procedure"
+notes = "two-reader: 1 agreed, 0 primary-only, 0 secondary-only"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "art273.9"
+span = [0, 204]
+text = "उपधारा (१) बमोजिम संकटकालीन अवस्थाको घोषणा वा आदेश भएपछि त्यस्तो अवस्थाको निवारण गर्न राष्ट्रपतिले आवश्यक आदेश जारी गर्न सक्नेछ । त्यसरी जारी भएको आदेश संकटकालीन अवस्था बहाल रहेसम्म कानून सरह लागू हुनेछ ।"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "gemini-4-neon-low + claude-sonnet-5-5-low"
+prompt = "sha256:0105db9c1cf804252e9ad2a907e93e7500d4ee5920e2d1d16ba881c372b199d5"
+date = "2026-12-18"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-18"
+note = "uks.4 draft 5: signed as drafted with may(art273_9, president, issue_orders). Recommendation: sign as drafted (this is the issue_orders power reserved from Art 273(1); the second sentence on force of law during emergency has no numeric period or vocabulary predicate). Alternative: extend the vocabulary with a predicate for force-of-law / emergency-scoped duration. English cited is the Law Commission text."
++++
+
+# quote: राष्ट्रपतिले आवश्यक आदेश जारी गर्न सक्नेछ
+rule d_art273_9_may_1
+  then may(art273_9, president, issue_orders)
