@@ -1,0 +1,35 @@
++++
+schema = "laws-lean/rule@0"
+id = "np.constitution.art274.7"
+title = "Draft of art274.7 (constitution)"
+encoding = "deontic"
+status = "formal"
+priority = 100
+kind = "procedure"
+notes = "two-reader: 1 agreed, 0 primary-only, 0 secondary-only"
+
+[source]
+corpus = "np"
+document = "constitution"
+version = "2020-06-18"
+clause = "art274.7"
+span = [0, 157]
+text = "उपधारा (५) बमोजिमको अवधिभित्र बहुसंख्यक प्रदेश सभाले त्यस्तो विधेयक अस्वीकृत गरेको सूचना संघीय संसदको सम्बन्धित सदनलाई दिएमा त्यस्तो विधेयक निष्क्रिय हुनेछ ।"
+language = "ne"
+verified = true
+
+[provenance]
+author = "llm"
+model = "gemini-4-neon-low + claude-sonnet-5-5-low"
+prompt = "sha256:9167e35038f5faa7c0339387990d51c56c7feceb6128ef8294d14ffba67fd017"
+date = "2026-12-18"
+
+[signoff]
+by = "Sandeep Puri"
+date = "2026-12-18"
+note = "uks.4 draft 12: signed as drafted with of_bodies(art274_7, provincial_assembly, majority). Recommendation: sign as drafted (exact predicate added for Art 274(7) in signoffs.toml counting Provincial Assemblies; clause (5) deadline lives on art274.5). Alternative: none material (bill becoming inoperative has no separate vocabulary predicate). English cited is the Law Commission text."
++++
+
+# quote: बहुसंख्यक प्रदेश सभाले
+rule d_art274_7_of_bodies_1
+  then of_bodies(art274_7, provincial_assembly, majority)
